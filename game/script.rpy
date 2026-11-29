@@ -536,6 +536,9 @@ image painting = Transform("painting.png", size=(config.screen_width, config.scr
 image police3 = Transform("police3.png", size=(config.screen_width, config.screen_height))
 image police5 = Transform("police5.png", size=(config.screen_width, config.screen_height))
 image radio = Transform("radio.png", size=(config.screen_width, config.screen_height))
+image chupacabra = Transform("chupacabra.png", size=(config.screen_width, config.screen_height))
+image chupacabra2 = Transform("chupacabra2.png", size=(config.screen_width, config.screen_height))
+
 
 define dissolve1 = Dissolve(0.2)
 
@@ -703,7 +706,7 @@ label start:
     
     "Рука непроизвольно тянется к рюкзаку на соседнем сиденьи."
     "И в этот самый миг из тьмы, прямо под колеса, бросается мутный силуэт."
-    scene chupacabra with fade
+    scene chupacabra with hard_hit
     play sound "rabbit.mp3" fadein 3.0
     "Глухой удар."
     "Машину коротко встряхивает, руль дергается в руках, а по кузову прокатывается неприятная дрожь."
