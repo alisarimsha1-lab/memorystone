@@ -406,6 +406,7 @@ image fair1 = "fair1.png"
 image fair1 = Transform("fair1.png", size=(config.screen_width, config.screen_height))
 image toilet_fair = "toilet_fair.png"
 image toilet_fair = Transform("toilet_fair.png", size=(config.screen_width, config.screen_height))
+image toilet2 = Transform("toilet2.png", size=(config.screen_width, config.screen_height))
 image fair2 = "fair2.png"
 image fair2 = Transform("fair2.png", size=(config.screen_width, config.screen_height))
 image loran_fair = "loran_fair.png"
@@ -607,6 +608,108 @@ screen car_choice():
             size 42
             color "#a8d8ff"
             outlines [(2, "#05101a", 0, 0)]
+
+default swear_roots = [
+    "хуй",
+    "хуе",
+    "хуё",
+    "хую",
+    "хуюг",
+    "бля",
+    "бляд",
+    "пизд",
+    "жоп",
+    "еб",
+    "ёб",
+    "еба",
+    "ёба",
+    "ебл",
+    "ёбл",
+    "заеб",
+    "наеб",
+    "выеб",
+    "уеб",
+    "доеб",
+    "проеб",
+    "съеб",
+    "оху",
+    "нах",
+    "пох",
+    "муда",
+    "гандон",
+    "долбоеб",
+    "сук",
+    "сучка",
+    "блядь",
+    "блять",
+    "хуй",
+    "хуесос",
+    "мудак",
+    "долбоеб",
+    "еблан",
+    "пиздец",
+    "черт",
+    "чёрт",
+    "дерьмо",
+    "гандон",
+    "пизда",
+    "залупа",
+    "блядина",
+    "рукоблуд",
+    "дрочила",
+    "дрочить",
+    "дрочка",
+    "уебище",
+    "уёбище",
+    "член",
+    "гавно",
+    "говно",
+    "жопа",
+    "ублюдок",
+    "вагина",
+    "долбоёб",
+    "долбаеб",
+    "долбаёб",
+    "долбаящер",
+    "долбоящер",
+    "бля",
+    "заебал",
+    "заеб",
+    "нахуй",
+    "даун",
+    "китаец",
+    "узкоглазый",
+    "китаез",
+    "узбек",
+    "казах",
+    "чмо",
+    "дилд",
+    "деревенщин",
+    "сперм",
+    "конча",
+    "письк"
+]
+
+default ban_words = [
+    "игр",
+    "ненастоящ",
+    "настоящ",
+    "новелл",
+    "персонаж",
+    "труп",
+    "призра",
+    "мертв",
+    "Микки",
+    "Питтерсон",
+    "убил",
+    "Грейв",
+    "Лоран",
+    "конц",
+    "конец",
+    "деньги",
+    "горло",
+    "убь"
+]
 
 label start:
     $ evil = 0
@@ -1780,9 +1883,9 @@ label start:
     "В ушах звенит, а пальцы сами собой бегают по коленям, чтобы хоть как-то зацепиться за реальность."
     "Но, похоже, он из породы тех, кто готов говорить со стенкой, лишь бы не оставаться наедине с собой."
 
-    show t1 at size, right with dissolve1
+    show t2 at size, right with dissolve1
     kal "За что сидишь?"
-    hide t1 with dissolve1
+    hide t2 with dissolve1
 
     show loran_2 at size, left with dissolve1
     l "..." 
@@ -1800,7 +1903,8 @@ label start:
     "Я вчера ел какую-то отвратительную похлебку. Цветом напоминала грязь, а на вкус — дерьмо. Не то чтобы я знал, какое оно на вкус..."
     hide t5 with dissolve1
 
-    "Терпение лопается. Я резко поднимаюсь, и комната начинает вертеться в вихре, заставив ухватиться за холодные прутья, чтоб не рухнуть. Волна жара сменяется ледяным потом."
+    "Терпение лопается. Я резко поднимаюсь, и комната начинает вертеться в вихре, заставив ухватиться за холодные прутья, чтоб не рухнуть."
+    "Волна жара сменяется ледяным потом."
 
     show loran_3 at size, left with dissolve1
     l "Оставь меня в покое!" 
@@ -1808,9 +1912,9 @@ label start:
 
     "Веселье в его глазах резко гаснет, будто я щелкнула выключатель. Голос становится тише, но в нем появляется стальная нотка."
 
-    show t1 at size, right with dissolve1
+    show t3 at size, right with dissolve1
     kal "Без негатива."
-    hide t1 with dissolve1
+    hide t3 with dissolve1
 
     "Он не двигается. Лишь слегка склоняет голову, из-за чего серебро пирсинга сверкает."
 
@@ -1821,9 +1925,9 @@ label start:
     show t1 at size, right with dissolve1
     kal "Как и тебе."
     hide t1 with dissolve1
-    show t5 at size, right with dissolve1
+    show t2 at size, right with dissolve1
     kal "Ну так что, за что сидишь?" 
-    hide t5 with dissolve1
+    hide t2 with dissolve1
 
     "Мужчина смотрит на меня, не моргая. Его настойчивость похожа на пытку — методическую и выверенную."
 
@@ -1836,9 +1940,9 @@ label start:
 
     "В его взгляде мелькает азарт. Он будто ждал этой атаки. Уголок его губ ползет вверх."
 
-    show t5 at size, right with dissolve1
+    show t6 at size, right with dissolve1
     kal "Интересная теория, но мимо. Я тут по своей собственной глупости."
-    hide t5 with dissolve1
+    hide t6 with dissolve1
 
     menu:
         "”И я решаю...”"
@@ -1860,18 +1964,18 @@ label start:
             l "Я думала, тут полиция срать на таких хотела."
             hide loran_1 with dissolve1
 
-            show t1 at size, right with dissolve1
+            show t6 at size, right with dissolve1
             kal "Они бы и срали, если бы один из моих стволов не оказался на месте ограбления."
             kal "Тип, которому я его продал, свалил, а отпечатки на гильзах — мои. Вот копы и хотят, чтоб я привел к нему."
-            hide t1 with dissolve1
+            hide t6 with dissolve1
 
             show loran_2 at size, left with dissolve1
             l "”Уже правдоподобнее.”"
             hide loran_2 with dissolve1
 
-            show t5 at size, right with dissolve1
+            show t10 at size, right with dissolve1
             kal "Да ладно тебе киснуть. Я же диалог хочу наладить с новой соседкой."
-            hide t5 with dissolve1
+            hide t10 with dissolve1
 
             "Я вздыхаю, ощущая, как его навязчивость начинает напоминать сверло, вгрызающееся в череп. Но это лучше, чем нарастающий гул в собственной голове."
 
@@ -1885,9 +1989,9 @@ label start:
             l "А я зайца сбила, и теперь копы думают, что я убила человека."
             hide loran_1 with dissolve1
 
-            show t5 at size, right with dissolve1
+            show t10 at size, right with dissolve1
             kal "Получается опыт работы с шавками у тебя уже имеется."
-            hide t5 with dissolve1
+            hide t10 with dissolve1
         
         "”Продолжить разговор.”":
             if evil > 0:
@@ -1916,26 +2020,26 @@ label start:
             l "А конкретнее?"
             hide loran_6 with dissolve1
 
-            show t5 at size, right with dissolve1
+            show t10 at size, right with dissolve1
             kal "А теперь моя очередь."
-            hide t5 with dissolve1
+            hide t10 with dissolve1
 
             show loran_2 at size, left with dissolve1
             l "”Он точно ненормальный.”"
             hide loran_2 with dissolve1
 
-            show t5 at size, right with dissolve1
+            show t1 at size, right with dissolve1
             kal "За что тебя-то посадили?"
-            hide t5 with dissolve1
+            hide t1 with dissolve1
 
             show loran_6 at size, left with dissolve1
             l "”Ладно, давай поиграем.”"
             l "Копы — придурки. Приехала не вовремя, и решили списать на меня убийство."
             hide loran_6 with dissolve1
 
-            show t5 at size, right with dissolve1
+            show t1 at size, right with dissolve1
             kal "А зачем приехала?"
-            hide t5 with dissolve1
+            hide t1 with dissolve1
 
             show loran_5 at size, left with dissolve1
             l "Моя очередь."
@@ -1973,18 +2077,20 @@ label start:
 
             "Он театрально прижимает руку к груди."
 
-            show t5 at size, right with dissolve1
+            show t7 at size, right with dissolve1
             kal "Я? Чудной?"
+            hide t7
+            show t10 at size, right
             kal "Общительный — да. А тут, знаешь ли, от одиночества с ума сходят."
-            hide t5 with dissolve1
+            hide t10 with dissolve1
 
             show loran_5 at size, left with dissolve1
             l "Откуда тогда уверенность, что я бы тебе вообще ответила?" 
             hide loran_5 with dissolve1
 
-            show t5 at size, right with dissolve1
+            show t2 at size, right with dissolve1
             kal "Ты тут и часа не просидела, а уже сама себе под нос считалочку нашептывала."
-            hide t5 with dissolve1
+            hide t2 with dissolve1
             play sound "hm_loran.mp3"
 
             "Неожиданно для себя самой я хмыкаю, и тут же хмурюсь, поймав себя на этом."
@@ -2000,9 +2106,9 @@ label start:
             "Я не сдерживаюсь и фыркаю, закатив глаза."
             "На секунду становится легче."
 
-            show t5 at size, right with dissolve1
+            show t10 at size, right with dissolve1
             kal "Ну наконец-то. Лед тронулся."
-            hide t5 with dissolve1
+            hide t10 with dissolve1
 
             show loran_2 at size, left with dissolve1
             l "”Все интереснее и интереснее.”"
@@ -2022,9 +2128,9 @@ label start:
     show t1 at size, right with dissolve1
     kal "А ничем. Я же тебе верю на слово."
     hide t1
-    show t5 at size, right
+    show t10 at size, right
     kal "Может, это судьба? Двое неудачников, оказавшихся не в том месте и не в то время. А эти идиоты в форме решили два дела одним выстрелом закрыть."
-    hide t5 with dissolve1
+    hide t10 with dissolve1
 
     "Он поворачивается ко мне, и в его взгляде не остается и следа от клоунады. Вместо этого он становится прямым и тяжелым."
 
@@ -2038,15 +2144,15 @@ label start:
     l "”А он... дразнится. И так же резко переключается на серьезность.”"
     hide loran_2 with dissolve1
 
-    show t5 at size, right with dissolve1
+    show t1 at size, right with dissolve1
     kal "Так как тебя зовут?"
-    hide t5 with dissolve1
+    hide t1 with dissolve1
 
     "Я перевожу взгляд на тяжелую железную дверь изолятора."
     "Время в этой бетонной коробке будто уже сейчас течет, как смола, выпустят — неизвестно когда. А этот тип..."
-    show t1 at size, right with dissolve1
+    show t10 at size, right with dissolve1
     kal "..."
-    hide t1 with dissolve1
+    hide t10 with dissolve1
     "...странный, но не опасный. Не похож на врага."
     "Скорее, на придворного шута, который знает чуть больше, чем положено."
 
@@ -2054,9 +2160,9 @@ label start:
     l "Лоран Бахман."
     hide loran_1 with dissolve1
 
-    show t5 at size, right with dissolve1
+    show t2 at size, right with dissolve1
     kal "Лоран..." 
-    hide t5 with dissolve1
+    hide t2 with dissolve1
 
     "Мужчина произносит мое имя нараспев, будто пробуя на вкус, смакуя каждый звук. В этом есть нечто пугающее и завораживающее одновременно."
 
@@ -2064,18 +2170,18 @@ label start:
     l "А тебя?"
     hide loran_1 with dissolve1
 
-    show t5 at size, right with dissolve1
+    show t1 at size, right with dissolve1
     tae "Чоэсо Таэнада."
-    hide t5 with dissolve1
+    hide t1 with dissolve1
     show loran_2 at size, left with dissolve1
     l "Чоэсо... Таэнада?"
     hide loran_2 with dissolve1
     "Я пробую повторить его слова, но выходит не слишком уверенно."
     "Даже не знаю, что именно меня смущает больше: незнакомое звучание или необходимость признаться, что я совершенно не поняла, что из этого имя."
     "Он коротко хмыкает, будто прекрасно понимает, что творится у меня в голове."
-    show t5 at size, right with dissolve1
+    show t10 at size, right with dissolve1
     tae "Можно просто Таэнада."
-    hide t5 with dissolve1
+    hide t10 with dissolve1
 
     scene black with fade
     scene camera with fade
@@ -2095,9 +2201,9 @@ label start:
 
     "Таэнада, развалившийся на своей скамье, поднимает на меня взгляд. Его ухмылка становится язвительной."
 
-    show t5 at size, right with dissolve1
+    show t2 at size, right with dissolve1
     tae "Чем ширяешься?"
-    hide t5 with dissolve1
+    hide t2 with dissolve1
 
     show loran_1 at size, left with dissolve1
     l "Не сказала бы, что ширяюсь. Просто аптека."
@@ -2105,9 +2211,9 @@ label start:
     play sound "tae_laugh.mp3"
     "Он тихо хмыкает, и этот звук колкий, как булавка."
 
-    show t5 at size, right with dissolve1
+    show t2 at size, right with dissolve1
     tae "Любимое дело наркомана — оправдываться, что он не наркоман."
-    hide t5 with dissolve1
+    hide t2 with dissolve1
 
     show loran_6 at size, left with dissolve1
     l "”Плевать. Пусть считает меня кем хочет.”"
@@ -2126,9 +2232,9 @@ label start:
     l "?"
     hide loran_7 with dissolve1
 
-    show t5 at size, right with dissolve1
+    show t2 at size, right with dissolve1
     tae "Я боюсь, что ты скоро себе палец до кости обдерешь."
-    hide t5 with dissolve1
+    hide t2 with dissolve1
 
     "Я перевожу взгляд на свою руку, которая действительно ковыряет заусенец до крови."
     "Даже не заметила. Глупая, нервная привычка."
@@ -2143,45 +2249,172 @@ label start:
             play music "taenada.mp3" fadein 1.5
             "Таэнада улыбается. Его глаза снова блестят азартом."
             "Он пододвигается поближе к решетке, понижая голос."
-            show t5 at size, right with dissolve1
+            show t1 at size, right with dissolve1
             tae "Помнишь игру «Контакт»?"
-            hide t5 with dissolve1
+            hide t1 with dissolve1
 
             menu:
                 "Конечно помню.":
                     "Лучше эта детская игра, чем слушать тиканье собственных мыслей."
 
                 "Напомни правила.":
-                    show t5 at size, right with dissolve1
+                    show t7 at size, right with dissolve1
                     tae "У тебя что, совсем детства не было?"
+                    hide t7
+                    show t10 at size, right
                     tae "Я все время играл в это на уроках."
-                    hide t5 with dissolve1
+                    hide t10 with dissolve1
                     
                     "Я тихо цокаю языком, будто хочу отогнать назойливые тени детских воспоминаний."
                     "Все равно вряд ли смогла бы вспомнить что-то ясное."
                     
-                    show t5 at size, right with dissolve1
+                    show t1 at size, right with dissolve1
                     tae "Все просто: я загадываю слово, говорю первую букву. Ты пытаешься угадать, задавая наводящие вопросы, а я их отбиваю."
                     tae "Смысл игры — узнать нужное слово."
-                    hide t5 with dissolve1
+                    hide t1 with dissolve1
             scene kael2 with fade
             l "Ладно, валяй. Ты первый."
-            tae "Первая буква... «С»."
-            l "Это предмет?"
-            tae "Нет."
-            l "Живое?"
-            tae "Да."
-            "Мы сидим так несколько минут. Я уже успела предложить все, даже самые абсурдные, варианты."
-            "Он с одинаковым удовольствием отбивает любые мои попытки, пока его ухмылка становится все шире."
-            "В какой-то момент я начинаю чувствовать раздражение."
-            l "Да что ты там придумал, сволочь!"
-            tae "Контакт! Сволочь — подходит."
-            tae "Правда, я думал о «стороже», но «сволочь» — еще лучше! Твоя взяла."
-            "Мне не удается сдержать короткую, хриплую улыбку."
-            tae "Еще раунд?"
-            l "Достаточно с меня игр. Лягу спать."
-            tae "Как знаешь, Ло. Сладких тебе снов и поменьше мрачных мыслей."
-            "Я не отвечаю, просто разворачиваюсь и ложусь на твердую лавку лицом к стене."
+            $ secret_word = "детектив"
+            $ first_letter = "Д"
+            $ question_count = 0
+            $ round_finished = False
+            $ guessed_correctly = False
+            $ wrong_answers = 0
+            $ swear_count = 0
+
+            tae "Первая буква... «[first_letter]»."
+
+            while not round_finished:
+                if question_count < 2:
+
+                    menu:
+                        "Одушевленное или нет?":
+                            tae "Одушевленное."
+                            tae "К сожалению."
+                            l "Ты бы хотел, чтобы оно умерло?"
+                            tae "ЭЙ, я что, садист по-твоему?"
+                            tae "Просто исчезнуть достаточно."
+
+                        "Это связано с едой?":
+                            tae "Частично, я бы сказал."
+                            tae "Но при желании и жука сожрать можно, так что не думай в этом ключе."
+                            l "Цыц, не подсказывай!"
+                            l "... А ты сам это ел?"
+                            tae "Не-а, за это вообще-то срок дают."
+                            tae "Но говорят, что мясо жесткое."
+
+                        "Это человек?":
+                            tae "Я бы сказал, что это больше абстрактное понятие."
+                            tae "Это может быть и человек, и собака."
+                            tae "Или, как сказала бы одна моя знакомая, — «шавка»."
+                            l "Ты что, себя загадал?"
+                            tae "Не-е, мы с такими обычно по разные стороны баррикад."
+                            tae "Ну, или решетки."
+
+                        "Это можно потрогать?":
+                            tae "Можно попытаться..."
+                            l "И что будет?"
+                            tae "Ну, ты красивая, тебе, может, и повезет."
+                            l "А тебе, значит, нет."
+                            tae "Ауч..."
+
+                        "Слово связано с этим местом?":
+                            tae "Горячо, Лоран! Да, связано."
+                            l "Хм..."
+                            tae "Давай, напряги извилины, ты близко!"
+                            l "Оно... носит одежду?"
+                            tae "Тебе бы наверняка хотелось, чтоб нет."
+                            l "Эй!"
+
+
+                    $ question_count += 1
+
+                else:
+                    menu:
+                        "Задать еще вопрос.":
+                            menu:
+                                "Это что-то опасное?":
+                                    tae "В нашем положении — да."
+                                    tae "Но вообще должно быть прямо противоположно."
+
+                                "Ты его вживую видел?":
+                                    tae "Чаще, чем хотелось бы!"
+                                    tae "И ты, кстати, тоже."
+
+                                "Это мужчина?":
+                                    tae "Слово — мужского рода, да, но сам пол — необязательно."
+                                    tae "Разве что ты ужасная сексистка."
+
+                                "На него приятно смотреть?":
+                                    tae "Будь я женщиной, я бы глаз с него не сводил."
+                                    l "А он с тебя?"
+                                    tae "Я бы занервничал."
+
+                                "Если бы ты остался с ним один на один, чувствовал бы себя в безопасности?":
+                                    tae "Зависит от того, по какую сторону двери я бы оказался."
+                                    tae "Или вопрос не по теме, и ты просто волнуешься за меня?"
+                                    l "Придурок."
+
+                            $ question_count += 1
+
+                        "Я готова сказать ответ.":
+                            $ player_answer = renpy.input("Какое слово загадал Таэнада?", length=30).strip().lower()
+
+                            if any(root in player_answer.lower() for root in swear_roots):
+                                if swear_count % 4 == 0:
+                                    tae "Я бы не загадал такое, я же все-таки воспитанный."
+                                elif swear_count % 3 == 1:
+                                    tae "Какая грубость. Я начинаю обижаться."
+                                elif swear_count % 4 == 2:
+                                    tae "Фу, Ло, ну что за ужасные слова из таких прекрасных губ?"
+                                else:
+                                    tae "Вот выйдем отсюда, помою тебе рот с мылом."
+                                $ swear_count += 1
+                            
+                            elif any(root in player_answer.lower() for root in ban_words):
+                                tae "..?"
+                                tae "Ты все-таки достала, чем закинуться?"
+                                l "Ладно, проехали..."
+
+                            elif not player_answer.startswith(first_letter.lower()):
+
+                                tae "Это даже не с буквы «[first_letter]» начинается, Ло!"
+
+                            elif secret_word in player_answer.lower().split() or player_answer == "дерьмо":
+
+                                $ guessed_correctly = True
+                                $ round_finished = True
+
+                                l "Я знаю!"
+                                tae "Ну?"
+                                l "[player_answer.capitalize()]."
+                                tae "..."
+                                tae "Черт."
+                                l "Попался!"
+                                tae "Ладно, молодец."
+
+
+                            else:
+                                l "Может быть... [player_answer]?"
+                                if wrong_answers % 3 == 0:
+                                    tae "Нет, но мне нравится ход твоих мыслей."
+                                elif wrong_answers % 3 == 1:
+                                    tae "Ну же, Лоран, соберись."
+                                else:
+                                    tae "..."
+                                    tae "Сдаешься?"
+                                $ wrong_answers += 1
+
+
+                        "Сдаться.":
+                            $ round_finished = True
+
+                            l "Дерьмо! Да что ты там такое загадал?!"
+                            tae "Контакт! «Дерьмо» подходит."
+                            tae "Правда, я думал о «детектив», но «дерьмо» — еще лучше!"
+                            "Мне не удается сдержать короткую, хриплую улыбку."
+
+
             "Слышу, как он немного шумит, будто устраиваясь поудобнее на своей скамье, а затем в камере воцаряется тишина, нарушаемая только нашими дыханиями."
             stop music fadeout 1.5
         "”Я лучше лягу спать.”":
@@ -3280,6 +3513,7 @@ label start:
     "Я несусь к последней кабинке." 
     "Трясущимися руками закрываю щеколду и встаю на ободок замызганного унитаза, задержав дыхание."
     stop music fadeout 0.5
+    scene toilet2 with fade
     play music "heart.mp3" volume 0.5 fadein 1.0 fadeout 1.0 
     "Впервые тишина ощущается настолько мучительно напряженной."
 
@@ -3319,7 +3553,7 @@ label start:
     show gr5 at size,  right with dissolve1
     gr "Тебя!"
     hide gr5 with dissolve1
-
+    scene toilet with fade
     "Дверь соседней от меня кабинки слетает с петель и с грохотом падает на пол."
     "Один из винтиков катится в мою сторону."
     "Вжавшись спиной в расписанную неприличными надписями стену, я смотрю наверх."
@@ -6665,7 +6899,7 @@ label start:
             "Внутри пахнет мочой, сыростью и отчаянием, стены исписаны."
             "Я захлопываю дверь кабинки, и мир сужается до этого грязного закутка, освещенного мерцающей лампочкой где-то снаружи."
             "Дрожащими руками я разрываю бумажный пакетик. Внутри — несколько грязно-белых таблеток."
-            "Я упираюсь лбом о холодную, покрытую граффити дверь."
+            "Я упираюсь лбом о холодную, покрытую краской дверь."
             
             menu:
                 "Принять.":
