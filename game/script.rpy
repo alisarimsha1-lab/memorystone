@@ -539,7 +539,7 @@ image police5 = Transform("police5.png", size=(config.screen_width, config.scree
 image radio = Transform("radio.png", size=(config.screen_width, config.screen_height))
 image chupacabra = Transform("chupacabra.png", size=(config.screen_width, config.screen_height))
 image chupacabra2 = Transform("chupacabra2.png", size=(config.screen_width, config.screen_height))
-
+image kamgr = Transform("kamgr.png", size=(config.screen_width, config.screen_height))
 
 define dissolve1 = Dissolve(0.2)
 
@@ -3948,7 +3948,7 @@ label start:
     stop music fadeout 2.0
 
 
-    scene citynight with fade
+    scene cityday with fade
     play music "glava22.mp3" volume 0.5 fadein 1.5
 
     "Оглушительная тревога ревет, но я уже на улице." 
@@ -4484,7 +4484,7 @@ label start:
                 play sound "chmok.mp3" volume 0.5
                 l "”Ладно, 1:1, детективчик.”"
 
-            scene parking with fade
+            scene department2 with fade
             stop audio fadeout 2.0
             stop sound fadeout 2.0
             "Рид припарковывается в тени за зданием участка, в двух шагах от моей машины."
@@ -4560,8 +4560,7 @@ label start:
             stop sound fadeout 2.0
 
             "Грейв закрывает за мной дверь, когда мои ноги наконец касаются мягкого сидения машины."
-            "Сам мужчина, едва открыв дверь, резким движением снимает с себя куртку и кидает на заднее сидение импалы."
-            "От неожиданности мои ладони с силой сжимают колени. Однако я ловлю себя на мысли, что даже после утренней стычки я не боюсь Грейва."
+            "Я вдруг ловлю себя на мысли, что даже после утренней стычки я не боюсь мужчины."
             "Вернее сказать, я не чувствую ничего — ни боли, ни страха, ни обиды."
             "Полнейшая дереализация и непонимание происходящего."
             "Где я? Кто я? Как я оказалась тут?"
@@ -5373,37 +5372,6 @@ label start:
         "Умри."
         "Умри..."
         "УМРИ!"
-
-        # # Бесконечно бегущая глич-строка с зашифрованным "Murderer Loran"
-        # python:
-        #     import threading
-        #     import time
-        #     _stop_glitch = False
-            
-        #     def glitch_loop():
-        #         glitch_chars = "¡¢£¤¥¦§¨©ª«¬®¯°±²³´µ¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿĀāĂăĄąĆćĈĉĊċČčĎďĐđĒēĔĕĖėĘęĚěĜĝĞğĠġĢģĤĥĦħĨĩĪīĬĭĮįİıĲĳĴĵĶķĸĹĺĻļĽľĿŀŁłŃńŅņŇňŉŊŋŌōŎŏŐőŒœŔŕŖŗŘřŚśŜŝŞşŠšŢţŤťŦŧŨũŪūŬŭŮůŰűŲųŴŵŶŷŸŹźŻżŽž"
-        #         while not _stop_glitch:
-        #             import random
-        #             scrambled = ''.join(random.sample(glitch_chars, len(glitch_chars)))[:30]
-        #             hidden = "M̷u̷r̷d̷e̷r̷e̷r̷ L̷o̷r̷a̷n̷"
-        #             line = scrambled + " " + hidden + " " + ''.join(random.sample(glitch_chars, len(glitch_chars)))[:30]
-        #             renpy.show_screen("glitch_line", text=line)
-        #             time.sleep(0.05)
-            
-        #     def start_glitch():
-        #         threading.Thread(target=glitch_loop, daemon=True).start()
-            
-        #     start_glitch()
-
-        # screen glitch_line():
-        #     zorder 100
-        #     vbox:
-        #         xalign 0.5
-        #         yalign 0.05
-        #         text "[text]" size 18 color "#ff00ff" outlines [(1, "#000000", 0, 0)]
-
-        # $ renpy.pause()
-        # $ _stop_glitch = True
 
         scene people_bar with fade
         "Я резко моргаю, протираю глаза тыльной стороной ладони, чувствуя, как сердце колотится где-то в горле."
