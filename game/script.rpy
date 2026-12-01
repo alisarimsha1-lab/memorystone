@@ -4363,9 +4363,9 @@ label start:
                 show l_6 at size, left with dissolve1
                 l "”Слишком много свидетелей и бумажной волокиты.”"
                 hide l_6
-                show loran_1 at size, left
+                show l_1 at size, left
                 l "Хорошо."
-                hide loran_1 with dissolve1
+                hide l_1 with dissolve1
 
                 "И мы, два чужих человека, связанные лишь цепью неприятных обстоятельств, двинулись с места и пошли прочь от мотеля."
             
@@ -13790,7 +13790,7 @@ label start:
         "«Бог посылает ангелов, чтобы защитить нас»."
         "Я ей верила. Пока не поняла, что ангелов не бывает. Бывают только люди. И они всегда уходят."
 
-    elif all_known == 1 and grave >= 6 and evil > 0 and end_grave == 1:
+    elif all_known == 1 and grave >= 5 and evil > 0 and end_grave == 1:
         scene memory26 with fade
         "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
         "«Бог посылает ангелов, чтобы защитить нас»."
@@ -14382,7 +14382,7 @@ label start:
         "Машина с привычным ревом заводится, и мы несемся вперед."
 
             
-    elif all_known == 1 and grave >= 6 and evil <= 0 and end_grave == 1:
+    elif all_known == 1 and grave >= 5 and evil <= 0 and end_grave == 1:
         scene memory26 with fade
         "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
         "«Бог посылает ангелов, чтобы защитить нас»."
@@ -14979,13 +14979,13 @@ label start:
         "«Бог посылает ангелов, чтобы защитить нас»."
         "Я ей верила. Пока не поняла, что ангелов не бывает. Бывают только люди. И они всегда уходят."
 
-    elif all_known == 0 and grave >= 6 and evil > 0 and end_grave == 1:
+    elif all_known == 0 and grave >= 5 and evil > 0 and end_grave == 1:
         scene memory26 with fade
         "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
         "«Бог посылает ангелов, чтобы защитить нас»."
         "Я ей верила. Пока не поняла, что ангелов не бывает. Бывают только люди. И они всегда уходят."
     
-    elif all_known == 0 and grave >= 6 and evil < 0 and end_grave == 1:
+    elif all_known == 0 and grave >= 5 and evil < 0 and end_grave == 1:
         scene memory26 with fade
         "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
         "«Бог посылает ангелов, чтобы защитить нас»."
