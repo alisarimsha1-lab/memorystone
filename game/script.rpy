@@ -261,6 +261,7 @@ image people_bar = Transform("people_bar.jpg", size=(config.screen_width, config
 image bar2 = Transform("bar2.jpg", size=(config.screen_width, config.screen_height))
 image bathroom_loran2 = Transform("bathroom_loran2.png", size=(config.screen_width, config.screen_height))
 image bathroom_loran1 = Transform("bathroom_loran1.png", size=(config.screen_width, config.screen_height))
+image bathroom_loran3 = Transform("bathroom_loran3.png", size=(config.screen_width, config.screen_height))
 image taenada1 = Transform("taenada1.png", size=(config.screen_width, config.screen_height))
 image pereulok = Transform("pereulok.png", size=(config.screen_width, config.screen_height))
 image car_night = Transform("car_night.png", size=(config.screen_width, config.screen_height))
@@ -270,6 +271,10 @@ image loran_hospital = Transform("loran_hospital.png", size=(config.screen_width
 image bar = Transform("bar.jpg", size=(config.screen_width, config.screen_height))
 image grave3 = Transform("grave3.jpg", size=(config.screen_width, config.screen_height))
 image grave4 = Transform("grave4.jpg", size=(config.screen_width, config.screen_height))
+image grave6 = Transform("grave6.jpg", size=(config.screen_width, config.screen_height))
+image grave7 = Transform("grave7.jpg", size=(config.screen_width, config.screen_height))
+image grave8 = Transform("grave8.jpg", size=(config.screen_width, config.screen_height))
+image grave9 = Transform("grave9.jpg", size=(config.screen_width, config.screen_height))
 image cameron_car1 = Transform("cameron_car1.png", size=(config.screen_width, config.screen_height))
 image parking = Transform("parking.png", size=(config.screen_width, config.screen_height))
 image cameron_car = Transform("cameron_car.png", size=(config.screen_width, config.screen_height))
@@ -4732,41 +4737,24 @@ label start:
             hide gr5 with dissolve1
             hide loran_8 with dissolve1
             #ЗВУК
+            scene grave5 with fade
             "Мы смеемся так громко, что на глазах выступают слезы."
 
-            show loran_2 at size, left with dissolve1
             l "Ты любил ее?"
-            hide loran_2 with dissolve1
-            show gr2 at size,  right
             gr "Конечно нет, любви не существует."
             gr "Она просто отлично трахалась, и не более."
-            hide gr6 with dissolve1
-            show loran_6 at size, left with dissolve1
             l "Фу!"
-            hide loran_6 with dissolve1
-            show gr6 at size,  right
             gr "Она хотя бы мылась в отличие от «люпфи фсей твоей жызьни»."
-            hide gr6 with dissolve1
-            show loran_6 at size, left with dissolve1
             l "Вообще-то у него была аквафобия."
-            hide loran_6 with dissolve1
-            show gr5 at size,  right
             gr "А мне кажется, что он просто боялся увидеть в отражении на воде свое стремное лицо."
-            hide gr5 with dissolve1
-            show loran_5 at size, left with dissolve1
             l "А по-моему у вас были схожие черты лица."
-            hide loran_5 with dissolve1
             "Грейв медленно наклоняется вперед, его крупная рука крупная ложится на стол."
-            show gr6 at size,  right
             gr "Поэтому ты папе в детстве говорила, что выйдешь за меня, когда вырастешь?"
-            hide gr6 with dissolve1
-            show loran_10 at size, left with dissolve1
             l "Вкус формируется с годами."
-            hide loran_10 with dissolve1
             "Мой взгляд падает на его руку. На старую тонкую нить шрама поперек костяшек."
             menu:
                 "Потянуться к шраму.":
-                    scene grave5 with fade
+                    scene grave6 with fade
                     $ grave += 1
                     $ evil += 1
                     "Моя ладонь ложится поверх его."
@@ -4774,6 +4762,7 @@ label start:
                     "Грейв не одергивает руку, но и не сжимает мои пальцы своими."
                     l "”Что-то не так...”"
                     gr "Ты же знаешь, что я не люблю сантименты."
+                    scene grave7 with fade
                     "Я быстро убираю свою руку обратно, жалея, что вообще решилась на это."
                     l "Да, точно."
                     l "А потом ты удивляешься, почему тебя все кидают."
@@ -4782,6 +4771,7 @@ label start:
                     gr "Смотри на меня, Лора!"
                     "Я видела его таким достаточно много раз, чтобы привыкнуть, но все равно каждый раз трясет, как в первый."
                     l "Прости, я не имела ничего такого в виду."
+                    scene grave8 with fade
                     "Грейв вытягивает мою руку из-под стола и с силой сжимает ее."
                     gr "Лучше скажи мне сейчас, где деньги."
                     gr "Если я узнаю это от других, будет хуже..."
@@ -4791,6 +4781,7 @@ label start:
                     "Грейв сжимает мою руку еще сильнее."
                     l "Мне больно!"
                     gr "Оу..."
+                    scene grave9 with fade
                     "Наконец хватка ослабляется. Грейв целуют меня в костяшки и, нежно поглаживая, опускает руку."
                     
                     scene bar with fade
