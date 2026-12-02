@@ -547,6 +547,16 @@ image chupacabra2 = Transform("chupacabra2.png", size=(config.screen_width, conf
 image kamgr = Transform("kamgr.png", size=(config.screen_width, config.screen_height))
 image mikki = Transform("mikki.png", size=(config.screen_width, config.screen_height))
 image taenada2 = Transform("taenada2.png", size=(config.screen_width, config.screen_height))
+image memory38 = Transform("memory38.png", size=(config.screen_width, config.screen_height))
+image memory39 = Transform("memory39.png", size=(config.screen_width, config.screen_height))
+image memory40 = Transform("memory40.png", size=(config.screen_width, config.screen_height))
+image memory41 = Transform("memory41.png", size=(config.screen_width, config.screen_height))
+image memory42 = Transform("memory42.png", size=(config.screen_width, config.screen_height))
+image memory43 = Transform("memory43.png", size=(config.screen_width, config.screen_height))
+image memory44 = Transform("memory44.png", size=(config.screen_width, config.screen_height))
+image memory45 = Transform("memory45.png", size=(config.screen_width, config.screen_height))
+image memory46 = Transform("memory46.png", size=(config.screen_width, config.screen_height))
+image memory47 = Transform("memory47.png", size=(config.screen_width, config.screen_height))
 
 define dissolve1 = Dissolve(0.2)
 
@@ -5598,30 +5608,37 @@ label start:
             "Наше своеобразное свидание заставляет меня вспомнить былые дни."
             "Мне было семнадцать, и я сбегала от Грейва."
             "К Нему."
+            scene memory41 with dissolve
             "Парню на мотоцикле, с марихуаной в кармане куртки и улыбкой, от которой я почему-то теряла способность думать."
+            scene memory42 with dissolve
             "Мы постоянно сидели на крышах гаражей. Он учил меня затягиваться так, чтобы не кашлять, а я слушала его истории и делала вид, что мне не страшно оставаться с ним наедине."
+            scene memory43 with dissolve
             "Он все время умолял меня переспать с ним."
             "Говорил, что любит меня, что я ему нужна, что он никогда никого не хотел так сильно."
             "Иногда обещал, что мы уедем куда-нибудь, что он заберет меня от моей конченной семейки."
             "Я верила."
+            scene memory44 with dissolve
             "Мне казалось, что если он так сильно меня хочет, значит, я особенная. Что он видит во мне что-то, чего не видит никто другой."
             "Я влюбилась в него, как последняя дура. До дрожи, до бессонных ночей, до того, что каждое его слово казалось важнее всего остального."
             "Его звали..."
-            
+            scene pereulok with fade
             show loran_2 at size, left with dissolve1
             l "”Черт... Как же его звали?”"
             hide loran_2 with dissolve1
-            #воспоминания?
+            scene memory45 with dissolve
             "Имя стерлось. Зато я прекрасно помню, как две недели спустя увидела его с той самой рыжей сучкой из параллельного класса."
             "Он целовал ее за школьным спортзалом."
             "Так же, как целовал меня. Наверное, даже говорил ей те же самые вещи."
             "Я мечтала расцарапать ему лицо ножом, чтобы эта улыбка больше никому не досталась."
+            scene memory46 with dissolve
             "В тот вечер я рассказала обо всем Грейву."
+            scene memory47 with dissolve
             "А на следующий день он сообщил, что этот ублюдок в больнице."
             "На чью-то машину наткнулся. Случайность."
             "Я не стала спрашивать подробности. Тогда мне казалось, что все справедливо."
             "Именно в тот момент я окончательно решила, что могу доверять только семье. Только она могла меня защитить."
             "Хотя сейчас я понимаю, что здесь больше подходит фраза: «Я тебя не дам в обиду. Я обижу тебя сам»."
+            scene pereulok with fade
             "Поток воспоминаний разбивается о легкий удар ботинка Таэнада о мой."
             "Я поворачиваюсь, чтобы возмутиться, но он лишь протягивает мне самокрутку."
             "Я забираю ее, затягиваюсь, чувствуя, как дурман окончательно размывает границы." 
