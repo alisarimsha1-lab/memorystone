@@ -9010,9 +9010,9 @@ label start:
             k "От холода, который всегда внутри."
             hide k__2 with dissolve1
 
-            show l__2 at size, left with dissolve1
+            show l__1 at size, left with dissolve1
             l "Как вы это делаете?"
-            hide l__2 with dissolve1
+            hide l__1 with dissolve1
 
             show k__1 at size, right with dissolve1
             k "Делаю что?"
@@ -9023,9 +9023,9 @@ label start:
             show k__1 at size, right with dissolve1
             k "..."
             hide k__1 with dissolve1
-            show l__2 at size, left with dissolve1
+            show l__1 at size, left with dissolve1
             l "Читаете меня, как открытую книгу."
-            hide l__2 with dissolve1
+            hide l__1 with dissolve1
 
             "Рид молчит. Я слышу лишь звук ветра и сопение пса в его ногах."
 
@@ -9092,16 +9092,23 @@ label start:
                 show k__1 at size, right
                 k "Хорошо."
                 k "Но мы играем по моим правилам. За каждый мой ответ — ваш."
+                hide k__1 with
+                show k__6 at size, right
                 k "Я начну."
-                hide k__1 with dissolve1
+                hide k__6 with dissolve1
 
                 scene ferris_wheel2 with fade
                 "Он наклоняется чуть ближе, не нарушая мое личное пространство."
 
                 k "От чего вы бежали, мисс Бахман? Настоящая причина."
-                    # развилка по зайцу
-                "В этот момент пес, будто успокаивая меня кладет голову мне на колени. Я, сама того не замечая, запускаю руку в мягкую шерсть."
 
+                    if bird == 2:
+                        "В этот момент пес, будто успокаивая меня кладет голову мне на колени."
+                        "Я, сама того не замечая, запускаю руку в мягкую шерсть."
+                    else: 
+                        "Я смотрю на пса, думая, может он меня спасет от ответа."
+                        "Но он лишь зевает и снова улыкается носом в лапы."
+                    
                 l "От семьи."
                 "Мой ответ размытый, но правдивый."
 
@@ -9238,7 +9245,8 @@ label start:
         l "Отпусти! Я просто смотрела на город."
         hide l__6 with dissolve1
         show gr__6 at size, right with dissolve1
-        gr "На город?! Я видел, как ты на {i}него{/i} смотришь. Как Сидни Прескотт, только отдавшаяся Билли Уильриху."
+        gr "На город?! Я видел, как ты на {i}него{/i} смотрела."
+        gr "Как Сидни Прескотт, только отдавшаяся Билли Уильриху."
         hide gr__6
         if (taenada == grave or grave == kamer or kamer == taenada) and ((grave >= 4 and kamer >=4) or (grave >= 4 and taenada >=4) or (taenada >=4 and kamer >= 4)):
             show gr__3 at size, right
@@ -9249,7 +9257,7 @@ label start:
         gr "Ты сама плачешься мне о том, что тебя пытаются то ли убить, то ли подставить, а потом лезешь в пасть к крокодилу."
         hide gr__6 with dissolve1
         show l__3 at size, left with dissolve1
-        l "Закрой пасть! Он тут не причем!"
+        l "Закрой рот! Он тут не причем!"
         hide l__3 with dissolve1
         show gr__6 at size, right with dissolve1
         gr "Утешай себя этим почаще. У тебя никогда не было вкуса."
@@ -9259,10 +9267,11 @@ label start:
         gr "Черт, Лора! Пойми, я всего лишь пытаюсь тебе помочь. Ты думаешь, копы помогут тебе, если узнают, кто ты такая?"
         gr "Ты можешь делать вид, что они — твои друзья, но спасет ли тебя это от тюрьмы?"
         hide gr__4 with dissolve1
-        "Я молчу. Грейв прав. Кэмерон не будет церемониться со мной, если узнает о моем прошлом."
+        "Я молчу."
         if dream_kam == 1:
             scene crimson20
             $ renpy.pause(0.2)
+        "Возможно Грейв прав. Кэмерон не будет церемониться со мной, если узнает о моем прошлом."
         show gr__4 at size, right with dissolve1
         gr "Ну же, Лора. Я не против, чтобы ты была счастлива, но..."
         hide gr__4 with dissolve1
