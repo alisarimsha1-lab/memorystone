@@ -209,16 +209,17 @@ define gui.quick_button_text_selected_color = gui.accent_color
 ##
 ## Кнопки выбора используются во внутриигровых меню.
 
-define gui.choice_button_width = 1185
-define gui.choice_button_height = None
+define gui.choice_button_width = 868
+define gui.choice_button_height = 142
+define gui.choice_button_borders = Borders(18, 37, 18, 9)
 define gui.choice_button_tile = False
-define gui.choice_button_borders = Borders(150, 8, 150, 8)
 define gui.choice_button_text_font = gui.text_font
 define gui.choice_button_text_size = gui.text_size
 define gui.choice_button_text_xalign = 0.5
-define gui.choice_button_text_idle_color = '#888888'
-define gui.choice_button_text_hover_color = "#ffffff"
-define gui.choice_button_text_insensitive_color = '#8888887f'
+define gui.choice_button_text_textalign = 0.5
+define gui.choice_button_text_idle_color = '#1b1a1ee1'
+define gui.choice_button_text_hover_color = "#000000"
+define gui.choice_button_text_insensitive_color = '#1b1a1ee1'
 
 
 ## Кнопки Слотов ###############################################################
@@ -262,7 +263,7 @@ define gui.skip_ypos = 15
 define gui.notify_ypos = 68
 
 ## Интервал между выборами в меню.
-define gui.choice_spacing = 33
+define gui.choice_spacing = 0
 
 ## Кнопки в секции навигации главного и игрового меню.
 define gui.navigation_spacing = 6

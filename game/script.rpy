@@ -575,6 +575,10 @@ transform size1:
 transform ssssss:
     zoom 0.50
 
+style choice_button_text:
+    properties gui.text_properties("choice_button")
+    xalign 0.5
+    text_align 0.5
 
 default evil = 0
 default kamer = 0
@@ -808,11 +812,6 @@ label start:
     l "”Дурь в голову ударила, да?!”"
 #ЗВУК
     "Бью ладонями по рулю, пытаясь заглушить внутренний крик, и машина слегка виляет на пустой дороге."
-    call screen car_choice
-
-    if _return == "tie":
-        "Вы сжимаете руль и выжимаете сцепление..."
-    
     
     menu:
         "Сжать руль.":

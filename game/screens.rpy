@@ -228,6 +228,9 @@ style choice_button is default:
 
 style choice_button_text is default:
     properties gui.text_properties("choice_button")
+    xalign 0.5
+    yalign 0.5
+    text_align 0.5
 
 
 ## Экран быстрого меню #########################################################
