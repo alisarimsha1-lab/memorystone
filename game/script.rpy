@@ -557,6 +557,9 @@ image memory44 = Transform("memory44.png", size=(config.screen_width, config.scr
 image memory45 = Transform("memory45.png", size=(config.screen_width, config.screen_height))
 image memory46 = Transform("memory46.png", size=(config.screen_width, config.screen_height))
 image memory47 = Transform("memory47.png", size=(config.screen_width, config.screen_height))
+image crimson19 = Transform("crimson19.jpg", size=(config.screen_width, config.screen_height))
+image crimson20 = Transform("crimson20.jpg", size=(config.screen_width, config.screen_height))
+image crimson21 = Transform("crimson21.jpg", size=(config.screen_width, config.screen_height))
 
 define dissolve1 = Dissolve(0.2)
 
@@ -6044,7 +6047,7 @@ label start:
     "Мне кажется, если я не вспомню, что-то случится."
     "Или уже случилось?"
     play sound "rain.mp3"
-    scene crimson1 with disslove
+    scene crimson1 with dissolve
     "Кап-кап-кап."
     "Это дождь?"
     "Я пытаюсь прислушаться. Звук повторяется с одинаковыми промежутками. Ни быстрее, ни медленнее. Будто кто-то терпеливо отсчитывает время."
@@ -6054,25 +6057,25 @@ label start:
     "Я хочу произнести это вслух, но не чувствую рта."
     "Не чувствую языка."
     "Не уверена, что у меня вообще есть лицо."
-    scene crimson2 with disslove
+    scene crimson2 with dissolve
     "Впереди появляется свет."
     "Сначала я принимаю его за выход. За дверь, окно, что угодно."
     "Но свет не приближается."
     "Он смотрит на меня."
-    scene crimson3 with disslove
+    scene crimson3 with dissolve
     "Это глаз."
     "Огромный, неподвижный, лишенный век."
     "Он не моргает и не отворачивается. В его взгляде нет ни злости, ни жалости."
     "Только бесконечное любопытство."
-    scene crimson4 with disslove
+    scene crimson4 with dissolve
     "Я хочу уйти."
     "Пытаюсь опустить голову, но не понимаю, где она находится."
-    scene crimson5 with disslove
+    scene crimson5 with dissolve
     "Вместо тела передо мной колеблются бледные силуэты. Руки. Ноги. Что-то, отдаленно напоминающее человеческую фигуру."
     "Я не узнаю себя."
     "Может, так и выглядит смерть?"
     "Может, это и есть то, что остается после человека?"
-    scene crimson6 with disslove
+    scene crimson6 with dissolve
     "Я поднимаю одну из теней-рук."
     "И тут же чувствую, как кто-то хватает меня за запястье."
     "Сзади."
@@ -6092,7 +6095,7 @@ label start:
     "Движение дается с трудом. Каждый сантиметр будто приходится вырывать у невидимой силы."
     "Я не знаю, куда иду."
     "Но оставаться здесь еще страшнее."
-    scene crimson7 with disslove
+    scene crimson7 with dissolve
     
     "Ноги подкашиваются."
     "Я падаю на колени."
@@ -6100,7 +6103,7 @@ label start:
     "Только темнота, уходящая куда-то вниз."
     
     play sound "evil_laugh.mp3" fadein 1.0 fadeout 2.0
-    scene crimson8 with disslove
+    scene crimson8 with dissolve
     "Тогда я слышу смех."
     "Сначала один голос. Тихий, почти добродушный."
     "Затем второй."
@@ -6108,7 +6111,7 @@ label start:
     "Они смеются отовсюду. Из пустоты, из-под меня, прямо внутри черепа."
     
     play sound "voices.mp3" fadein 1.0 fadeout 2.0
-    scene crimson9 with disslove
+    scene crimson9 with dissolve
     "Потом появляются голоса."
     "Их слишком много, чтобы различить отдельные слова. Знакомые интонации перемешиваются с чужими, детские голоса — с хриплым шепотом стариков."
     "Они произносят что-то одновременно."
@@ -6117,12 +6120,12 @@ label start:
     "Я пытаюсь разобрать хоть одну фразу, но голоса сливаются в один протяжный вой."
     "Они не просто смеются. Они словно питаются моим страхом, становятся громче с каждым моим вдохом."
     "ПРЕКРАТИ!"
-    scene crimson10 with disslove
+    scene crimson10 with dissolve
     "Я закрываю уши и сжимаюсь, хотя не уверена, что у меня еще есть руки."
     "Это не помогает."
     "Гул проходит сквозь меня. Я чувствую его в костях, в зубах, в том месте, где, кажется, должно находиться сердце."
     "Мне хочется попросить кого-нибудь о помощи."
-    scene crimson11 with disslove
+    scene crimson11 with dissolve
     "Кого угодно."
     "Кому вообще молятся в аду?"
     "Я не знаю, слышит ли меня Бог."
@@ -6132,9 +6135,9 @@ label start:
     scene black with fade
     "Смех обрывается."
     "Голоса исчезают так резко, что тишина причиняет почти физическую боль."
-    scene crimson1 with disslove
+    scene crimson1 with dissolve
     "Передо мной густой туман."
-    scene crimson12 with disslove
+    scene crimson12 with dissolve
     "И чья-то тень."
     "Я не вижу лица. Не могу разобрать фигуру. Но голос..."
     "Он знаком."
@@ -6147,7 +6150,7 @@ label start:
         "Кэмерон?":
             $ kamer += 1
             $ dream_kam += 1
-            scene crimson13 with disslove
+            scene crimson13 with dissolve
             "Я сосредотачиваюсь. Отбрасываю голоса, смех, капель."
             "Ищу его голос."
             "И он появляется."
@@ -6177,7 +6180,7 @@ label start:
             $ renpy.pause(0.1)
             scene crimson13
             "Ухмылка, слишком широкая и механическая для человеческого рта, растягивает его распадающееся лицо."
-            scene crimson14 with disslove
+            scene crimson14 with dissolve
             k "ЗАЩИТА? БЕЗОПАСНОСТЬ?"
             k "ТЫ ЖЕ ЗНАЕШЬ, ЧЕГО ТЫ СТОИШЬ."
             k "ТЫ — ГРЯЗЬ."
@@ -6188,7 +6191,7 @@ label start:
         "Грейв?":
             $ grave += 1
             $ dream_grave += 1
-            scene crimson15 with disslove
+            scene crimson15 with dissolve
             "Я погружаюсь в память, ища его."
             "Его хриплый, низкий тембр, пропитанный табачным дымом."
             "И он тут..."
@@ -6222,7 +6225,7 @@ label start:
             $ renpy.pause(0.1)
             scene crimson15
             "Кожа натягивается, трещит у висков, обнажая темную плоть."
-            scene crimson16 with disslove
+            scene crimson16 with dissolve
             "Из-под нее на лице ползут черви, пожирая его плоть." 
             play sound "evil_laugh.mp3" fadein 1.0 fadeout 2.0
             "Его глаза чернеют. Из пустых глазниц медленно сочится густая черная жидкость."
@@ -6258,7 +6261,7 @@ label start:
             scene crimson17
             "Из трещин начинают ползти черные тараканы." 
             play sound "evil_laugh.mp3" fadein 1.0 fadeout 2.0
-            scene crimson18 with disslove
+            scene crimson18 with dissolve
             "Его глаза превращается в пустые дыры, а изо рта хлыщет поток тех самых шепчущих, насмехающихся голосов из пустоты."
             t "КАКАЯ ЖЕ ТЫ ТУПАЯ."
             t "ТЫ НАСТОЛЬКО ТУПАЯ, ЧТО ДАЖЕ НЕ ПОНИМАЕШЬ, КАК С ТОБОЙ СКУЧНО."
@@ -6409,7 +6412,8 @@ label start:
     if chose_tae == 1: 
         "Я смотрю на него, но вместо привычного лица на мгновение вижу другое."
         "Кошмарный образ накладывается на его живую улыбку, и я не могу понять, где заканчивается одно и начинается другое."
-        scene crimson18 with vpunch
+        scene crimson19
+        $ renpy.pause(0.2)
         scene room
         "Моргаю."
         "Образ исчезает, но ощущение, будто что-то осталось перед глазами, не проходит."
@@ -6967,7 +6971,8 @@ label start:
     if dream_grave == 1:
         "Я смотрю на него, и его живое лицо накладывается на кошмар: его пустые глаза, черви, выползающие из-под кожи."
         "На секунду мои глаза закрываются."
-        scene crimson15 with vpunch
+        scene crimson31
+        $ renpy.pause(0.2)
         scene bg motel3
         "Мои пальцы незаметно сжимаются в кулаки, ногти впиваюся в ладони."
         "Я медленно выдыхаю, заставив мышцы лица обмякнуть, и снова открываю глаза."
@@ -9137,8 +9142,8 @@ label start:
         hide gr__4 with dissolve1
         "Я молчу. Грейв прав. Кэмерон не будет церемониться со мной, если узнает о моем прошлом."
         if dream_kam == 1:
-            scene crimson12 with vpunch
-            scene fair3
+            scene crimson20
+            $ renpy.pause(0.2)
         show gr__4 at size, right with dissolve1
         gr "Ну же, Лора. Я не против, чтобы ты была счастлива, но..."
         hide gr__4 with dissolve1
@@ -9172,8 +9177,8 @@ label start:
         gr "Одно неверное движение или слово, и он узнает в тебе не только барыгу."
         hide gr__2 with dissolve1
         if dream_kam == 1:
-            scene crimson12 with vpunch
-            scene fair3
+            scene crimson20
+            $ renpy.pause(0.2)
         "Я молчу. Грейв прав. Кэмерон может пытаться быть милым только для того, чтобы продвинуть расследование и повесить убийства на меня."
         show l__4 at size, left with dissolve1
         l "Прости."
