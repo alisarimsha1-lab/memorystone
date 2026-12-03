@@ -209,3 +209,20 @@ init python:
 ## разделённые дробью.
 
 # define build.itch_project = "renpytom/test-project"
+
+init python:
+    renpy.music.register_channel(
+        "road",
+        mixer="sfx",
+        loop=True,
+        stop_on_mute=True,
+        tight=True
+    )
+
+    renpy.music.register_channel(
+        "radio",
+        mixer="sfx",
+        loop=True,
+        stop_on_mute=True,
+        tight=True
+    )
