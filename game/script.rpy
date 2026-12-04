@@ -406,6 +406,7 @@ image grave_gun = "grave_gun.png"
 image grave_gun = Transform("grave_gun.png", size=(config.screen_width, config.screen_height))
 image morg2 = "morg2.png"
 image morg2 = Transform("morg2.png", size=(config.screen_width, config.screen_height))
+image morg4 = Transform("morg4.png", size=(config.screen_width, config.screen_height))
 image babka_morg = "morbabka_morgg1.png"
 image babka_morg = Transform("babka_morg.png", size=(config.screen_width, config.screen_height))
 image hugs_gr = "hugs_gr.png"
@@ -6872,7 +6873,7 @@ label start:
         "Их сладковатый запах перебивает затхлость мотеля."
         "Я не решаюсь взять цветы."
         show loran_7 at size, left
-        l "Мне?"    
+        l "Мне?"
         hide loran_7 with dissolve1
         show hikka at size, right with dissolve1
         h "Вы же Мисс Бахман?"
@@ -7436,7 +7437,7 @@ label start:
     "Запах гари, едкий и настоящий, уже врывается в помещение."
     "Я бросаюсь к выходу."
 
-    scene morg1 with fade
+    scene morg4 with fade
     stop sound fadeout 2.0
     "В стороне от главного входа, из окна одного из корпусов, уже валит густой черный дым."
     "Отражаясь в лужах, пляшут оранжевые отсветы пламени."
@@ -7655,9 +7656,9 @@ label start:
     "Впрочем, привычка замечать всякую ерунду иногда бывает полезной."
     scene fair2 with fade
     "И в этот миг мой взгляд, скользящий по толпе, натыкается на знакомую улыбку."
-    show t_5 at size, right with dissolve1
+    show t__5 at size, right with dissolve1
     t "..."
-    hide t_5 with dissolve1
+    hide t__5 with dissolve1
     "Мужчина стоит в нескольких шагах, прислонившись к фонарному столбу, и смотрит прямо на меня."
     show l__6 at size, left with dissolve1
     l "”Наблюдает.”"
@@ -7724,63 +7725,63 @@ label start:
     "Таэнада наконец отталкивается от столба."
     "Он останавливается передо мной, загораживая собой весь этот яркий мир."
 
-    show t_5 at size, right with dissolve1
+    show t__5 at size, right with dissolve1
     t "Все-таки послушала меня и пришла."
-    hide t_5 with dissolve1
-    show t_10 at size, right with dissolve1
+    hide t__5 with dissolve1
+    show t__10 at size, right with dissolve1
     t "Милая юбка."
-    hide t_10 with dissolve1
+    hide t__10 with dissolve1
 
     "Я пропускаю этот комплимент мимо ушей."
 
     show l__1 at size, left with dissolve1
     l "Стало скучно смотреть по телевизору новости, решила посмотреть, как вы тут развлекаетесь."
     hide l__1 with dissolve1
-    show t_5 at size, right with dissolve1
+    show t__5 at size, right with dissolve1
     t "Мы? Я не с ними."
-    hide t_5 with dissolve1
+    hide t__5 with dissolve1
     show l__2 at size, left with dissolve1
     l "А с кем тогда?"
     hide l__2 with dissolve1
-    show t_5 at size, right with dissolve1
+    show t__5 at size, right with dissolve1
     t "Ну... обычно сам по себе. Сейчас вот с тобой."
-    hide t_5 with dissolve1
+    hide t__5 with dissolve1
     show l__2 at size, left with dissolve1
     l "К сожалению..."
     hide l__2 with dissolve1
-    show t_1 at size, right with dissolve1
+    show t__1 at size, right with dissolve1
     t "Что?"
-    hide t_1 with dissolve1
+    hide t__1 with dissolve1
     show l__5 at size, left with dissolve1
     l "Что?"
     hide l__5 with dissolve1
-    show t_3 at size, right with dissolve
+    show t__3 at size, right with dissolve
     t "..."
-    hide t_3 with dissolve1
+    hide t__3 with dissolve1
     show l__5 at size, right with dissolve
     l "..."
     hide l__5 with dissolve1
-    show t_1 at size, right with dissolve
+    show t__1 at size, right with dissolve
     t "Кстати о новостях, слышала про пожар в морге?"
-    hide t_1 with dissolve1
+    hide t__1 with dissolve1
     show l__6 at size, left with dissolve1
     l "..."
     hide l__6 with dissolve1
-    show t_5 at size, right with dissolve1
+    show t__5 at size, right with dissolve1
     t "Да ну?! Ты?!"
-    hide t_5
+    hide t__5
     show l__10 at size, left with dissolve1
     l "..."
     hide l__10 with dissolve1
-    show t_6 at size, right with dissolve1
+    show t__6 at size, right with dissolve1
     t "Ладно, можешь не рассказывать."
-    hide t_6
-    show t_5 at size, right
+    hide t__6
+    show t__5 at size, right
     t "Я ничего не знаю."
-    hide t_5
-    show t_1 at size, right
+    hide t__5
+    show t__1 at size, right
     t "И не сдам тебя нашему змею в костюме-тройке."
-    hide t_1 with dissolve1
+    hide t__1 with dissolve1
 
     show l__6 at size, left with dissolve1
     l "..."
@@ -7788,44 +7789,44 @@ label start:
     show l__2 at size, left
     l "”Змей?..”"
     hide l__2 with dissolve1
-    show t_5 at size, right with dissolve1
+    show t__5 at size, right with dissolve1
     t "И раз уж я тебе настолько благосклонен, ответишь мне тем же?"
-    hide t_5 with dissolve1
+    hide t__5 with dissolve1
     show l__1 at size, left with dissolve1
     l "?.."
     hide l__1 with dissolve1
 
-    show t_1 at size, right with dissolve1
+    show t__1 at size, right with dissolve1
     t "Просто не говори обо мне никому. Я стараюсь быть незаметным, не хочу, чтоб кто-то знал, что мы общаемся."
-    hide t_1 with dissolve1
+    hide t__1 with dissolve1
     show l__1 at size, left with dissolve1
     l "Ты женат или типа того?"
     hide l__1 with dissolve1
-    show t_6 at size, right with dissolve1
+    show t__6 at size, right with dissolve1
     t "Боже, упаси!"
-    hide t_6 with dissolve1
+    hide t__6 with dissolve1
     show l__1 at size, left with dissolve1
     l "Гей?"
     hide l__1 with dissolve1
-    show t_3 at size, right with dissolve1
+    show t__3 at size, right with dissolve1
     t "..."
-    hide t_3 with dissolve1
+    hide t__3 with dissolve1
     show l__1 at size, left with dissolve1
     l "Может объяснишь?"
     hide l__1 with dissolve1
-    show t_5 at size, right with dissolve1
+    show t__5 at size, right with dissolve1
     t "Я просто стараюсь поддерживать образ загадочного крутого парня."
     t "Типа никто обо мне ничего не знает... И я такой..."
-    hide t_5
-    show t_10 at size, right
+    hide t__5
+    show t__10 at size, right
     t "{i}Кле-е-евый{i}."
-    hide t_10 with dissolve1
+    hide t__10 with dissolve1
     show l__6 at size, left with dissolve1
     l "Что-то у тебя не очень получается."
     hide l__6 
-    show t_10 at size, right with dissolve1
+    show t__10 at size, right with dissolve1
     t "Ну, налажал."
-    hide t_10 with dissolve1
+    hide t__10 with dissolve1
     show l__1 at size, left 
     l "Что ж, ты поймал меня, я сдаюсь."
     l "Храни свои тайны."
@@ -7849,29 +7850,29 @@ label start:
     l "Не тот навык я прокачивала."
     hide l__6 with dissolve1
 
-    show t_5 at size, right with dissolve1
+    show t__5 at size, right with dissolve1
     t "Вижу. Ты больше по живым мишеням."
-    hide t_5 with dissolve1
+    hide t__5 with dissolve1
     play sound "hm_loran.mp3"
     show l__5 at size, left with dissolve1
     l "..."
     hide l__5 with dissolve1
     "Он берет дротик. Не целясь, швыряет его. Раздается громкий хлопок. Шарик лопает."
     play sound "sharik.mp3"
-    show t_1 at size, right with dissolve1
+    show t__1 at size, right with dissolve1
     t "Вот и все. Главное — не думать."
-    hide t_1 with dissolve1
+    hide t__1 with dissolve1
     show l__5 at size, left with dissolve1
     l "Это твой девиз по жизни?"
     hide l__5 with dissolve1
-    show t_4 at size, right with dissolve1
+    show t__4 at size, right with dissolve1
     t "Э-эй, ну хватит!"
-    hide t_4 with dissolve1
+    hide t__4 with dissolve1
     "Нам дают приз — брелоки с названием города."
 
-    show t_5 at size, right with dissolve1
+    show t__5 at size, right with dissolve1
     t "Повесишь на ключи машины?"
-    hide t_5 with dissolve1
+    hide t__5 with dissolve1
 
     show l__5 at size, left with dissolve1
     l "Конечно, это же мой любимый город."
@@ -7881,17 +7882,17 @@ label start:
 
     "Мы замираем у входа в темный, криво сколоченный туннель, из которого доносятся приглушенные визги и смех."
 
-    show t_5 at size, right with dissolve1
+    show t__5 at size, right with dissolve1
     t "Ну что, заглянем в самое сердце кича."
-    hide t_5 with dissolve1
+    hide t__5 with dissolve1
 
     show l__5 at size, left with dissolve1
     l "Не боишься, что в темноте я тебя прирежу?"
     hide l__5 with dissolve1
 
-    show t_5 at size, right with dissolve1
+    show t__5 at size, right with dissolve1
     t "О, это было бы куда интереснее, чем лопать шарики и есть сладкую вату."
-    hide t_5 with dissolve1
+    hide t__5 with dissolve1
 
     scene tonel_taenada with fade
     "Наша лодка скрипит, проплывая мимо трещащих механических монстров."
@@ -7970,22 +7971,22 @@ label start:
             scene tonel_taenada with fade
             "Наступает тишина, нарушаемая лишь скрипом лодки. Он отводит взгляд к механическим рукам."
 
-            show t_2 at size, right with dissolve1
+            show t__2 at size, right with dissolve1
             t "Вот и все счастливое детство. Научился воровать еду, подделывать подписи в дневнике и всегда экономить деньги."
-            hide t_2 with dissolve1
+            hide t__2 with dissolve1
 
-            show t_5 at size, right with dissolve1
+            show t__5 at size, right with dissolve1
             t "Эти уроки оказались полезнее школьных."
-            hide t_5 with dissolve1
+            hide t__5 with dissolve1
 
             show l__4 at size, left with dissolve1
             l "..."
             l "”Мы с ним похожи.”"
             hide l__4 with dissolve1
 
-            show t_1 at size, right with dissolve1
+            show t__1 at size, right with dissolve1
             t "Довольно? Или хочешь еще порцию грязи?"
-            hide t_1 with dissolve1
+            hide t__1 with dissolve1
 
             show l__1 at size, left with dissolve1
             l "Довольно."
@@ -8002,33 +8003,33 @@ label start:
     "Отсюда, как на ладони, — вся ярмарка, огни, музыка."
     "Садимся на бетонное ограждение, свесив ноги вниз."
 
-    show t_5 at size, right with dissolve1
+    show t__5 at size, right with dissolve1
     t "Смотри, наше будущее."
-    hide t_5 with dissolve1
+    hide t__5 with dissolve1
     "Он указывает на шаткий Дом с привидениями."
-    show t_5 at size, right with dissolve1
+    show t__5 at size, right with dissolve1
     t "Только призраков надо заменить на копов, а крики — на звук твоих возмущенных возгласов."
-    hide t_5 with dissolve1
+    hide t__5 with dissolve1
     show l__5 at size, left with dissolve1
     l "Ты будешь тем призраком, что всегда прячется в чулане?"
     hide l__5 with dissolve1
 
-    show t_5 at size, right with dissolve1
+    show t__5 at size, right with dissolve1
     t "О, нет. Я буду загадочным и привлекательным сторожем, который на самом деле маньяк. Классика жанра."
-    hide t_5 with dissolve1
+    hide t__5 with dissolve1
 
     show l__5 at size, left with dissolve1
     l "Привлекательным? Ты смотрел на себя в разбитое зеркало? Там трещина, если что, она искажает."
     hide l__5 with dissolve1
 
     "Он кладет руку на сердце с преувелеченной болью."
-    show t_7 at size, right with dissolve1
+    show t__7 at size, right with dissolve1
     t "Ранен. Глубоко. Прямо в самое эго."
-    hide t_7 with dissolve1
+    hide t__7 with dissolve1
     "Таэнада встает и демонстративно наклоняется над пропастью."
-    show t_10 at size, right with dissolve1
+    show t__10 at size, right with dissolve1
     t "Придется прыгать."
-    hide t_10 with dissolve1
+    hide t__10 with dissolve1
 
     "Я смеюсь, но хватаю его за край джинс."
     show l__8 at size, left with dissolve1
@@ -8053,9 +8054,9 @@ label start:
         "Мы замолкаем. Теплый ветерок шевелит его волосы."
         "Таэнада смотрит на меня, и ухмылка медленно сползает с его лица."
 
-        show t_4 at size, right with dissolve1
+        show t__4 at size, right with dissolve1
         t "А ведь неплохо. Сидеть тут, с тобой, без всякой шумихи внизу."
-        hide t_4 with dissolve1
+        hide t__4 with dissolve1
 
         show l__10 at size, left with dissolve1
         l "Да..."
@@ -8095,9 +8096,9 @@ label start:
                 scene roof_taenada with fade
                 "Губы горят. Грудь вздымается, ловя воздух, которого внезапно перестало хватать."
 
-                show t_2 at size, right with dissolve1
+                show t__2 at size, right with dissolve1
                 t "Ты не можешь это отрицать, Ло."
-                hide t_2 with dissolve1
+                hide t__2 with dissolve1
                 
                 "Сознание плывет."
                 show l__2 at size, left with dissolve1
@@ -8120,34 +8121,34 @@ label start:
             "Ты хороший друг, Таэнада.":
                 $ tae_friend += 1
                 $ taenada += 1
-                show t_2 at size, right with dissolve1
+                show t__2 at size, right with dissolve1
                 t "Ого."
-                hide t_2
-                show t_10 at size, right
+                hide t__2
+                show t__10 at size, right
                 t "Да ладно. Это ты сейчас решила открыться?"
-                hide t_10 with dissolve1
+                hide t__10 with dissolve1
                 show l__5 at size, left with dissolve1
                 l "Не привыкай."
                 hide l__5 with dissolve1
-                show t_2 at size, right with dissolve1
+                show t__2 at size, right with dissolve1
                 t "Поздно. Я уже растроган."
-                hide t_2 with dissolve1
+                hide t__2 with dissolve1
                 "Некоторое время мы сидим молча, глядя на ярмарку внизу."
-                show t_1 at size, right with dissolve1
+                show t__1 at size, right with dissolve1
                 t "А если серьезно, то спасибо."
-                hide t_1 with dissolve1
+                hide t__1 with dissolve1
                 show l__7 at size, left with dissolve1
                 l "За что?"
                 hide l__7 with dissolve1
-                show t_4 at size, right with dissolve1
+                show t__4 at size, right with dissolve1
                 t "За компанию, конечно."
-                hide t_4 with dissolve1
+                hide t__4 with dissolve1
                 show l__10 at size, left with dissolve1
                 l "..."
                 hide l__10 with dissolve1
-                show t_10 at size, right with dissolve1
+                show t__10 at size, right with dissolve1
                 t "..."
-                hide t_10 with dissolve1
+                hide t__10 with dissolve1
                 "С ним, оказывается, вполне можно нормально провести время. Без дурацких разговоров и попыток залезть друг другу под кожу."
                 "Не знаю, почему я так долго делала вид, что это не так."
 
@@ -8155,9 +8156,9 @@ label start:
                 l "Ладно. Пойдем, пока ты не начал читать мне стихи."
                 hide l__10 with dissolve1
 
-                show t_5 at size, right with dissolve1
+                show t__5 at size, right with dissolve1
                 t "А ты бы послушала?"
-                hide t_5 with dissolve1
+                hide t__5 with dissolve1
 
                 show l__5 at size, left with dissolve1
                 l "Вот поэтому и пора спускаться."
@@ -8166,20 +8167,20 @@ label start:
                 "Пожалуй, не стоит каждый раз искать подвох там, где его пока нет."
 
             "Пора спускаться.":
-                show t_5 at size, right with dissolve1
+                show t__5 at size, right with dissolve1
                 t "Ладно. Значит, буду просто сторожем. Без маньячества."
-                hide t_5
-                show t_1 at size, right
+                hide t__5
+                show t__1 at size, right
                 t "Скучновато, но что поделать."
-                hide t_1 with dissolve1
+                hide t__1 with dissolve1
 
 
     elif (taenada == grave or grave == kamer or kamer == taenada) or (grave >= 4 and taenada >=4) or (taenada >=4 and kamer >= 4):
         "Мы замолкаем. Тишина уже не неловкая, а спокойная. Теплый ветерок шевелит его волосы."
 
-        show t_2 at size, right with dissolve1
+        show t__2 at size, right with dissolve1
         t "А ведь неплохо. Сидеть тут, с тобой, без всякой мишуры внизу."
-        hide t_2 with dissolve1
+        hide t__2 with dissolve1
 
         show l__10 at size, left with dissolve1
         l "Да..."
@@ -8224,34 +8225,34 @@ label start:
             "Ты хороший друг, Таэнада.":
                 $ tae_friend += 1
                 $ taenada += 1
-                show t_2 at size, right with dissolve1
+                show t__2 at size, right with dissolve1
                 t "Ого."
-                hide t_2
-                show t_10 at size, right
+                hide t__2
+                show t__10 at size, right
                 t "Да ладно. Это ты сейчас решила открыться?"
-                hide t_10 with dissolve1
+                hide t__10 with dissolve1
                 show l__5 at size, left with dissolve1
                 l "Не привыкай."
                 hide l__5 with dissolve1
-                show t_2 at size, right with dissolve1
+                show t__2 at size, right with dissolve1
                 t "Поздно. Я уже растроган."
-                hide t_2 with dissolve1
+                hide t__2 with dissolve1
                 "Некоторое время мы сидим молча, глядя на ярмарку внизу."
-                show t_1 at size, right with dissolve1
+                show t__1 at size, right with dissolve1
                 t "А если серьезно, то спасибо."
-                hide t_1 with dissolve1
+                hide t__1 with dissolve1
                 show l__7 at size, left with dissolve1
                 l "За что?"
                 hide l__7 with dissolve1
-                show t_4 at size, right with dissolve1
+                show t__4 at size, right with dissolve1
                 t "За компанию, конечно."
-                hide t_4 with dissolve1
+                hide t__4 with dissolve1
                 show l__10 at size, left with dissolve1
                 l "..."
                 hide l__10 with dissolve1
-                show t_10 at size, right with dissolve1
+                show t__10 at size, right with dissolve1
                 t "..."
-                hide t_10 with dissolve1
+                hide t__10 with dissolve1
                 "С ним, оказывается, вполне можно нормально провести время. Без дурацких разговоров и попыток залезть друг другу под кожу."
                 "Не знаю, почему я так долго делала вид, что это не так."
 
@@ -8259,9 +8260,9 @@ label start:
                 l "Ладно. Пойдем, пока ты не начал читать мне стихи."
                 hide l__10 with dissolve1
 
-                show t_5 at size, right with dissolve1
+                show t__5 at size, right with dissolve1
                 t "А ты бы послушала?"
-                hide t_5 with dissolve1
+                hide t__5 with dissolve1
 
                 show l__5 at size, left with dissolve1
                 l "Вот поэтому и пора спускаться."
@@ -8270,12 +8271,12 @@ label start:
                 "Пожалуй, не стоит каждый раз искать подвох там, где его пока нет."
 
             "Пора спускаться.":
-                show t_5 at size, right with dissolve1
+                show t__5 at size, right with dissolve1
                 t "Ладно. Значит, буду просто сторожем. Без маньячества."
-                hide t_5
-                show t_1 at size, right
+                hide t__5
+                show t__1 at size, right
                 t "Скучновато, но что поделать."
-                hide t_1 with dissolve1
+                hide t__1 with dissolve1
 
 
     else:
@@ -8367,9 +8368,9 @@ label start:
     l "Ты идешь?"
     hide l__1 with dissolve1
     "Он разворачивается, достает из кармана джинсовки знакомый зиплок и машет им в мою сторону."
-    show t_1 at size, right with dissolve1
+    show t__1 at size, right with dissolve1
     t "Не-е-е, Ло, мне и тут хорошо. Увидимся позже?"
-    hide t_1 with dissolve1
+    hide t__1 with dissolve1
     show l__6 at size, left with dissolve1
     l "Ладно, не скучай."
     hide l__6 with dissolve1
