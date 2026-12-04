@@ -209,6 +209,7 @@ image loran_flowers1 = Transform("loran_flowers1.png", size=(config.screen_width
 image utility_room = Transform("utility_room.png", size=(config.screen_width, config.screen_height))
 image loran_evil_smile1 = Transform("loran_evil_smile1.png", size=(config.screen_width, config.screen_height))
 image loran_evil_smile2 = Transform("loran_evil_smile2.png", size=(config.screen_width, config.screen_height))
+image loran_evil_smile3 = Transform("loran_evil_smile3.png", size=(config.screen_width, config.screen_height))
 image loran_cutbathroom = Transform("loran_cutbathroom.png", size=(config.screen_width, config.screen_height))
 image crimson1 = Transform("crimson1.jpg", size=(config.screen_width, config.screen_height))
 image crimson2 = Transform("crimson2.jpg", size=(config.screen_width, config.screen_height))
@@ -276,6 +277,7 @@ image grave6 = Transform("grave6.jpg", size=(config.screen_width, config.screen_
 image grave7 = Transform("grave7.jpg", size=(config.screen_width, config.screen_height))
 image grave8 = Transform("grave8.jpg", size=(config.screen_width, config.screen_height))
 image grave9 = Transform("grave9.jpg", size=(config.screen_width, config.screen_height))
+image grave10 = Transform("grave10.jpg", size=(config.screen_width, config.screen_height))
 image cameron_car1 = Transform("cameron_car1.png", size=(config.screen_width, config.screen_height))
 image parking = Transform("parking.png", size=(config.screen_width, config.screen_height))
 image cameron_car = Transform("cameron_car.png", size=(config.screen_width, config.screen_height))
@@ -4775,6 +4777,7 @@ label start:
 
                 "Резко одернуть себя и откинуться назад.":
                     $ evil -= 1
+                    scene bar with fade
                     show loran_10 at size, left with dissolve1
                     l "”Ну уж нет, перебьешься. Теперь ты побегай за мной, если снова хочешь увидеть свои бабки.”"
                     hide loran_10 with dissolve1
@@ -4802,7 +4805,7 @@ label start:
                     show gr3 at size,  right
                     gr "Посмотри на меня!"
                     hide gr3 with dissolve1
-                    #кат 
+                    scene grave10
                     "Грейв уже сидит там же, где и раньше, но вот расстояние между нами настолько ничтожно, что я чувствую запах перегара."
                     gr "Ну и что, неужели тебе плохо с нами было?"
                     gr "Ты один в один как мамаша, в курсе?"
@@ -6302,8 +6305,15 @@ label start:
         "    Тихий" "Вспомина-а-ай..."
         l "ТЕБЯ НЕТ!"
         "    Тихий" "Ты ведь сама знаешь, что я никуда не уходил."
+        scene loran_evil_smile3
+        $ renpy.pause(0.2)
+        scene loran_evil_smile2
         "Кровь покрывает мои ладони, стекает по запястьям, собирается темными каплями на кончиках пальцев."
+        scene loran_evil_smile3
+        $ renpy.pause(0.2)
+        scene loran_evil_smile2
         "Я резко отдергиваю руки, но кровь уже размазана по щекам, по подбородку, по краю раковины."
+        scene loran_evil_smile3
         "    Тихий" "Это твоя кровь?"
         l "ЗАТКНИСЬ!"
         "    Тихий" "Вспомни, пока не поздно."
