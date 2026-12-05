@@ -108,8 +108,8 @@ define gui.textbox_yalign = 1.0
 ## Местоположение имени говорящего персонажа по отношению к текстовому окну.
 ## Это могут быть целые значения в пикселях слева и сверху от начала окна или
 ## процентное отношение, например, 0.5 для центрирования.
-define gui.name_xpos = 360
-define gui.name_ypos = 0
+define gui.name_xpos = 420
+define gui.name_ypos = -10
 
 ## Горизонтальное выравнивание имени персонажа. Это может быть 0.0 для
 ## левоориентированного, 0.5 для центрированного и 1.0 для правоориентированного
@@ -133,8 +133,8 @@ define gui.namebox_tile = False
 ## Размещение диалога по отношению к текстовому окну. Это могут быть целые
 ## значения в пикселях слева и сверху от текстового окна или процентное
 ## отношение, например, 0.5 для центрирования.
-define gui.dialogue_xpos = 402
-define gui.dialogue_ypos = 90
+define gui.dialogue_xpos = 420
+define gui.dialogue_ypos = 80
 
 ## Максимальная ширина текста диалога в пикселях.
 define gui.dialogue_width = 1116
@@ -209,17 +209,17 @@ define gui.quick_button_text_selected_color = gui.accent_color
 ##
 ## Кнопки выбора используются во внутриигровых меню.
 
-define gui.choice_button_width = 868
-define gui.choice_button_height = 142
-define gui.choice_button_borders = Borders(18, 37, 18, 9)
+define gui.choice_button_width = 930
+define gui.choice_button_height = 107
+define gui.choice_button_borders = Borders(18, 9, 18, 9)
 define gui.choice_button_tile = False
 define gui.choice_button_text_font = gui.text_font
 define gui.choice_button_text_size = gui.text_size
 define gui.choice_button_text_xalign = 0.5
 define gui.choice_button_text_textalign = 0.5
-define gui.choice_button_text_idle_color = '#1b1a1ee1'
-define gui.choice_button_text_hover_color = "#000000"
-define gui.choice_button_text_insensitive_color = '#1b1a1ee1'
+define gui.choice_button_text_idle_color = '#bbb8c3e1'
+define gui.choice_button_text_hover_color = '#ede9f9e1'
+define gui.choice_button_text_insensitive_color = '#bbb8c3e1'
 
 
 ## Кнопки Слотов ###############################################################
@@ -356,13 +356,13 @@ define gui.history_spacing = 0
 ## Местоположение, ширина и выравнивание заголовка, показывающего имя
 ## говорящего персонажа.
 define gui.history_name_xpos = 233
-define gui.history_name_ypos = 10
+define gui.history_name_ypos = 50
 define gui.history_name_width = 233
 define gui.history_name_xalign = 1.0
 
 ## Местоположение, ширина и выравнивание диалогового текста.
-define gui.history_text_xpos = 255
-define gui.history_text_ypos = 3
+define gui.history_text_xpos = 400
+define gui.history_text_ypos = 400
 define gui.history_text_width = 1110
 define gui.history_text_xalign = 0.0
 
@@ -394,8 +394,8 @@ define gui.nvl_name_width = 225
 define gui.nvl_name_xalign = 1.0
 
 ## Местоположение, ширина и выравнивание диалогового текста.
-define gui.nvl_text_xpos = 675
-define gui.nvl_text_ypos = 12
+define gui.nvl_text_xpos = 750
+define gui.nvl_text_ypos = 50
 define gui.nvl_text_width = 885
 define gui.nvl_text_xalign = 0.0
 

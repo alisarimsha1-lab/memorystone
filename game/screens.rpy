@@ -134,23 +134,25 @@ style window:
     xfill True
     yalign gui.textbox_yalign
     ysize gui.textbox_height
+    yoffset 15                                  # ← НОВОЕ: окно на 15 px ниже
 
     background Image("gui/textbox.png", xalign=0.5, yalign=1.0)
 
 style namebox:
-    xpos 363
-    xanchor gui.name_xalign
-    xsize 302
-    ypos 2
+    xpos 580
+    xanchor 0.5             # было gui.name_xalign (0.0) — якорь по центру
+    xsize 320
+    ypos gui.name_ypos
     ysize 54
-
-    background Frame("gui/namebox.png", gui.namebox_borders, tile=gui.namebox_tile, xalign=gui.name_xalign)
+    background Frame("gui/namebox.png", gui.namebox_borders, tile=gui.namebox_tile, xalign=0.5)
     padding gui.namebox_borders.padding
 
 style say_label:
     properties gui.text_properties("name", accent=True)
-    xalign gui.name_xalign
+    xalign 0.5
     yalign 0.5
+    yoffset 0
+    xoffset -20 
 
 style say_dialogue:
     properties gui.text_properties("dialogue")
