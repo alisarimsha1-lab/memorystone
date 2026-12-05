@@ -273,11 +273,11 @@ image loran_hospital = Transform("loran_hospital.png", size=(config.screen_width
 image bar = Transform("bar.jpg", size=(config.screen_width, config.screen_height))
 image grave3 = Transform("grave3.jpg", size=(config.screen_width, config.screen_height))
 image grave4 = Transform("grave4.jpg", size=(config.screen_width, config.screen_height))
-image grave6 = Transform("grave6.jpg", size=(config.screen_width, config.screen_height))
-image grave7 = Transform("grave7.jpg", size=(config.screen_width, config.screen_height))
-image grave8 = Transform("grave8.jpg", size=(config.screen_width, config.screen_height))
-image grave9 = Transform("grave9.jpg", size=(config.screen_width, config.screen_height))
-image grave10 = Transform("grave10.jpg", size=(config.screen_width, config.screen_height))
+image grave6 = Transform("grave6.png", size=(config.screen_width, config.screen_height))
+image grave7 = Transform("grave7.png", size=(config.screen_width, config.screen_height))
+image grave8 = Transform("grave8.png", size=(config.screen_width, config.screen_height))
+image grave9 = Transform("grave9.png", size=(config.screen_width, config.screen_height))
+image grave10 = Transform("grave10.png", size=(config.screen_width, config.screen_height))
 image cameron_car1 = Transform("cameron_car1.png", size=(config.screen_width, config.screen_height))
 image parking = Transform("parking.png", size=(config.screen_width, config.screen_height))
 image cameron_car = Transform("cameron_car.png", size=(config.screen_width, config.screen_height))
@@ -3785,14 +3785,14 @@ label start:
     "Шаги за дверью заставляют меня замереть. Дверь открывается, и в палату входит мужчина в форме врача."
     "Мое внимание привлекает его бейджик: «Доктор Эванс»."
 
-    show doc1 at right with dissolve1
+    show doc1 at  right with dissolve1
     doc "Мисс, не вставайте с кровати." 
     hide doc1 with dissolve1
 
     "В его голосе сквозит профессиональный упрек."
     "Я не отвечаю, просто наблюдаю. Он подходит ближе, бегло проверяет мои зрачки фонариком."
 
-    show doc1 at right with dissolve1
+    show doc1 at size, right with dissolve1
     doc "Сотрясение, обезвоживание, абстинентный синдром. Солидный набор."
     hide doc1 with dissolve1
 
@@ -3804,7 +3804,7 @@ label start:
 
             "Доктор обрывает меня на полуслове, и улыбка сползает с его лица."
 
-            show doc3 at right with dissolve1
+            show doc3 at size, right with dissolve1
             doc "Не знаю, на что вы намекаете, но если не прекратите, вынудите назначить вам колоноскопию."
             hide doc3 with dissolve1
 
@@ -3822,7 +3822,7 @@ label start:
             l "”Меньше всего мне сейчас хочется разговаривать с кем-либо. Выслушаю его и свалю отсюда.”"
             hide loran_6_ with dissolve1
 
-    show doc1 at right with dissolve1
+    show doc1 at size, right with dissolve1
     doc "Судя по анализам и тремору, ваша центральная нервная система требует медицинского наблюдения. Резкая отмена барбитуратов – не лучшая идея."
     hide doc1 with dissolve1
 
@@ -3834,7 +3834,7 @@ label start:
 
     "Я пытаюсь звучать уверенно, но это выглядит, как жалкая попытка сохранить контроль."
 
-    show doc3 at right with dissolve1
+    show doc3 at size, right with dissolve1
     doc "Клонопин – это сильное успокоительное. Его резкая отмена как раз и привела вас на эту койку."
     doc "Дизепам – более мягкий и контролируемый вариант в вашей ситуации."
     hide doc3 with dissolve1
@@ -3849,19 +3849,19 @@ label start:
     play sound "knock.mp3"
     "Раздается стук в дверь, после которого входит медсестра с небольшим пластиковым стаканчиком в руке. Внутри лежит одна таблетка."
 
-    show doc1 at right with dissolve1
+    show doc1 at size, right with dissolve1
     doc "Примите это."
     hide doc1 with dissolve1
 
     "Я молча беру стаканчик, и засовываю таблетку за щеку, сделав глоток воды."
-    show doc1 at right with dissolve1
+    show doc1 at size, right with dissolve1
     doc "Скажите, вам требуется какая-нибудь дополнительная помощь?"
     doc "Может быть, вызвать полицию? Вы сейчас в безопасности?"
     hide doc1 with dissolve1
     show loran_6_ at size, left with dissolve1
     l "Все нормально. Я просто упала. Ничего не нужно."
     hide loran_6_ with dissolve1
-    show doc1 at right with dissolve1
+    show doc1 at size, right with dissolve1
     doc "Отдыхайте. Я проверю вашу медицинскую страховку и вернусь через час для осмотра. Если что-то понадобится, позовите медсестру."
     hide doc1 with dissolve1
 
@@ -3913,7 +3913,7 @@ label start:
     "И вот она — целая упаковка, лежащая на самом краю."
     "Я хватаю блистер и сую его в карман штанов."
 
-    show meds1 at right with dissolve1
+    show meds1 at size, right with dissolve1
     meds "Мисс Бахман? Вернитесь в палату."
     hide meds1 with dissolve1
 
@@ -3936,7 +3936,7 @@ label start:
     "И не дождавшись ответа, я пошатываюсь в сторону указателя с заветными буквами WC, который висит в противоположном конце коридора."
     "Это единственный шанс."
 
-    show meds2 at right with dissolve1
+    show meds2 at size, right with dissolve1
     meds "Я помогу вам, мисс!" 
     hide meds2 with dissolve1
 
@@ -5145,7 +5145,7 @@ label start:
     
             "Бармен, до этого занятый разговором с посетителем, оборачивается в нашу сторону."
     
-            show b1 at right with dissolve1
+            show b1 at size, right with dissolve1
             b "Мисс, вам нужна помощь?"
             hide b1 with dissolve1
     
