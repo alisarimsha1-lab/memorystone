@@ -398,6 +398,8 @@ image 11 = Transform("11.png", size=(config.screen_width, config.screen_height))
 image 12 = Transform("12.png", size=(config.screen_width, config.screen_height))
 image loran_hands = "loran_hands.png"
 image loran_hands = Transform("loran_hands.png", size=(config.screen_width, config.screen_height))
+image loran_hands1 = Transform("loran_hands1.png", size=(config.screen_width, config.screen_height))
+image loran_hands2 = Transform("loran_hands2.png", size=(config.screen_width, config.screen_height))
 image gr_room = "gr_room.png"
 image gr_room = Transform("gr_room.png", size=(config.screen_width, config.screen_height))
 image morg1 = "morg1.png"
@@ -424,6 +426,7 @@ image tonel_taenada = "tonel_taenada.png"
 image tonel_taenada = Transform("tonel_taenada.png", size=(config.screen_width, config.screen_height))
 image cut_tonel_taenada = "cut_tonel_taenada.png"
 image cut_tonel_taenada = Transform("cut_tonel_taenada.png", size=(config.screen_width, config.screen_height))
+image cut_tonel_taenada2 = Transform("cut_tonel_taenada2.png", size=(config.screen_width, config.screen_height))
 image roof_taenada = "roof_taenada.png"
 image roof_taenada = Transform("roof_taenada.png", size=(config.screen_width, config.screen_height))
 image cut_roof2 = "cut_roof2.png"
@@ -5912,11 +5915,9 @@ label start:
     scene memory19 with dissolve
             
     "Но и их забрала смерть — сначала дедушку."
-    scene memory20 with dissolve
     "Мы остались вдвоем, пытаясь найти в глазах друг у друга поддержку и утешение."
     scene memory21 with dissolve
     "Но через год бабушки не стало."
-    scene memory22 with dissolve
     "И снова я осталась одна."
 
     scene memory23 with dissolve
@@ -6296,11 +6297,14 @@ label start:
     
     scene loran_hands with fade
     "Я опускаю взгляд на руки. На коже все еще краснеют воспаленные следы от вчерашней кипящей воды."
+    scene loran_hands1 with fade
     "Рядом с рюкзаком лежит блистер с таблетками."
     "Не вскрытый."
-
     l "”Но я ведь...”"
-
+    play sound "screamer.mp3"
+    $ renpy.pause(0.1, hard=True)
+    scene loran_hands2
+    scene loran_hands1
     l "”Я не..?”"
 
     "Я закрываю лицо руками. Шершавость кожи под пальцами кажется до странного чужой."
@@ -7945,7 +7949,7 @@ label start:
 
             "Я поворачиваю голову. Он смотрит куда-то поверх моей головы."
             t "Он часто прятал товар в моих игрушкам."
-
+            scene cut_tonel_taenada2 with fade
             "Вспышка света выхватывает его напряженные пальцы, сжимающие край лодки."
 
             t "Однажды копы устроили обыск. Перевернули все."
@@ -7954,7 +7958,6 @@ label start:
             "Лодка проплывает мимо пищащих летучих мышей."
 
             t "Мать тоже была не от мира сего. Занималась стриптизом, а после родов больше не влезла в свои стрипы. Ну ее и погнали."
-
             if evil >= 0:
                 t "Эти ублюдки, которых по недоразумению называют родителями, даже не планировали меня."
                 t "Потрахались в стельку, а винили во всем меня."
