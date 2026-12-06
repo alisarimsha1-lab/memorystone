@@ -764,7 +764,7 @@ label start:
     $ fictive = 0
     $ cops = 0
     $ tae_friend = 0
-    play music "WELCOME TO MEMORY STONE.mp3" volume 0.4 fadein 3.0 fadeout 3.0
+    play music "backgroundstart.mp3" volume 0.4 fadein 3.0 fadeout 3.0
     scene 2
     pause
     scene 3
@@ -828,7 +828,7 @@ label start:
             "Мир сужается до размеров салона автомобиля, наполненного ужасом того, в каком я дерьме."
             $ evil += 1
     
-    "Рука непроизвольно тянется к рюкзаку на соседнем сиденьи."
+    "Рука непроизвольно тянется к рюкзаку на соседнем сидении."
     "И в этот самый миг из тьмы, прямо под колеса, бросается мутный силуэт."
     scene chupacabra at hard_hit
     play sound "rabbit.mp3"
@@ -841,7 +841,7 @@ label start:
     scene chupacabra2 with fade
     "Я вдавливаю педаль тормоза в пол. Резина визжит по асфальту, оставляя черные следы."
     "Секунда тишины — и я откидываюсь назад, панически хватая ртом воздух. Медленно перевожу взгляд на боковое зеркало." 
-    play audio "avariika.mp3" volume 0.8
+    play audio "avariika.mp3" volume 0.8 loop
     "На секунду мне показалось, что это Он."
     "Что прошлое догнало меня, и больше бежать не надо."
     "Но..."
@@ -886,7 +886,7 @@ label start:
 
     scene bg car2 with fade
     play road "road.mp3" fadein 1.5
-
+    stop audio
     "В одно движение оказываюсь внутри салона и снова устремляю взгляд вперед."
     "Скулы сводит от того, как сильно и долго я стискиваю зубы. Нога опять почти прирастает к педали газа"
     "Мышцы {i}ужасно{/i} затекли, а вымотанный нервами мозг требует одного — отключиться прямо на руле."
@@ -914,8 +914,8 @@ label start:
     scene welcome with fade
     l "”Бог не вспомнит, где ты есть.”"
     "Последние слова застревают на языке. Я сама не понимаю, почему от этой дурацкой присказки становится не по себе."
-    "Добро пожаловать в Мемори Стоун."
     stop music fadeout 3.0
+    "Добро пожаловать в Мемори Стоун."
     play music "THE TOWN THAT FORGOT.mp3" volume 0.4 fadein 3.0 fadeout 3.0
 
     scene bg motel1 with fade
@@ -933,7 +933,7 @@ label start:
             "Окна мотеля темные, лишь в нескольких горят тусклые лампы. Кажется, это место давно забыто богом и людьми."
             
         "Быстрее зайти внутрь.":
-            "Не задерживаясь на парковке, я направляюсь ко входу. Несмотря на отстутвие людей вокруг, чувство, что за мной наблюдают, становится невыносимым."
+            "Не задерживаясь на парковке, я направляюсь ко входу. Несмотря на отсутствие людей вокруг, чувство, что за мной наблюдают, становится невыносимым."
             "Спину пронзает холодок, и я ускоряю шаг."
 
     "Я подхожу к двери. Слабые пальцы хватаются за ручку."
@@ -1087,9 +1087,10 @@ label start:
     "Зато сейчас падение в них ощущается как возвращение домой."
 
     l "”Интересно, ты всегда был таким? Или моя вера и любовь ослепили меня настолько, что я не разглядела в тебе ублюдка?”"
+    
+    stop music fadeout 3.0
     l "”Или, может, ты промыл мне мозги еще в самую первую встречу..?”"
 
-    stop music fadeout 3.0
     play music "IF I COULD REMEMBER.mp3" volume 0.4 fadein 1.0
 
     scene memory1 with flashbulb
@@ -1301,6 +1302,7 @@ label start:
     l "”Да. Это было в детстве.”"
     "Все забывают детство. Это нормально."
     
+    stop music fadeout 2.0
     play sound "ehh.mp3"
     l "”Наверное...”"
     stop music fadeout 2.0
@@ -1376,13 +1378,16 @@ label start:
         m1 "Что-то не похоже."
         play sound "laugh_police.mp3"
         "Их мерзкие смешки, похожие на лай голодных псов, доносятся до меня, и я понимаю всю глубину ямы, в которую я провалилась."
+        
+        stop music fadeout 2.0
         l "”Вот сучка!”"
     else:
         m1 "Простите, мисс, таков протокол."
+        
+        stop music fadeout 2.0
         l "”Приехали.”"
-    stop music fadeout 2.0
     scene department1 with fade
-    play audio "police_back2.mp3" volume 0.4
+    play audio "police_back2.mp3" volume 0.4 loop
     play music "THE DETECTIVE REED.mp3" volume 0.4 fadein 2.0 fadeout 2.0
     "Тусклый свет лампы льется прямо на деревянный стол, оставляя углы комнаты в густой тени."
     "Я сижу за столом и ковыряю заусенец на большом пальце, наблюдая, как крошечная капля крови проступает на коже."
@@ -1704,12 +1709,12 @@ label start:
 
             "Мой голос теперь звучит тише, с искусственной слабостью, за которой прячется стальная необходимость получить то, что мне нужно."
             "Детектив возвращает взгляд ко мне, и я делаю небольшой шаг, остановившись почти вплотную."
+            
+            stop music fadeout 2.0
             "Не нарушая личного пространства, но сокращая его настолько, чтобы он ощутил вес моего присутствия."
 
             scene cameron1 with fade
             pause 1.0
-
-            stop music fadeout 2.0
             play music "kameron.mp3" volume 0.4 fadein 1.5 fadeout 1.5
 
             "Как я и думала, от него пахнет не тюремной затхлостью, а едва уловимым, но стойким ароматом дорогого парфюма."
@@ -1804,11 +1809,11 @@ label start:
             l "Поняли."
             hide loran_1
 
+            stop music fadeout 2.0
             show loran_3 at size, left
             l "”Пошел ты.”"
             hide loran_3 with dissolve1
 
-            stop music fadeout 2.0
             play music "THE DETECTIVE REED.mp3" volume 0.4 fadein 1.5 fadeout 1.5
 
         "”Да пошли они все к черту.”":
@@ -1841,8 +1846,9 @@ label start:
     "Ломка медленно ползет через тело вязкой субстанцией: просачивается в мышцы, тянет суставы, ломает кости."
     "Сосредоточиться невозможно. Все внимание направлено на боль."
     "Воля надламывается окончательно, и единственное, чего я сейчас хочу, — закинуть в рот горсть таблеток, лишь бы это закончилось."
-    "Я подтягиваю колени к груди, утыкаюсь лицом в джинсы."
+    
     stop music fadeout 0.5
+    "Я подтягиваю колени к груди, утыкаюсь лицом в джинсы."
     play music "DEUS ABSENS.mp3" volume 0.4 fadein 0.2
     scene camera_loran with fade
     pause
@@ -1868,8 +1874,8 @@ label start:
     l "Шесть — не верь тому, кто ты..."
     "Паника грозится перерасти в истерику."
     "Но внезапно меня отрезвляет голос."
-    "Такого я не помню в своей голове."
     stop music fadeout 0.5
+    "Такого я не помню в своей голове."
     play music "THE ONE WITH SMILE.mp3" volume 0.4 fadein 0.2
     kal "Чего сидим такие грустные? Место, по-моему, уютненькое."
     "Его слова звучат так по-простому. Будто мы не в камерах, а за ужином с противными родственниками."
@@ -1885,7 +1891,7 @@ label start:
     
     scene camera with fade
     show loran_6 at size, left with dissolve1
-    l "Если у тебя нет чем закинуться, то отвали."
+    l "Если у тебя нечем закинуться, то отвали."
     hide loran_6 with dissolve1
     "Голос срывается на хрип. Он видел мое состояние. И теперь решил поиздеваться. Ублюдок."
 
@@ -2451,8 +2457,8 @@ label start:
     tae "Когда нас выпустят, приходи к старому бару на Пайк-Стрит."
     "Это звучит так, будто он сто процентно уверен в нашем освобождении."
     l "Только не опаздывай."
-    "Не знаю, услышал ли он мои слова или они так и остались где-то между явью и сном."
     stop music fadeout 2.0
+    "Не знаю, услышал ли он мои слова или они так и остались где-то между явью и сном."
     scene camera with fade
     play music "NO WAY BACK.mp3" volume 0.4 fadein 2.0
     "Время в камере потеряло всякий смысл. Оно течет не линейно, а обрывисто."
@@ -2544,10 +2550,10 @@ label start:
     k "Вы были единственным человеком, прибывшим в город в ночь убийства. Ваша машина была замечена в трех милях от места преступления."
     k "Ваши противоречивые показания о провалах в памяти и ваше... состояние... делают вас ключевой фигурой расследования."
     k "До завершения процесса расследования вы не имеете права покидать Мемори Стоун."
+    hide k_2 with dissolve1
     show loran_7 at size, left with dissolve1
     l "Я..."
     hide loran_7 with dissolve1
-    hide k_2 with dissolve1
     "Он тычет пальцем в документ."
     show k_1 at size, right with dissolve1
     k "Это постановление суда."
@@ -2670,8 +2676,8 @@ label start:
             g "Забирай и проваливай. Сто пятьдесят неделя."
             hide g with dissolve1
             
-            "Она старется звучать грубо, но в ее голосе теперь слышится испуг. Я молча собираю сдачу и беру ключ."
             stop music fadeout 2.0
+            "Она старется звучать грубо, но в ее голосе теперь слышится испуг. Я молча собираю сдачу и беру ключ."
             play music "THE WALLS ARE LISTENING.mp3" volume 2.0 fadein 1.5
             
             g "”Гореть тебе в аду.”"
@@ -2741,8 +2747,8 @@ label start:
             hide g with dissolve1
             
             "Ловлю ключ, разворачиваюсь и шагаю прочь, не удостоив ее взглядом."
-            "Уже почти завернув за угол, я слышу за спиной сухие, скрипучие слова." 
             stop music fadeout 2.0
+            "Уже почти завернув за угол, я слышу за спиной сухие, скрипучие слова." 
             play music "THE WALLS ARE LISTENING.mp3" volume 2.0 fadein 1.5
             
             g "”Гореть тебе в аду.”"
@@ -2810,11 +2816,11 @@ label start:
     "Снизу, под изображением моего заточения, чьей-то рукой выведены слова."
     "Они не просто читаются — они звучат."
     "Сквозь бумагу будто доносится тихий, ядовитый смех:"
+    stop music fadeout 2.0
     
     "КАЖЕТСЯ, У КОГО-ТО ПРОБЛЕМЫ =)"
 
     scene black with fade
-    stop music fadeout 2.0
     play music "phone.mp3" volume 0.7 fadein 2.0
     scene telephone1 with fade
     $ renpy.pause(2.0)
@@ -3173,6 +3179,7 @@ label start:
     "Возможно, кто-то назовет это трусостью, но по мне так — это просто перемена тактики."
     "Если нельзя бить в лоб и бежать — нужно стать ежом: свернуться в клубок и заставить врагов самим напороться на твои иглы."
     "Пусть щитом от одного монстра станет другой."
+    stop music fadeout 2.0
     menu:
         "”...Даже если они пострадают.”":
             $ evil += 1
@@ -3182,10 +3189,9 @@ label start:
 
     scene department1 with fade
     
-    stop music fadeout 2.0
     play music "THE DETECTIVE REED.mp3" volume 0.4 fadein 1.5 fadeout 1.5
     "Утренний свет, пробивающийся через окна, режет глаза, а в висках все еще гудит, отдаваясь тупой болью, эхо вчерашнего адреналина и ломки."
-    play audio "police_back2.mp3" volume 0.4
+    play audio "police_back2.mp3" volume 0.4 loop
 
     "Я толкаю тяжелую дверь участка, чувствуя, как на меня падают дежурные взгляды."
     "Воздух спертый, но пахнет дешевым кофе и глазированными пончиками."
@@ -3415,6 +3421,7 @@ label start:
             k "Хорошего дня, мисс Бахман."
             hide k_1 with dissolve1
             "Он разворачивается и уходит."
+            stop music fadeout 1.5
             if kamer == 2:
                 "Я еще пару секунд смотрю ему вслед. Не самый приятный собеседник, но, признаю, не совсем безнадежен."
             else:
@@ -3427,10 +3434,10 @@ label start:
             l "”Никто мне не верит.”"
             hide loran_3 with dissolve1
             play sound "hit2.mp3"
+            stop music fadeout 1.5
             "Я зло швыряю рюкзак на плечо и выбегаю на улицу, хлопнув дверью так, что стекло дрожит."
             scene cityday with fade
     stop audio fadeout 1.0
-    stop music fadeout 1.5
     play music "THE TOWN THAT FORGOT.mp3" volume 0.4 fadein 1.0 fadeout 1.0 
     "Я иду, не разбирая дороги, глотая влажный, туманный воздух."
     "Из-за угла старого кирпичного здания слышится шорох и невнятное бормотание."
@@ -3485,10 +3492,10 @@ label start:
     show loran_1 at size, left with dissolve1
     l "Сэр, у вас случайно не будет..."
     hide loran_1 with dissolve1
+    stop music fadeout 1.5
 
     scene grave1 with fade
     pause
-    stop music fadeout 1.5
     play music "FAMILY BUSINESS.mp3" volume 0.4 fadein 1.0 fadeout 1.0 
 
     "Едва он поворачивается ко мне, мое сердце срывается с цепи, забив в груди бешеную барабанную дробь."
@@ -3535,8 +3542,8 @@ label start:
     "Остается только иллюзия выбора — либо кабинка и надежда, что Грейв туп, как пробка, либо что-то пострашнее смерти."
     "Я несусь к кабинке." 
     play sound "SCHEKOLDA.mp3"
-    "Трясущимися руками закрываю щеколду и встаю на ободок замызганного унитаза, задержав дыхание."
     stop music fadeout 0.5
+    "Трясущимися руками закрываю щеколду и встаю на ободок замызганного унитаза, задержав дыхание."
     scene toilet2 with fade
     play music "heart.mp3" volume 0.4 fadein 1.0 fadeout 1.0 
     "Впервые тишина ощущается настолько мучительно напряженной."
@@ -3574,9 +3581,9 @@ label start:
 
     gr "Я думал, мы с тобой семья, а ты бежишь от меня, как от прокаженного. Ты разбиваешь мое сердце."
 
+    stop music fadeout 0.5
     l "”Успею?”"
 
-    stop music fadeout 0.5
     scene toilet with fade
     play music "FAMILY BUSINESS.mp3" volume 0.4 fadein 1.0 fadeout 1.0 
     play sound "grave_hit.mp3"
@@ -3660,12 +3667,12 @@ label start:
     stop sound
     "В мутном зеркале на меня смотрит перекошенное страхом лицо."
     play sound "lightning.mp3"
+    stop music fadeout 2.0
     "Я глубоко затягиваюсь сигаретой из пачки Грейва. Горький дым обжигает легкие, но помогает заглушить тремор."
 
     scene cafe with fade
-    stop music fadeout 2.0
     play music "SOMETHING IS WRONG WITH ME.mp3" volume 0.4 fadein 1.0
-    play audio "cafe.mp3" volume 0.4 fadein 1.0
+    play audio "cafe.mp3" volume 0.4 fadein 1.0 loop
     "Когда я выхожу из туалета, в зале вижу ту самую официантку, которую я сбила с ног. Она смотрит на меня широко раскрытыми глазами."
 
     show of3 at size, right with dissolve1
@@ -3919,11 +3926,11 @@ label start:
 
     "Голос прозвучал у меня за спиной. Она закончила разговор и идет к своему посту."
 
+    stop music fadeout 1.0
     show loran_2_ at size, left with dissolve1
     l "”Провал.”"
     hide loran_2_ with dissolve1
 
-    stop music fadeout 1.0
     play music "grave.mp3" volume 0.4 fadein 1.0
 
     "Но я не оборачиваюсь."
@@ -3960,9 +3967,9 @@ label start:
     "Маленькая комната со стеллажами, на которых лежат прозрачные пластиковые пакеты с вещами пациентов."
     "Свои рюкзак и одежду я нахожу сразу."
     "Достаю из пакета куртку, натягивая ее на плечи, и, скомкав остальную одежду, кидаю в рюкзак."
-    "Прижимаю его к себе, не задерживаюсь ни секунды и выскакиваю обратно в коридор к аварийному выходу, который заметила ранее."
+    
     stop music fadeout 2.0
-
+    "Прижимаю его к себе, не задерживаюсь ни секунды и выскакиваю обратно в коридор к аварийному выходу, который заметила ранее."
 
     scene cityday with fade
     play music "THE TOWN THAT FORGOT.mp3" volume 0.4 fadein 1.5
@@ -3973,7 +3980,7 @@ label start:
     "Остается один путь — назад, в эту проклятую нору."
 
     scene motel4 with fade
-    play audio "people.mp3"
+    play audio "people.mp3" loop
     "Когда я подхожу к мотелю, сердце замирает. У входа толпятся люди — жильцы, выгнанные на улицу, а посреди всего этого — полицейские машины с мигалками и оградительная лента."
     "И самое страшное — фигура в кожаной куртке, непринужденно прислонившаяся к стене."
     "Мужчина замечает меня сразу. Его беглый взгляд встречается с моим."
@@ -4137,7 +4144,9 @@ label start:
     k "Что-то мне не нравится эта странная закономерность."
     k "Вокруг вас люди умирают и умирают."
     hide k_1 with dissolve1
+    stop music fadeout 2.0
     "Его голос тихий, зато не обвиняющий, скорее констатирующий."
+    play music "THE TOWN THAT FORGOT.mp3" volume 0.4 fadein 1.5
     "Даже не знаю, раздражает меня это или пугает."
     show l_3 at size, left with dissolve1
     l "”Отлично, это еще одно подозрение?”"
@@ -4149,8 +4158,6 @@ label start:
     "Я смотрю на него, пытаясь скрыть за маской дерзости нарастающую панику."
     "Фотография, смерть старухи."
     "Слишком много совпадений за такой короткий срок."
-    stop music fadeout 2.0
-    play music "THE TOWN THAT FORGOT.mp3" volume 0.4 fadein 1.5
 
     if evil > 0:
         show k_1 at size,  right with dissolve1
@@ -4225,7 +4232,7 @@ label start:
         l "”Жаль, что повод для веры... такой.”"
         hide l_2 with dissolve1
 
-    play sound "vzdoh.mp3"
+    play sound "kam_vzdoh.mp3"
 
     show k_2 at size,  right with dissolve1
     k "В любом случае, сейчас здесь никак не остаться, пока не проверят мотель."
@@ -4245,6 +4252,7 @@ label start:
     show l_2 at size, left with dissolve1
     l "”Возможно, получится у него выведать подробнее о расследовании?”"
     l "”Но убить время с Грейвом, очевидно, будет спокойнее...”"
+    stop music fadeout 2.0
     hide l_2 with dissolve1
     menu:
         "Мистер Рид предложил помощь.":
@@ -4252,8 +4260,7 @@ label start:
             $ evil -= 1
             $ kamer += 1
             
-            stop music fadeout 2.0
-            play music "DETECTIVE REED.mp3" volume 0.4 fadein 2.0
+            play music "THE DETECTIVE REED.mp3" volume 0.4 fadein 2.0
             show k_1 at size, right with dissolve1
             k "Я так понимаю, вы только с больницы и вам некуда пойти."
             hide k_1 with dissolve1
@@ -4424,7 +4431,7 @@ label start:
             "Он больше ничего не говорит."
             "Ни слова о прошлом пса. Но в таких мелочах, должно быть, и есть весь Кэмерон Рид."
 
-            play audio "road_cam.mp3" volume 0.4
+            play audio "road_cam.mp3" volume 0.4 loop
             
             scene cameron_car1 with fade
             "Мы выезжаем на пустынную дорогу."
@@ -4478,8 +4485,8 @@ label start:
 
                 scene cameron_car with fade
                 stop music fadeout 1.5
-                play music "THE THINGS WE DONT SAY.mp3" volume 0.4 fadein 1.5 fadeout 1.5
                 "Детектив притормаживает на светофоре и поворачивается ко мне."
+                play music "THE THINGS WE DONT SAY.mp3" volume 0.4 fadein 1.5 fadeout 1.5
                 k "Вам нужно перестать нарываться на неприятности, мисс Бахман."
                 k "Или следующий раз вас найдут не в больнице."
                 l "”Я уж думала, мы так и будем молча ехать...”"
@@ -4509,7 +4516,7 @@ label start:
                 play sound "chmok.mp3" volume 0.4
                 l "”Ладно, 1:1, детективчик.”"
                 stop music fadeout 2.0
-                play music "DETECTIVE REED.mp3" volume 0.4 fadein 2.0
+                play music "THE DETECTIVE REED.mp3" volume 0.4 fadein 2.0
 
             scene department2 with fade
             stop audio fadeout 2.0
@@ -4535,7 +4542,7 @@ label start:
             "На другом листе — напечатанное на машинке имя: Микки Питтерсон. Дата смерти: 19.10.1996."
             "Рвотный рефлекс тут же подкатывает к горлу. Я отвожу взгляд, стискивая зубы, чтобы не стошнить прямо в его салон."
             
-            play music "DETECTIVE REED.mp3" volume 0.4 fadein 2.0
+            play music "THE DETECTIVE REED.mp3" volume 0.4 fadein 2.0
             scene department2 with fade
             "Прежде чем что-либо понять, мистер Рид возвращается к папке. Его пальцы легким, точным движением закрывают папку. Он даже не подозревает, что я что-то увидела."
             "Когда я выхожу, холодный воздух обжигает легкие, но внутри остается мнимый интерес от информации, которую я нашла."
@@ -4564,11 +4571,11 @@ label start:
             $ grave += 1
             $ chose_grave += 1
             stop music fadeout 2.0
-            play music "THE DEVIL YOU KNOW.mp3" volume 0.4 fadein 2.0
             show l_1 at size, left with dissolve1
             l "Ты что-то говорил про переезд?"
             hide l_1 with dissolve1
 
+            play music "THE DEVIL YOU KNOW.mp3" volume 0.4 fadein 2.0
             show gr5 at size,  right with dissolve1
             gr "Пошли к машине, отвезу тебя в неплохой бар неподалеку. Там на втором этаже сдают номера."
             hide gr5
@@ -4640,7 +4647,7 @@ label start:
             "Машина резко останавливается у какого-то старого бара, и Грейв выходит из машины, не глядя на меня, уверенный, что я последую."
             "И я следую, потому что куда мне еще идти?"
             scene bar with fade
-            play audio "bar.mp3" volume 0.4 fadein 2.0
+            play audio "bar.mp3" volume 0.4 fadein 2.0 loop
             "Внутри бара играет Синатра. Сомнительный выбор для такого места."
             "Грейв ведет меня к столику в дальнем углу, откуда виден и вход, и запасной выход."
             show loran_6 at size, left with dissolve1
@@ -4910,11 +4917,11 @@ label start:
 
             show gr1 at size,  right with dissolve1
             gr "Подумай хорошо."
+            stop music fadeout 2.0
             gr "Твое место в семье может занять кто-то другой, Лора."
             hide gr1 with dissolve1
             stop audio fadeout 2.0
             stop sound fadeout 2.0
-            stop music fadeout 2.0
             play music "THE TOWN THAT FORGOT.mp3" volume 0.4 fadein 2.0
             play sound "hit2.mp3"
             "Дверь бара громко хлопает за моей спиной."
@@ -4988,7 +4995,7 @@ label start:
     l "Может, сегодня я вообще его даже не увижу."
     hide loran_1 with dissolve1
 
-    play audio "bar.mp3" volume 0.4 fadein 2.0
+    play audio "bar.mp3" volume 0.4 fadein 2.0 loop
     scene bar2 with fade
     "Бар оказался таким, каким, наверное бывают все бары в гетто-городках — жутким и многолюдным."
     "Будто бы единственное развлечение здесь — накидаться после работы."
@@ -5396,8 +5403,8 @@ label start:
 
 
     "Свет в баре выхватывает из полумрака облупленные стены и потрепанные стулья."
-    "Не поворачивая головы, краем зрения я ловлю десятки беглых уколов."
     stop music fadeout 2.0
+    "Не поворачивая головы, краем зрения я ловлю десятки беглых уколов."
     play music "LIBERA ME.mp3" volume 0.4 fadein 2.0
     scene people_bar with fade
 
@@ -5483,9 +5490,9 @@ label start:
     b "Благодарю."
     hide b1 with dissolve1
 
+    stop music fadeout 1.5
     "Не оборачиваясь, я выхожу на прохладную улицу, втягивая в легкие воздух."
     scene citynight with fade
-    stop music fadeout 1.5
     stop sound fadeout 2.0
     stop audio fadeout 1.5
     play music "THE ONE WITH SMILE.mp3" volume 0.4 fadein 1.5
@@ -5595,8 +5602,8 @@ label start:
                     "Выдыхаю, протягивая косяк обратно Таэнада, и облако дыма смешивается с густым туманом."
             scene pereulok with fade
             stop music fadeout 1.5
-            play music "IF I COULD REMEMBER.mp3" volume 0.4 fadein 1.5
             "Алкоголь и трава начинают брать свое."
+            play music "IF I COULD REMEMBER.mp3" volume 0.4 fadein 1.5
             "Напряжение медленно отступает, смеяясь тягучим и теплым расслаблением. Стоять ровно становится сложнее."
             "Я отступаю на пару шагов назад и опускаюсь на паллеты."
             "Таэнада без лишних слов садится рядом."
@@ -5754,13 +5761,13 @@ label start:
             "Я не отвечаю. Лишь отвожу взгляд в ночную даль, где виднеются крыши домов."
             
             show loran_2 at size, left with dissolve1
-            l "”Если с Грейвом я знакома несколько лет... Что я могу сказать о Риде? Ничего...”"
+            l "”Если с Грейвом я знакома много лет... Что я могу сказать о Риде? Ничего...”"
             l "”И это нужно выяснить.”"
             hide loran_2 with dissolve1
 
             stop music fadeout 1.5
-            play music "police_run.mp3" volume 0.4 fadein 1.5
             "Из-за угла раздается ритмичный стук подошв по асфальту."
+            play music "police_run.mp3" volume 0.4 fadein 1.5
             "Появляется луч фонаря, выхватывающий из тьмы мусорные баки и трещины на асфальте."
             "Мы переглядываемся — и в следующее мгновение бежим в сторону, за угол кирпичного дома, прижавшись к холодной стене."
 
@@ -5775,7 +5782,7 @@ label start:
             "Я затаила дыхание. Глаза лихорадочно ищут путь к отступлению."
             "Взгляд падает на высокое деревянное ограждение в конце переулка."
             "Высокое, но преодолимое."
-            "О новых конфликтов с полицией сейчас, я мечтала меньше всего."
+            "О новых конфликтах с полицией сейчас я мечтала меньше всего."
 
             show loran_7 at size, left with dissolve1
             l "Таэнада?"
@@ -5800,16 +5807,16 @@ label start:
             l "”Ничего в твоей жизни не меняется, Лоран.”"
             hide loran_6 with dissolve1
 
-            "Я оборачиваюсь в последний раз и бегу дальше."
             stop music fadeout 1.5
+            "Я оборачиваюсь в последний раз и бегу дальше."
             play music "THE TOWN THAT FORGOT.mp3" volume 0.4 fadein 1.5
 
         "Что-то не хочу.":
             
             stop music fadeout 1.5
-            play music "THE TOWN THAT FORGOT.mp3" volume 0.4 fadein 1.5
             "Таэнада медленно качает головой, будто отмахиваясь от невысказанной мысли. Он делает последнюю затяжку и выбрасывает окурок на землю."
 
+            play music "THE TOWN THAT FORGOT.mp3" volume 0.4 fadein 1.5
             show t_1 at size, right with dissolve1
             t "Тогда хорошего тебе вечера, милая Ло. Переставай копаться в грязном белье, и позволь себе насладиться {i}Мемори Стоун{/i}."
             hide t_1 with dissolve1
@@ -5886,9 +5893,9 @@ label start:
     hide loran_4 with dissolve1
 
     "Быстро, на импульсе, я высыпаю все таблетки в рот и рукой продавливаю их в горло."
+    stop music fadeout 3.0
     "Затем ложусь на кровать, глядя в темный потолок, и перед глазами проносятся обрывки воспоминаний."
     
-    stop music fadeout 3.0
     play music "IF I COULD REMEMBER.mp3" volume 0.4 fadein 1.0
 
     scene memory16 with fade
@@ -5912,18 +5919,16 @@ label start:
     scene memory21 with dissolve
     "Но через год бабушки не стало."
     scene memory22 with dissolve
-    "И снова я осталась одна. Всегда одна."
+    "И снова я осталась одна."
 
     scene memory23 with dissolve
     l "Никто."
     scene memory24 with dissolve
     l "Никто."
     scene memory25 with dissolve
-    l "Никто..."
-    scene bg motelroom with fade
-
-    
     stop music fadeout 2.0
+    l "Никто..."
+    
     play music "REQUIEM AETERNAM.mp3" volume 0.4 fadein 1.0
             
     scene cry with fade
