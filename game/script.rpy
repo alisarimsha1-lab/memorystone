@@ -5419,22 +5419,22 @@ label start:
         "Та женщина с усталым лицом — из тех, кто улыбнется тебе в глаза, а потом с удовольствием перешепчется за спиной."
         "Их мысли слышны без слов. Затоптали бы меня ногами, чтобы я не пачкала их чистый пол."
         "И тут... что-то щелкает." 
-        play sound "screamer.mp3"
         scene people_bar_horror
-        $ renpy.pause(0.1)
+        play sound "screamer.mp3"
+        $ renpy.pause(0.1, hard=True)
         scene people_bar
         "На секунду их лица плывут. Я вижу не людей, а сборище гниющих отродий."
         "Улыбки становятся слишком широкими, кожа сереет, глаза проваливаются в темные впадины."
         "Их губы шевелятся почти одновременно."
         play sound "screamer.mp3"
         scene people_bar_horror
-        $ renpy.pause(0.1)
+        $ renpy.pause(0.1, hard=True)
         scene people_bar
         "Умри."
         "Умри..."
         play sound "screamer.mp3"
         scene people_bar_horror
-        $ renpy.pause(0.1)
+        $ renpy.pause(0.1, hard=True)
         scene people_bar
         "УМРИ!"
         "Я резко моргаю, протираю глаза тыльной стороной ладони, чувствуя, как сердце колотится где-то в горле."
