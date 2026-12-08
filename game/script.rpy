@@ -567,8 +567,16 @@ image memory47 = Transform("memory47.png", size=(config.screen_width, config.scr
 image crimson19 = Transform("crimson19.jpg", size=(config.screen_width, config.screen_height))
 image crimson20 = Transform("crimson20.jpg", size=(config.screen_width, config.screen_height))
 image crimson21 = Transform("crimson21.jpg", size=(config.screen_width, config.screen_height))
-image fortune_tent1 = Transform("fortune_tent1.jpg", size=(config.screen_width, config.screen_height))
-image fortune_tent2 = Transform("fortune_tent2.jpg", size=(config.screen_width, config.screen_height))
+image fortune_tent1 = Transform("fortune_tent1.png", size=(config.screen_width, config.screen_height))
+image fortune_tent2 = Transform("fortune_tent2.png", size=(config.screen_width, config.screen_height))
+image tarot = Transform("tarot.png", size=(config.screen_width, config.screen_height))
+image tarot1 = Transform("tarot1.png", size=(config.screen_width, config.screen_height))
+image tarot2_hover = Transform("tarot2_hover.png", size=(config.screen_width, config.screen_height))
+image tarot2 = Transform("tarot2.png", size=(config.screen_width, config.screen_height))
+image tarot3 = Transform("tarot3.png", size=(config.screen_width, config.screen_height))
+image tarot3_hover = Transform("tarot3_hover.png", size=(config.screen_width, config.screen_height))
+image tarot4_hover = Transform("tarot4_hover.png", size=(config.screen_width, config.screen_height))
+image tarot4 = Transform("tarot4.png", size=(config.screen_width, config.screen_height))
 
 define dissolve1 = Dissolve(0.2)
 
@@ -745,23 +753,27 @@ default ban_words = [
     "убь"
 ]
 
-screen tarot_table(base_image, opened_images, hover_images, captions, opened_cards, card_areas):
+transform tarot_fit:
+    xysize (1920, 1080)
+
+
+screen tarot_table(base_image, opened_images, hover_images, captions, opened_cards):
 
     modal True
 
     default hovered_card = None
 
-    # Основная картинка стола
-    add Image(base_image)
+    # Основное изображение стола
+    add Image(base_image) at tarot_fit
 
-    # Открытые карты
+    # Показываем уже открытые карты
     for i in range(3):
         if i in opened_cards:
-            add Image(opened_images[i])
+            add Image(opened_images[i]) at tarot_fit
 
-    # Подсветка карты при наведении
+    # Подсветка при наведении
     if hovered_card is not None and hovered_card not in opened_cards:
-        add Image(hover_images[hovered_card])
+        add Image(hover_images[hovered_card]) at tarot_fit
 
         text captions[hovered_card]:
             xalign 0.5
@@ -770,15 +782,15 @@ screen tarot_table(base_image, opened_images, hover_images, captions, opened_car
             color "#ffffff"
             outlines [(2, "#000000aa", 0, 0)]
 
-    # Невидимые области нажатия — обычные кнопки, без файлов масок
+    # Невидимые кнопки над картами
     for i in range(3):
         if i not in opened_cards:
 
             button:
-                xpos card_areas[i][0]
-                ypos card_areas[i][1]
-                xsize card_areas[i][2]
-                ysize card_areas[i][3]
+                xpos [258, 722, 1219][i]
+                ypos [331, 350, 359][i]
+                xsize [501, 459, 413][i]
+                ysize [473, 501, 511][i]
 
                 background None
                 hover_background None
@@ -10016,34 +10028,39 @@ label start:
                 # Изображения наведения
                 $ hover_images = [
                     "images/tarot2_hover.png",
-                    "images/tarot2_hover.png",
-                    "images/tarot2_hover.png"
+                    "images/tarot3_hover.png",
+                    "images/tarot4_hover.png"
                 ]
 
                 # Начинаем расклад
                 $ opened_cards = []
 
                 fortune "Тяни три карты."
-                $ card_areas = [
-                    (300, 350, 350, 500),
-                    (785, 350, 350, 500),
-                    (1270, 350, 350, 500)
-                ]
+
                 while len(opened_cards) < 3:
 
                     $ selected_card = renpy.call_screen(
-                    "tarot_table",
-                    "images/tarot1.png",
-                    card_images,
-                    hover_images,
-                    captions,
-                    opened_cards,
-                    card_areas
+                        "tarot_table",
+                        "images/tarot1.png",
+                        card_images,
+                        hover_images,
+                        captions,
+                        opened_cards
                     )
 
                     $ opened_cards.append(selected_card)
 
-                    # Комментарий гадалки к выбранной карте
+                    # Показываем все открытые карты
+                    if 0 in opened_cards:
+                        $ renpy.show("tarot_revealed_0", what=Image(card_images[0]), at_list=[tarot_fit])
+
+                    if 1 in opened_cards:
+                        $ renpy.show("tarot_revealed_1", what=Image(card_images[1]), at_list=[tarot_fit])
+
+                    if 2 in opened_cards:
+                        $ renpy.show("tarot_revealed_2", what=Image(card_images[2]), at_list=[tarot_fit])
+
+                    # Комментарий гадалки
                     fortune "[card_texts[selected_card]]"
 
                 fortune "Вот и всё. Все три карты открыты."
@@ -10061,7 +10078,7 @@ label start:
                 #Кто в опасности По + уликам император (сильный мужчина который занимает особенное место в сердце лоран и может стать надежным партнером)
                 #По - уликам маг
             "Больше ни о чем.":
-                $ round_finished = True
+                $ taro_finished = True
                 fortune "Карты не предопределяют ваше будущее."
                 fortune "В конце концов, выбор всегда остается за вами."
                 l "”Это было забавно.”"
