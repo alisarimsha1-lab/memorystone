@@ -439,12 +439,16 @@ image loran_roof = "loran_roof.png"
 image loran_roof = Transform("loran_roof.png", size=(config.screen_width, config.screen_height))
 image grave_roof = "grave_roof.png"
 image grave_roof = Transform("grave_roof.png", size=(config.screen_width, config.screen_height))
+image grave_roof2 = Transform("grave_roof2.png", size=(config.screen_width, config.screen_height))
 image kameron_roof = "kameron_roof.png"
 image kameron_roof = Transform("kameron_roof.png", size=(config.screen_width, config.screen_height))
+image kameron_roof2 = Transform("kameron_roof2.png", size=(config.screen_width, config.screen_height))
 image fair4 = "fair4.png"
 image fair4 = Transform("fair4.png", size=(config.screen_width, config.screen_height))
 image ferris_wheel2 = "ferris_wheel2.png"
 image ferris_wheel2 = Transform("ferris_wheel2.png", size=(config.screen_width, config.screen_height))
+image ferris_wheel3 = Transform("ferris_wheel3.png", size=(config.screen_width, config.screen_height))
+image ferris_wheel4 = Transform("ferris_wheel4.png", size=(config.screen_width, config.screen_height))
 image fair3 = "fair3.png"
 image fair3 = Transform("fair3.png", size=(config.screen_width, config.screen_height))
 image fair5 = "fair5.png"
@@ -577,6 +581,8 @@ image tarot3 = Transform("tarot3.png", size=(config.screen_width, config.screen_
 image tarot3_hover = Transform("tarot3_hover.png", size=(config.screen_width, config.screen_height))
 image tarot4_hover = Transform("tarot4_hover.png", size=(config.screen_width, config.screen_height))
 image tarot4 = Transform("tarot4.png", size=(config.screen_width, config.screen_height))
+image zakolka = Transform("zakolka.png", size=(config.screen_width, config.screen_height))
+
 
 define dissolve1 = Dissolve(0.2)
 
@@ -8392,6 +8398,7 @@ label start:
             k "Ты бы хотела его увидеть?"
             l "Да..."
             k "Я покажу его тебе."
+            scene kameron_roof2 with fade
             l "..."
             scene loran_roof with fade
             "Резко открываю глаза."
@@ -8426,6 +8433,7 @@ label start:
             l "”Господи, какая же глупость.”"
             "Я кладу левую руку поверх правой и закрываю глаза."
             "На секунду представляю, что это его ладонь. Шершавая, с грубой кожей на пальцах."
+            scene grave_roof2 with fade
             "Вспоминаю щетину, дешевый одеколон и этот дурацкий мотив «Smoke on the Water», который он вечно мурлычет себе под нос."
             
             l "Интересно, каково это — целовать тебя?"
@@ -8968,8 +8976,10 @@ label start:
     hide focus with dissolve1
     "Я запускаю руку в прорезь. Мои пальцы натыкаются на десятки мелких предметов — монеты, катушки ниток, шарики..."
     "И среди всего этого хлама я чувствую что-то маленькое, холодное."
-    "Я вытаскиваю ее. Это похоже на заколку в виде бабочки."
+    scene zakolka with fade
+    "Я вытаскиваю нечто, похожее на заколку в виде бабочки."
     "Инстинктивно я обращаю взгляд на Кэмерона. Он извлекает из своей коробки абсолютно такую же."
+    scene fair4 with fade
     play sound "aplode.mp3"
     "Толпа взрывается аплодисментами и смехом. Даже на лице детектива, в уголке его губ, пробегает тень чего-то, отдаленного напоминающую улыбку."
     show focus at size, right with dissolve1
@@ -9090,6 +9100,9 @@ label start:
                 l "”Ты себе это надумала. На-ду-ма-ла. Хватит.”"
                 hide l__2 with dissolve1
 
+            scene ferris_wheel2 with fade #в колесе обычные
+            scene ferris_wheel3 with fade #он
+            scene ferris_wheel4 with fade #она
             "Кабинка слегка раскачивается."
 
             show k__1 at size, right with dissolve1
@@ -9196,8 +9209,6 @@ label start:
                 show k__6 at size, right
                 k "Я начну."
                 hide k__6 with dissolve1
-
-                scene ferris_wheel2 with fade
                 "Он наклоняется чуть ближе, не нарушая мое личное пространство."
 
                 k "От чего вы бежали, мисс Бахман? Настоящая причина."
@@ -9954,9 +9965,9 @@ label start:
                         ]
 
                         $ card_images = [
-                            "images/tarot2.png",
-                            "images/tarot3.png",
-                            "images/tarot4.png"
+                            "images/tarot5.png",
+                            "images/tarot6.png",
+                            "images/tarot7.png"
                         ]
 
                 elif grave >= kamer and grave >= taenada:
@@ -9970,9 +9981,9 @@ label start:
                         ]
 
                         $ card_images = [
-                            "images/tarot2.png",
-                            "images/tarot3.png",
-                            "images/tarot4.png"
+                            "images/tarot8.png",
+                            "images/tarot9.png",
+                            "images/tarot10.png"
                         ]
 
                     else:
@@ -9984,9 +9995,9 @@ label start:
                         ]
 
                         $ card_images = [
-                            "images/tarot2.png",
-                            "images/tarot3.png",
-                            "images/tarot4.png"
+                            "images/tarot11.png",
+                            "images/tarot12.png",
+                            "images/tarot13.png"
                         ]
 
                 else:
@@ -9995,13 +10006,14 @@ label start:
 
                         $ card_texts = [
                             "Дьявол. Очень сильная связь. Притяжение, от которого трудно избавиться. Но не всякая зависимость похожа на любовь.",
-                            "Башня. Здесь скрыто нечто страшное. Что-то, что может полностью изменить ваше представление об этом человеке.","Мир. Несмотря на всё, у этой истории есть шанс прийти к завершению. Вы можете принять друг друга такими, какие вы есть."
+                            "Башня. Здесь скрыто нечто страшное. Что-то, что может полностью изменить ваше представление об этом человеке.",
+                            "Мир. Несмотря на всё, у этой истории есть шанс прийти к завершению. Вы можете принять друг друга такими, какие вы есть."
                         ]
 
                         $ card_images = [
-                            "images/tarot2.png",
-                            "images/tarot3.png",
-                            "images/tarot4.png"
+                            "images/tarot14.png",
+                            "images/tarot15.png",
+                            "images/tarot16.png"
                         ]
 
                     else:
@@ -10013,26 +10025,23 @@ label start:
                         ]
 
                         $ card_images = [
-                            "images/tarot2.png",
-                            "images/tarot3.png",
-                            "images/tarot4.png"
+                            "images/tarot17.png",
+                            "images/tarot18.png",
+                            "images/tarot19.png"
                         ]
 
-                # Подписи для трёх позиций
                 $ captions = [
                     "Что чувствует",
                     "Что скрывает",
                     "Что ждёт в будущем"
                 ]
 
-                # Изображения наведения
                 $ hover_images = [
                     "images/tarot2_hover.png",
                     "images/tarot3_hover.png",
                     "images/tarot4_hover.png"
                 ]
 
-                # Начинаем расклад
                 $ opened_cards = []
 
                 fortune "Тяни три карты."
@@ -10050,7 +10059,6 @@ label start:
 
                     $ opened_cards.append(selected_card)
 
-                    # Показываем все открытые карты
                     if 0 in opened_cards:
                         $ renpy.show("tarot_revealed_0", what=Image(card_images[0]), at_list=[tarot_fit])
 
@@ -10060,23 +10068,151 @@ label start:
                     if 2 in opened_cards:
                         $ renpy.show("tarot_revealed_2", what=Image(card_images[2]), at_list=[tarot_fit])
 
-                    # Комментарий гадалки
                     fortune "[card_texts[selected_card]]"
 
                 fortune "Вот и всё. Все три карты открыты."
             "О себе.":
+                scene tarot1
+
+                if evil > 0:
+                    $ card_texts = [
+                        "Перевернутый висельник (позиция вечной жертвы, беспомощность как оправдание, нежелание брать ответствнность, страдает от своих выборов)",
+                        "Маг (манипулятор который уверен что констролирует всхе вокруг и способен обмануть себя, выскомерие интеллектуальное)",
+                        "перевернутый король мечей (холодность, отстраненность, циник, манипулятор)."
+                    ]
+
+                    $ card_images = [
+                        "images/tarot20.png",
+                        "images/tarot21.png",
+                        "images/tarot22.png"
+                    ]
+
+                else:
+                    $ card_texts = [
+                        "Перевернутый висельник (позиция вечной жертвы, беспомощность как оправдание, нежелание брать ответствнность, страдает от своих выборов)",
+                        "Маг (манипулятор который уверен что констролирует всхе вокруг и способен обмануть себя, выскомерие интеллектуальное)",
+                        "правосудие ( внутренний моральный компас, ответствнность и тд)"
+                    ]
+
+                    $ card_images = [
+                        "images/tarot20.png",
+                        "images/tarot21.png",
+                        "images/tarot23.png"
+                    ]
+
+
+                $ captions = [
+                    "Прошлое",
+                    "Настоящее",
+                    "Будущее"
+                ]
+
+                $ hover_images = [
+                    "images/tarot2_hover.png",
+                    "images/tarot3_hover.png",
+                    "images/tarot4_hover.png"
+                ]
+
+                $ opened_cards = []
+
                 fortune "Тяни три карты."
-                #Прошлое. Перевернутый висельник (позиция вечной жертвы, беспомощность как оправдание, нежелание брать ответствнность, страдает от своих выборов)
-                #Настоящее Маг (манипулятор который уверен что констролирует всхе вокруг и способен обмануть себя, выскомерие интеллектуальное)
-                #Будущее По + злу: перевернутый король мечей (холодность, отстраненность, циник, манипулятор), 
-                #по - злу: правосудие ( внутренний моральный компас, ответствнность и тд)
+
+                while len(opened_cards) < 3:
+
+                    $ selected_card = renpy.call_screen(
+                        "tarot_table",
+                        "images/tarot1.png",
+                        card_images,
+                        hover_images,
+                        captions,
+                        opened_cards
+                    )
+
+                    $ opened_cards.append(selected_card)
+
+                    if 0 in opened_cards:
+                        $ renpy.show("tarot_revealed_0", what=Image(card_images[0]), at_list=[tarot_fit])
+
+                    if 1 in opened_cards:
+                        $ renpy.show("tarot_revealed_1", what=Image(card_images[1]), at_list=[tarot_fit])
+
+                    if 2 in opened_cards:
+                        $ renpy.show("tarot_revealed_2", what=Image(card_images[2]), at_list=[tarot_fit])
+
+                    fortune "[card_texts[selected_card]]"
+
+                fortune "Вот и всё. Все три карты открыты."
             "О расследовании.":
+                scene tarot1
+
+                if all_known == 1:
+                    $ card_texts = [
+                        "маг (личность индивидуальность)",
+                        "отшельник (долгий и непростой поиск ответов, болезненная истина)",
+                        "император (сильный мужчина который занимает особенное место в сердце лоран и может стать надежным партнером)."
+                    ]
+
+                    $ card_images = [
+                        "images/tarot24.png",
+                        "images/tarot25.png",
+                        "images/tarot26.png"
+                    ]
+
+                else:
+                    $ card_texts = [
+                        "Шут (легкий человек люби дурачиться)",
+                        "луна (самообман искаженное восприятие реальности) СЛОМАТЬ 4 СТЕНУ (переиграть)",
+                        "маг"
+                    ]
+
+                    $ card_images = [
+                        "images/tarot27.png",
+                        "images/tarot28.png",
+                        "images/tarot29.png"
+                    ]
+
+
+                $ captions = [
+                    "Прошлое",
+                    "Настоящее",
+                    "Будущее"
+                ]
+
+                $ hover_images = [
+                    "images/tarot2_hover.png",
+                    "images/tarot3_hover.png",
+                    "images/tarot4_hover.png"
+                ]
+
+                $ opened_cards = []
+
                 fortune "Тяни три карты."
-                #К кому присмотреться По + уликам маг (личность индивидуальность) По - уликам Шут (легкий человек люби дурачиться)
-                #На верном ли я пути По + уликам отшельник (долгий и непростой поиск ответов, болезненная истина)
-                #по минус уликам луна (самообман искаженное восприятие реальности) СЛОМАТЬ 4 СТЕНУ (переиграть)
-                #Кто в опасности По + уликам император (сильный мужчина который занимает особенное место в сердце лоран и может стать надежным партнером)
-                #По - уликам маг
+
+                while len(opened_cards) < 3:
+
+                    $ selected_card = renpy.call_screen(
+                        "tarot_table",
+                        "images/tarot1.png",
+                        card_images,
+                        hover_images,
+                        captions,
+                        opened_cards
+                    )
+
+                    $ opened_cards.append(selected_card)
+
+                    if 0 in opened_cards:
+                        $ renpy.show("tarot_revealed_0", what=Image(card_images[0]), at_list=[tarot_fit])
+
+                    if 1 in opened_cards:
+                        $ renpy.show("tarot_revealed_1", what=Image(card_images[1]), at_list=[tarot_fit])
+
+                    if 2 in opened_cards:
+                        $ renpy.show("tarot_revealed_2", what=Image(card_images[2]), at_list=[tarot_fit])
+
+                    fortune "[card_texts[selected_card]]"
+
+                fortune "Вот и всё. Все три карты открыты."
             "Больше ни о чем.":
                 $ taro_finished = True
                 fortune "Карты не предопределяют ваше будущее."
