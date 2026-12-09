@@ -8943,7 +8943,7 @@ label start:
     show focus at size, right with dissolve1
     "   Фокусник" "Его верный пушистый помощник..."
     hide focus with dissolve1
-    show roy3 at size, right with diccolve1
+    show roy3 at size, right with dissolve1
     "   Собака" "..."
     hide roy3 with dissolve1
     show focus at size, right with dissolve1
@@ -9036,7 +9036,7 @@ label start:
     show k__1 at size, right with dissolve1
     k "..."
     hide k__1 with dissolve1
-    show roy2 at size, right with diccolve1
+    show roy2 at size, right with dissolve1
     "   Собака" "..."
     hide roy2 with dissolve1
 
@@ -9972,7 +9972,7 @@ label start:
 
                 elif grave >= kamer and grave >= taenada:
                     fortune "Я вижу, что вы хотите узнать о ком-то старше вас."
-                    if grave_points >= 4:
+                    if grave >= 4:
 
                         $ card_texts = [
                             "Перевернутая Королева кубков... Это не просто привязанность, дорогая.{w}Это чувство, которое давно перестало приносить радость, но от которого невозможно отказаться. Кто-то из вас боится отпустить другого настолько сильно, что уже не замечает, как чувство превращается в нечто совсем иное.{w}Иногда человек держится за нас не потому, что хочет быть рядом, а потому, что не может смириться с потерей.",
@@ -10219,7 +10219,7 @@ label start:
                 fortune "В конце концов, выбор всегда остается за вами."
                 l "”Это было забавно.”"
 
-    scene fortune_tent with fade
+    scene fortune_tent1 with fade
     "Я поднимаюсь со стула и благодарю ее."
     "На выходе еще раз оглядываюсь на стол. Три карты так и лежат передо мной."
     "Забавно. Люди готовы заплатить за то, чтобы незнакомая женщина рассказала им, что будет дальше."
