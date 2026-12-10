@@ -10281,7 +10281,7 @@ label start:
     hide gr__1 with dissolve1
     
     "Я принимаю его помощь."
-    "Кидаю взгляд на колени — колготки целы, кожа под ними — нет."
+    "Кидаю взгляд на колени — колготки почти целы, кожа под ними — нет."
     "Грейв подхватывает меня под локоть и, не говоря ни слова, ведет в сторону от ярмарки, пока я продолжаю давиться всхлипами."
     "Мы идем к его машине."
     show l__4 at size, left with dissolve1
@@ -10327,372 +10327,366 @@ label start:
     l "”Как же тошнит...”"
     hide l__4 with dissolve1
     "Грейв уже видел меня такой много лет назад, когда я была бунтующим, вечно пьяным подростком."
+    menu:
+        "Вспомнить, как это было.":
+            scene gr_coridor with fade 
+
+            "Я возвращалась далеко за полночь. Ключ несколько раз промахнулся мимо замочной скважины, а закрыть входную дверь получилось только с третьей попытки."
+            "В доме было тихо. Горел только свет в кабинете."
+            "Я собиралась проскользнуть мимо, добраться до спальни и сделать вид, что меня вообще не существует."
+            "Но, кажется, у Грейва были другие планы."
+            gr "Ты чего там крадешься?"
+            "Я застыла с ботинками в руке."
+
+            show l_young at size, left with dissolve1
+            l_young "Не крадусь."
+            hide l_young with dissolve1
+
+            gr "Зайди."
+            "Я цокнула и направляюсь к его кабинету."
+            scene gr_office with fade 
+            show l_young at size, left with dissolve1
+            l_young "Привет."
+            hide l_young with dissolve1
+            show gr_young at size, right with dissolve1
+            gr "Угу. Ты на часы смотрела?"
+            hide gr_young with dissolve1
+            show l_young at size, left with dissolve1
+            l_young "А что?"
+            hide l_young with dissolve1
+            show gr_young at size, right with dissolve1
+            gr "Пила?"
+            hide gr_young with dissolve1
+
+            show l_young at size, left with dissolve1
+            l_young "Не."
+            hide l_young with dissolve1
+            show gr_young at size, right with dissolve1
+            gr "Подойди."
+            hide gr_young with dissolve1
+
+            "Я нехотя подошла к его столу. На нем были разбросаны какие-то бумаги, рядом стоит недопитая кружка кофе."
+            "Грейв смотрел на меня внимательнее, чем мне хотелось бы."
+
+            show gr_young at size, right with dissolve1
+            gr "А разит от тебя так, будто ты от коммуняк вернулась."
+            hide gr_young with dissolve1
+
+            show l_young at size, left with dissolve1
+            l_young "От кого?"
+            hide l_young with dissolve1
+
+            show gr_young at size, right with dissolve1
+            gr "Неважно."
+            gr "С кем была?"
+            hide gr_young with dissolve1
+
+            show l_young at size, left with dissolve1
+            l_young "С друзьями."
+            hide l_young with dissolve1
+
+            show gr_young at size, right with dissolve1
+            gr "С какими?"
+            hide gr_young with dissolve1
+
+            show l_young at size, left with dissolve1
+            l_young "Господи, я на допросе?"
+            hide l_young with dissolve1
+
+            show gr_young at size, right with dissolve1
+            gr "Я спросил, с кем ты была."
+            hide gr_young with dissolve1
+
+            show l_young at size, left with dissolve1
+            l_young "С ребятами из школы. Ты их все равно не знаешь."
+            hide l_young with dissolve1
+
+            show gr_young at size, right with dissolve1
+            gr "Не попробуешь — не узнаешь."
+            hide gr_young with dissolve1
+
+            "Я назвала пару имен. Грейв узнал одно из них и недовольно покачал головой."
+
+            show gr_young at size, right with dissolve1
+            gr "С ним больше не шляйся."
+            hide gr_young with dissolve1
+
+            show l_young at size, left with dissolve1
+            l_young "Ну вот. Началось."
+                hide l_young with dissolve1
+
+            show gr_young at size, right with dissolve1
+            gr "Что началось?"
+            hide gr_young with dissolve1
+
+            show l_young at size, left with dissolve1
+            l_young "Тебе никто не нравится. С этим нельзя, с тем нельзя. Я вообще могу куда-нибудь сходить без твоего разрешения?"
+            hide l_young with dissolve1
+
+            show gr_young at size, right with dissolve1
+            gr "Можешь. Только не с этим придурком."
+            hide gr_young with dissolve1
+
+            show l_young at size, left with dissolve1
+            l_young "А с кем? Ты мне разрешаешь дружить только с детьми своих торчков."
+            hide l_young with dissolve1
+
+            "Грейв поднял на меня глаза."
+
+            show gr_young at size, right with dissolve1
+            gr "В этом городе все торчки, Лора."
+            hide gr_young with dissolve1
+
+            show l_young at size, left with dissolve1
+            l_young "И что не так с Джошем?"
+            hide l_young with dissolve1
+
+            show gr_young at size, right with dissolve1
+            gr "Говорю же, он придурок."
+            hide gr_young with dissolve1
+
+            show l_young at size, left with dissolve1
+            l_young "Он хотя бы не устраивают мне проверку каждый раз, когда я возвращаюсь!"
+            hide l_young with dissolve1
+
+            show gr_young at size, right with dissolve1
+            gr "Потому что ему плевать, где ты шляешься."
+            hide gr_young with dissolve1
+
+            show l_young at size, left with dissolve1
+            l_young "А тебе, значит, не плевать?"
+            hide l_young with dissolve1
+
+            "Он посмотрел на меня поверх бумаг. Я выдержала его взгляд, хотя комната уже начинала немного покачиваться."
+
+            show gr_young at size, right with dissolve1
+            gr "Не меняй тему."
+            hide gr_young with dissolve1
+
+            show l_young at size, left with dissolve1
+            l_young "Ты просто не хочешь, чтобы я общалась с кем-то, кого ты не знаешь."
+            hide l_young with dissolve1
+
+            show gr_young at size, right with dissolve1
+            gr "Я {i}знаю{/i} таких как он."
+            hide gr_young with dissolve1
+
+            show l_young at size, left with dissolve1
+            l_young "Конечно. Всезнающий-великий Грейв."
+            hide l_young with dissolve1
+
+            "Я театрально поклонилась и, выровнявшись, скрестила руки."
+
+            show gr_young at size, right with dissolve1
+            gr "Он к тебе подкатывает, чтобы потом выспрашивать, что у меня происходит."
+            hide gr_young with dissolve1
+
+            show l_young at size, left with dissolve1
+            l_young "Ничего Джош не выспрашивал."
+            hide l_young with dissolve1
+
+            show gr_young at size, right with dissolve1
+            gr "Это пока его дешевая травка не закончится."
+            hide gr_young with dissolve1
+
+            show l_young at size, left with dissolve1
+            l_young "Пошел ты."
+            hide l_young with dissolve1
+
+            "Я развернулась, чтоб уйти."
+
+            show gr_young at size, right with dissolve1
+            gr "А вот характер тут свой показывать не надо."
+            hide gr_young with dissolve1
+
+            "Я сделала шаг, собираясь ответить ему что-нибудь особенно неприятное, но носок зацепился за край ковра."
+
+            "В следующую секунду я уже лежала на полу."
+
+            "Несколько секунд стояла тишина."
+
+            show gr_young at size, right with dissolve1
+            gr "..."
+            hide gr_young with dissolve1
+
+            "А потом Грейв расхохотался."
+
+            show l_young at size, left with dissolve1
+            l_young "Заткнись!"
+            hide l_young with dissolve1
+
+            show gr_young at size, right with dissolve1
+            gr "Я ничего не говорю."
+            hide gr_young with dissolve1
+
+            "Он все еще улыбался, когда подошел и протянул мне руку."
+
+            show l_young at size, left with dissolve1
+            l_young "Без тебя справлюсь!"
+            hide l_young with dissolve1
+
+            show gr_young at size, right with dissolve1
+            gr "Да ну?"
+            hide gr_young with dissolve1
+
+            "Я ухватилась за его руку и попыталась подняться. Получилось не сразу. Грейв потянул меня вверх и поставил на ноги."
+
+            show gr_young at size, right with dissolve1
+            gr "Цела?"
+            hide gr_young with dissolve1
+
+            show l_young at size, left with dissolve1
+            l_young "..."
+            hide l_young with dissolve1
+
+            "Он отпустил меня, но я тут же покачнулась и схватилась за край стола."
+
+            show gr_young at size, right with dissolve1
+            gr "Понял."
+            hide gr_young with dissolve1
+
+            "Я хотела сказать, что всё прекрасно, но вместо этого зажала рот ладонью."
+
+            show gr_young at size, right with dissolve1
+            gr "Что употребляла? Крэк? Шишки с ангельской пылью?"
+            hide gr_young with dissolve1
+
+            show l_young at size, left with dissolve1
+            l_young "Только алко..."
+            hide l_young with dissolve1
+
+            show gr_young at size, right with dissolve1
+            gr "Пошли. Давай."
+            hide gr_young with dissolve1
+
+            "Он быстро подхватил меня под руку и повёл в ванную."
+
+            "Я едва успела наклониться над раковиной. Грейв собрал мои волосы рукой и придержал их, пока меня выворачивало."
+
+            "Когда всё закончилось, я осталась стоять, опираясь на раковину."
+
+            show gr_young at size, right with dissolve1
+            gr "Ну и нахера столько пить?"
+            hide gr_young with dissolve1
+
+            show l_young at size, left with dissolve1
+            l_young "От жизни... поганой..."
+            hide l_young with dissolve1
+
+            "Он открыл кран, набрал воды в стакан и протянул мне."
+
+            show gr_young at size, right with dissolve1
+            gr "Прополощи сначала. Потом попей."
+            hide gr_young with dissolve1
+
+            "Я сделала, как он сказал. Вода была холодной. Я выпила немного и поморщилась."
+
+            show l_young at size, left with dissolve1
+            l_young "Фу."
+            hide l_young with dissolve1
+
+            show gr_young at size, right with dissolve1
+            gr "Не нравится? Могу принести виски."
+            hide gr_young with dissolve1
+
+            "Я невольно хихикнула, хотя голова всё ещё кружилась."
+
+            show gr_young at size, right with dissolve1
+            gr "Давай, пошли, пока ты тут опять не решила прилечь."
+            hide gr_young with dissolve1
+
+            "Он придерживал меня за локоть, пока мы шли по коридору."
+
+            scene loran_child_room with fade
+
+            "В комнате я сразу направилась к кровати. Точнее, попыталась направиться. Грейв успел развернуть меня к матрасу, прежде чем я снова потеряла равновесие."
+
+            show gr_young at size, right with dissolve1
+            gr "Сядь уже."
+            hide gr_young with dissolve1
+
+            "Я послушно опустилась на кровать. Он снял с меня ботинки и поставил стакан воды на тумбочку."
+
+            show gr_young at size, right with dissolve1
+            gr "Воды ещё попей. И спи."
+            hide gr_young with dissolve1
+
+            "Он направился к двери."
+
             menu:
-            "Вспомнить, как это было.":
-                scene gr_coridor with fade 
+                "Ненавижу его.":
+                    "Я нахмурилась ему вслед."
 
-                "Я возвращалась далеко за полночь. Ключ несколько раз промахнулся мимо замочной скважины, а закрыть входную дверь получилось только с третьей попытки."
-                "В доме было тихо. Горел только свет в кабинете."
+                    show l_young at size, left with dissolve1
+                    l_young "Вообще-то я с Джошем скоро уеду."
+                    hide l_young with dissolve1
 
-                "Я собиралась проскользнуть мимо, добраться до спальни и сделать вид, что меня вообще не существует."
-                "Но, кажется, у Грейва были другие планы."
-                gr "Ты чего там крадешься?"
-                "Я застыла с ботинками в руке."
+                    "Грейв остановился и обернулся."
 
-                show l_young at size, left with dissolve1
-                l_young "Не крадусь."
-                hide l_young with dissolve1
+                    show gr_young at size, right with dissolve1
+                    gr "Да? И куда же?"
+                    hide gr_young with dissolve1
 
-                gr "Зайди."
+                    show l_young at size, left with dissolve1
+                    l_young "Не скажу. А то ты опять всё испортишь."
+                    hide l_young with dissolve1
 
-                "Я цокаю и направляюсь к его кабинету."
-                scene gr_office with fade 
-                show l_young at size, left with dissolve1
-                l_young "Привет."
-                hide l_young with dissolve1
+                    show gr_young at size, right with dissolve1
+                    gr "Ясно."
+                    hide gr_young with dissolve1
 
-                show gr_young at size, right with dissolve1
-                gr "Угу. Ты на часы смотрела?"
-                hide gr_young with dissolve1
+                    show l_young at size, left with dissolve1
+                    l_young "Вот увидишь. Он меня заберёт, и мы уедем. Клянусь."
+                    hide l_young with dissolve1
 
-                show l_young at size, left with dissolve1
-                l_young "А что?"
-                hide l_young with dissolve1
+                    "Грейв несколько секунд смотрел на меня, потом покачал головой."
 
-                show gr_young at size, right with dissolve1
-                gr "Пила?"
-                hide gr_young with dissolve1
+                    show gr_young at size, right with dissolve1
+                    gr "Спи, Лоран."
+                    hide gr_young with dissolve1
 
-                show l_young at size, left with dissolve1
-                l_young "Не."
-                hide l_young with dissolve1
+                    "Он выключил свет и прикрыл за собой дверь."
 
-                show gr_young at size, right with dissolve1
-                gr "Подойди."
-                hide gr_young with dissolve1
+                "Люблю его.":
+                    "Я посмотрела на него, пока он стоял у двери."
 
-                "Я нехотя подхожу к его столу. На нем разбросаны какие-то бумаги, рядом стоит недопитая кружка кофе."
-                "Грейв смотрит на меня внимательнее, чем мне хотелось бы."
+                    show l_young at size, left with dissolve1
+                    l_young "Грейв?"
+                    hide l_young with dissolve1
 
-                show gr_young at size, right with dissolve1
-                gr "А разит от тебя так, будто ты от коммуняк вернулась."
-                hide gr_young with dissolve1
+                    show gr_young at size, right with dissolve1
+                    gr "Что ещё?"
+                    hide gr_young with dissolve1
 
-                show l_young at size, left with dissolve1
-                l_young "От кого?"
-                hide l_young with dissolve1
+                    show l_young at size, left with dissolve1
+                    l_young "Не уходи."
+                    hide l_young with dissolve1
 
-                show gr_young at size, right with dissolve1
-                gr "Неважно."
-                gr "С кем была?"
-                hide gr_young with dissolve1
+                    "Он повернулся ко мне."
 
-                show l_young at size, left with dissolve1
-                l_young "С друзьями."
-                hide l_young with dissolve1
+                    show gr_young at size, right with dissolve1
+                    gr "Я здесь. Куда мне идти?"
+                    hide gr_young with dissolve1
 
-                show gr_young at size, right with dissolve1
-                gr "Имена."
-                hide gr_young with dissolve1
+                    show l_young at size, left with dissolve1
+                    l_young "Нет. Я имею в виду... Не бросай меня."
+                    hide l_young with dissolve1
 
-                show l_young at size, left with dissolve1
-                l_young "Господи, я на допросе?"
-                hide l_young with dissolve1
+                    "Грейв помолчал. Потом вернулся к кровати и поправил одеяло, которое я успела сбить ногами."
 
-                show gr_young at size, right with dissolve1
-                gr "Я спросил, с кем ты была."
-                hide gr_young with dissolve1
+                    show gr_young at size, right with dissolve1
+                    gr "Спи уже. Завтра поговорим."
+                    hide gr_young with dissolve1
 
-                show l_young at size, left with dissolve1
-                l_young "С ребятами из школы. Ты их все равно не знаешь."
-                hide l_young with dissolve1
+                    "Я улыбнулась и закрыла глаза."
 
-                show gr_young at size, right with dissolve1
-                gr "Попробуй."
-                hide gr_young with dissolve1
+                    "Он ещё немного постоял рядом, прежде чем выйти и прикрыть дверь."
+            scene gr_room1 with fade
 
-                "Я назвала пару имен. Грейв узнал одно из них и недовольно отвел взгляд."
+        "Отогнать воспоминание.":
+            pass
 
-                show gr_young at size, right with dissolve1
-                gr "С ним больше не шляйся."
-                hide gr_young with dissolve1
-
-                show l_young at size, left with dissolve1
-                l_young "Ну вот. Началось."
-                hide l_young with dissolve1
-
-                show gr_young at size, right with dissolve1
-                gr "Что началось?"
-                hide gr_young with dissolve1
-
-                show l_young at size, left with dissolve1
-                l_young "Тебе никто не нравится. С этим нельзя, с тем нельзя. Я вообще могу куда-нибудь сходить без твоего разрешения?"
-                hide l_young with dissolve1
-
-                show gr_young at size, right with dissolve1
-                gr "Можешь. Только не с этим придурком."
-                hide gr_young with dissolve1
-
-                show l_young at size, left with dissolve1
-                l_young "А с кем? Ты мне разрешаешь дружить только с детьми своих торчков."
-                hide l_young with dissolve1
-
-                "Грейв поднял на меня глаза."
-
-                show gr_young at size, right with dissolve1
-                gr "Полегче."
-                hide gr_young with dissolve1
-
-                show l_young at size, left with dissolve1
-                l_young "А что? Что не так с Джошем?"
-                hide l_young with dissolve1
-
-                show gr_young at size, right with dissolve1
-                gr "Говорю же, он придурок."
-                hide gr_young with dissolve1
-
-                show l_young at size, left with dissolve1
-                l_young "Он хотя бы не устраивают мне проверку каждый раз, когда я возвращаюсь."
-                hide l_young with dissolve1
-
-                show gr_young at size, right with dissolve1
-                gr "Потому что ему плевать, где ты шляешься."
-                hide gr_young with dissolve1
-
-                show l_young at size, left with dissolve1
-                l_young "А тебе, значит, не плевать?"
-                hide l_young with dissolve1
-
-                "Он посмотрел на меня поверх бумаг. Я выдержала его взгляд, хотя комната уже начинала немного покачиваться."
-
-                show gr_young at size, right with dissolve1
-                gr "Не переводи разговор."
-                hide gr_young with dissolve1
-
-                show l_young at size, left with dissolve1
-                l_young "Ты просто не хочешь, чтобы я общалась с кем-то, кого ты не знаешь."
-                hide l_young with dissolve1
-
-                show gr_young at size, right with dissolve1
-                gr "Я знаю таких как он."
-                hide gr_young with dissolve1
-
-                show l_young at size, left with dissolve1
-                l_young "Конечно. Всезнающий-великий Грейв."
-                hide l_young with dissolve1
-
-                "Я театрально поклонилась и, выровнявшись, скрестила руки."
-
-                show gr_young at size, right with dissolve1
-                gr "Он к тебе подкатывает, чтобы потом выспрашивать, что у меня происходит."
-                hide gr_young with dissolve1
-
-                show l_young at size, left with dissolve1
-                l_young "Ничего Джош не выспрашивал."
-                hide l_young with dissolve1
-
-                show gr_young at size, right with dissolve1
-                gr "Это пока его дешевая травка не закончится."
-                hide gr_young with dissolve1
-
-                show l_young at size, left with dissolve1
-                l_young "Пошел ты."
-                hide l_young with dissolve1
-
-                "Я развернулась, чтоб уйти."
-
-                show gr_young at size, right with dissolve1
-                gr "А вот характер тут свой показывать не надо."
-                hide gr_young with dissolve1
-
-                "Я сделала шаг, собираясь ответить ему что-нибудь особенно неприятное, но носок зацепился за край ковра."
-
-                "В следующую секунду я уже лежала на полу."
-
-                "Несколько секунд стояла тишина."
-
-                show gr_young at size, right with dissolve1
-                gr "..."
-                hide gr_young with dissolve1
-
-                "А потом Грейв расхохотался."
-
-                show l_young at size, left with dissolve1
-                l_young "Да заткнись ты!"
-                hide l_young with dissolve1
-
-                show gr_young at size, right with dissolve1
-                gr "Я ничего не говорю."
-                hide gr_young with dissolve1
-
-                "Он все еще улыбался, когда подошел и протянул мне руку."
-
-                show l_young at size, left with dissolve1
-                l_young "Отвали."
-                hide l_young with dissolve1
-
-                show gr_young at size, right with dissolve1
-                gr "Да ну?"
-                hide gr_young with dissolve1
-
-                "Я ухватилась за его руку и попыталась подняться. Получилось не сразу. Грейв потянул меня вверх и поставил на ноги."
-
-                show gr_young at size, right with dissolve1
-                gr "Цела?"
-                hide gr_young with dissolve1
-
-                show l_young at size, left with dissolve1
-                l_young "..."
-                hide l_young with dissolve1
-
-                "Он отпустил меня, но я тут же покачнулась и схватилась за край стола."
-
-                show gr_young at size, right with dissolve1
-                gr "Ладно. Понял."
-                hide gr_young with dissolve1
-
-                "Я хотела сказать, что всё прекрасно, но вместо этого зажала рот ладонью."
-
-                show gr_young at size, right with dissolve1
-                gr "Чёрт. Тебя сейчас вырвет?"
-                hide gr_young with dissolve1
-
-                show l_young at size, left with dissolve1
-                l_young "Не знаю..."
-                hide l_young with dissolve1
-
-                show gr_young at size, right with dissolve1
-                gr "Пошли. Давай."
-                hide gr_young with dissolve1
-
-                "Он быстро подхватил меня под руку и повёл в ванную."
-
-                "Я едва успела наклониться над раковиной. Грейв собрал мои волосы рукой и придержал их, пока меня выворачивало."
-
-                "Когда всё закончилось, я осталась стоять, опираясь на раковину."
-
-                show gr_young at size, right with dissolve1
-                gr "Ну и нафига столько пить?"
-                hide gr_young with dissolve1
-
-                show l_young at size, left with dissolve1
-                l_young "Не начинай..."
-                hide l_young with dissolve1
-
-                "Он открыл кран, набрал воды в стакан и протянул мне."
-
-                show gr_young at size, right with dissolve1
-                gr "Прополощи сначала. Потом попей."
-                hide gr_young with dissolve1
-
-                "Я сделала, как он сказал. Вода была холодной. Я выпила немного и поморщилась."
-
-                show l_young at size, left with dissolve1
-                l_young "Фу."
-                hide l_young with dissolve1
-
-                show gr_young at size, right with dissolve1
-                gr "Не нравится? Могу принести виски."
-                hide gr_young with dissolve1
-
-                "Я невольно хихикнула, хотя голова всё ещё кружилась."
-
-                show gr_young at size, right with dissolve1
-                gr "Давай, пошли. Пока ты тут опять не решила прилечь."
-                hide gr_young with dissolve1
-
-                "Он придерживал меня за локоть, пока мы шли по коридору."
-
-                scene loran_child_room with fade
-
-                "В комнате я сразу направилась к кровати. Точнее, попыталась направиться. Грейв успел развернуть меня к матрасу, прежде чем я снова потеряла равновесие."
-
-                show gr_young at size, right with dissolve1
-                gr "Садись уже."
-                hide gr_young with dissolve1
-
-                "Я послушно опустилась на кровать. Он снял с меня ботинки и поставил стакан воды на тумбочку."
-
-                show gr_young at size, right with dissolve1
-                gr "Воды ещё попей. И спи."
-                hide gr_young with dissolve1
-
-                "Он направился к двери."
-
-                menu:
-                    "Ненавижу его.":
-                        "Я нахмурилась ему вслед."
-
-                        show l_young at size, left with dissolve1
-                        l_young "Вообще-то я с Джошем скоро уеду."
-                        hide l_young with dissolve1
-
-                        "Грейв остановился и обернулся."
-
-                        show gr_young at size, right with dissolve1
-                        gr "Да? И куда же?"
-                        hide gr_young with dissolve1
-
-                        show l_young at size, left with dissolve1
-                        l_young "Не скажу. А то ты опять всё испортишь."
-                        hide l_young with dissolve1
-
-                        show gr_young at size, right with dissolve1
-                        gr "Ясно."
-                        hide gr_young with dissolve1
-
-                        show l_young at size, left with dissolve1
-                        l_young "Вот увидишь. Он меня заберёт, и мы уедем. Клянусь."
-                        hide l_young with dissolve1
-
-                        "Грейв несколько секунд смотрел на меня, потом покачал головой."
-
-                        show gr_young at size, right with dissolve1
-                        gr "Спи, Лоран."
-                        hide gr_young with dissolve1
-
-                        "Он выключил свет и прикрыл за собой дверь."
-
-                    "Люблю его.":
-                        "Я посмотрела на него, пока он стоял у двери."
-
-                        show l_young at size, left with dissolve1
-                        l_young "Грейв?"
-                        hide l_young with dissolve1
-
-                        show gr_young at size, right with dissolve1
-                        gr "Что ещё?"
-                        hide gr_young with dissolve1
-
-                        show l_young at size, left with dissolve1
-                        l_young "Не уходи."
-                        hide l_young with dissolve1
-
-                        "Он повернулся ко мне."
-
-                        show gr_young at size, right with dissolve1
-                        gr "Я здесь. Куда мне идти?"
-                        hide gr_young with dissolve1
-
-                        show l_young at size, left with dissolve1
-                        l_young "Нет. Я имею в виду... Не бросай меня."
-                        hide l_young with dissolve1
-
-                        "Грейв помолчал. Потом вернулся к кровати и поправил одеяло, которое я успела сбить ногами."
-
-                        show gr_young at size, right with dissolve1
-                        gr "Спи уже. Завтра поговорим."
-                        hide gr_young with dissolve1
-
-                        "Я улыбнулась и закрыла глаза."
-
-                        "Он ещё немного постоял рядом, прежде чем выйти и прикрыть дверь."
-
-            "Отогнать воспоминание.":
-                pass
-
-        "Он сам снимает с меня куртку и кидает на небольшой столик рядом с дверью."
-
+    "Мужчина сам снимает с меня куртку и кидает на небольшой столик рядом с дверью."
     "Я на автомате следую на его кровать. Боюсь, что рухну прямо у входа."
     "Еле двигающимися глазами я наблюдаю, как Грейв — вернее сказать, два Грейва — отходит в ванную комнату."
     "Голова невероятно болит, будто кто-то прижал раскаленные тиски по обе стороны моего черепа."
