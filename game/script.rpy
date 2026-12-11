@@ -582,6 +582,9 @@ image tarot3_hover = Transform("tarot3_hover.png", size=(config.screen_width, co
 image tarot4_hover = Transform("tarot4_hover.png", size=(config.screen_width, config.screen_height))
 image tarot4 = Transform("tarot4.png", size=(config.screen_width, config.screen_height))
 image zakolka = Transform("zakolka.png", size=(config.screen_width, config.screen_height))
+image gr_coridor = Transform("gr_coridor.png", size=(config.screen_width, config.screen_height))
+image gr_office = Transform("gr_office.png", size=(config.screen_width, config.screen_height))
+image loran_room = Transform("loran_room.png", size=(config.screen_width, config.screen_height))
 
 
 define dissolve1 = Dissolve(0.2)
@@ -10568,7 +10571,7 @@ label start:
 
             "Он придерживал меня за локоть, пока мы шли по коридору."
 
-            scene loran_child_room with fade
+            scene loran_room with fade
 
             "В комнате я сразу направилась к кровати. Точнее, попыталась направиться. Грейв успел развернуть меня к матрасу, прежде чем я снова потеряла равновесие."
 
@@ -10870,9 +10873,7 @@ label start:
                 "Я закрываю лицо ладонью."
                 "Сначала пытаюсь сдержаться, но из горла вырывается какой-то жалкий, надрывный звук. Я плачу, не в силах остановиться."
 
-                show loran__9_ at size, left with dissolve1
                 l "”Так будет лучше для нас обоих.”"
-                hide loran__9_ with dissolve1
 
                 "Я с шипением выкуриваю сигарету до фильтра, будто пытаюсь прожечь себе легкие."
                 "Настала пора возвращаться к тому, кого я заслужила."
