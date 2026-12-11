@@ -11418,11 +11418,13 @@ label start:
         "Громкий, пьяный голос отца и сдавленные рыдания матери."
         "Я сижу на кровати, поджав колени к подбородку."
         show ll1__1 at ssssss, left with dissolve1
-        l "”...”"
+        l "..."
         hide ll1__1 with dissolve1
         "Я не плачу. Просто жду, когда это закончится."
         "Внезапно дверь со скрипом приоткрывается. На пороге — отец."
-        "От него пахнет потом, перегаром и мускатом. Он шатается. В его глазах — не любовь, не злость, а слабая, беспомощная пустота."
+        "От него пахнет потом, перегаром и мускатом."
+        "Он шатается."
+        "В его глазах — не любовь, не злость, а слабая, беспомощная пустота."
 
         show batya_lo1 at ssssss, right with dissolve1
         dad "Ты чего тут сидишь, как мышь?"
@@ -11449,8 +11451,1371 @@ label start:
         l "”Господи, пожалуйста, пусть все будет хорошо.”"
         hide ll1__1 with dissolve1
 
-        scene cam_room with fade
-        "Сознание возвращается рывком. Я не в мотеле."
+    
+        scene department1 with fade #кэм кабинет чета не нашла
+        stop music fadeout 2.0
+        play audio "police_back2.mp3" volume 0.4 loop
+        play music "THE DETECTIVE REED.mp3" volume 0.3 fadein 2.0 fadeout 2.0
+    
+        "Сознание возвращается постепенно."
+        "Сначала я слышу голоса. Где-то за стеной раздается телефонный звонок, затем короткий ответ и приглушенный стук чего-то тяжелого о стол."
+        "Над головой гудит лампа. Ее свет неприятно режет глаза, заставляя несколько раз моргнуть."
+        "Я не сразу вспоминаю, где нахожусь."
+        "Запах кофе, старой бумаги и чего-то пыльного."
+        "Участок."
+        "Я медленно выпрямляюсь, чувствуя неприятное натяжение в теле. Похоже, пока меня никто не собирается арестовывать."
+        "Хотя после всего произошедшего я уже ничему не удивлюсь."
+        "В нескольких шагах от меня сидит Кэмерон."
+        "Он устроился за письменным столом, склонившись над раскрытой папкой. Пальцы придерживают край страницы, пока другая рука делает короткие пометки."
+        "Рядом лежит еще несколько стопок документов. Все аккуратно разложено, края выровнены. Ручка лежит параллельно краю стола."
+        "Кэмерон перелистывает страницу, проверяет что-то в другом документе и возвращается к первому."
+        show loran_black6 at size, left with dissolve1
+        l "”Он вообще когда-нибудь моргает?”"
+        hide loran_black6 with dissolve1
+    
+        "Я некоторое время наблюдаю за ним, пытаясь понять, заметил ли он, что я проснулась."
+        "Судя по всему, нет."
+        "Его пальцы поправляют край папки. Он берет кружку, делает глоток, ставит ее точно на прежнее место и снова возвращается к бумагам."
+        show loran_black6 at size, left with dissolve1
+        l "”Интересно, он и кофе пьет по расписанию?”"
+        hide loran_black6 with dissolve1
+    
+        "За окном мелькают оранжевые огоньки. Я поворачиваю голову."
+        "На улице уже совсем темно. В окнах соседних зданий видны праздничные украшения, на дверях висят венки, а на подоконниках выстроились небольшие тыквы."
+        "Хэллоуин."
+        "Совсем забыла."
+    
+        show loran_black6 at size, left with dissolve1
+        l "Вы собираетесь так просидеть до утра?"
+        hide loran_black6 with dissolve1
+    
+        "Кэмерон поднимает глаза от бумаг."
+    
+        show k2 at halfsize, right with dissolve1
+        k "Проснулись."
+        hide k2 with dissolve1
+    
+        show loran_black1 at size, left with dissolve1
+        l "Наблюдательный."
+        hide loran_black1 with dissolve1
+    
+        show k1 at halfsize, right with dissolve1
+        k "Я рад, что вам удалось хоть немного поспать."
+        hide k1 with dissolve1
+    
+        show loran_black5 at size, left with dissolve1
+        l "Видимо, организм решил, что приключений на сегодня достаточно."
+        hide loran_black5 with dissolve1
+    
+        "Он коротко кивает, закрывает папку и откладывает ручку."
+        "Кэмерон поднимается со стула, берет со второго края стола кружку и направляется ко мне."
+        "Передо мной появляется стаканчик кофе."
+    
+        show k1 at halfsize, right with dissolve1
+        k "Осторожнее. Горячий."
+        hide k1 with dissolve1
+    
+        show loran_black10 at size, left with dissolve1
+        l "Спасибо."
+        hide loran_black10 with dissolve1
+    
+        "Я обхватываю стаканчик ладонями. Тепло приятно согревает пальцы."
+    
+        show loran_black5 at size, left with dissolve1
+        l "Вы всегда так гостеприимны к свидетелям?"
+        hide loran_black5 with dissolve1
+    
+        show k6 at halfsize, right with dissolve1
+        k "Не припомню, чтобы у меня были свидетели, которые задают столько вопросов."
+        hide k6 with dissolve1
+    
+        show loran_black5 at size, left with dissolve1
+        l "Могу попробовать помолчать."
+        hide loran_black5 with dissolve1
+    
+        show k6 at halfsize, right with dissolve1
+        k "Это было бы полезно."
+        hide k6 with dissolve1
+    
+        show loran_black3 at size, left with dissolve1
+        l "..."
+        hide loran_black3 with dissolve1
+        show k5 at halfsize, right with dissolve1
+        k "..."
+        hide k5 with dissolve1
+    
+        "Он возвращается к столу."
+        "Кэмерон снял галстук и повесил его на спинку кресла. Рукава рубашки немного закатаны, ворот расстегнут."
+        show loran_black5 at size, left with dissolve1
+        l "”Выглядит сносно.”"
+        hide loran_black5
+        show loran_black7 at size, left 
+        l "”Какого черта я на него так пялюсь?”"
+        hide loran_black7 
+        show loran_black6 at size, left 
+        l "..."
+        hide loran_black6 
+        show loran_black5 at size, left 
+        l "”Красивый, конечно. Этого не отнять.”"
+        hide loran_black5
+        show loran_black3 at size, left 
+        l "”Но какой же напыщенный индюк.”"
+        hide loran_black3
+        show loran_black10 at size, left 
+        l "”Но... красивый.”"
+        hide loran_black10 with dissolve1
+        show k2 at halfsize, right with dissolve1
+        k "Так и будете пялиться?"
+        hide k2 with dissolve1
+        show loran_black5 at size, left 
+        l "А нельзя?"
+        hide loran_black5 with dissolve1
+#смех кэм
+        show k5 at halfsize, right with dissolve1
+        k "..."
+        hide k5 with dissolve1
+        "Я отвожу глаза от его профиля и делаю еще один глоток."
+        "Кэмерон переворачивает страницу, берет ручку и что-то записывает на полях."
+        "На этот раз он несколько секунд изучает написанное, после чего перечитывает предыдущую страницу и только тогда закрывает папку."
+    
+        show loran_black2 at size, left with dissolve1
+        l "Вы всегда так работаете?"
+        hide loran_black2 with dissolve1
+    
+        show k1 at halfsize, right with dissolve1
+        k "Как?"
+        hide k1 with dissolve1
+    
+        show loran_black5 at size, left with dissolve1
+        l "Будто от того, насколько ровно лежат бумаги, зависит чья-то жизнь."
+        hide loran_black5 with dissolve1
+    
+        "Он бросает короткий взгляд на стопку документов."
+    
+        show k6 at halfsize, right with dissolve1
+        k "Мне так легче найти какой-то документ."
+        hide k6 with dissolve1
+    
+        show loran_black5 at size, left with dissolve1
+        l "Никогда не пробовали складывать их в случайном порядке? Для разнообразия."
+        hide loran_black5 with dissolve1
+    
+        "Он ничего не отвечает, лишь возвращает ручку на прежнее место."
+    
+        "Я поднимаюсь со стула. Ноги отзываются неприятной тяжестью, но стоять уже значительно легче."
+    
+        "Подхожу к окну."
+    
+        "С улицы доносится музыка. Несколько человек проходят мимо участка, один из них держит за руку ребенка в смешном костюме."
+    
+        "На соседнем здании кто-то развесил оранжевые гирлянды. Свет отражается в мокром асфальте, превращая обычную улицу в подобие праздничной декорации."
+    
+        show loran_black1 at size, left with dissolve1
+        l "А здесь, оказывается, умеют праздновать."
+        hide loran_black1 with dissolve1
+    
+        show k1 at halfsize, right with dissolve1
+        k "Что?"
+        hide k1 with dissolve1
+    
+        show loran_black2 at size, left with dissolve1
+        l "Хэллоуин. Весь город украшен."
+        hide loran_black2 with dissolve1
+    
+        show k5 at halfsize, right with dissolve1
+        k "Да. В этом году администрация особенно постаралась."
+        hide k5 with dissolve1
+    
+        show loran_black5 at size, left with dissolve1
+        l "Даже тыквы у полицейского участка. Неожиданно."
+        hide loran_black5 with dissolve1
+    
+        show k2 at halfsize, right with dissolve1
+        k "Не думаю, что они представляют угрозу общественной безопасности."
+        hide k2 with dissolve1
+    
+        show loran_black5 at size, left with dissolve1
+        l "Не зарекайтесь. Выглядят подозрительно."
+        hide loran_black5 with dissolve1
+    
+        "Я слышу за спиной тихий выдох, похожий на сдержанный смешок."
+    
+        "Несколько секунд просто смотрю на улицу."
+    
+        "Люди куда-то идут, смеются, торопятся по своим делам. Для них сегодняшний вечер ничем не отличается от любого другого праздничного вечера."
+    
+        "А я сижу в полицейском участке с человеком, который еще несколько часов назад держал меня в объятиях."
+    
+        "Странная компания для Хэллоуина."
+    
+        "Я отхожу от окна и замечаю пробковую доску на стене."
+    
+        "На ней приколоты фотографии, какие-то распечатки, несколько листов с пометками."
+    
+        "Подхожу ближе, пытаясь разобрать написанное."
+    
+        "Кэмерон продолжает заниматься бумагами, но, похоже, замечает мое движение."
+    
+        show k1 at halfsize, right with dissolve1
+        k "Не трогайте."
+        hide k1 with dissolve1
+    
+        show loran_black6 at size, left with dissolve1
+        l "Я только смотрю."
+        hide loran_black6 with dissolve1
+    
+        show k2 at halfsize, right with dissolve1
+        k "Тогда смотрите, не снимая ничего с доски."
+        hide k2 with dissolve1
+    
+        show loran_black1 at size, left with dissolve1
+        l "Вы всегда такой подозрительный?"
+        hide loran_black1 with dissolve1
+    
+        show k6 at halfsize, right with dissolve1
+        k "Профессиональная деформация."
+        hide k6 with dissolve1
+    
+        "Я хмыкаю и отхожу от доски."
+    
+        "К моему сожалению, свободного пространства в кабинете немного. Поэтому я возвращаюсь к письменному столу и опираюсь бедром о его край."
+    
+        "Моя ладонь случайно ложится на лежащую передо мной папку."
+    
+        show k3 at halfsize, right with dissolve1
+        k "Лоран."
+        hide k3 with dissolve1
+    
+        show loran_black7 at size, left with dissolve1
+        l "Что?"
+        hide loran_black7 with dissolve1
+    
+        show k2 at halfsize, right with dissolve1
+        k "Документы."
+        hide k2 with dissolve1
+    
+        "Он указывает взглядом на мою руку."
+    
+        show loran_black6 at size, left with dissolve1
+        l "А. Простите. Не знала, что они настолько важные."
+        hide loran_black6 with dissolve1
+    
+        show k2 at halfsize, right with dissolve1
+        k "Это материалы дела."
+        hide k2 with dissolve1
+    
+        "Я убираю руку. Кэмерон тут же забирает папку, выравнивает ее относительно остальных и возвращает на прежнее место."
+    
+        show loran_black6 at size, left with dissolve1
+        l "Боже, вы даже папки боитесь сдвинуть."
+        hide loran_black6 with dissolve1
+    
+        show k6 at halfsize, right with dissolve1
+        k "Я предпочитаю знать, где лежат мои вещи."
+        hide k6 with dissolve1
+    
+        "Он возвращается к документам. Я смотрю на него еще некоторое время."
+    
+        "И вдруг понимаю, что все это время пыталась не задавать один вполне очевидный
+        вопрос."
+    
+        "Почему он снова делает вид, будто ничего не произошло?"
+    
+        "Мое настроение незаметно портится."
+    
+        show loran_black3 at size, left with dissolve1
+        l "Меня чуть не убили."
+        hide loran_black3 with dissolve1
+    
+        "Кэмерон перестает писать."
+    
+        "Он поднимает глаза, встречаясь со мной взглядом."
+    
+        show k1 at halfsize, right with dissolve1
+        k "Я знаю."
+        hide k1 with dissolve1
+    
+        show loran_black6 at size, left with dissolve1
+        l "И это все?"
+        hide loran_black6 with dissolve1
+    
+        "Детектив медленно откладывает ручку."
+    
+        show k2 at halfsize, right with dissolve1
+        k "Я разберусь с этим. Обещаю."
+        hide k2 with dissolve1
+    
+        show loran_black6 at size, left with dissolve1
+        l "Когда?"
+        hide loran_black6 with dissolve1
+    
+        show k1 at halfsize, right with dissolve1
+        k "Как только получу результаты осмотра и поговорю с сотрудниками."
+        hide k1
+        show k2 at halfsize
+        k "А сейчас мне нужно закончить другое дело, мисс Бахман."
+        hide k2 with dissolve1
+    
+        "Я замираю."
+    
+        "Несколько секунд смотрю на него, пытаясь понять, не послышалось ли мне."
+    
+        show loran_black6 at size, left with dissolve1
+        l "Опять?"
+        hide loran_black6 with dissolve1
+    
+        show k1 at halfsize, right with dissolve1
+        k "Что?"
+        hide k1 with dissolve1
+    
+        show loran_black3 at size, left with dissolve1
+        l "Мисс Бахман."
+        hide loran_black3 with dissolve1
+    
+        "Он молчит, явно не понимая, к чему я веду."
+    
+        show loran_6 at size, left with dissolve1
+        l "Пару часов назад ты обнимал меня, Кэмерон."
+        l "Говорил, что все будет хорошо. А теперь опять это."
+        hide loran_6 with dissolve1
+    
+        show k4 at halfsize, right with dissolve1
+        k "Лоран..."
+        hide k4 with dissolve1
+    
+        show loran_black3 at size, left with dissolve1
+        l "Что?"
+        l "Я что-то пропустила? У нас снова официальные отношения?"
+        hide loran_black3 with dissolve1
+    
+        "Кэмерон медленно выдыхает, проводит ладонью по лицу и снова опускает взгляд."
+    
+        show k3 at halfsize, right with dissolve1
+        k "Я на работе."
+        hide k3 with dissolve1
+    
+        show loran_black3 at size, left with dissolve1
+        l "Я заметила."
+        hide loran_black3 with dissolve1
+    
+        show k2 at halfsize, right with dissolve1
+        k "И стараюсь придерживаться работы. У меня есть несколько вещей, которые нужно проверить, прежде чем я смогу дать вам какие-либо ответы."
+        hide k2 with dissolve1
+    
+        show loran_black6 at size, left with dissolve1
+        l "Мне не нужны ответы на все вопросы."
+        hide loran_black6 with dissolve1
+    
+        show k2 at halfsize, right with dissolve1
+        k "Тогда что вам нужно?"
+        hide k2 with dissolve1
+    
+        "Я открываю рот, но на секунду не нахожу подходящих слов."
+        "И это бесит еще сильнее."
+    
+        show loran_black3 at size, left with dissolve1
+        l "Может, хотя бы перестать разговаривать со мной так, будто мы едва знакомы?"
+        hide loran_black3 with dissolve1
+    
+        show k2 at halfsize, right with dissolve1
+        k "Я не разговариваю с вами как с незнакомкой."
+        hide k2 with dissolve1
+    
+        show loran_black6 at size, left with dissolve1
+        l "Да ну?"
+        hide loran_black6 with dissolve1
+    
+        "Его челюсть заметно напрягается."
+    
+        show k3 at halfsize, right with dissolve1
+        k "Лоран, я не могу просто отложить все дела и заниматься тем, что вы сейчас чувствуете."
+        hide k3 with dissolve1
+    
+        "В кабинете становится тихо."
+    
+        "Даже голоса за стеной на секунду будто отдаляются."
+    
+        "Я медленно убираю руки со стола."
+    
+        show loran_black1 at size, left with dissolve1
+        l "Понятно."
+        hide loran_black1 with dissolve1
+    
+        show k2 at halfsize, right with dissolve1
+        k "Я не это имел в виду."
+        hide k2 with dissolve1
+    
+        show loran_black1 at size, left with dissolve1
+        l "Нет, все в порядке."
+        hide loran_black1 with dissolve1
+    
+        "Я отступаю от стола."
+    
+        show k2 at halfsize, right with dissolve1
+        k "Вы всегда так делаете?"
+        hide k2 with dissolve1
+        show loran_black3 at size, left with dissolve1
+        l "?"
+        hide loran_black3 with dissolve1
+    
+        show k6 at halfsize, right with dissolve1
+        k "Придумываете за людей ответ, а потом злитесь на него?"
+        hide k6 with dissolve1
+    
+        "На несколько секунд я просто смотрю на него."
+    
+        "Вот теперь он действительно меня задел."
+    
+        show loran_black6 at size, left with dissolve1
+        l "Не переживай. Больше не буду."
+        hide loran_black6 with dissolve1
+    
+        "Я забираю со спинки стула свою куртку."
+    
+        show k3 at halfsize, right with dissolve1
+        k "Лоран."
+        hide k3 with dissolve1
+    
+        "Я даже не оборачиваюсь."
+    
+        show loran_6 at size, left with dissolve1
+        l "Спокойной ночи, {i}мистер Рид{i}."
+        hide loran_6 with dissolve1
+    
+        "Дверь закрывается за моей спиной."
+    
+        stop audio fadeout 1.0
+    
+        scene citynight with fade
+    
+        "Холодный воздух встречает меня на улице."
+    
+        "Я не собираюсь уходить далеко. Просто хочу оказаться подальше от этого кабинета, от бумаг, от бесконечного радио и от человека, который умудряется вывести меня из себя одним обращением."
+    
+        "Через дорогу находится небольшая аптека. Она уже закрыта."
+    
+        "Я подхожу к ступенькам и опускаюсь на одну из них, достаю пачку сигарет, вытаскиваю одну и прикуриваю."
+    
+        "Первую затяжку делаю слишком жадно, из-за чего тут же начинаю кашлять."
+        show loran_6 at size, left with dissolve1
+        l "”Прекрасно. Просто прекрасно.”"
+        hide loran_6 with dissolve1
+
+        "Я опускаю локти на колени и смотрю на дорогу."
+    
+        "На противоположной стороне улицы мигает оранжевая гирлянда. Кто-то украсил витрину бумажными привидениями. Издалека доносится музыка."
+    
+        "Весь город куда-то спешит. У всех свои планы на этот вечер."
+    
+        "А я сижу на ступеньках закрытой аптеки, наблюдая за тем, как сигарета медленно тлеет между пальцами."
+    
+        "Музыка немного успокаивает."
+        "Но вдруг, я слышу чей-то недовольный голос."
+    
+        "Женский."
+    
+        "Причем довольно громкий."
+    
+        "Я поднимаю голову."
+    
+        "У ближайшего фонарного столба стоит рыжеволосая девушка с папкой в руках. Напротив нее — мужчина в рабочей куртке, который, судя по выражению лица, уже порядком устал от разговора."
+    
+        "Она указывает на фонарный столб, обмотанный какой-то блестящей мишурой и дешевой искусственной листвой."
+    
+        "    Девушка" "Нет, ну вы серьезно? Я же просила нормальные украшения!"
+        "    Девушка" "Это что вообще такое? Вы решили, что если обмотать каждый столб этой хренью, город сразу станет праздничным?"
+
+        "Мужчина что-то невнятно отвечает, указывая на соседний фонарь."
+    
+        "Девушка смотрит туда, затем снова на него."
+ 
+        "    Девушка." "И там тоже?!"
+    
+        "Я едва заметно усмехаюсь."
+    
+        show loran_5 at size, left with dissolve1
+        l "”Похоже, у кого-то вечер проходит интереснее моего.”"
+        hide loran_5 with dissolve1
+    
+        "Я снова подношу сигарету к губам."
+    
+        "В этот момент девушка поворачивает голову, и свет ближайшего фонаря падает прямо на ее лицо."
+    
+        "Знакомые черты."
+    
+        "Я перестаю затягиваться."
+    
+        show loran_1 at size, left with dissolve1
+        l "”Так. Погодите-ка...”"
+        hide loran_1 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        "    Джулия" "..."
+        hide ulia with dissolve1
+    
+        show loran_6 at size, left with dissolve1
+        l "”Черт. Только не она.”"
+        hide loran_6 with dissolve1
+    
+        "Я отвожу взгляд, надеясь, что меня не заметили. Быстро тушу сигарету о край урны и собираюсь подняться."
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Эй! Погоди!"
+        " Джулия" "Мы же знакомы?"
+        hide ulia with dissolve1
+    
+        "Я закрываю глаза."
+    
+        show loran_6 at size, left with dissolve1
+        l "”Разумеется. Еще чего не хватало.”"
+        hide loran_6 with dissolve1
+    
+        "Медленно поворачиваю голову."
+    
+        show ulia at size, right with dissolve1
+        "    Джулия" "Да точно! Ты была на ярмарке!"
+        "    Джулия" "Без секси юбки я тебя не узнала."
+        hide ulia with dissolve1
+    
+        "Я невольно опускаю взгляд на собственную одежду, а затем снова смотрю на девушку."
+    
+        show loran_2 at size, left with dissolve1
+        l "”Чего? Она что, запомнила мою юбку?”"
+        l "”Забавно.”"
+        hide loran_2 with dissolve1
+    
+        show loran_5 at size, left with dissolve1
+        l "Приятно знать, что мой наряд произвел такое впечатление."
+        hide loran_5 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "А что? Хорошая была юбка."
+        hide ulia with dissolve1
+    
+        "Она улыбается совершенно непринужденно, будто мы с ней знакомы уже несколько лет."
+    
+        show loran_1 at size, left with dissolve1
+        l "Благодарю. Передам ей."
+        hide loran_1 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Кому?"
+        hide ulia with dissolve1
+    
+        show loran_5 at size, left with dissolve1
+        l "Юбке."
+        hide loran_5 with dissolve1
+    
+        "Девушка на секунду замирает, а затем тихо смеется."
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Ладно. Засчитано."
+        hide ulia with dissolve1
+    
+        "Она переводит взгляд на ступеньки, затем на погашенную вывеску аптеки."
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "А ты чего здесь одна?"
+        hide ulia with dissolve1
+    
+        show loran_1 at size, left with dissolve1
+        l "Наслаждаюсь местной архитектурой."
+        hide loran_1 with dissolve1
+    
+        "Я обвожу рукой фасад закрытой аптеки."
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Весьма своеобразный выбор."
+        hide ulia with dissolve1
+    
+        show loran_6 at size, left with dissolve1
+        l "У каждого свои вкусы."
+        hide loran_6 with dissolve1
+    
+        "Она бросает взгляд через дорогу, в сторону полицейского участка."
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Ты оттуда?"
+        hide ulia with dissolve1
+    
+        show loran_1 at size, left with dissolve1
+        l "К чему вопрос?"
+        hide loran_1 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Да просто."
+        " Джулия" "Ты выглядишь так, будто тебе совсем не хочется туда возвращаться."
+        hide ulia with dissolve1
+    
+        "Я смотрю на нее несколько секунд."
+    
+        show loran_6 at size, left with dissolve1
+        l "Вы все там такие наблюдательные?"
+        hide loran_6 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Там — это где?"
+        hide ulia with dissolve1
+    
+        show loran_1 at size, left with dissolve1
+        l "В полиции."
+        hide loran_1 with dissolve1
+    
+        "Она снова смеется."
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Нет, я вообще-то не полицейская."
+        hide ulia with dissolve1
+    
+        "Девушка поднимает папку, которую до этого держала под мышкой."
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Я из городской администрации. Сегодня проверяю, как тут все украсили к празднику."
+        hide ulia with dissolve1
+    
+        "Я перевожу взгляд на фонарь, который она так яростно критиковала."
+    
+        show loran_5 at size, left with dissolve1
+        l "И, судя по всему, не очень довольна результатом."
+        hide loran_5 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Ты бы видела, что они сделали на главной улице."
+        " Джулия" "Я уже два часа пытаюсь объяснить взрослым мужчинам, что гирлянда — это не канат для буксировки грузовика."
+        hide ulia with dissolve1
+    
+        "Я невольно усмехаюсь."
+    
+        show loran_2 at size, left with dissolve1
+        l "Сочувствую."
+        hide loran_2 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Спасибо. Хоть кто-то."
+        hide ulia with dissolve1
+    
+        "Она убирает папку под мышку и прислоняется плечом к фонарному столбу, на который еще несколько минут назад ругалась."
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Кстати, я Джулия. Кажется, мы так и не познакомились."
+        hide ulia with dissolve1
+    
+        show loran_1 at size, left with dissolve1
+        l "Лоран."
+        hide loran_1 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Ну хоть имя узнала, а то Кэм называл тебя мисс Бахман."
+        hide ulia with dissolve1
+    
+        show loran_6 at size, left with dissolve1
+        l "”Ну конечно. Снова Кэм.”"
+        l "Значит, вы довольно хорошо знакомы."
+        hide loran_6 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Да я дружила с его братом."
+        " Джулия" "Часто видела его. Достаточно, чтобы знать, насколько он бывает невыносим."
+        hide ulia with dissolve1
+    
+        show loran_7 at size, left with dissolve1
+        l "Не ожидала услышать такое признание."
+        hide loran_7 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "А что? Думаешь, я буду делать вид, будто он святой?"
+        hide ulia with dissolve1
+    
+        "Я неожиданно для себя улыбаюсь."
+    
+        show loran_5 at size, left with dissolve1
+        l "Вовсе нет."
+        hide loran_5 with dissolve1
+    
+        "Джулия поправляет волосы и смотрит на часы."
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Так и чего ты... Его ждешь??"
+        hide ulia with dissolve1
+    
+        show loran_6 at size, left with dissolve1
+        l "Нет."
+        hide loran_6 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "А чего тогда сидишь тут?"
+        hide ulia with dissolve1
+    
+        "Я опускаю взгляд на сигарету, которую все еще держу между пальцами."
+    
+        show loran_4 at size, left with dissolve1
+        l "Потому что мне нужно было немного побыть одной."
+        hide loran_4 with dissolve1
+    
+        "Она не задает следующий вопрос сразу."
+    
+        "Вместо этого смотрит на улицу, словно обдумывая что-то."
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Понимаю."
+        hide ulia with dissolve1
+    
+        "Несколько секунд мы молчим."
+    
+        "Джулия вдруг оживляется, словно вспомнила о чем-то."
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Слушай, я как раз объезжаю город. Мне еще нужно проверить пару мест."
+        " Джулия" "Можешь составить мне компанию."
+        hide ulia with dissolve1
+    
+        show loran_7 at size, left with dissolve1
+        l "Зачем?"
+        hide loran_7 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Ну, чтобы не разговаривать с фонарными столбами."
+        hide ulia with dissolve1
+    
+        show loran_5 at size, left with dissolve1
+        l "А они обычно отвечают?"
+        hide loran_5 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "К сожалению, нет. Хотя некоторые из них явно умнее подрядчиков."
+        hide ulia with dissolve1
+    
+        "Я усмехаюсь и качаю головой."
+    
+        show loran_5 at size, left with dissolve1
+        l "Ты всех встречных приглашаете на прогулку?"
+        hide loran_5 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Только тех, кому это необходимо."
+        hide ulia with dissolve1
+    
+        show loran_2 at size, left with dissolve1
+        l "..."
+        hide loran_2 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "..."
+        hide ulia with dissolve1
+    
+        "Она смотрит на меня с легкой улыбкой."
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Ну так что? Поехали?"
+        " Джулия" "Обещаю, никаких странных мест. И постараюсь не убивать тебя скучными рассказами о муниципальном благоустройстве."
+        hide ulia with dissolve1
+    
+        "Я смотрю на нее, затем на полицейский участок через дорогу."
+    
+        show loran_2 at size, left with dissolve1
+        l "”А почему бы и нет?”"
+        hide loran_2 with dissolve1
+    
+        show loran_5 at size, left with dissolve1
+        l "Только если ты не собираешься заставлять меня развешивать эти украшения."
+        hide loran_5 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Черт, спалила."
+        hide ulia with dissolve1
+    
+        "Она подхватывает папку и направляется к припаркованной неподалеку машине."
+    
+        "Я затягиваюсь в последний раз, тушу сигарету и поднимаюсь со ступенек."
+    
+        "Оборачиваюсь последний раз на участок."
+        show loran_3 at size, left with dissolve1
+        l "”Пусть попереживает.”"
+        hide loran_3 with dissolve1
+    
+        scene citynight2 with fade
+    
+        "Мы едем по улицам Мемори Стоун."
+    
+        "За окном проплывают украшенные витрины, светящиеся тыквы и бумажные силуэты летучих мышей на стеклах."
+    
+        "Джулия ведет машину одной рукой, а другой время от времени набирает номера и ругается."
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Ты вообще любишь Хэллоуин?"
+        hide ulia with dissolve1
+    
+        show loran_1 at size, left with dissolve1
+        l "Да."
+        hide loran_1 with dissolve1
+    
+        "Я поворачиваюсь к окну, разглядывая очередную витрину."
+    
+        show loran_2 at size, left with dissolve1
+        l "Пожалуй, это один из моих любимых праздников."
+        hide loran_2 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Серьезно?"
+        hide ulia with dissolve1
+    
+        show loran_1 at size, left with dissolve1
+        l "А что?"
+        hide loran_1 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Не знаю. Просто ты выглядишь не как человек, который собирается отмечать."
+        hide ulia with dissolve1
+    
+        show loran_5 at size, left with dissolve1
+        l "А как должен выглядеть человек, который собирается отмечать Хэллоуин?"
+        hide loran_5 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Ну... хотя бы немного счастливее."
+        hide ulia with dissolve1
+    
+        show loran_6 at size, left with dissolve1
+        l "Буду иметь в виду."
+        hide loran_6 with dissolve1
+    
+        "Джулия улыбается, а затем поворачивает на другую улицу."
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "У нас сегодня будет небольшое мероприятие. Музыка, костюмы, конкурсы, вся эта праздничная ерунда."
+        " Джулия" "Я должна там появиться хотя бы ненадолго."
+        hide ulia with dissolve1
+    
+        show loran_1 at size, left with dissolve1
+        l "Звучит неплохо."
+        hide loran_1 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Так поехали со мной."
+        hide ulia with dissolve1
+    
+        "Я поворачиваю голову."
+    
+        show loran_7 at size, left with dissolve1
+        l "Куда?"
+        hide loran_7 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "На мероприятие, куда же еще?"
+        hide ulia with dissolve1
+    
+        show loran_6 at size, left with dissolve1
+        l "У меня нет костюма."
+        hide loran_6 with dissolve1
+    
+        "Джулия на секунду задумывается."
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "И что?"
+        hide ulia with dissolve1
+    
+        show loran_7 at size, left with dissolve1
+        l "Как ты себе представляешь Хэллоуин без костюма?"
+        hide loran_7 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Прекрасно представляю."
+        " Джулия" "У меня дома кое-что осталось с прошлых праздников. Можно посмотреть."
+        hide ulia with dissolve1
+    
+        "Я поворачиваюсь к ней всем корпусом."
+    
+        show loran_7 at size, left with dissolve1
+        l "Подожди."
+        l "Ты сейчас предлагаешь мне поехать к тебе домой?"
+        hide loran_7 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Да."
+        hide ulia with dissolve1
+    
+        "Она отвечает так просто, будто предложила зайти в ближайший магазин."
+    
+        show loran_6 at size, left with dissolve1
+        l "Мы знакомы минут десять."
+        hide loran_6 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Одиннадцать, если считать разговор про юбку."
+        hide ulia with dissolve1
+    
+        "Я недоверчиво смотрю на нее."
+    
+        show loran_1 at size, left with dissolve1
+        l "Не знаю... вдруг я убийца?"
+        hide loran_1 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Ну, значит и костюм мне не понадобится."
+        hide ulia with dissolve1
+    
+        show loran_7 at size, left with dissolve1
+        l "..."
+        hide loran_7 with dissolve1
+    
+        "Джулия пожимает плечами."
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Не каждый день встречаю девушку, которая сидит одна на ступеньках закрытой аптеки в Хэллоуин."
+        " Джулия" "К тому же ты вроде нормальная."
+        hide ulia with dissolve1
+    
+        show loran_5 at size, left with dissolve1
+        l "Вроде?"
+        hide loran_5 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Ну, я тебя пока не проверяла."
+        hide ulia with dissolve1
+    
+        "Я тихо смеюсь."
+    
+        "Это странно. Я не помню, когда в последний раз так легко разговаривала с женщиной, которую почти не знаю."
+    
+        show loran_2 at size, left with dissolve1
+        l "”Что ж. Кажется, вечер начинает приобретать хоть какой-то смысл.”"
+        hide loran_2 with dissolve1
+    
+        "Машина сворачивает с главной улицы."
+    
+        "За окном становится тише. Праздничные огни остаются позади, сменяясь редкими фонарями и невысокими домами."
+    
+        "Джулия сбавляет скорость и паркуется у небольшого дома."
+    
+        "Она выключает двигатель, забирает папку с пассажирского сиденья и поворачивается ко мне."
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Добро пожаловать."
+        hide ulia with dissolve1
+    
+        show loran_5 at size, left with dissolve1
+        l "Надеюсь, у тебя есть что-нибудь получше той мишуры на фонарях."
+        hide loran_5 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "После такого оскорбления я вообще не уверена, что хочу тебя впускать."
+        hide ulia with dissolve1
+    
+        show loran_1 at size, left with dissolve1
+        l "Могу остаться здесь."
+        hide loran_1 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Да ладно тебе. Пошли уже."
+        hide ulia with dissolve1
+    
+        "Она выходит из машины и направляется к дому."
+    
+        "Я на секунду задерживаюсь, глядя ей вслед."
+    
+        show loran_7 at size, left with dissolve1
+        l "”Вот так просто...”"
+        hide loran_7 with dissolve1
+    
+        "Затем открываю дверь и следую за ней."
+        scene ulia_kitchen with fade
+
+        "В доме тепло. Даже слишком, учитывая, насколько холодно было на улице."
+    
+        "Я снимаю куртку и оглядываюсь."
+    
+        "Небольшая кухня соединена с гостиной. На столе лежат какие-то бумаги, несколько журналов и связка ключей. На спинке стула висит кофта."
+    
+        "В целом здесь довольно уютно. Не идеально прибрано, но и не так, чтобы хотелось немедленно вызвать санитарную службу."
+    
+        "Джулия бросает папку на стол и направляется к холодильнику."
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Так... Дай подумать."
+        " Джулия" "Есть проблема."
+        hide ulia with dissolve1
+    
+        show loran_black1 at size, left with dissolve1
+        l "Звучит многообещающе."
+        hide loran_black1 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Я, кажется, забыла купить продукты."
+        hide ulia with dissolve1
+    
+        "Она открывает холодильник и некоторое время изучает его содержимое."
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Так. Молоко, полпачки масла... Что-то, что подозрительно напоминает сыр."
+        " Джулия" "А, и лапша."
+        hide ulia with dissolve1
+    
+        show loran_black2 at size, left with dissolve1
+        l "Лапша?"
+        hide loran_black2 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Быстрого приготовления. Извини, я дома в основном только сплю."
+        " Джулия" "Могу предложить это или... ничего."
+        hide ulia with dissolve1
+    
+        show loran_black5 at size, left with dissolve1
+        l "Я сейчас бы и дерьмо съела, но давай начнем с лапши."
+        hide loran_black5 with dissolve1
+    
+        "Джулия оборачивается и смеется."
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Господи, какая ты милая."
+        hide ulia with dissolve1
+    
+        show loran_black10 at size, left with dissolve1
+        l "..."
+        hide loran_black10 with dissolve1
+    
+        "Джулия достает из шкафа две пачки, ставит чайник и принимается искать подходящую посуду."
+    
+        "Я сажусь за стол, наблюдая за ее хаотичными перемещениями по кухне."
+    
+        "Через несколько минут передо мной появляется тарелка с лапшой."
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Вот. Не ресторан, конечно, но сойдет."
+        hide ulia with dissolve1
+    
+        show loran_black5 at size, left with dissolve1
+        l "Выглядит почти съедобно."
+        hide loran_black5 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Лапшу, извините меня, тоже нужно выдержать, чтоб и не переварить, и сырой не подать."
+        hide ulia with dissolve1
+    
+        show loran_black5 at size, left with dissolve1
+        l "..."
+        hide loran_black5 with dissolve1
+
+        "Во время еды Джулия рассказывает о том, как один из подрядчиков перепутал коробки с украшениями, и вместо искусственной паутины привез несколько упаковок серебристой мишуры."
+    
+        "Я слушаю, время от времени вставляя комментарии."
+    
+        "Оказывается, даже организация праздника в небольшом городке способна превратиться в отдельный вид пытки."
+    
+        "Закончив, я отставляю пустую тарелку."
+    
+        show loran_black5 at size, left with dissolve1
+        l "Спасибо. Это было хорошо."
+        hide loran_black5 with dissolve1
+    
+        scene ulia_room with fade
+    
+        "Комната Джулии оказывается чуть более обжитой, чем остальная часть квартиры."
+    
+        "На кровати небрежно лежит покрывало, возле стены стоит небольшой книжный стеллаж. На письменном столе — несколько журналов, фотографии и стопка бумаг."
+    
+        "Я задерживаю взгляд на книжных полках."
+    
+        show loran_black1 at size, left with dissolve1
+        l "Ты много читаешь?"
+        hide loran_black1 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Раньше больше."
+        " Джулия" "Сейчас на это почти не остается времени."
+        hide ulia with dissolve1
+    
+        "Она подходит к столу, освобождает место от журналов и садится на край кровати."
+    
+        "Я замечаю небольшую фотографию в рамке."
+    
+        "На ней — группа школьников. Все стоят в несколько неровных рядов перед каким-то зданием."
+    
+        "Среди них я узнаю Джулию."
+    
+        "На фотографии она выглядит заметно моложе. Аккуратная прическа, большие очки и стопка книг, прижатая к груди."
+    
+        show loran_black7 at size, left with dissolve1
+        l "Это ты?"
+        hide loran_black7 with dissolve1
+    
+        "Джулия прослеживает мой взгляд и поворачивается к фотографии."
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "О боже. Нет."
+        hide ulia with dissolve1
+    
+        show loran_black9 at size, left with dissolve1
+        l "Это ты!"
+        hide loran_black9 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Я была ботаничкой."
+        " Джулия" "Причем самой банальной. Книги, хорошие оценки, библиотека на переменах. Полный комплект."
+        hide ulia with dissolve1
+    
+        "Она забирает у меня фотографию."
+    
+        show loran_black5 at size, left with dissolve1
+        l "Не вижу ничего криминального."
+        hide loran_black5 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Ты просто не знала моего окружения."
+        hide ulia with dissolve1
+    
+        "Девушка возвращает фотографию на место."
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Брат Кэмерона же, учился со мной."
+        " Джулия" "И, прости Господи, каким же он был придурком."
+        hide ulia with dissolve1
+    
+        show loran_black7 at size, left with dissolve1
+        l "Серьезно?"
+        hide loran_black7 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Еще как. Богатые бездари с золотой ложкой в заднице — вот как я бы описала большую часть его компании."
+        " Джулия" "Ему, видимо, казалось ужасно смешным цепляться ко мне из-за того, что я предпочитала читать книжки, а не тратить время на всякую ерунду."
+        hide ulia with dissolve1
+    
+        show loran_6 at size, left with dissolve1
+        l "Полагаю, чтение действительно опасное занятие. Особенно для людей, лишенных способности думать."
+        hide loran_6 with dissolve1
+    
+        "Джулия запрокидывает голову и смеется."
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Вот! Именно!"
+        " Джулия" "Жаль, что я не додумалась сказать ему это тогда."
+        hide ulia with dissolve1
+    
+        show loran_black5 at size, left with dissolve1
+        l "Можешь попробовать сейчас. Вдруг он до сих пор не поумнел."
+        hide loran_black5 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Не хочу тратить на него еще двадцать секунд своей жизни."
+        hide ulia with dissolve1
+    
+        "Я улыбаюсь, откидываясь чуть назад."
+    
+        "Не знаю почему, но мне нравится слушать ее."
+    
+        "В ней нет той осторожности, к которой я успела привыкнуть. Она не пытается подобрать правильные слова, не изучает мою реакцию после каждой фразы."
+    
+        "Просто говорит."
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Ладно."
+        hide ulia with dissolve1
+    
+        "Она поворачивается ко мне с хитроватой улыбкой."
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "А теперь расскажи."
+        hide ulia with dissolve1
+    
+        show loran_black1 at size, left with dissolve1
+        l "Что именно?"
+        hide loran_black1 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Что у вас с Кэмероном?"
+        hide ulia with dissolve1
+    
+        show loran_black7 at size, left with dissolve1
+        l "Прости?"
+        hide loran_black7 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Ну, я видела, как вы друг на друга смотрите."
+        hide ulia with dissolve1
+    
+        show loran_black6 at size, left with dissolve1
+        l "”Господи. Это что, фильм про девочек-подростков?”"
+        hide loran_black6 with dissolve1
+    
+        show loran_black2 at size, left with dissolve1
+        l "Мы просто знакомые."
+        hide loran_black2 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Ага."
+        hide ulia with dissolve1
+    
+        show loran_black3 at size, left with dissolve1
+        l "Что значит «ага»?"
+        hide loran_black3 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Ничего. Просто очень убедительно."
+        hide ulia with dissolve1
+    
+        show loran_black6 at size, left with dissolve1
+        l "Он меня раздражает."
+        hide loran_black6 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Это я уже поняла."
+        hide ulia with dissolve1
+    
+        show loran_black6 at size, left with dissolve1
+        l "И, подозреваю, это взаимно."
+        hide loran_black6 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Не думаю."
+        " Джулия" "Кэм вообще довольно закрытый человек. Иногда кажется, что он способен провести целую неделю, не сказав никому ничего лишнего."
+        " Джулия" "Но он хороший. Правда."
+        hide ulia with dissolve1
+        show loran_black1 at size, left with dissolve1
+        l "..."
+        hide loran_black1 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Работа у него, конечно, на первом месте. Бывает, что он буквально тонет в делах и забывает обо всем остальном."
+        " Джулия" "Но если немного привыкнуть, с ним бывает весело."
+        hide ulia with dissolve1
+    
+        show loran_black7 at size, left with dissolve1
+        l "Весело?"
+        hide loran_black7 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Представь себе."
+        hide ulia with dissolve1
+    
+        "Я невольно вспоминаю его рассказы о семье."
+    
+        "Брат. Невеста, которая в итоге оказалась с ним."
+    
+        show loran_black2 at size, left with dissolve1
+        l "”Хотелось бы кое-что спросить. Но не хочу сейчас говорить о Кэмероне.”"
+        hide loran_black2 with dissolve1
+    
+        "Не сегодня."
+    
+        "Я провожу пальцем по краю покрывала, рассматривая рисунок на ткани."
+    
+        show loran_black1 at size, left with dissolve1
+        l "А ты давно здесь живешь?"
+        hide loran_black1 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "В Мемори Стоун? Достаточно давно."
+        " Джулия" "А ты?"
+        hide ulia with dissolve1
+    
+        show loran_black6 at size, left with dissolve1
+        l "Недавно приехала."
+        hide loran_black6 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Издалека?"
+        hide ulia with dissolve1
+    
+        show loran_black1 at size, left with dissolve1
+        l "Из Детройта."
+        hide loran_black1 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Ничего себе. Далековато."
+        hide ulia with dissolve1
+    
+        show loran_black5 at size, left with dissolve1
+        l "Да. Решила немного сменить обстановку."
+        hide loran_black5 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Одна?"
+        hide ulia with dissolve1
+    
+        "Я ненадолго замолкаю."
+    
+        show loran_black2 at size, left with dissolve1
+        l "Ага."
+        hide loran_black2 with dissolve1
+    
+        "Джулия слегка наклоняет голову."
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Не страшно было?"
+        hide ulia with dissolve1
+    
+        show loran_black2 at size, left with dissolve1
+        l "Скорее утомительно."
+        hide loran_black2 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Ну, надеюсь, тебе здесь нравится."
+        hide ulia with dissolve1
+    
+        show loran_black1 at size, left with dissolve1
+        l "Я пока не определилась."
+        hide loran_black1 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Справедливо."
+        hide ulia with dissolve1
+    
+        "Мы снова ненадолго замолкаем."
+    
+        "Я смотрю на фотографию, затем на книжные полки. На столе замечаю старую коробку с канцелярией, рядом лежат какие-то открытки."
+    
+        show loran_black2 at size, left with dissolve1
+        l "”Странно.”"
+        l "”Кажется, мне действительно не хватает подруг.”"
+        l "”Когда я в последний раз просто сидела и болтала с кем-то вот так?”"
+        hide loran_black2 with dissolve1
+    
+        "Я откидываюсь на спинку кровати и неожиданно для себя улыбаюсь."
+    
+        "Джулия замечает это."
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Что?"
+        hide ulia with dissolve1
+    
+        show loran_black10 at size, left with dissolve1
+        l "Ничего."
+        hide loran_black10 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Ты сейчас выглядишь чуть менее несчастной."
+        hide ulia with dissolve1
+    
+        show loran_black5 at size, left with dissolve1
+        l "Это редкость."
+        hide loran_black5 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Ладно, хватит."
+        " Джулия" "Мы ведь не просто так сюда приехали."
+        hide ulia with dissolve1
+    
+        "Она поднимается с кровати и направляется к большому шкафу у стены."
+    
+        show loran_black1 at size, left with dissolve1
+        l "Напомни, что именно мы ищем?"
+        hide loran_black1 with dissolve1
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Костюм для девушки, которая не собиралась отмечать Хэллоуин, а в итоге оказалась у меня дома."
+        hide ulia with dissolve1
+    
+        show loran_black1 at size, left with dissolve1
+        l "Ты очень точно описала ситуацию."
+        hide loran_black1 with dissolve1
+    
+        "Джулия останавливается перед шкафом и кладет ладонь на дверцу."
+    
+        show ulia at size, right with dissolve1
+        " Джулия" "Так. Посмотрим, что у меня осталось."
+        hide ulia with dissolve1
+
+
+
         "Тишина здесь другая. Густая, спокойная, нарушаемая лишь мерным тиканьем часов. Воздух пахнет кофе, дорогим мылом и... им."
         "Кэмероном."
         "Я лежу на огромной кровати, укрытая до подбородка тяжелым, мягким одеялом."
