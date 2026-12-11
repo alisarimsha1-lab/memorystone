@@ -4909,11 +4909,17 @@ label start:
             "Я перевожу свой взгляд на стул напротив, где он оставил свою сумку."
             "Шепот внутри головы появляется ниоткуда, сливаясь с гулом в ушах. Я сжимаю виски пальцами, пытаясь выдавить эти голоса."
             #спрайт тихого
+            
+            show tihi at size, right with dissolve1
             "    Тихий" "”Проверь. Докажи, что он виновен. Докажи, что ты не сошла с ума.”"
+            hide tihi with dissolve1
             show loran_2 at size, left with dissolve1
             l "”Я не стану шариться в чужих вещах.”"
             hide loran_2 with dissolve1
+            
+            show tihi at size, right with dissolve1
             "    Тихий" "”Посмотри...”"
+            hide tihi with dissolve1
 
             "Мои глаза устремляются в сторону, куда ушел Грейв."
 
