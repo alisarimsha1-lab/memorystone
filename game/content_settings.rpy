@@ -23,7 +23,7 @@ init -100 python:
         (r"\bто\s+дерьмо,\s*которым\b", "та гадость, которой"),
         (r"\bхлебнуть\s+такого\s+дерьма\b", "хлебнуть столько гадостей"),
         (r"\bво\s+всем\s+этом\s+дерьме\b", "во всей этой каше"),
-        (r"\bбросила\s+бы\s+все\s+это\s+дерьмо\b", "бросила бы все это к чёрту"),
+        (r"\bбросила\s+бы\s+все\s+это\s+дерьмо\b", "бросила бы все это к черту"),
         (r"\bвсе\s+это\s+дерьмо\b", "вся эта дрянь"),
         (r"\bот\s+этого\s+дерьма\b", "от всей этой грязи"),
         (r"\bк\s+этому\s+дерьму\b", "к этому безобразию"),
@@ -39,10 +39,10 @@ init -100 python:
         (r"\bнебось,?\s+обосралась\b", "небось перепугалась"),
         (r"\bиз\s+этого\s+сранного\s+города\b", "из этого проклятого города"),
         (r"\bв\s+этом\s+сраном\s+месте\b", "в этом паршивом месте"),
-        (r"\bв\s+пизду\b", "к чёрту"),
+        (r"\bв\s+пизду\b", "к черту"),
         (r"\bне\s+еби\s+мне\s+мозг\b", "не морочь мне голову"),
-        (r"\bсукин\s+ты\s+сын\b", "чёртов ты сын"),
-        (r"\bсукин\s+сын\b", "чёртов сын"),
+        (r"\bсукин\s+ты\s+сын\b", "чертов ты сын"),
+        (r"\bсукин\s+сын\b", "чертов сын"),
         (r"\bмерзкая\s+ты\s+сука\b", "мерзкая ты дрянь"),
         (r"\bтупая\s+ты\s+сука\b", "тупая ты дура"),
         (r"\bв\s+эту\s+суку\b", "в эту дрянь"),
@@ -68,16 +68,16 @@ init -100 python:
         (r"\bдерьме\b", "дряни"),
         (r"\bдерьму\b", "дряни"),
         (r"\bдерьмо\b", "дрянь"),
-        (r"\bгребаные\b", "чёртовы"),
-        (r"\bгребаный\b", "чёртов"),
-        (r"\bгребаного\b", "чёртового"),
-        (r"\bгребанном\b", "чёртовом"),
+        (r"\bгребаные\b", "чертовы"),
+        (r"\bгребаный\b", "чертов"),
+        (r"\bгребаного\b", "чертового"),
+        (r"\bгребанном\b", "чертовом"),
         (r"\bсранного\b", "проклятого"),
         (r"\bсранный\b", "проклятый"),
         (r"\bсраном\b", "проклятом"),
         (r"\bдолбанные\b", "проклятые"),
-        (r"\bебаного\b", "чёртового"),
-        (r"\bебучий\b", "чёртов"),
+        (r"\bебаного\b", "чертового"),
+        (r"\bебучий\b", "чертов"),
         (r"\bблядство\b", "безобразие"),
         (r"\bблядина\b", "мерзавка"),
         (r"\bблядью\b", "дрянью"),
@@ -85,14 +85,14 @@ init -100 python:
         (r"\bблядь\b", "блин"),
         (r"\bблять\b", "блин"),
         (r"\bбля\b", "блин"),
-        (r"\bдолбо[её]б\b", "идиот"),
-        (r"\bдолба[её]б\b", "идиот"),
+        (r"\bдолбо[ее]б\b", "идиот"),
+        (r"\bдолба[ее]б\b", "идиот"),
         (r"\bуебище\b", "урод"),
         (r"\bеблан\b", "идиот"),
         (r"\bпиздец\b", "кошмар"),
         (r"\bпизду\b", "ерунду"),
         (r"\bпизда\b", "ерунда"),
-        (r"\bнахуй\b", "к чёрту"),
+        (r"\bнахуй\b", "к черту"),
         (r"\bнахера\b", "зачем"),
         (r"\bсучкой\b", "стервой"),
         (r"\bсучку\b", "стерву"),
@@ -121,7 +121,7 @@ init -100 python:
         (r"\bжопе\b", "заднице"),
         (r"\bжопу\b", "задницу"),
         (r"\bжопа\b", "задница"),
-        (r"\bсука\b", "чёрт"),
+        (r"\bсука\b", "черт"),
     ]
     _ms_censor_patterns = [
         (re.compile(pattern, re.IGNORECASE | re.UNICODE), replacement)
@@ -160,89 +160,200 @@ init -100 python:
         renpy.save_persistent()
 
 
+# -----------------------------------------------------------------------------
+# Карточка одной настройки содержания.
+# Текст кнопок не меняется при выборе: меняется только ее фон.
+# -----------------------------------------------------------------------------
+screen ms_content_option_card(number, heading, question, note, option,current_value, yes_caption, no_caption,card_width=650, card_height=430):
+
+    $ choice_width = int((card_width - 100) / 2)
+
+    frame:
+        xsize card_width
+        ysize card_height
+        background Solid("#657b89")
+        padding (1, 1)
+
+        frame:
+            xfill True
+            yfill True
+            background Solid("#0b1722f2")
+            padding (28, 25)
+
+            vbox:
+                xfill True
+                yfill True
+                spacing 15
+
+                hbox:
+                    spacing 14
+                    ysize 40
+
+                    text number style "ms_content_number"
+
+                    vbox:
+                        yalign 0.5
+                        text heading style "ms_content_card_heading"
+
+                text question style "ms_content_question"
+
+                add Solid("#657d8c") xsize 1.0 ysize 1
+
+                text note style "ms_content_card_note"
+
+                null height 2
+
+                hbox:
+                    xalign 0.5
+                    spacing 14
+
+                    button:
+                        xsize choice_width
+                        ysize 78
+                        padding (10, 7)
+                        background Solid("#3d596a" if current_value else "#172936")
+                        hover_background Solid("#526f80" if current_value else "#2a414f")
+                        action Function(ms_set_content_preference, option, True)
+
+                        vbox:
+                            xalign 0.5
+                            yalign 0.5
+                            spacing 2
+                            text "ДА" style "ms_content_choice_main"
+                            text yes_caption style "ms_content_choice_sub"
+
+                    button:
+                        xsize choice_width
+                        ysize 78
+                        padding (10, 7)
+                        background Solid("#3d596a" if not current_value else "#172936")
+                        hover_background Solid("#526f80" if not current_value else "#2a414f")
+                        action Function(ms_set_content_preference, option, False)
+
+                        vbox:
+                            xalign 0.5
+                            yalign 0.5
+                            spacing 2
+                            text "НЕТ" style "ms_content_choice_main"
+                            text no_caption style "ms_content_choice_sub"
+
+
 screen ms_content_settings_body(first_run=False):
-    vbox:
-        xfill True
-        spacing 18
 
-        if first_run:
-            text _("ПЕРЕД НАЧАЛОМ") style "ms_content_header"
-            text _("Прежде чем приступить к истории, давайте определимся с некоторыми вещами. Вы можете выбрать, какие элементы содержания хотите видеть.") style "ms_content_intro"
-            null height 8
-
-        text _("1. НЕЦЕНЗУРНАЯ ЛЕКСИКА") style "ms_content_section"
-        text _("Хотите ли вы оставить оригинальную речь персонажей?") style "ms_content_detail"
-
-        hbox:
+    if first_run:
+        vbox:
+            xsize 1380
             xalign 0.5
-            spacing 18
-            button:
-                style "ms_content_choice_button"
-                xsize 500
-                yminimum 68
-                background (Solid("#344a55") if persistent.ms_content_allow_profanity else Solid("#182630"))
-                hover_background (Solid("#4a626e") if persistent.ms_content_allow_profanity else Solid("#2b414d"))
-                action Function(ms_set_content_preference, "profanity", True)
-                text _("ДА — оригинальная лексика") style "ms_content_choice_button_text"
-            button:
-                style "ms_content_choice_button"
-                xsize 500
-                yminimum 68
-                background (Solid("#344a55") if not persistent.ms_content_allow_profanity else Solid("#182630"))
-                hover_background (Solid("#4a626e") if not persistent.ms_content_allow_profanity else Solid("#2b414d"))
-                action Function(ms_set_content_preference, "profanity", False)
-                text _("НЕТ — смягчить выражения") style "ms_content_choice_button_text"
+            yalign 0.5
+            spacing 22
 
-        text _("При отключении нецензурные выражения заменяются более мягкими аналогами: «блин», «чёрт» и другими. Смысл реплик сохраняется.") style "ms_content_detail"
+            vbox:
+                xfill True
+                spacing 10
 
-        null height 6
+                text _("ПЕРЕД НАЧАЛОМ") style "ms_content_header"
+                add Solid("#8296a3") xsize 130 ysize 2 xalign 0.5
+                text _("Прежде чем приступить к истории, выберите, какие элементы содержания вы хотите видеть.") style "ms_content_intro"
 
-        text _("2. СЕКСУАЛЬНЫЙ КОНТЕНТ") style "ms_content_section"
-        text _("Хотите ли вы видеть откровенные интимные сцены?") style "ms_content_detail"
-
-        hbox:
-            xalign 0.5
-            spacing 18
-            button:
-                style "ms_content_choice_button"
-                xsize 500
-                yminimum 68
-                background (Solid("#344a55") if persistent.ms_content_show_sexual else Solid("#182630"))
-                hover_background (Solid("#4a626e") if persistent.ms_content_show_sexual else Solid("#2b414d"))
-                action Function(ms_set_content_preference, "sexual", True)
-                text _("ДА — показывать сцены") style "ms_content_choice_button_text"
-            button:
-                style "ms_content_choice_button"
-                xsize 500
-                yminimum 68
-                background (Solid("#344a55") if not persistent.ms_content_show_sexual else Solid("#182630"))
-                hover_background (Solid("#4a626e") if not persistent.ms_content_show_sexual else Solid("#2b414d"))
-                action Function(ms_set_content_preference, "sexual", False)
-                text _("НЕТ — скрывать сцены") style "ms_content_choice_button_text"
-
-        text _("При отключении интимные эпизоды будут скрыты затемнением и не будут подробно описываться. Сюжетные события, отношения и их последствия останутся прежними.") style "ms_content_detail"
-
-        if first_run:
-            null height 10
-            textbutton _("ПОДТВЕРДИТЬ И НАЧАТЬ"):
-                style "ms_content_continue_button"
+            hbox:
                 xalign 0.5
-                action [Function(ms_finish_content_setup), Return()]
+                spacing 24
+
+                use ms_content_option_card(
+                    "01",
+                    _("ЯЗЫК ПЕРСОНАЖЕЙ"),
+                    _("Сохранить оригинальную нецензурную лексику?"),
+                    _("При отключении резкие выражения будут заменены более мягкими аналогами. Смысл и характер реплик сохранятся."),
+                    "profanity",
+                    persistent.ms_content_allow_profanity,
+                    _("ОРИГИНАЛЬНАЯ РЕЧЬ"),
+                    _("СМЯГЧЕННЫЕ ВЫРАЖЕНИЯ"),
+                    card_width=678,
+                    card_height=400
+                )
+
+                use ms_content_option_card(
+                    "02",
+                    _("ИНТИМНЫЕ СЦЕНЫ"),
+                    _("Показывать откровенный сексуальный контент?"),
+                    _("При отключении интимные эпизоды будут скрыты затемнением и не будут подробно описываться. Сюжетные последствия останутся прежними."),
+                    "sexual",
+                    persistent.ms_content_show_sexual,
+                    _("ПОКАЗЫВАТЬ СЦЕНЫ"),
+                    _("СКРЫВАТЬ СЦЕНЫ"),
+                    card_width=678,
+                    card_height=400
+                )
+
+            vbox:
+                xalign 0.5
+                spacing 8
+
+                textbutton _("ПОДТВЕРДИТЬ И НАЧАТЬ"):
+                    style "ms_content_continue_button"
+                    xalign 0.5
+                    action [Function(ms_finish_content_setup), Return()]
+
+                text _("Выбранные параметры можно будет изменить позднее в настройках игры.") style "ms_content_footer_note"
+
+    else:
+        vbox:
+            xfill True
+            spacing 22
+
+            text _("Выберите, какие элементы содержания вы хотите видеть во время игры.") style "ms_content_intro_settings"
+
+            hbox:
+                xalign 0.5
+                spacing 18
+
+                use ms_content_option_card(
+                    "01",
+                    _("ЯЗЫК ПЕРСОНАЖЕЙ"),
+                    _("Сохранить оригинальную нецензурную лексику?"),
+                    _("При отключении выражения заменяются более мягкими аналогами."),
+                    "profanity",
+                    persistent.ms_content_allow_profanity,
+                    _("ОРИГИНАЛ"),
+                    _("СМЯГЧИТЬ"),
+                    card_width=535,
+                    card_height=390
+                )
+
+                use ms_content_option_card(
+                    "02",
+                    _("ИНТИМНЫЕ СЦЕНЫ"),
+                    _("Показывать откровенный сексуальный контент?"),
+                    _("При отключении сцены будут скрываться затемнением."),
+                    "sexual",
+                    persistent.ms_content_show_sexual,
+                    _("ПОКАЗЫВАТЬ"),
+                    _("СКРЫВАТЬ"),
+                    card_width=535,
+                    card_height=390
+                )
+
+            text _("Изменения сохраняются автоматически.") style "ms_content_footer_note"
 
 
 screen ms_first_content_settings():
     modal True
     zorder 200
     add gui.main_menu_background
-    add Solid("#03080dcc")
+    add Solid("#02070dc7")
 
-    frame:
+    # Двойная панель создает тонкую холодную окантовку без сторонних ресурсов.
+    fixed at ms_content_panel_appear:
         xalign 0.5
         yalign 0.5
-        xsize 1460
-        ymaximum 930
-        background Solid("#09131deF")
-        padding (66, 48)
+        xsize 1510
+        ysize 900
+
+        add Solid("#718593") xysize (1510, 900)
+        add Solid("#08131ef2") xpos 1 ypos 1 xysize (1508, 898)
+
+        add Solid("#81939e55") xpos 62 ypos 42 xysize (1386, 1)
+        add Solid("#81939e55") xpos 62 ypos 858 xysize (1386, 1)
 
         use ms_content_settings_body(first_run=True)
 
@@ -253,65 +364,100 @@ screen ms_first_content_settings():
 screen ms_content_settings():
     tag menu
     use game_menu(_("Настройки содержания"), scroll="viewport"):
-        vbox:
-            xfill True
-            spacing 10
-            use ms_content_settings_body(first_run=False)
+        use ms_content_settings_body(first_run=False)
+
+
+transform ms_content_panel_appear:
+    alpha 0.0
+    yoffset 16
+    easeout 0.35 alpha 1.0 yoffset 0
 
 
 style ms_content_header:
     font gui.interface_text_font
-    size 48
+    size 47
     color "#edf1f2"
     xalign 0.5
     text_align 0.5
+    outlines [(1, "#02080d88", 0, 2)]
 
 style ms_content_intro:
     font gui.interface_text_font
-    size 25
-    color "#c5d0d5"
+    size 24
+    color "#c2cdd4"
     xalign 0.5
     text_align 0.5
+    xmaximum 1280
 
-style ms_content_section:
-    font gui.interface_text_font
-    size 29
-    color "#edf1f2"
-
-style ms_content_detail:
-    font gui.interface_text_font
-    size 21
-    color "#bdc9ce"
-    xmaximum 1320
-
-style ms_content_choice_button:
-    background Solid("#182630")
-    hover_background Solid("#2b414d")
-    xsize 500
-    yminimum 68
-    xpadding 18
-    ypadding 12
-
-style ms_content_choice_button_text:
+style ms_content_intro_settings:
     font gui.interface_text_font
     size 22
-    color "#dce4e7"
+    color "#c2cdd4"
+    xmaximum 1100
+
+style ms_content_number:
+    font gui.interface_text_font
+    size 20
+    color "#8fa6b5"
+    yalign 0.5
+
+style ms_content_card_heading:
+    font gui.interface_text_font
+    size 25
+    color "#e5ebee"
+    yalign 0.5
+    outlines [(1, "#02080d88", 0, 1)]
+
+style ms_content_question:
+    font gui.interface_text_font
+    size 23
+    color "#d8e1e6"
+    xmaximum 590
+    line_spacing 3
+
+style ms_content_card_note:
+    font gui.interface_text_font
+    size 19
+    color "#aebdc6"
+    xmaximum 590
+    line_spacing 4
+
+style ms_content_choice_main:
+    font gui.interface_text_font
+    size 23
+    color "#f0f3f5"
     hover_color "#ffffff"
     xalign 0.5
     text_align 0.5
 
+style ms_content_choice_sub:
+    font gui.interface_text_font
+    size 15
+    color "#bfccd3"
+    hover_color "#ffffff"
+    xalign 0.5
+    text_align 0.5
+
+style ms_content_footer_note:
+    font gui.interface_text_font
+    size 17
+    color "#899ba7"
+    xalign 0.5
+    text_align 0.5
+
 style ms_content_continue_button:
-    background Solid("#344a55")
-    hover_background Solid("#4a626e")
+    background Solid("#344d5d")
+    hover_background Solid("#4a6678")
     xsize 570
-    yminimum 72
+    ysize 72
     xpadding 22
     ypadding 14
 
 style ms_content_continue_button_text:
     font gui.interface_text_font
-    size 26
+    size 25
     color "#ffffff"
     hover_color "#ffffff"
     xalign 0.5
+    yalign 0.5
     text_align 0.5

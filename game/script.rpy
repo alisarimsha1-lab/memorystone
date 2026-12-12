@@ -5238,8 +5238,8 @@ label start:
             hide loran_4 with dissolve1
             show loran_6 at size, left with dissolve1
             l "Не знаю, что на меня нашло."
-            hide loran_6 with dissolve1
-            hide loran_4 with dissolve1
+            hide loran_6
+            show loran_4 at size, left
             l "Я так устала."
             l "Я не знаю кому верить..."
             hide loran_4 with dissolve1
