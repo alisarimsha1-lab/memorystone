@@ -585,6 +585,12 @@ image zakolka = Transform("zakolka.png", size=(config.screen_width, config.scree
 image gr_coridor = Transform("gr_coridor.png", size=(config.screen_width, config.screen_height))
 image gr_office = Transform("gr_office.png", size=(config.screen_width, config.screen_height))
 image loran_room = Transform("loran_room.png", size=(config.screen_width, config.screen_height))
+image loran_kam_motel1 = Transform("loran_kam_motel1.png", size=(config.screen_width, config.screen_height))
+image loran_kam_motel2 = Transform("loran_kam_motel2.png", size=(config.screen_width, config.screen_height))
+image loran_kam_motel3 = Transform("loran_kam_motel3.png", size=(config.screen_width, config.screen_height))
+image loran_kam_motel4 = Transform("loran_kam_motel4.png", size=(config.screen_width, config.screen_height))
+image loran_kam_motel5 = Transform("loran_kam_motel5.png", size=(config.screen_width, config.screen_height))
+image loran_kam_motel6 = Transform("loran_kam_motel6.png", size=(config.screen_width, config.screen_height))
 
 
 define dissolve1 = Dissolve(0.2)
@@ -3038,9 +3044,9 @@ label start:
                 show loran__3 at size, left
                 l "”А по итогу он делает ту же грязь, что любой дешевый коп. Только у моего упаковка получше.”"
                 hide loran__3
-                show loran__10 at size, left
+                show loran__7 at size, left
                 l "”{i}Моего{/i}?!”"
-                hide loran__10
+                hide loran__7
                 show loran__6 at size, left
                 l "”Ну, в смысле, того, который занимается моим делом.”"
                 hide loran__6
@@ -3396,6 +3402,8 @@ label start:
             $ kamer += 1
             $ evil -= 1
             "Я почти не успеваю подумать. Просто срываюсь с места и выбегаю за ним."
+            
+            stop audio fadeout 1.0
             scene department2 with fade
             "Догнав детектива, я хватаю его за рукав пальто чуть ниже локтя."
             
@@ -3505,8 +3513,9 @@ label start:
             play sound "hit2.mp3"
             stop music fadeout 1.5
             "Я зло швыряю рюкзак на плечо и выбегаю на улицу, хлопнув дверью так, что стекло дрожит."
+            
+            stop audio fadeout 1.0
             scene cityday with fade
-    stop audio fadeout 1.0
     play music "THE TOWN THAT FORGOT.mp3" volume 0.4 fadein 1.0 fadeout 1.0 
     "Я иду, не разбирая дороги, глотая влажный, туманный воздух."
     "Из-за угла старого кирпичного здания слышится шорох и невнятное бормотание."
@@ -9909,13 +9918,19 @@ label start:
     fortune "О чем хотите узнать?"
     
     $ taro_finished = False
+
     while not taro_finished:
+
         menu:
+
             "О... мужчине.":
+
                 scene tarot1
 
                 if kamer > grave and kamer > taenada:
+
                     fortune "Я вижу, что вы хотите узнать о человеке в строгом костюме."
+
                     if kamer == 6:
 
                         $ card_texts = [
@@ -9945,7 +9960,9 @@ label start:
                         ]
 
                 elif grave >= kamer and grave >= taenada:
+
                     fortune "Я вижу, что вы хотите узнать о ком-то старше вас."
+
                     if grave >= 4:
 
                         $ card_texts = [
@@ -9975,7 +9992,9 @@ label start:
                         ]
 
                 else:
+
                     fortune "Я вижу, что вы хотите узнать о... "
+
                     if taenada >= 6:
 
                         $ card_texts = [
@@ -10003,6 +10022,9 @@ label start:
                             "images/tarot18.png",
                             "images/tarot19.png"
                         ]
+
+                # Разделяем предсказания на отдельные слайды
+                $ card_texts = [text.split("{w}") for text in card_texts]
 
                 $ captions = [
                     "Что чувствует",
@@ -10042,13 +10064,25 @@ label start:
                     if 2 in opened_cards:
                         $ renpy.show("tarot_revealed_2", what=Image(card_images[2]), at_list=[tarot_fit])
 
-                    fortune "[card_texts[selected_card]]"
+                    # Показываем все слайды выбранной карты
+                    $ current_slides = card_texts[selected_card]
+                    $ slide_index = 0
+
+                    while slide_index < len(current_slides):
+
+                        fortune "[current_slides[slide_index]]"
+
+                        $ slide_index += 1
 
                 fortune "Вот и все. Все три карты открыты."
+
+
             "О себе.":
+
                 scene tarot1
 
                 if evil > 0:
+
                     $ card_texts = [
                         "Перевернутый Повешенный. В прошлом вы слишком часто чувствовали себя беспомощной перед обстоятельствами.{w}Возможно, вам казалось, что выбора нет, что остается лишь терпеть и ждать. Но со временем привычка считать себя жертвой могла стать удобным оправданием.{w}Ведь куда проще винить судьбу, чем признать собственные ошибки.",
                         "Маг. Вы полагаетесь на свой ум и верите, что способны просчитать каждый шаг. Умеете влиять на людей, находить нужные слова и добиваться своего.{w}Но будьте осторожны: иногда желание контролировать все вокруг заставляет нас обманывать в первую очередь самих себя.",
@@ -10062,6 +10096,7 @@ label start:
                     ]
 
                 else:
+
                     $ card_texts = [
                         "Перевернутый Повешенный. В прошлом вы слишком часто чувствовали себя беспомощной перед обстоятельствами.{w}Возможно, вам казалось, что выбора нет, что остается лишь терпеть и ждать. Но со временем привычка считать себя жертвой могла стать удобным оправданием.{w}Ведь куда проще винить судьбу, чем признать собственные ошибки.",
                         "Маг. Вы полагаетесь на свой ум и верите, что способны просчитать каждый шаг. Умеете влиять на людей, находить нужные слова и добиваться своего.{w}Но будьте осторожны: иногда желание контролировать все вокруг заставляет нас обманывать в первую очередь самих себя.",
@@ -10074,6 +10109,8 @@ label start:
                         "images/tarot23.png"
                     ]
 
+                # Разделяем предсказания на отдельные слайды
+                $ card_texts = [text.split("{w}") for text in card_texts]
 
                 $ captions = [
                     "Прошлое",
@@ -10113,13 +10150,25 @@ label start:
                     if 2 in opened_cards:
                         $ renpy.show("tarot_revealed_2", what=Image(card_images[2]), at_list=[tarot_fit])
 
-                    fortune "[card_texts[selected_card]]"
+                    # Показываем все слайды выбранной карты
+                    $ current_slides = card_texts[selected_card]
+                    $ slide_index = 0
+
+                    while slide_index < len(current_slides):
+
+                        fortune "[current_slides[slide_index]]"
+
+                        $ slide_index += 1
 
                 fortune "Вот и все. Все три карты открыты."
+
+
             "О расследовании.":
+
                 scene tarot1
 
                 if all_known == 1:
+
                     $ card_texts = [
                         "Маг. Карта указывает на человека с острым умом и сильной волей. Того, кто привык полагаться на собственное суждение, замечает больше остальных и не любит оставаться в неведении.",
                         "Отшельник. Вы на верном пути, но впереди еще долгий и непростой поиск. Придется запастись терпением.{w}Истина откроется не сразу, и, боюсь, она может оказаться болезненной.",
@@ -10133,9 +10182,10 @@ label start:
                     ]
 
                 else:
+
                     $ card_texts = [
                         "Шут. Карта указывает на человека легкого нрава. Того, кто любит шутить, дурачиться и порой относится к серьезным вещам с удивительной беспечностью.{w}Карты говорят, что этот человек еще сыграет свою роль.",
-                        "Луна. Ох, дорогая... Эта карта говорит о заблуждениях и искаженном восприятии.{w}Вы можете принимать желаемое за действительное, убеждать себя в том, чего никогда не было.{w}Как жаль, что жизнь — не игра, в которой всегда можно начать заново и переиграть все иначе."
+                        "Луна. Ох, дорогая... Эта карта говорит о заблуждениях и искаженном восприятии.{w}Вы можете принимать желаемое за действительное, убеждать себя в том, чего никогда не было.{w}Как жаль, что жизнь — не игра, в которой всегда можно начать заново и переиграть все иначе.",
                         "Маг. Здесь стоит быть осторожнее. В опасности человек, который привык полагаться только на себя и считать, что держит все под контролем.{w}Но даже самый искусный мастер не способен предусмотреть каждый ход."
                     ]
 
@@ -10145,6 +10195,8 @@ label start:
                         "images/tarot29.png"
                     ]
 
+                # Разделяем предсказания на отдельные слайды
+                $ card_texts = [text.split("{w}") for text in card_texts]
 
                 $ captions = [
                     "К кому присмотреться",
@@ -10184,13 +10236,26 @@ label start:
                     if 2 in opened_cards:
                         $ renpy.show("tarot_revealed_2", what=Image(card_images[2]), at_list=[tarot_fit])
 
-                    fortune "[card_texts[selected_card]]"
+                    # Показываем все слайды выбранной карты
+                    $ current_slides = card_texts[selected_card]
+                    $ slide_index = 0
+
+                    while slide_index < len(current_slides):
+
+                        fortune "[current_slides[slide_index]]"
+
+                        $ slide_index += 1
 
                 fortune "Вот и все. Все три карты открыты."
+
+
             "Больше ни о чем.":
+
                 $ taro_finished = True
+
                 fortune "Карты не предопределяют ваше будущее."
                 fortune "В конце концов, выбор всегда остается за вами."
+
                 l "”Это было забавно.”"
 
     scene fortune_tent1 with fade
@@ -10722,17 +10787,15 @@ label start:
             l "Что с тобой не так?!"
             "Я кричу ему в лицо, пока удар отдается болью в моей содранной ладони."
             "И вот тогда он реагирует."
-            "Грейв хватает меня за запястье. Я пытаюсь выдернуть руку, но хватка только крепнет."
             scene cutgr_sex1 with fade
-            "Дилер дергает меня за руку, и я падаю вперед, прямо на него."
-            "Раны на коленях снова начинают ныть."
-            "Его пальцы впиваются в волосы у затылка, заставляя запрокинуть голову."
+            "Его пальцы впиваются в волосы у затылка, откидывая меня на кровать."
+            "Свободная рука мужчины ложится на мою шею и сжимает ее."
             gr "Проси."
             "Он говорит это почти шепотом."
             "Я смотрю на него, все еще тяжело дыша."
             l "Я хочу тебя."
-            "Я пытаюсь снова поцеловать его, но Грейв перехватывает движение и переворачивает нас."
-            "Его рука ложится мне на шею."
+            "Я пытаюсь снова поцеловать его, но Грейв перехватывает движение."
+            "Его рука сильнее сдавливает шею."
             gr "Что?"
             l "Что слышал."
             "Он целует меня первым. Грубо, не оставляя возможности передумать."
@@ -10747,7 +10810,7 @@ label start:
 
             scene cutgr_sex with fade
             "Резким движением он прижимает меня к матрасу, его вес обрушивается сверху."
-            "Грейв ставит меня раком и входит так резко, что у меня перехватывает дыхание."
+            "Грейв ставит меня раком и входит так быстро, что у меня перехватывает дыхание."
             "Мое тело, предательское и выдрессированное, начинает откликаться на это насилие."
             "Я желаю его глубже, хочу, чтобы эта боль стерла все."
             "Его ритм меняется, становится более резким, животным."
@@ -10792,7 +10855,7 @@ label start:
 
                 "Я молчу. Только затягиваюсь сигаретой и отвожу глаза."
 
-                #кат она овтернута
+                scene loran_kam_motel1 with fade
                 k "Лоран, посмотри на меня."
                 "Я нехотя поднимаю голову."
                 k "Кто это сделал?"
@@ -10801,7 +10864,7 @@ label start:
                 l "Нет. Все нормально."
                 k "Не похоже."
                 l "Кэмерон, правда. Ничего страшного."
-                #кат смотрит на него
+                
                 "Я пытаюсь улыбнуться, но выходит какая-то жалкая гримаса."
                 "Он уже собирается что-то сказать, когда я замечаю его взгляд на своей шее."
                 "Инстинктивно подтягиваю воротник куртки повыше, прикрывая след."
@@ -10813,7 +10876,7 @@ label start:
                 l "Что?"
                 k "..."
                 "Голос начинает срываться. Я чувствую, как внутри поднимается раздражение, и уже не могу его остановить."
-                #кат она курит а он уже смотрит в бок
+                scene loran_kam_motel1 with fade
                 l "Да сколько можно, Кэмерон? Ты сам-то определился, чего хочешь?"
                 k "Я не понимаю, о чем ты."
                 l "Конечно. Ты никогда ничего не понимаешь."
@@ -10828,7 +10891,7 @@ label start:
                 l "Ну так и не надо было начинать."
                 "Кэмерон смотрит на меня несколько секунд. Его лицо почти не меняется, но я замечаю, как напрягается челюсть."
                 k "Ты права. Не надо было."
-                #кат он уходит
+                scene loran_kam_motel3 with fade
                 "Он отворачивается и направляется к машине."
                 l "Кэмерон!"
                 "Он не останавливается."
@@ -10851,7 +10914,7 @@ label start:
                 k "Видимо, ошибся."
 
                 l "«Я вить диствительна паду-у-умал»... «У нас можит что-то палучи-и-итца»..."
-                #кат она держит дверь
+                scene loran_kam_motel4 with fade
                 "Кэмерон садится в машину, но прежде, чем он закрывает дверь, я подбегаю и хватаю ее."
 
                 l "Если ты сейчас уедешь, то больше меня не увидишь!"
@@ -10859,8 +10922,8 @@ label start:
 
                 k "Мисс Бахман."
                 "Мое сердце пропускает удар."
-                "Но следом я слышу, как опускает предохранитель."
-                #кат он наставляет пушку
+                "Но следом я слышу, как опускается предохранитель."
+                scene loran_kam_motel5 with fade
 
                 k "Если вы сейчас не отойдете от машины, это будет расцениваться, как нападение на сотрудника полиции."
                 "Его голос строг, как в нашу первую встречу, но я замечаю легкое дрожание руки."
@@ -10871,6 +10934,7 @@ label start:
                 "Я смотрю ей вслед, пока красные огни не исчезают за поворотом."
                 "И только тогда меня накрывает."
                 "Я закрываю лицо ладонью."
+                scene loran_kam_motel6 with fade
                 "Сначала пытаюсь сдержаться, но из горла вырывается какой-то жалкий, надрывный звук. Я плачу, не в силах остановиться."
 
                 l "”Так будет лучше для нас обоих.”"
@@ -10885,23 +10949,23 @@ label start:
             gr "Я взял кассеты на прокат, выбери что-нибудь, что не смотрела."
             hide gr_1_ with dissolve1
             "Грейв ложится на кровать рядом и берет пульт."
-            show loran__1_ at size, left with dissolve1
+            show l__1gr at size, left with dissolve1
             l "Леон?"
-            hide loran__1_ with dissolve1
+            hide l__1gr with dissolve1
             show gr_7_ at size, right with dissolve1
             gr "Ты не смотрела Леона?"
             hide gr_7_ with dissolve1
             "Я разглядываю задник с аннотацией к фильму."
-            show loran__5_ at size, left with dissolve1
+            show l__5gr at size, left with dissolve1
             l "Маленькая девочка, которая после смерти начинает жить с взрослым мужчиной и заниматься заказными убийствами?"
-            hide loran__5_ with dissolve1
+            hide l__5gr with dissolve1
             show gr_1_ at size, right with dissolve1
             gr "Зря смеешься, фильм хорош."
             gr "Отдаю респект французам."
             hide gr_1_ with dissolve1
-            show loran__6_ at size, left with dissolve1
+            show l__6gr at size, left with dissolve1
             l "Только не говори, что он с субтитрами."
-            hide loran__6_ with dissolve1
+            hide l__6gr with dissolve1
             show gr_1_ at size, right with dissolve1
             gr "Не волнуйся, Бессон знал, на какую аудиторию работал."
             hide gr_1_ with dissolve1
@@ -10911,13 +10975,13 @@ label start:
             gr "Это {i}не{/i} Леон."
             hide gr_1_ with dissolve1
             
-            show loran__5_ at size, left with dissolve1
+            show l__5gr at size, left with dissolve1
             l "Ага, это круче."
             l "Тут динозавры."
-            hide loran__5_ with dissolve1
-            show gr_1_ at size, right with dissolve1
+            hide l__5gr with dissolve1
+            show gr_6_ at size, right with dissolve1
             gr "Пиздец."
-            hide gr_1_ with dissolve1
+            hide gr_6_ with dissolve1
             
             scene gr_loran_bed with fade
             "Я улыбаюсь и кладу руку к нему на грудь."
