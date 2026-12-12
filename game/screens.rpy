@@ -765,6 +765,8 @@ screen preferences():
                 ## Дополнительные vbox'ы типа "radio_pref" или "check_pref"
                 ## могут быть добавлены сюда для добавления новых настроек.
 
+            textbutton _("Настройки содержания") action ShowMenu("ms_content_settings")
+
             null height (4 * gui.pref_spacing)
 
             hbox:
