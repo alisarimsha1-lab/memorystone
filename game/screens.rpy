@@ -783,6 +783,11 @@ screen preferences():
 
                 vbox:
 
+                    # Общая громкость для всей игры (музыка, звуки и голос).
+                    label _("Общая громкость")
+
+                    bar value Preference("main volume")
+
                     if config.has_music:
                         label _("Громкость музыки")
 

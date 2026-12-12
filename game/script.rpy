@@ -7126,7 +7126,7 @@ label start:
     "Я уже собираюсь ответить, как вдруг..."
     stop music fadeout 2.0
     "Упираюсь взглядом в маленькую фотографию, сделанную на полароид."
-    scene photo with flashbulb
+    scene photo2 with flashbulb
     scene gr_room
     play music "FAMILY BUSINESS.mp3" volume 0.4 fadein 1.0
 
@@ -7238,7 +7238,7 @@ label start:
     l "”Только, боюсь представить, сколько мне придется работать на него.”"
     hide loran_6
     show loran_3 at size, left
-    l "”Нет, я сбегала не для того, чтоб вернуться назад с еще бóльшим долгом.”"
+    l "”Нет, я сбегала не для того, чтоб вернуться назад с еще большим долгом.”"
     hide loran_3 with dissolve1
 
     show loran_5 at size, left

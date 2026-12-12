@@ -1,0 +1,40 @@
+﻿file,source,source_component_bbox,output_size_px,transparent_outer_edge_max_alpha,notes
+menu/pause_navigation_panel.png,clean,"(41, 25, 413, 888)",461x936,0,Blank vertical pause panel; text/buttons remain native Ren'Py elements.
+panels/save_slot_idle_background.png,clean,"(499, 34, 981, 239)",1061x319,0,Wide save-slot art with screenshot bay on the left and dynamic metadata area on the right.
+panels/save_slot_hover_background.png,derived from panels/save_slot_idle_background.png,—,1061x319,0,Same canvas as idle state; subtle cold hover glow.
+panels/section_header.png,clean,"(500, 288, 991, 180)",1031x220,0,Blank section header with a subtle cross and faint cathedral window.
+buttons/navigation_idle_background.png,gothic,"(1094, 37, 246, 54)",302x110,0,Complete blank nav button; text is placed by Ren'Py.
+buttons/navigation_hover_background.png,derived from buttons/navigation_idle_background.png,—,302x110,0,Same canvas as idle state; subtle cold hover glow.
+buttons/navigation_selected_idle_background.png,derived from buttons/navigation_idle_background.png,—,302x110,0,Same canvas as idle state; subtle cold hover glow.
+buttons/navigation_selected_hover_background.png,derived from buttons/navigation_idle_background.png,—,302x110,0,Same canvas as idle state; subtle cold hover glow.
+buttons/compact_idle_background.png,gothic,"(1107, 298, 118, 44)",174x100,0,Compact blank button for page navigation/secondary controls.
+buttons/compact_hover_background.png,derived from buttons/compact_idle_background.png,—,174x100,0,Same canvas as idle state; subtle cold hover glow.
+buttons/action_primary_idle_background.png,clean,"(482, 897, 427, 84)",483x140,0,Blank primary action button; no text embedded.
+buttons/action_primary_hover_background.png,derived from buttons/action_primary_idle_background.png,—,483x140,0,Same canvas as idle state; subtle cold hover glow.
+buttons/action_secondary_idle_background.png,clean,"(939, 897, 428, 84)",484x140,0,Blank secondary action button; no text embedded.
+buttons/action_secondary_hover_background.png,derived from buttons/action_secondary_idle_background.png,—,484x140,0,Same canvas as idle state; subtle cold hover glow.
+sliders/horizontal_idle_bar.png,clean,"(508, 499, 646, 37)",706x97,0,Empty horizontal slider track; separate thumb.
+sliders/horizontal_hover_bar.png,derived from sliders/horizontal_idle_bar.png,—,706x97,0,Same canvas as idle state; subtle cold hover glow.
+sliders/horizontal_idle_thumb.png,clean,"masked polygon (1038, 548, 1099, 610)",109x110,0,Standalone diamond thumb; no rail attached.
+sliders/horizontal_hover_thumb.png,derived from sliders/horizontal_idle_thumb.png,—,109x110,0,Same canvas as idle state; subtle cold hover glow.
+sliders/vertical_idle_bar.png,rotated from sliders/horizontal_idle_bar.png,—,97x706,0,Vertical counterpart; track and thumb remain separate.
+sliders/vertical_hover_bar.png,rotated from sliders/horizontal_hover_bar.png,—,97x706,0,Vertical counterpart; track and thumb remain separate.
+sliders/vertical_idle_thumb.png,rotated from sliders/horizontal_idle_thumb.png,—,110x109,0,Vertical counterpart; track and thumb remain separate.
+sliders/vertical_hover_thumb.png,rotated from sliders/horizontal_hover_thumb.png,—,110x109,0,Vertical counterpart; track and thumb remain separate.
+controls/switch_off.png,clean,"(1226, 497, 147, 61)",222x134,0,Off-state toggle switch.
+controls/switch_on.png,clean,"(1226, 575, 150, 62)",222x134,0,On-state toggle switch.
+controls/checkbox_idle.png,clean,"(526, 686, 56, 60)",127x128,0,Empty checkbox foreground.
+controls/checkbox_selected.png,clean,"(673, 685, 59, 60)",127x128,0,Checked checkbox foreground.
+controls/dropdown_background.png,clean,"(844, 680, 535, 70)",579x114,0,Complete dropdown field with integrated arrow; dynamic label goes on top.
+icons/music_note.png,clean,"(528, 788, 71, 79)",115x123,0,Standalone settings icon.
+icons/sound_speaker.png,clean,"(655, 784, 48, 79)",92x123,0,Standalone settings icon.
+icons/text_speed_quill.png,clean,"(764, 779, 86, 91)",130x135,0,Standalone settings icon.
+icons/brightness_moon.png,clean,"(1024, 784, 79, 85)",123x129,0,Standalone settings icon.
+icons/brightness_sun.png,clean,"(1141, 777, 94, 96)",138x140,0,Standalone settings icon.
+icons/cross_medallion.png,clean,"(1276, 773, 102, 104)",146x148,0,Standalone settings icon.
+decor/rosary_strand_cross.png,rosary,"(1146, 832, 147, 160)",195x208,0,Whole rosary strand with crucifix; optional accent at panel edge.
+decor/wax_seal_letter_cluster.png,rosary,"(769, 833, 220, 161)",268x209,0,Whole wax-seal and note fragment grouping.
+decor/butterfly_specimen.png,rosary,"(996, 859, 140, 116)",188x164,0,Whole butterfly specimen with a small attached paper detail.
+decor/paper_tape_fragments.png,rosary,"(1108, 926, 106, 67)",154x115,0,Whole torn-paper/tape accent.
+decor/round_cross_seal.png,gothic,"(1404, 540, 66, 65)",114x113,0,Whole circular cross seal.
+decor/polaroid_evidence_stack.png,gothic,"(34, 475, 531, 357)",579x405,0,Whole layered Polaroid and evidence-paper stack for archive screens.
