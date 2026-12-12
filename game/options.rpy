@@ -226,3 +226,11 @@ init python:
         stop_on_mute=True,
         tight=True
     )
+
+    renpy.music.register_channel(
+        "ambience",
+        mixer="sfx",
+        loop=False,
+        stop_on_mute=True,
+        tight=True
+    )
