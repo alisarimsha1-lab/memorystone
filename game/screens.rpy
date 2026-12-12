@@ -244,6 +244,9 @@ style choice_button_text is default:
 
 screen quick_menu():
 
+    ## Горячая клавиша архива улик.
+    key "i" action ShowMenu("ms_evidence_inventory")
+
     ## Гарантирует, что оно появляется поверх других экранов.
     zorder 100
 
@@ -255,6 +258,7 @@ screen quick_menu():
 
             textbutton _("Назад") action Rollback()
             textbutton _("История") action ShowMenu('history')
+            textbutton _("Улики [len(ms_evidence_found)]") action ShowMenu("ms_evidence_inventory")
             textbutton _("Пропуск") action Skip() alternate Skip(fast=True, confirm=True)
             textbutton _("Авто") action Preference("auto-forward", "toggle")
             textbutton _("Сохранить") action ShowMenu('save')
@@ -1048,6 +1052,10 @@ screen keyboard_help():
         text _("Включает режим пропуска.")
 
     hbox:
+        label _("I")
+        text _("Открывает архив улик.")
+
+    hbox:
         label _("Page Up")
         text _("Откат назад по сюжету игры.")
 
@@ -1546,6 +1554,7 @@ screen quick_menu():
             textbutton _("Назад") action Rollback()
             textbutton _("Пропуск") action Skip() alternate Skip(fast=True, confirm=True)
             textbutton _("Авто") action Preference("auto-forward", "toggle")
+            textbutton _("Улики") action ShowMenu("ms_evidence_inventory")
             textbutton _("Меню") action ShowMenu()
 
 

@@ -1,40 +1,24 @@
-﻿# Memory Stone — внутренний интерфейс Ren'Py
-# Подключать отдельным файлом в game/; screens.rpy заменять не нужно.
-# Диалоговый экран say и внутриигровой экран choice намеренно не переопределяются.
+# Memory Stone — проверенная компоновка внутреннего GUI v7.
+# Установить как game/memory_stone_ui_patch.rpy.
+# Экран say (диалог) и экран choice (сюжетные выборы) НЕ переопределяются.
 
 init offset = 10
 
-init python:
-    # Компоновка сохранений под горизонтальные архивные карточки из набора Memory Stone.
-    gui.file_slot_cols = 2
-    gui.file_slot_rows = 3
-    gui.slot_button_width = 600
-    gui.slot_button_height = 180
-    gui.slot_spacing = 14
-
-    # Ползунки остаются стандартными интерактивными bar-компонентами Ren'Py.
-    gui.slider_size = 54
-    gui.slider_tile = False
-
-
 ################################################################################
-## Стили Memory Stone
+## Стили: фиксированные картинки выводятся напрямую, Frame оставлен только там,
+## где содержимое действительно меняет размер (notify, skip, scrollbar, slider).
 ################################################################################
 
 style ms_navigation_button is button:
-    # Широкая кнопка, занимающая почти всю внутреннюю ширину панели.
-    # Минимум/максимум фиксируют размер и не дают тексту сжать фон.
-    xsize 385
-    xminimum 385
-    xmaximum 385
+    xsize 320
     ysize 96
+    padding (0, 0)
     xalign 0.5
-    padding (12, 0)
-    background Frame("gui/memory_stone/buttons/navigation_[prefix_]background.png", Borders(38, 20, 38, 20), tile=False)
+    background "gui/memory_stone/buttons/navigation_[prefix_]background.png"
 
 style ms_navigation_button_text is button_text:
     font gui.interface_text_font
-    size 27
+    size 24
     color "#c2ccd8"
     hover_color "#f1f5fb"
     selected_color "#e4edf8"
@@ -45,15 +29,15 @@ style ms_navigation_button_text is button_text:
     outlines [(1, "#07101b", 0, 1)]
 
 style ms_aux_navigation_button is button:
-    xsize 148
-    ysize 34
-    padding (4, 0)
+    xsize 132
+    ysize 30
+    padding (3, 0)
     background None
     hover_background None
 
 style ms_aux_navigation_button_text is button_text:
     font gui.interface_text_font
-    size 17
+    size 16
     color "#9ba9ba"
     hover_color "#e4edf8"
     xalign 0.5
@@ -61,27 +45,28 @@ style ms_aux_navigation_button_text is button_text:
     text_align 0.5
 
 style game_menu_navigation_frame:
-    xsize 450
+    xsize 380
     yfill True
 
 style game_menu_content_frame:
-    left_margin 35
-    right_margin 30
-    top_margin 15
+    left_margin 24
+    right_margin 24
+    top_margin 12
 
 style game_menu_viewport:
-    xsize 1370
+    xsize 1470
 
 style game_menu_label:
-    xpos 480
-    ypos 32
-    xsize 1370
-    ysize 100
-    background Frame("gui/memory_stone/panels/section_header.png", Borders(75, 34, 75, 34), tile=False)
-    padding (38, 0)
+    xpos 781
+    ypos 24
+    xsize 716
+    ysize 146
+    background "gui/memory_stone/panels/section_header.png"
+    padding (36, 0)
 
 style game_menu_label_text:
-    size 30
+    font gui.interface_text_font
+    size 29
     color "#d8e0ea"
     xalign 0.5
     yalign 0.5
@@ -89,14 +74,14 @@ style game_menu_label_text:
     outlines [(1, "#07101b", 0, 1)]
 
 style ms_action_button is button:
-    xsize 220
-    ysize 64
-    padding (14, 0)
-    background Frame("gui/memory_stone/buttons/action_secondary_[prefix_]background.png", Borders(55, 30, 55, 30), tile=False)
+    xsize 226
+    ysize 61
+    padding (0, 0)
+    background "gui/memory_stone/buttons/action_secondary_[prefix_]background.png"
 
 style ms_action_button_text is button_text:
     font gui.interface_text_font
-    size 21
+    size 20
     color "#c8d2df"
     hover_color "#f1f5fb"
     xalign 0.5
@@ -104,132 +89,169 @@ style ms_action_button_text is button_text:
     text_align 0.5
 
 style return_button is ms_action_button:
-    xpos 480
+    xpos 404
     yalign 1.0
-    yoffset -30
+    yoffset -28
 
 style return_button_text is ms_action_button_text
 
 style ms_page_name_button is button:
-    xsize 390
-    ysize 62
+    xsize 490
+    ysize 100
     xalign 0.5
-    padding (30, 0)
-    background Frame("gui/memory_stone/panels/section_header.png", Borders(65, 45, 65, 45), tile=False)
+    padding (0, 0)
+    background Transform(
+        "gui/memory_stone/panels/section_header.png",
+        xysize=(490, 100)
+    )
 
 style ms_page_name_input is input:
     xalign 0.5
     yalign 0.5
+    xsize 430
     text_align 0.5
-    size 23
+    size 22
     color "#e0e7f0"
     caret "#dceaff"
 
 style ms_slot_button is button:
-    xsize 600
-    ysize 180
+    xsize 462
+    ysize 119
     padding (0, 0)
-    background Frame("gui/memory_stone/panels/save_slot_[prefix_]background.png", Borders(52, 26, 52, 26), tile=False)
+    background "gui/memory_stone/panels/save_slot_[prefix_]background.png"
 
 style ms_slot_name_text is gui_text:
-    size 23
+    size 22
     color "#e0e7f0"
     outlines [(1, "#07101b", 0, 1)]
 
 style ms_slot_time_text is gui_text:
-    size 18
+    size 17
     color "#aebaca"
     outlines [(1, "#07101b", 0, 1)]
 
 style ms_slot_empty_text is gui_text:
-    size 21
+    size 19
     color "#aebaca"
     outlines [(1, "#07101b", 0, 1)]
 
 style ms_page_button is button:
-    xsize 54
-    ysize 48
-    padding (4, 0)
-    background Frame("gui/memory_stone/buttons/compact_[prefix_]background.png", Borders(32, 24, 32, 24), tile=False)
+    xsize 44
+    ysize 44
+    padding (0, 0)
+    background None
+    hover_background None
 
 style ms_page_button_text is button_text:
+    font gui.interface_text_font
     size 20
-    color "#c2ccd8"
+    color "#9eacbd"
     hover_color "#ffffff"
-    selected_color "#eff5ff"
+    selected_color "#e4edf8"
     xalign 0.5
     yalign 0.5
     text_align 0.5
 
 style ms_pref_slider is slider:
-    xsize 560
-    ysize 54
-    base_bar Frame("gui/memory_stone/sliders/horizontal_[prefix_]bar.png", Borders(30, 0, 30, 0), tile=False)
+    xsize 662
+    ysize 63
+    base_bar Frame(
+        "gui/memory_stone/sliders/horizontal_[prefix_]bar.png",
+        Borders(24, 18, 24, 18),
+        tile=False
+    )
     thumb "gui/memory_stone/sliders/horizontal_[prefix_]thumb.png"
 
 style ms_pref_caption is gui_text:
-    size 21
+    font gui.interface_text_font
+    size 20
     color "#c6d0dd"
     outlines [(1, "#07101b", 0, 1)]
 
 style ms_pref_heading is gui_text:
-    size 27
+    font gui.interface_text_font
+    size 26
     color "#e0e7f0"
     outlines [(1, "#07101b", 0, 1)]
 
 style ms_pref_option_button is button:
-    xsize 178
-    ysize 62
-    padding (10, 0)
-    background Frame("gui/memory_stone/buttons/compact_[prefix_]background.png", Borders(32, 24, 32, 24), tile=False)
+    xsize 166
+    ysize 78
+    padding (0, 0)
+    background "gui/memory_stone/buttons/compact_[prefix_]background.png"
 
 style ms_pref_option_button_text is button_text:
-    size 19
+    font gui.interface_text_font
+    size 18
     color "#c4cedb"
     hover_color "#ffffff"
+    selected_color "#e0eafa"
     xalign 0.5
     yalign 0.5
     text_align 0.5
 
 style check_button:
     foreground "gui/memory_stone/controls/check_[prefix_]foreground.png"
-    left_padding 52
-    yminimum 48
+    left_padding 64
+    yminimum 56
 
 style check_button_text:
-    size 21
+    font gui.interface_text_font
+    size 20
     color "#c6d0dd"
     hover_color "#f1f5fb"
 
 style quick_button:
-    xsize 112
-    ysize 48
-    padding (6, 0)
-    background Frame("gui/memory_stone/buttons/compact_[prefix_]background.png", Borders(30, 23, 30, 23), tile=False)
+    xsize 138
+    ysize 58
+    padding (0, 0)
+    background Transform(
+        "gui/memory_stone/buttons/compact_[prefix_]background.png",
+        xysize=(138, 58)
+    )
 
 style quick_button_text:
-    size 17
+    font gui.interface_text_font
+    size 16
     color "#c1ccd9"
     hover_color "#ffffff"
     xalign 0.5
+    yalign 0.5
     text_align 0.5
 
 style confirm_button:
-    xsize 205
-    ysize 62
-    background Frame("gui/memory_stone/buttons/action_secondary_[prefix_]background.png", Borders(55, 30, 55, 30), tile=False)
+    xsize 226
+    ysize 61
+    padding (0, 0)
+    background "gui/memory_stone/buttons/action_secondary_[prefix_]background.png"
 
 style confirm_button_text:
-    size 21
+    font gui.interface_text_font
+    size 19
     color "#d3dce8"
     hover_color "#ffffff"
     xalign 0.5
+    yalign 0.5
     text_align 0.5
+
+style confirm_frame:
+    xalign 0.5
+    yalign 0.5
+    background Frame(
+        "gui/memory_stone/panels/section_header.png",
+        Borders(42, 24, 42, 24),
+        tile=False
+    )
+    padding (52, 30)
 
 style notify_frame:
     ypos gui.notify_ypos
-    background Frame("gui/memory_stone/panels/section_header.png", Borders(75, 42, 75, 42), tile=False)
-    padding (34, 16)
+    background Frame(
+        "gui/memory_stone/panels/section_header.png",
+        Borders(42, 24, 42, 24),
+        tile=False
+    )
+    padding (28, 12)
 
 style notify_text:
     size gui.notify_text_size
@@ -238,30 +260,46 @@ style notify_text:
 
 style skip_frame:
     ypos gui.skip_ypos
-    background Frame("gui/memory_stone/buttons/compact_idle_background.png", Borders(32, 24, 32, 24), tile=False)
-    padding (26, 12)
+    background Frame(
+        "gui/memory_stone/buttons/action_secondary_idle_background.png",
+        Borders(48, 12, 48, 12),
+        tile=False
+    )
+    padding (20, 8)
 
 style skip_text:
-    size 20
+    size 19
     color "#d2dce8"
 
 style game_menu_vscrollbar:
-    xsize 26
-    base_bar Frame("gui/memory_stone/sliders/vertical_[prefix_]bar.png", Borders(0, 30, 0, 30), tile=False)
+    xsize 28
+    base_bar Frame(
+        "gui/memory_stone/sliders/vertical_[prefix_]bar.png",
+        Borders(0, 20, 0, 20),
+        tile=False
+    )
     thumb "gui/memory_stone/sliders/vertical_[prefix_]thumb.png"
 
+style history_text:
+    font gui.interface_text_font
+    size 20
+    color "#c6d0dd"
+    outlines [(1, "#07101b", 0, 1)]
+
+style history_name_text:
+    font gui.interface_text_font
+    size 22
+    color "#e0e7f0"
+    outlines [(1, "#07101b", 0, 1)]
 
 ################################################################################
-## Внутреннее меню — навигация
+## Навигация: главное меню оставлено стандартным по расположению.
 ################################################################################
 
-# Главная навигация остаётся стандартной. Внутри игры используется отдельная
-# вертикальная панель Memory Stone.
 screen navigation():
 
     if main_menu:
 
-        # Главное меню оставлено по исходной схеме screens.rpy.
         vbox:
             style_prefix "navigation"
             xpos gui.navigation_xpos
@@ -269,7 +307,6 @@ screen navigation():
             spacing gui.navigation_spacing
 
             textbutton _("Начать") action Start()
-
             textbutton _("Загрузить") action ShowMenu("load")
             textbutton _("Настройки") action ShowMenu("preferences")
 
@@ -287,19 +324,17 @@ screen navigation():
     else:
 
         fixed:
-            # Компактная пропорция панели: кнопки занимают большую часть её внутренней ширины,
-            # но оставляют свободное поле вокруг декора.
-            xsize 450
+            xsize 380
             yfill True
 
-            add "gui/memory_stone/menu/pause_navigation_panel.png":
-                xpos 0
-                yalign 0.5
-                xysize (430, 873)
+            add Transform(
+                "gui/memory_stone/menu/pause_navigation_panel.png",
+                xysize=(374, 788)
+            ) xalign 0.5 yalign 0.5
 
             vbox:
+                xsize 320
                 xalign 0.5
-                xsize 385
                 yalign 0.5
                 spacing 4
 
@@ -318,16 +353,13 @@ screen navigation():
 
                 hbox:
                     xalign 0.5
-                    spacing 8
-
+                    spacing 6
                     textbutton _("Об игре") style "ms_aux_navigation_button" action ShowMenu("about")
-
                     if renpy.variant("pc") or (renpy.variant("web") and not renpy.variant("mobile")):
                         textbutton _("Помощь") style "ms_aux_navigation_button" action ShowMenu("help")
 
-
 ################################################################################
-## Сохранение и загрузка — горизонтальные архивные карточки
+## Сохранение и загрузка: динамические данные Ren'Py поверх самостоятельной карточки.
 ################################################################################
 
 screen file_slots(title):
@@ -355,12 +387,12 @@ screen file_slots(title):
                     style "ms_page_name_input"
                     value page_name_value
 
-            grid 2 3:
+            grid gui.file_slot_cols gui.file_slot_rows:
                 xalign 0.5
-                yalign 0.49
-                spacing 14
+                yalign 0.50
+                spacing gui.slot_spacing
 
-                for i in range(6):
+                for i in range(gui.file_slot_cols * gui.file_slot_rows):
                     $ slot = i + 1
 
                     button:
@@ -370,25 +402,25 @@ screen file_slots(title):
 
                         fixed:
                             if FileLoadable(slot):
-                                add Transform(FileScreenshot(slot), xysize=(166, 94)) xpos 48 ypos 48
+                                add Transform(FileScreenshot(slot), xysize=(124, 70)) xpos 29 ypos 23
 
                                 vbox:
-                                    xpos 222
-                                    ypos 54
-                                    xsize 350
-                                    spacing 9
+                                    xpos 170
+                                    ypos 32
+                                    xsize 280
+                                    spacing 6
 
                                     text FileSaveName(slot) style "ms_slot_name_text"
                                     text FileTime(slot, format="%d.%m.%Y  ·  %H:%M", empty="") style "ms_slot_time_text"
                             else:
                                 add "gui/memory_stone/icons/cross_medallion.png":
-                                    xpos 88
-                                    ypos 66
+                                    xpos 66
+                                    ypos 35
                                     xysize (44, 44)
 
                                 text _("ПУСТОЙ СЛОТ") style "ms_slot_empty_text":
-                                    xpos 220
-                                    ypos 79
+                                    xpos 170
+                                    ypos 50
 
             vbox:
                 xalign 0.5
@@ -397,7 +429,7 @@ screen file_slots(title):
 
                 hbox:
                     xalign 0.5
-                    spacing 5
+                    spacing 7
 
                     textbutton _("<") style "ms_page_button" action FilePagePrevious()
                     key "save_page_prev" action FilePagePrevious()
@@ -420,9 +452,8 @@ screen file_slots(title):
                     else:
                         textbutton _("Скачать Sync") style "ms_pref_option_button" action DownloadSync() xalign 0.5
 
-
 ################################################################################
-## Настройки — текст, экран и звук
+## Настройки: две колонки помещаются в viewport 1470 px.
 ################################################################################
 
 screen ms_pref_slider_row(icon_path, caption, pref_value):
@@ -431,14 +462,17 @@ screen ms_pref_slider_row(icon_path, caption, pref_value):
         spacing 12
 
         add icon_path:
-            xysize (44, 44)
+            xysize (48, 48)
             yalign 0.5
 
         vbox:
-            xsize 560
+            xsize 662
             spacing 4
             text caption style "ms_pref_caption"
-            bar value pref_value style "ms_pref_slider"
+            bar value pref_value:
+                style "ms_pref_slider"
+                # Ren'Py до 8.4: thumb_align задаётся как keyword самого bar.
+                thumb_align 0.5
 
 
 screen preferences():
@@ -448,24 +482,24 @@ screen preferences():
     use game_menu(_("Настройки"), scroll="viewport"):
 
         hbox:
-            spacing 28
+            spacing 20
 
             vbox:
-                xsize 620
-                spacing 22
+                xsize 722
+                spacing 20
 
                 text _("ТЕКСТ И ЭКРАН") style "ms_pref_heading"
 
                 hbox:
                     spacing 14
-                    add "gui/memory_stone/icons/brightness_moon.png" xysize (46, 46) yalign 0.5
+                    add "gui/memory_stone/icons/brightness_moon.png" xysize (48, 48) yalign 0.5
                     vbox:
                         spacing 8
                         text _("Режим экрана") style "ms_pref_caption"
                         hbox:
                             spacing 8
-                            textbutton _("Оконный") style "ms_pref_option_button" action Preference("display", "window")
-                            textbutton _("Полный экран") style "ms_pref_option_button" action Preference("display", "fullscreen")
+                            textbutton _("Оконный") style "ms_pref_option_button" action Preference("display", "window") selected (not preferences.fullscreen)
+                            textbutton _("Полный экран") style "ms_pref_option_button" action Preference("display", "fullscreen") selected preferences.fullscreen
 
                 use ms_pref_slider_row(
                     "gui/memory_stone/icons/text_speed_quill.png",
@@ -489,8 +523,8 @@ screen preferences():
                     textbutton _("Переходов") action InvertSelected(Preference("transitions", "toggle"))
 
             vbox:
-                xsize 620
-                spacing 22
+                xsize 722
+                spacing 20
 
                 text _("ЗВУК") style "ms_pref_heading"
 
@@ -529,4 +563,5 @@ screen preferences():
 
                 vbox:
                     style_prefix "check"
+                    spacing 8
                     textbutton _("Без звука") action Preference("all mute", "toggle")
