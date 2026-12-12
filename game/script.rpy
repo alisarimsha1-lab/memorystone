@@ -408,6 +408,7 @@ image grave_gun = "grave_gun.png"
 image grave_gun = Transform("grave_gun.png", size=(config.screen_width, config.screen_height))
 image morg2 = "morg2.png"
 image morg2 = Transform("morg2.png", size=(config.screen_width, config.screen_height))
+image morg3 = Transform("morg3.png", size=(config.screen_width, config.screen_height))
 image morg4 = Transform("morg4.png", size=(config.screen_width, config.screen_height))
 image babka_morg = "morbabka_morgg1.png"
 image babka_morg = Transform("babka_morg.png", size=(config.screen_width, config.screen_height))
@@ -591,6 +592,10 @@ image loran_kam_motel3 = Transform("loran_kam_motel3.png", size=(config.screen_w
 image loran_kam_motel4 = Transform("loran_kam_motel4.png", size=(config.screen_width, config.screen_height))
 image loran_kam_motel5 = Transform("loran_kam_motel5.png", size=(config.screen_width, config.screen_height))
 image loran_kam_motel6 = Transform("loran_kam_motel6.png", size=(config.screen_width, config.screen_height))
+image ulika1 = Transform("ulika1.png", size=(config.screen_width, config.screen_height))
+image ulika2 = Transform("ulika2.png", size=(config.screen_width, config.screen_height))
+image ulika3 = Transform("ulika3.png", size=(config.screen_width, config.screen_height))
+image ulika4 = Transform("ulika4.png", size=(config.screen_width, config.screen_height))
 
 
 define dissolve1 = Dissolve(0.2)
@@ -7300,7 +7305,7 @@ label start:
     show loran_4 at size, left with dissolve1
     l "Дело не в этом, Грейв."
     l "Я устала от того, что ты вечно решаешь мои проблемы."
-    hide loran_1 with dissolve1
+    hide loran_4 with dissolve1
     "Разворачиваюсь к нему, вскидывая руки."
     show loran_1 at size, left  with dissolve1
     l "Это {i}моя{/i} проблема."
@@ -7446,7 +7451,7 @@ label start:
                 $ evil += 1
                 gr "..."
 
-            "Вряд ли убийство вообще можно назвать умным поступком.":
+            "Умнее?!":
                 $ evil -= 1
                 gr "..."
 
@@ -7747,9 +7752,7 @@ label start:
         "Я смотрю на них чуть дольше, чем собиралась."
     else:
         "Неподалеку танцуют несколько пар. Кто-то неловко кружится под музыку, кто-то просто раскачивается на месте."
-        show l__10 at size, left with dissolve1
         l "..."
-        hide l__10 with dissolve1
         "Наверное, здорово — вот так прийти куда-нибудь, потанцевать, а потом вернуться домой и забыть об этом вечере."
         "Хотя, возможно, я просто устала."
 
@@ -7869,7 +7872,7 @@ label start:
     show t__3 at size, right with dissolve
     t "..."
     hide t__3 with dissolve1
-    show l__5 at size, right with dissolve
+    show l__5 at size, left with dissolve
     l "..."
     hide l__5 with dissolve1
     show t__1 at size, right with dissolve
@@ -9364,6 +9367,7 @@ label start:
         if dream_kam == 1:
             scene crimson20
             $ renpy.pause(0.2)
+            scene fair3
         "Возможно, Грейв прав. Кэмерон не будет церемониться со мной, если узнает о моем прошлом."
         show gr__4 at size, right with dissolve1
         gr "Ну же, Лора. Я не против, чтобы ты была счастлива, но..."
@@ -10308,9 +10312,9 @@ label start:
     "Я рефлекторно вырываюсь и тыльной стороной ладони пытаюсь стереть сопли и слезы."
     "Проморгавшись, вижу, как Грейв сидит передо мной на корточках и протягивает руку."
     
-    scene memory7 with dissolve
+    scene memory7
     $ renpy.pause(0.2)
-    scene fair1 with fade
+    scene fair1
     show l__4 at size, left with dissolve1
     l "..."
     hide l__4 with dissolve1
@@ -10378,27 +10382,27 @@ label start:
             "Я застыла с ботинками в руке."
 
             show l_young at size, left with dissolve1
-            l_young "Не крадусь."
+            l "Не крадусь."
             hide l_young with dissolve1
 
             gr "Зайди."
             "Я цокнула и направляюсь к его кабинету."
             scene gr_office with fade 
             show l_young at size, left with dissolve1
-            l_young "Привет."
+            l "Привет."
             hide l_young with dissolve1
             show gr_young at size, right with dissolve1
             gr "Угу. Ты на часы смотрела?"
             hide gr_young with dissolve1
             show l_young at size, left with dissolve1
-            l_young "А что?"
+            l "А что?"
             hide l_young with dissolve1
             show gr_young at size, right with dissolve1
             gr "Пила?"
             hide gr_young with dissolve1
 
             show l_young at size, left with dissolve1
-            l_young "Не."
+            l "Не."
             hide l_young with dissolve1
             show gr_young at size, right with dissolve1
             gr "Подойди."
@@ -10412,7 +10416,7 @@ label start:
             hide gr_young with dissolve1
 
             show l_young at size, left with dissolve1
-            l_young "От кого?"
+            l "От кого?"
             hide l_young with dissolve1
 
             show gr_young at size, right with dissolve1
@@ -10421,7 +10425,7 @@ label start:
             hide gr_young with dissolve1
 
             show l_young at size, left with dissolve1
-            l_young "С друзьями."
+            l "С друзьями."
             hide l_young with dissolve1
 
             show gr_young at size, right with dissolve1
@@ -10429,7 +10433,7 @@ label start:
             hide gr_young with dissolve1
 
             show l_young at size, left with dissolve1
-            l_young "Господи, я на допросе?"
+            l "Господи, я на допросе?"
             hide l_young with dissolve1
 
             show gr_young at size, right with dissolve1
@@ -10437,7 +10441,7 @@ label start:
             hide gr_young with dissolve1
 
             show l_young at size, left with dissolve1
-            l_young "С ребятами из школы. Ты их все равно не знаешь."
+            l "С ребятами из школы. Ты их все равно не знаешь."
             hide l_young with dissolve1
 
             show gr_young at size, right with dissolve1
@@ -10451,7 +10455,7 @@ label start:
             hide gr_young with dissolve1
 
             show l_young at size, left with dissolve1
-            l_young "Ну вот. Началось."
+            l "Ну вот. Началось."
             hide l_young with dissolve1
 
             show gr_young at size, right with dissolve1
@@ -10459,7 +10463,7 @@ label start:
             hide gr_young with dissolve1
 
             show l_young at size, left with dissolve1
-            l_young "Тебе никто не нравится. С этим нельзя, с тем нельзя. Я вообще могу куда-нибудь сходить без твоего разрешения?"
+            l "Тебе никто не нравится. С этим нельзя, с тем нельзя. Я вообще могу куда-нибудь сходить без твоего разрешения?"
             hide l_young with dissolve1
 
             show gr_young at size, right with dissolve1
@@ -10467,7 +10471,7 @@ label start:
             hide gr_young with dissolve1
 
             show l_young at size, left with dissolve1
-            l_young "А с кем? Ты мне разрешаешь дружить только с детьми своих торчков."
+            l "А с кем? Ты мне разрешаешь дружить только с детьми своих торчков."
             hide l_young with dissolve1
 
             "Грейв поднял на меня глаза."
@@ -10477,7 +10481,7 @@ label start:
             hide gr_young with dissolve1
 
             show l_young at size, left with dissolve1
-            l_young "И что не так с Джошем?"
+            l "И что не так с Джошем?"
             hide l_young with dissolve1
 
             show gr_young at size, right with dissolve1
@@ -10485,7 +10489,7 @@ label start:
             hide gr_young with dissolve1
 
             show l_young at size, left with dissolve1
-            l_young "Он хотя бы не устраивают мне проверку каждый раз, когда я возвращаюсь!"
+            l "Он хотя бы не устраивают мне проверку каждый раз, когда я возвращаюсь!"
             hide l_young with dissolve1
 
             show gr_young at size, right with dissolve1
@@ -10493,7 +10497,7 @@ label start:
             hide gr_young with dissolve1
 
             show l_young at size, left with dissolve1
-            l_young "А тебе, значит, не плевать?"
+            l "А тебе, значит, не плевать?"
             hide l_young with dissolve1
 
             "Он посмотрел на меня поверх бумаг. Я выдержала его взгляд, хотя комната уже начинала немного покачиваться."
@@ -10503,7 +10507,7 @@ label start:
             hide gr_young with dissolve1
 
             show l_young at size, left with dissolve1
-            l_young "Ты просто не хочешь, чтобы я общалась с кем-то, кого ты не знаешь."
+            l "Ты просто не хочешь, чтобы я общалась с кем-то, кого ты не знаешь."
             hide l_young with dissolve1
 
             show gr_young at size, right with dissolve1
@@ -10511,7 +10515,7 @@ label start:
             hide gr_young with dissolve1
 
             show l_young at size, left with dissolve1
-            l_young "Конечно. Всезнающий-великий Грейв."
+            l "Конечно. Всезнающий-великий Грейв."
             hide l_young with dissolve1
 
             "Я театрально поклонилась и, выровнявшись, скрестила руки."
@@ -10521,7 +10525,7 @@ label start:
             hide gr_young with dissolve1
 
             show l_young at size, left with dissolve1
-            l_young "Ничего Джош не выспрашивал."
+            l "Ничего Джош не выспрашивал."
             hide l_young with dissolve1
 
             show gr_young at size, right with dissolve1
@@ -10529,7 +10533,7 @@ label start:
             hide gr_young with dissolve1
 
             show l_young at size, left with dissolve1
-            l_young "Пошел ты."
+            l "Пошел ты."
             hide l_young with dissolve1
 
             "Я развернулась, чтоб уйти."
@@ -10551,7 +10555,7 @@ label start:
             "А потом Грейв расхохотался."
 
             show l_young at size, left with dissolve1
-            l_young "Заткнись!"
+            l "Заткнись!"
             hide l_young with dissolve1
 
             show gr_young at size, right with dissolve1
@@ -10561,7 +10565,7 @@ label start:
             "Он все еще улыбался, когда подошел и протянул мне руку."
 
             show l_young at size, left with dissolve1
-            l_young "Без тебя справлюсь!"
+            l "Без тебя справлюсь!"
             hide l_young with dissolve1
 
             show gr_young at size, right with dissolve1
@@ -10575,7 +10579,7 @@ label start:
             hide gr_young with dissolve1
 
             show l_young at size, left with dissolve1
-            l_young "..."
+            l "..."
             hide l_young with dissolve1
 
             "Он отпустил меня, но я тут же покачнулась и схватилась за край стола."
@@ -10591,7 +10595,7 @@ label start:
             hide gr_young with dissolve1
 
             show l_young at size, left with dissolve1
-            l_young "Только алко..."
+            l "Только алко..."
             hide l_young with dissolve1
 
             show gr_young at size, right with dissolve1
@@ -10609,7 +10613,7 @@ label start:
             hide gr_young with dissolve1
 
             show l_young at size, left with dissolve1
-            l_young "От жизни... поганой..."
+            l "От жизни... поганой..."
             hide l_young with dissolve1
 
             "Он открыл кран, набрал воды в стакан и протянул мне."
@@ -10621,7 +10625,7 @@ label start:
             "Я сделала, как он сказал. Вода была холодной. Я выпила немного и поморщилась."
 
             show l_young at size, left with dissolve1
-            l_young "Фу."
+            l "Фу."
             hide l_young with dissolve1
 
             show gr_young at size, right with dissolve1
@@ -10657,7 +10661,7 @@ label start:
                     "Я нахмурилась ему вслед."
 
                     show l_young at size, left with dissolve1
-                    l_young "Вообще-то я с Джошем скоро уеду."
+                    l "Вообще-то я с Джошем скоро уеду."
                     hide l_young with dissolve1
 
                     "Грейв остановился и обернулся."
@@ -10667,7 +10671,7 @@ label start:
                     hide gr_young with dissolve1
 
                     show l_young at size, left with dissolve1
-                    l_young "Не скажу. А то ты опять все испортишь."
+                    l "Не скажу. А то ты опять все испортишь."
                     hide l_young with dissolve1
 
                     show gr_young at size, right with dissolve1
@@ -10675,7 +10679,7 @@ label start:
                     hide gr_young with dissolve1
 
                     show l_young at size, left with dissolve1
-                    l_young "Вот увидишь. Он меня заберет, и мы уедем. Клянусь."
+                    l "Вот увидишь. Он меня заберет, и мы уедем. Клянусь."
                     hide l_young with dissolve1
 
                     "Грейв несколько секунд смотрел на меня, потом покачал головой."
@@ -10690,7 +10694,7 @@ label start:
                     "Я посмотрела на него, пока он стоял у двери."
 
                     show l_young at size, left with dissolve1
-                    l_young "Грейв?"
+                    l "Грейв?"
                     hide l_young with dissolve1
 
                     show gr_young at size, right with dissolve1
@@ -10698,7 +10702,7 @@ label start:
                     hide gr_young with dissolve1
 
                     show l_young at size, left with dissolve1
-                    l_young "Не уходи."
+                    l "Не уходи."
                     hide l_young with dissolve1
 
                     "Он повернулся ко мне."
@@ -10708,7 +10712,7 @@ label start:
                     hide gr_young with dissolve1
 
                     show l_young at size, left with dissolve1
-                    l_young "Нет. Я имею в виду... Не бросай меня."
+                    l "Нет. Я имею в виду... Не бросай меня."
                     hide l_young with dissolve1
 
                     "Грейв помолчал. Потом вернулся к кровати и поправил одеяло, которое я успела сбить ногами."
@@ -13184,7 +13188,7 @@ label start:
         "    Джулия" "Так. Кажется, нам пора."
         hide ulia_hell with dissolve1
 
-        show l_dracula1 at size left with dissolve1
+        show l_dracula1 at size, left with dissolve1
         l "Уже?"
         hide l_dracula1 with dissolve1
         show ulia_hell at size, right with dissolve1
@@ -13204,13 +13208,13 @@ label start:
         "    Джулия" "Нет-нет. Такую красоту прятать под курткой?"
         "    Джулия" "Понесешь ее в руках."
         hide ulia_hell with dissolve1
-        show l_dracula1 at size left with dissolve1
+        show l_dracula1 at size, left with dissolve1
         l "А если замерзну?"
         hide l_dracula1 with dissolve1
         show ulia_hell at size, right with dissolve1
         "    Джулия" "Тогда будешь выглядеть очень драматично."
         hide ulia_hell with dissolve1
-        show l_dracula1 at size left with dissolve1
+        show l_dracula1 at size, left with dissolve1
         l "Убедительно."
         hide l_dracula1 with dissolve1
     
@@ -13224,7 +13228,7 @@ label start:
         show ulia_hell at size, right with dissolve1
         "    Джулия" "Готова?"
         hide ulia_hell with dissolve1
-        show l_dracula1 at size left with dissolve1
+        show l_dracula1 at size, left with dissolve1
         l "Настолько, насколько вообще можно быть готовой к вечеру с незнакомыми людьми."
         hide l_dracula1 with dissolve1
         show ulia_hell at size, right with dissolve1
