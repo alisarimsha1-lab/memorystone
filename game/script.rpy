@@ -6361,8 +6361,8 @@ label start:
     "Не вскрытый."
     l "”Но я ведь...”"
     play sound "screamer.mp3"
-    $ renpy.pause(0.1, hard=True)
     scene loran_hands2
+    $ renpy.pause(0.1, hard=True)
     scene loran_hands1
     l "”Я не..?”"
 
@@ -11009,15 +11009,15 @@ label start:
             
         "Уйти в свой номер.":
             scene gr_room1 with fade
-            show l___1 at size, left with dissolve1
+            show l__1 at size, left with dissolve1
             l "Спасибо, дальше я сама."
-            hide l___1 with dissolve1
+            hide l__1 with dissolve1
             "Я беру перекись из его рук и поливаю колени, стараясь быстрее закончить этот неприятный интимный момент."
             "Грейв, видимо, все понимает, поэтому его кулаки сжимаются."
             
-            show l___6 at size, left with dissolve1
+            show l__6 at size, left with dissolve1
             l "”Неужели ты правда думал, что я куплюсь на эту фальшивую заботу?”"
-            hide l___6 with dissolve1
+            hide l__6 with dissolve1
             
             "Мои ноги будто сами по себе вскакивают с кровати, а руки натягивают кожанку на уставшие, сутулые плечи."
             "За спиной я слышу последние слова Грейва."
