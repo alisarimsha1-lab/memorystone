@@ -1,4 +1,4 @@
-define l = Character('   Лоран', color="#ffffff")
+﻿define l = Character('   Лоран', color="#ffffff")
 define g = Character('   Старуха', color="#ffffff")
 define m1 = Character('   Полицейский', color="#ffffff")
 define m2 = Character('   Мэллон', color="#ffffff")
@@ -789,6 +789,7 @@ screen tarot_table(base_image, opened_images, hover_images, captions, opened_car
 
 label start:
     $ persistent.ms_content_setup_done = False
+
     if not persistent.ms_content_setup_done:
         call screen ms_first_content_settings
     $ evil = 0

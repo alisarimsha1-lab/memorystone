@@ -1,7 +1,4 @@
-# Memorial Stone — инвентарь Лоран.
-# Улики сохраняются в текущем игровом сохранении.
-
-define ms_evidence_order = [
+﻿define ms_evidence_order = [
     "photo_cell",
     "mickey_case_fragment",
     "gladys_ambulance_form",
@@ -28,6 +25,7 @@ define ms_evidence_order = [
 define ms_evidence_catalog = {
     "photo_cell": {
         "image": "photo2",
+        "thumb": "photo_cell",
         "title": "Фотография из изолятора",
         "kind": "ФОТОГРАФИЯ",
         "source": "Номер мотеля · моё покрывало",
@@ -36,6 +34,7 @@ define ms_evidence_catalog = {
     },
     "mickey_case_fragment": {
         "image": "mikki",
+        "thumb": "case_folder",
         "title": "Фрагмент дела Микки Питтерсона",
         "kind": "УВИДЕННЫЙ ДОКУМЕНТ",
         "source": "Папка Кэмерона · автомобиль детектива",
@@ -44,6 +43,7 @@ define ms_evidence_catalog = {
     },
     "gladys_ambulance_form": {
         "image": "ulika1",
+        "thumb": "ambulance_form",
         "title": "Вызов скорой помощи: Глэдис Хэмсон",
         "kind": "МЕДИЦИНСКИЙ ДОКУМЕНТ",
         "source": "Аптечка в подсобке мотеля",
@@ -52,6 +52,7 @@ define ms_evidence_catalog = {
     },
     "black_denim_fragment": {
         "image": "ulika2",
+        "thumb": "denim_fragment",
         "title": "Клочок чёрной джинсы",
         "kind": "ОБНАРУЖЕННЫЙ СЛЕД",
         "source": "Мусорные баки у мотеля",
@@ -60,6 +61,7 @@ define ms_evidence_catalog = {
     },
     "unlabelled_bottle": {
         "image": "ulika3",
+        "thumb": "empty_bottle",
         "title": "Бутылёк без этикетки",
         "kind": "ОБЪЕКТ ОСМОТРА",
         "source": "Полка с бытовой химией · подсобка мотеля",
@@ -68,6 +70,7 @@ define ms_evidence_catalog = {
     },
     "powder_vial": {
         "image": "ulika4",
+        "thumb": "powder_vial",
         "title": "Пузырёк с белым порошком",
         "kind": "ФИЗИЧЕСКАЯ УЛИКА",
         "source": "Мусорное ведро в подсобке мотеля",
@@ -75,7 +78,7 @@ define ms_evidence_catalog = {
         "note": "Я связываю эту находку с возможным отравлением Глэдис, но не знаю, что это за порошок. Его состав ещё нужно установить.",
     },
     "clonazepam_printout": {
-        "thumb": "document",
+        "thumb": "printed_note",
         "title": "Распечатка о клоназепаме и алкоголе",
         "kind": "РАСПЕЧАТКА ИЗ ИНТЕРНЕТА",
         "source": "Мусорное ведро в подсобке мотеля",
@@ -84,7 +87,7 @@ define ms_evidence_catalog = {
     },
     "morgue_autopsy_report": {
         "image": "morg3",
-        "thumb": "document",
+        "thumb": "medical_report",
         "title": "Заключение патологоанатома",
         "kind": "СУДЕБНО-МЕДИЦИНСКИЙ ДОКУМЕНТ",
         "source": "Папка с материалами вскрытия · морг Мемори Стоун",
@@ -93,7 +96,7 @@ define ms_evidence_catalog = {
     },
     "gladys_preliminary_epicrisis": {
         "image": "morg3",
-        "thumb": "medical",
+        "thumb": "medical_form",
         "title": "Предварительный эпикриз Глэдис",
         "kind": "МЕДИЦИНСКИЙ ДОКУМЕНТ",
         "source": "Папка с материалами вскрытия · морг",
@@ -102,7 +105,7 @@ define ms_evidence_catalog = {
     },
     "gladys_toxicology_report": {
         "image": "morg3",
-        "thumb": "document",
+        "thumb": "toxicology_tube",
         "title": "Токсикологическое заключение",
         "kind": "РЕЗУЛЬТАТЫ АНАЛИЗОВ",
         "source": "Приложения к заключению о вскрытии · морг",
@@ -111,7 +114,7 @@ define ms_evidence_catalog = {
     },
     "gladys_trauma_report": {
         "image": "morg3",
-        "thumb": "medical",
+        "thumb": "body_chart",
         "title": "Описание телесных повреждений",
         "kind": "СУДЕБНО-МЕДИЦИНСКОЕ ЗАКЛЮЧЕНИЕ",
         "source": "Приложения к заключению о вскрытии · морг",
@@ -120,7 +123,7 @@ define ms_evidence_catalog = {
     },
     "gladys_dna_samples": {
         "image": "morg3",
-        "thumb": "identity",
+        "thumb": "dna_sample",
         "title": "Следы под ногтями Глэдис",
         "kind": "БИОЛОГИЧЕСКИЕ ОБРАЗЦЫ",
         "source": "Приложения к заключению о вскрытии · морг",
@@ -128,7 +131,7 @@ define ms_evidence_catalog = {
         "note": "Похоже, Глэдис могла сопротивляться нападавшему. Но результатов ДНК-экспертизы в найденных мной материалах пока нет.",
     },
     "cameron_dossier": {
-        "thumb": "folder",
+        "thumb": "dossier",
         "title": "Досье на меня",
         "kind": "ЛИЧНОЕ ДЕЛО",
         "source": "Нижний ящик рабочего стола Кэмерона",
@@ -144,7 +147,7 @@ define ms_evidence_catalog = {
         "note": "Значит, в Сиэтле у него остался человек, который ждёт его возвращения. Интересно, почему он так долго не отвечает?",
     },
     "cameron_psychiatrist_note": {
-        "thumb": "medical",
+        "thumb": "doctor_note",
         "title": "Справка частного психиатра",
         "kind": "МЕДИЦИНСКИЙ ДОКУМЕНТ",
         "source": "Аптечка в доме Кэмерона",
@@ -152,7 +155,7 @@ define ms_evidence_catalog = {
         "note": "Я начинаю делать выводы о состоянии Кэмерона, но сама справка не раскрывает диагноз. Одной этой бумаги недостаточно, чтобы понять, что с ним происходит.",
     },
     "cameron_family_photo": {
-        "thumb": "photo",
+        "thumb": "family_photo",
         "title": "Семейная фотография Ридов",
         "kind": "ФОТОГРАФИЯ",
         "source": "Коробка в гардеробной Кэмерона",
@@ -160,7 +163,7 @@ define ms_evidence_catalog = {
         "note": "У него была семья и собственная жизнь в Мемори Стоун задолго до нынешнего расследования. Этот город связан с ним гораздо глубже, чем я думала.",
     },
     "cameron_school_photo": {
-        "thumb": "photo",
+        "thumb": "school_photo",
         "title": "Фотография школьной команды",
         "kind": "ФОТОГРАФИЯ",
         "source": "Коробка в гардеробной Кэмерона",
@@ -168,7 +171,7 @@ define ms_evidence_catalog = {
         "note": "Теперь я знаю, что Кэмерон вырос здесь. Его связь с городом гораздо глубже, чем временное назначение детектива.",
     },
     "cameron_house_plans": {
-        "thumb": "blueprint",
+        "thumb": "blueprints",
         "title": "Чертежи дома с пометками",
         "kind": "ЛИЧНЫЕ ЗАПИСИ",
         "source": "Запертый ящик в гардеробной Кэмерона",
@@ -176,7 +179,7 @@ define ms_evidence_catalog = {
         "note": "Похоже, он мысленно разрушал этот дом — место, которое воспринимает как тюрьму. Но так и не смог уйти от него.",
     },
     "cameron_career_documents": {
-        "thumb": "folder",
+        "thumb": "police_credentials",
         "title": "Документы из полицейской академии",
         "kind": "СЛУЖЕБНЫЕ ДОКУМЕНТЫ",
         "source": "Коробка в нижнем ящике гардеробной",
@@ -184,7 +187,7 @@ define ms_evidence_catalog = {
         "note": "Теперь мне понятнее, почему он оказался здесь. Судя по документам, перевод стал для него болезненным ударом по карьере.",
     },
     "cameron_vhs_tape": {
-        "thumb": "vhs",
+        "thumb": "vhs_tape",
         "title": "Видеокассета «МЫ. 1990»",
         "kind": "ВИДЕОЗАПИСЬ",
         "source": "Коробка с VHS-кассетами в доме Кэмерона",
@@ -192,7 +195,7 @@ define ms_evidence_catalog = {
         "note": "Что скрывается на этой записи? И почему на кассете написано именно «МЫ»?",
     },
     "taenada_identity_documents": {
-        "thumb": "identity",
+        "thumb": "identity_documents",
         "title": "Документы с лицом Таэнады",
         "kind": "МАТЕРИАЛЫ ДЕЛА ПИТТЕРСОНА",
         "source": "Папка Микки Питтерсона · полицейский участок",
@@ -201,36 +204,26 @@ define ms_evidence_catalog = {
     },
 }
 
-
-define ms_evidence_icon_map = {
-    "photo_cell": "photo_cell",
-    "mickey_case_fragment": "case_folder",
-    "gladys_ambulance_form": "ambulance_form",
-    "black_denim_fragment": "denim_fragment",
-    "unlabelled_bottle": "empty_bottle",
-    "powder_vial": "powder_vial",
-    "clonazepam_printout": "printed_note",
-    "morgue_autopsy_report": "body_chart",
-    "gladys_preliminary_epicrisis": "medical_form",
-    "gladys_toxicology_report": "medical_report",
-    "gladys_trauma_report": "doctor_note",
-    "gladys_dna_samples": "dna_sample",
-    "cameron_dossier": "dossier",
-    "eleanor_letters": "letters",
-    "cameron_psychiatrist_note": "medical_form",
-    "cameron_family_photo": "family_photo",
-    "cameron_school_photo": "school_photo",
-    "cameron_house_plans": "blueprints",
-    "cameron_career_documents": "police_credentials",
-    "cameron_vhs_tape": "vhs_tape",
-    "taenada_identity_documents": "identity_documents",
-}
-
 default ms_evidence_found = []
+
+# Three tabs mirror the reference: physical items, all clues, and documents.
+define ms_evidence_item_ids = [
+    "photo_cell", "mickey_case_fragment", "black_denim_fragment",
+    "unlabelled_bottle", "powder_vial", "cameron_family_photo",
+    "cameron_school_photo", "cameron_vhs_tape",
+]
+
+define ms_evidence_document_ids = [
+    "gladys_ambulance_form", "clonazepam_printout", "morgue_autopsy_report",
+    "gladys_preliminary_epicrisis", "gladys_toxicology_report", "gladys_trauma_report",
+    "gladys_dna_samples", "cameron_dossier", "eleanor_letters",
+    "cameron_psychiatrist_note", "cameron_house_plans", "cameron_career_documents",
+    "taenada_identity_documents",
+]
 
 init python:
     def ms_add_evidence(evidence_id, notify=True):
-        """Добавляет найденную улику один раз в текущее сохранение."""
+        """Add a discovered clue once; the list is stored in the current save."""
         catalog = store.ms_evidence_catalog
         found = store.ms_evidence_found
 
@@ -240,439 +233,318 @@ init python:
 
         if evidence_id not in found:
             found.append(evidence_id)
-
             if notify:
                 title = catalog[evidence_id]["title"]
                 renpy.notify("Новая улика: {}".format(title))
 
-    def ms_evidence_icon_path(evidence_id):
-        icon_name = store.ms_evidence_icon_map.get(evidence_id, "document")
-        return "gui/memory_stone/inventory/items/{}.png".format(icon_name)
-
     def ms_evidence_preview(evidence_id, large=False):
-        """Иконка в сетке; в карточке — оригинальная сцена, если она задана."""
         item = store.ms_evidence_catalog[evidence_id]
+
+        # The right-hand detail card shows the original scene/evidence image.
+        # Grid cells always use a dedicated miniature, never the full scene.
         if large and item.get("image"):
-            return Transform(item["image"], xysize=(610, 344))
+            return Transform(item["image"], xysize=(278, 156), fit="contain")
 
-        image = ms_evidence_icon_path(evidence_id)
-        size = (320, 320) if large else (150, 150)
-        return Transform(image, xysize=size)
+        thumb = item.get("thumb", "document")
+        thumbnail = "gui/memory_stone/inventory/items/{}.png".format(thumb)
+        return Transform(thumbnail, xysize=(112, 112), fit="contain")
 
-    def ms_evidence_page_ids(page, page_size=15):
+    def ms_evidence_filtered_ids(tab_name):
         found = [eid for eid in store.ms_evidence_order if eid in store.ms_evidence_found]
+        if tab_name == "items":
+            allowed = store.ms_evidence_item_ids
+            return [eid for eid in found if eid in allowed]
+        if tab_name == "documents":
+            allowed = store.ms_evidence_document_ids
+            return [eid for eid in found if eid in allowed]
+        return found
+
+    def ms_evidence_page_ids(page, page_size=12, tab_name="clues"):
+        filtered = ms_evidence_filtered_ids(tab_name)
         start = page * page_size
-        return found[start:start + page_size]
+        return filtered[start:start + page_size]
 
 init 20 python:
     if "ms_inventory_launcher" not in config.overlay_screens:
         config.overlay_screens.append("ms_inventory_launcher")
 
 
-# Рюкзак расположен в свободной левой части рамки диалога.
+# Inventory access: I key or the backpack icon already used by the project.
 screen ms_inventory_launcher():
     zorder 120
-
     if not main_menu and renpy.get_screen("game_menu") is None and renpy.get_screen("ms_evidence_inventory") is None:
         key "K_i" action Show("ms_evidence_inventory")
-
-        button:
-            xpos 112
-            ypos 850
-            xsize 150
-            ysize 150
-            padding (0, 0)
-            background None
-            hover_background None
+        imagebutton:
+            xpos 1630
+            ypos 820
+            idle "gui/memory_stone/icons/backpack_inventory.png"
+            hover "gui/memory_stone/icons/backpack_inventory.png"
             action Show("ms_evidence_inventory")
-            tooltip "Открыть рюкзак · улик: [len(ms_evidence_found)]"
-
-            add Transform("gui/memory_stone/icons/backpack_inventory.png", xysize=(150, 150))
-
-        if ms_evidence_found:
-            fixed:
-                xpos 229
-                ypos 846
-                xsize 44
-                ysize 44
-                add Transform("gui/memory_stone/decor/round_cross_seal.png", xysize=(44, 44))
-                text "[len(ms_evidence_found)]":
-                    font gui.interface_text_font
-                    size 14
-                    color "#f2f4f6"
-                    xalign 0.5
-                    yalign 0.5
+            tooltip "Инвентарь улик ([len(ms_evidence_found)])"
 
 
 screen ms_evidence_inventory():
     modal True
     zorder 220
+    default inventory_tab = "items"
     default inventory_page = 0
+    default inventory_selected = None
 
-    $ total_found = len(ms_evidence_found)
-    $ total_pages = max(1, (total_found + 14) // 15)
+    $ page_size = 12
+    $ filtered_items = ms_evidence_filtered_ids(inventory_tab)
+    $ total_pages = max(1, (len(filtered_items) + page_size - 1) // page_size)
     if inventory_page >= total_pages:
         $ inventory_page = total_pages - 1
-    $ page_items = ms_evidence_page_ids(inventory_page, 15)
+    $ page_items = ms_evidence_page_ids(inventory_page, page_size, inventory_tab)
+    $ selected_id = inventory_selected if inventory_selected in page_items else (page_items[0] if page_items else None)
 
-    add Solid("#02050bdc")
-
-    frame:
-        xalign 0.5
-        yalign 0.5
-        xsize 1740
-        ysize 970
-        background Frame("gui/memory_stone/inventory/inventory_panel.png", Borders(70, 70, 70, 70), tile=False)
-        padding (38, 30)
-
-        hbox:
-            xsize 1664
-            ysize 910
-            spacing 26
-
-            # Левая секция — визуальная часть рюкзака и общий прогресс.
-            frame:
-                xsize 250
-                ysize 910
-                padding (13, 18)
-                background Solid("#09131ddd")
-
-                vbox:
-                    xsize 224
-                    ysize 874
-                    spacing 15
-
-                    text "ЛИЧНЫЕ НАХОДКИ" style "ms_inventory_sidebar_heading" xalign 0.5 text_align 0.5
-                    add Transform("gui/memory_stone/icons/backpack_inventory.png", xysize=(205, 205)) xalign 0.5
-                    add Solid("#667d8d") xsize 190 ysize 1 xalign 0.5
-
-                    text "СОБРАНО" style "ms_inventory_count_label" xalign 0.5
-                    text "[total_found] / [len(ms_evidence_order)]" style "ms_inventory_count" xalign 0.5
-
-                    frame:
-                        xsize 220
-                        ysize 8
-                        padding (0, 0)
-                        background Solid("#263847")
-                        if total_found:
-                            frame:
-                                xsize int(220 * total_found / len(ms_evidence_order))
-                                ysize 8
-                                padding (0, 0)
-                                background Solid("#9baec0")
-
-                    text "Документы, фотографии и предметы, которые удалось обнаружить во время расследования." style "ms_inventory_sidebar_note"
-
-                    null height 1
-                    add Transform("gui/memory_stone/decor/butterfly_specimen.png", xysize=(94, 94)) xalign 0.5
-                    text "MEMORY STONE" style "ms_inventory_sidebar_stamp" xalign 0.5
-
-            # Правая секция — сетка найденных предметов.
-            vbox:
-                xsize 1388
-                ysize 910
-                spacing 14
-
-                fixed:
-                    xsize 1388
-                    ysize 70
-                    vbox:
-                        xpos 0
-                        ypos 0
-                        spacing 3
-                        text "АРХИВ УЛИК" style "ms_inventory_heading"
-                        text "Каждая находка хранит свою историю." style "ms_inventory_subheading"
-                    textbutton "×" style "ms_inventory_close_x" action Hide("ms_evidence_inventory") xpos 1340 ypos 0
-
-                add Solid("#708697") xsize 1388 ysize 1
-
-                grid 5 3:
-                    xsize 1298
-                    ysize 702
-                    xalign 0.0
-                    spacing 12
-
-                    for slot_index in range(15):
-                        if slot_index < len(page_items):
-                            $ evidence_id = page_items[slot_index]
-                            button:
-                                style "ms_inventory_slot_button"
-                                action Show("ms_evidence_detail", evidence_id=evidence_id)
-                                tooltip ms_evidence_catalog[evidence_id]["title"]
-
-                                vbox:
-                                    xsize 230
-                                    ysize 214
-                                    spacing 4
-
-                                    add ms_evidence_preview(evidence_id):
-                                        xalign 0.5
-                                        yalign 0.5
-
-                                    text ms_evidence_catalog[evidence_id]["title"] style "ms_inventory_slot_title" xalign 0.5 text_align 0.5
-                                    text ms_evidence_catalog[evidence_id]["kind"] style "ms_inventory_slot_kind" xalign 0.5 text_align 0.5
-                        else:
-                            frame:
-                                style "ms_inventory_empty_slot"
-                                null
-
-                fixed:
-                    xsize 1388
-                    ysize 46
-
-                    text "НАЙДЕНО: [total_found]" style "ms_inventory_footer" xpos 0 yalign 0.5
-                    hbox:
-                        xpos 850
-                        ypos 0
-                        spacing 12
-                        textbutton "‹" style "ms_inventory_page_button" action SetScreenVariable("inventory_page", max(0, inventory_page - 1)) sensitive (inventory_page > 0)
-                        text "СТРАНИЦА [inventory_page + 1] / [total_pages]" style "ms_inventory_page_label" yalign 0.5
-                        textbutton "›" style "ms_inventory_page_button" action SetScreenVariable("inventory_page", min(total_pages - 1, inventory_page + 1)) sensitive (inventory_page < total_pages - 1)
-
-    key "K_ESCAPE" action Hide("ms_evidence_inventory")
-    key "K_i" action Hide("ms_evidence_inventory")
-
-
-screen ms_evidence_detail(evidence_id):
-    modal True
-    zorder 230
-
-    add Solid("#02060be8")
+    # The game remains visible beneath a dark veil; the evidence board is a compact centered window.
+    add Solid("#050910c9")
 
     frame:
+        xsize 1120
+        ysize 840
         xalign 0.5
         yalign 0.5
-        xsize 1580
-        ysize 900
-        background Frame("gui/memory_stone/inventory/detail_panel.png", Borders(70, 70, 70, 70), tile=False)
-        padding (42, 34)
+        padding (0, 0)
+        background "gui/memory_stone/inventory/archive_panel.png"
 
-        vbox:
-            xsize 1496
-            ysize 832
-            spacing 17
+        fixed:
+            xsize 1120
+            ysize 840
 
-            fixed:
-                xsize 1496
-                ysize 72
-                vbox:
-                    xpos 0
-                    ypos 0
-                    spacing 4
-                    text ms_evidence_catalog[evidence_id]["kind"] style "ms_inventory_detail_kind"
-                    text ms_evidence_catalog[evidence_id]["title"] style "ms_inventory_detail_title"
-                textbutton "×" style "ms_inventory_close_x" action Hide("ms_evidence_detail") xpos 1448 ypos 0
+            # Close control in the upper-right corner of the paper frame.
+            textbutton "×":
+                xpos 1040
+                ypos 91
+                xsize 42
+                ysize 42
+                text_size 32
+                text_font "fonts/Spectral-Medium.ttf"
+                text_color "#aebbc4"
+                text_hover_color "#f0f3f5"
+                background None
+                action Hide("ms_evidence_inventory")
 
-            add Solid("#708697") xsize 1496 ysize 1
+            # Category tabs, matching the original inventory board.
+            button:
+                xpos 98
+                ypos 115
+                xsize 164
+                ysize 50
+                padding (0, 0)
+                background "gui/memory_stone/inventory/tab_idle.png"
+                hover_background "gui/memory_stone/inventory/tab_hover.png"
+                selected_background "gui/memory_stone/inventory/tab_selected.png"
+                selected (inventory_tab == "items")
+                action [SetScreenVariable("inventory_tab", "items"), SetScreenVariable("inventory_page", 0), SetScreenVariable("inventory_selected", None)]
+                text "Предметы":
+                    xalign 0.5
+                    yalign 0.5
+                    size 18
+                    font "fonts/Spectral-Medium.ttf"
+                    color "#cbd4da"
+            button:
+                xpos 272
+                ypos 115
+                xsize 164
+                ysize 50
+                padding (0, 0)
+                background "gui/memory_stone/inventory/tab_idle.png"
+                hover_background "gui/memory_stone/inventory/tab_hover.png"
+                selected_background "gui/memory_stone/inventory/tab_selected.png"
+                selected (inventory_tab == "clues")
+                action [SetScreenVariable("inventory_tab", "clues"), SetScreenVariable("inventory_page", 0), SetScreenVariable("inventory_selected", None)]
+                text "Улики":
+                    xalign 0.5
+                    yalign 0.5
+                    size 18
+                    font "fonts/Spectral-Medium.ttf"
+                    color "#cbd4da"
+            button:
+                xpos 446
+                ypos 115
+                xsize 164
+                ysize 50
+                padding (0, 0)
+                background "gui/memory_stone/inventory/tab_idle.png"
+                hover_background "gui/memory_stone/inventory/tab_hover.png"
+                selected_background "gui/memory_stone/inventory/tab_selected.png"
+                selected (inventory_tab == "documents")
+                action [SetScreenVariable("inventory_tab", "documents"), SetScreenVariable("inventory_page", 0), SetScreenVariable("inventory_selected", None)]
+                text "Документы":
+                    xalign 0.5
+                    yalign 0.5
+                    size 18
+                    font "fonts/Spectral-Medium.ttf"
+                    color "#cbd4da"
 
-            hbox:
-                xsize 1496
-                ysize 660
-                spacing 30
+            text "МАТЕРИАЛЫ ДЕЛА":
+                xpos 100
+                ypos 189
+                size 18
+                color "#96a5b0"
+                font "fonts/Spectral-Medium.ttf"
 
-                vbox:
-                    xsize 610
-                    spacing 12
+            # 4 x 3 square item grid. Hovering or clicking updates the evidence sheet on the right.
+            grid 4 3:
+                xpos 116
+                ypos 215
+                spacing 12
+                for slot_index in range(page_size):
+                    if slot_index < len(page_items):
+                        $ evidence_id = page_items[slot_index]
+                        button:
+                            xsize 130
+                            ysize 130
+                            padding (0, 0)
+                            background "gui/memory_stone/inventory/slot_idle.png"
+                            hover_background "gui/memory_stone/inventory/slot_hover.png"
+                            selected_background "gui/memory_stone/inventory/slot_selected.png"
+                            selected (selected_id == evidence_id)
+                            hovered SetScreenVariable("inventory_selected", evidence_id)
+                            action SetScreenVariable("inventory_selected", evidence_id)
+                            fixed:
+                                xsize 130
+                                ysize 130
+                                add ms_evidence_preview(evidence_id):
+                                    xalign 0.5
+                                    yalign 0.5
+                    else:
+                        frame:
+                            xsize 130
+                            ysize 130
+                            padding (0, 0)
+                            background "gui/memory_stone/inventory/slot_empty.png"
+                            null
 
-                    frame:
-                        xsize 610
-                        ysize 344
-                        padding (7, 7)
-                        background Solid("#080f18")
-                        add ms_evidence_preview(evidence_id, large=True):
-                            xalign 0.5
-                            yalign 0.5
+            # Right-hand evidence sheet: enlarged scene photograph, then description directly below.
+            if selected_id:
+                text ms_evidence_catalog[selected_id]["kind"]:
+                    xpos 733
+                    ypos 190
+                    xmaximum 310
+                    size 18
+                    color "#9baab4"
+                    font "fonts/Spectral-Medium.ttf"
+                text ms_evidence_catalog[selected_id]["title"]:
+                    xpos 733
+                    ypos 207
+                    xmaximum 310
+                    size 21
+                    color "#e0e5e8"
+                    font "fonts/Spectral-Medium.ttf"
+                fixed:
+                    xpos 746
+                    ypos 257
+                    xsize 300
+                    ysize 169
+                    add ms_evidence_preview(selected_id, large=True):
+                        xpos 11
+                        ypos 6
+                    add Transform("gui/memory_stone/inventory/detail_photo_frame.png", xysize=(300, 169))
 
-                    text "ГДЕ Я ЭТО НАШЛА" style "ms_inventory_label"
-                    text ms_evidence_catalog[evidence_id]["source"] style "ms_inventory_source"
-
+                text "ОПИСАНИЕ":
+                    xpos 733
+                    ypos 438
+                    size 18
+                    color "#91a1ac"
+                    font "fonts/Spectral-Medium.ttf"
                 viewport:
-                    xsize 856
-                    ysize 660
-                    scrollbars "vertical"
+                    xpos 733
+                    ypos 460
+                    xsize 317
+                    ysize 164
                     mousewheel True
                     draggable True
-                    pagekeys True
-
+                    scrollbars "vertical"
                     vbox:
-                        xsize 856
-                        spacing 13
+                        spacing 8
+                        text ms_evidence_catalog[selected_id]["description"]:
+                            size 18
+                            color "#d0d8dd"
+                            font "fonts/Spectral-Medium.ttf"
+                            line_spacing 2
+                            xmaximum 305
+                        text "ЗАМЕТКИ":
+                            size 18
+                            color "#91a1ac"
+                            font "fonts/Spectral-Medium.ttf"
+                        text ms_evidence_catalog[selected_id]["note"]:
+                            size 18
+                            color "#c2cdd4"
+                            font "fonts/Spectral-Medium.ttf"
+                            line_spacing 2
+                            xmaximum 305
 
-                        text "ЧТО Я ЗАПОМНИЛА" style "ms_inventory_label"
-                        text ms_evidence_catalog[evidence_id]["description"] style "ms_inventory_detail_body"
+                add "gui/memory_stone/inventory/archive_rule.png":
+                    xpos 733
+                    ypos 632
+                    xsize 322
+                    ysize 3
+                text "МЕСТО ОБНАРУЖЕНИЯ":
+                    xpos 733
+                    ypos 642
+                    size 18
+                    color "#91a1ac"
+                    font "fonts/Spectral-Medium.ttf"
+                text ms_evidence_catalog[selected_id]["source"]:
+                    xpos 733
+                    ypos 663
+                    xmaximum 310
+                    size 18
+                    color "#d2dbe0"
+                    font "fonts/Spectral-Medium.ttf"
+            else:
+                text "ПОКА НЕТ МАТЕРИАЛОВ":
+                    xpos 753
+                    ypos 350
+                    xsize 290
+                    text_align 0.5
+                    size 19
+                    color "#a7b3bb"
+                    font "fonts/Spectral-Medium.ttf"
+                text "НАЙДЕННЫЕ ПРЕДМЕТЫ И ДОКУМЕНТЫ ПОЯВЯТСЯ ЗДЕСЬ":
+                    xpos 753
+                    ypos 390
+                    xsize 290
+                    text_align 0.5
+                    size 18
+                    color "#82919a"
+                    font "fonts/Spectral-Medium.ttf"
 
-                        null height 8
-                        add Solid("#657d8c") xsize 856 ysize 1
-                        text "МОИ МЫСЛИ" style "ms_inventory_label"
-                        text ms_evidence_catalog[evidence_id]["note"] style "ms_inventory_detail_note"
+            # Paper-board footer and page controls.
+            text "НАЙДЕНО: [len(ms_evidence_found)] / [len(ms_evidence_order)]":
+                xpos 100
+                ypos 737
+                size 14
+                color "#a4b1b9"
+                font "fonts/Spectral-Medium.ttf"
+            imagebutton:
+                xpos 306
+                ypos 724
+                idle "gui/memory_stone/inventory/arrow_left.png"
+                hover "gui/memory_stone/inventory/arrow_left.png"
+                insensitive "gui/memory_stone/inventory/arrow_left.png"
+                xysize (38, 38)
+                sensitive inventory_page > 0
+                action [SetScreenVariable("inventory_page", max(0, inventory_page - 1)), SetScreenVariable("inventory_selected", None)]
+            text "[inventory_page + 1] / [total_pages]":
+                xpos 356
+                ypos 738
+                xsize 86
+                text_align 0.5
+                size 16
+                color "#d0d9de"
+                font "fonts/Spectral-Medium.ttf"
+            imagebutton:
+                xpos 454
+                ypos 724
+                idle "gui/memory_stone/inventory/arrow_right.png"
+                hover "gui/memory_stone/inventory/arrow_right.png"
+                insensitive "gui/memory_stone/inventory/arrow_right.png"
+                xysize (38, 38)
+                sensitive inventory_page < total_pages - 1
+                action [SetScreenVariable("inventory_page", min(total_pages - 1, inventory_page + 1)), SetScreenVariable("inventory_selected", None)]
 
-            hbox:
-                xsize 1496
-                textbutton "НАЗАД К ЯЧЕЙКАМ" style "ms_inventory_close_button" action Hide("ms_evidence_detail") xalign 1.0
-
-    key "K_ESCAPE" action Hide("ms_evidence_detail")
-
-
-# ---------- Inventory styles ----------
-style ms_inventory_sidebar_heading is gui_text:
-    font gui.interface_text_font
-    size 19
-    color "#c2cfda"
-    outlines [(1, "#07101b", 0, 1)]
-
-style ms_inventory_sidebar_note is gui_text:
-    font gui.interface_text_font
-    size 16
-    color "#9eafbc"
-    xmaximum 210
-    xalign 0.5
-    text_align 0.5
-    line_spacing 4
-
-style ms_inventory_sidebar_stamp is gui_text:
-    font "fonts/Spectral-Medium.ttf"
-    size 13
-    color "#8195a5"
-    outlines [(1, "#07101b", 0, 1)]
-
-style ms_inventory_heading is gui_text:
-    font gui.interface_text_font
-    size 36
-    color "#e4ebee"
-    outlines [(1, "#07101b", 0, 1)]
-
-style ms_inventory_subheading is gui_text:
-    font gui.interface_text_font
-    size 18
-    color "#aebdc7"
-
-style ms_inventory_count_label is gui_text:
-    font gui.interface_text_font
-    size 14
-    color "#8fa6b6"
-
-style ms_inventory_count is gui_text:
-    font gui.interface_text_font
-    size 29
-    color "#e0e8ed"
-
-style ms_inventory_slot_button is button:
-    xsize 250
-    ysize 226
-    padding (10, 6)
-    background "gui/memory_stone/inventory/slot_idle.png"
-    hover_background "gui/memory_stone/inventory/slot_hover.png"
-    selected_background "gui/memory_stone/inventory/slot_selected.png"
-
-style ms_inventory_empty_slot is frame:
-    xsize 250
-    ysize 226
-    padding (0, 0)
-    background "gui/memory_stone/inventory/slot_empty.png"
-
-style ms_inventory_slot_title is gui_text:
-    font gui.interface_text_font
-    size 16
-    color "#e1e8ec"
-    xmaximum 226
-    outlines [(1, "#07101b", 0, 1)]
-
-style ms_inventory_slot_kind is gui_text:
-    font gui.interface_text_font
-    size 10
-    color "#94a7b3"
-    xmaximum 226
-
-style ms_inventory_footer is gui_text:
-    font gui.interface_text_font
-    size 14
-    color "#9aabba"
-
-style ms_inventory_page_label is gui_text:
-    font gui.interface_text_font
-    size 15
-    color "#b8c6ce"
-
-style ms_inventory_page_button is button:
-    xsize 48
-    ysize 42
-    padding (0, 0)
-    background "gui/memory_stone/inventory/page_idle.png"
-    hover_background "gui/memory_stone/inventory/page_hover.png"
-
-style ms_inventory_page_button_text is button_text:
-    font gui.interface_text_font
-    size 28
-    color "#cbd7dd"
-    hover_color "#ffffff"
-    xalign 0.5
-    yalign 0.5
-    text_align 0.5
-
-style ms_inventory_close_button is button:
-    xsize 190
-    ysize 48
-    padding (12, 0)
-    background "gui/memory_stone/buttons/action_secondary_[prefix_]background.png"
-
-style ms_inventory_close_button_text is button_text:
-    font gui.interface_text_font
-    size 16
-    color "#cbd7dd"
-    hover_color "#ffffff"
-    xalign 0.5
-    yalign 0.5
-    text_align 0.5
-
-style ms_inventory_close_x is button:
-    xsize 48
-    ysize 48
-    padding (0, 0)
-    background "gui/memory_stone/inventory/page_idle.png"
-    hover_background "gui/memory_stone/inventory/page_hover.png"
-
-style ms_inventory_close_x_text is button_text:
-    font gui.interface_text_font
-    size 27
-    color "#cbd7dd"
-    hover_color "#ffffff"
-    xalign 0.5
-    yalign 0.5
-    text_align 0.5
-
-style ms_inventory_detail_kind is gui_text:
-    font gui.interface_text_font
-    size 16
-    color "#91a7b5"
-
-style ms_inventory_detail_title is gui_text:
-    font gui.interface_text_font
-    size 32
-    color "#e6edf0"
-    outlines [(1, "#07101b", 0, 1)]
-
-style ms_inventory_label is gui_text:
-    font gui.interface_text_font
-    size 16
-    color "#8fa8b7"
-
-style ms_inventory_source is gui_text:
-    font gui.interface_text_font
-    size 18
-    color "#c5d0d6"
-    xmaximum 590
-    line_spacing 4
-
-style ms_inventory_detail_body is gui_text:
-    font gui.interface_text_font
-    size 22
-    color "#d2dce2"
-    xmaximum 760
-    line_spacing 6
-
-style ms_inventory_detail_note is gui_text:
-    font gui.interface_text_font
-    size 20
-    color "#d7c8a9"
-    xmaximum 760
-    line_spacing 6
+    key "K_ESCAPE" action Hide("ms_evidence_inventory")
