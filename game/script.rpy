@@ -7349,7 +7349,7 @@ label start:
     show loran_2 at size, left with dissolve1
     l "”Во всех смыслах.”"
     hide loran_2 with dissolve1
-
+#хуй
     show gr1 at size, right with dissolve1
     gr "Мы на месте."
     hide gr1
