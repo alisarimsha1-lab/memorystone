@@ -11552,7 +11552,7 @@ label start:
         hide ll1__1 with dissolve1
 
     
-        scene department1 with fade #кэм кабинет чета не нашла
+        scene kam_office with fade 
         stop music fadeout 2.0
         play ambience "police_back2.mp3" volume 0.4 loop
         play music "THE DETECTIVE REED.mp3" volume 0.3 fadein 2.0 fadeout 2.0
@@ -11591,17 +11591,17 @@ label start:
     
         "Кэмерон поднимает глаза от бумаг."
     
-        show k2 at halfsize, right with dissolve1
+        show kam_work2 at halfsize, right with dissolve1
         k "Проснулись."
-        hide k2 with dissolve1
+        hide kam_work2 with dissolve1
     
         show loran_black1 at size, left with dissolve1
         l "Наблюдательный."
         hide loran_black1 with dissolve1
     
-        show k1 at halfsize, right with dissolve1
+        show kam_work1 at halfsize, right with dissolve1
         k "Я рад, что вам удалось хоть немного поспать."
-        hide k1 with dissolve1
+        hide kam_work1 with dissolve1
     
         show loran_black5 at size, left with dissolve1
         l "Видимо, организм решил, что приключений на сегодня достаточно."
@@ -11611,9 +11611,9 @@ label start:
         "Затем поднимается со стула, берет со второго края стола кружку и направляется ко мне."
         "Передо мной появляется стаканчик кофе."
     
-        show k1 at halfsize, right with dissolve1
+        show kam_work1 at halfsize, right with dissolve1
         k "Осторожнее. Горячий."
-        hide k1 with dissolve1
+        hide kam_work1 with dissolve1
     
         show loran_black10 at size, left with dissolve1
         l "Спасибо."
@@ -11625,24 +11625,24 @@ label start:
         l "Вы всегда так гостеприимны к свидетелям?"
         hide loran_black5 with dissolve1
     
-        show k6 at halfsize, right with dissolve1
+        show kam_work6 at halfsize, right with dissolve1
         k "Не припомню, чтобы у меня были свидетели, которые задают столько вопросов."
-        hide k6 with dissolve1
+        hide kam_work6 with dissolve1
     
         show loran_black5 at size, left with dissolve1
         l "Могу попробовать помолчать."
         hide loran_black5 with dissolve1
     
-        show k6 at halfsize, right with dissolve1
+        show kam_work6 at halfsize, right with dissolve1
         k "Это было бы полезно."
-        hide k6 with dissolve1
+        hide kam_work6 with dissolve1
     
         show loran_black3 at size, left with dissolve1
         l "..."
         hide loran_black3 with dissolve1
-        show k5 at halfsize, right with dissolve1
+        show kam_work5 at halfsize, right with dissolve1
         k "..."
-        hide k5 with dissolve1
+        hide kam_work5 with dissolve1
     
         "Он возвращается к столу."
         "Кэмерон снял галстук и повесил его на спинку кресла. Рукава рубашки немного закатаны, ворот расстегнут."
@@ -11664,16 +11664,16 @@ label start:
         show loran_black10 at size, left 
         l "”Но... красивый.”"
         hide loran_black10 with dissolve1
-        show k2 at halfsize, right with dissolve1
+        show kam_work2 at halfsize, right with dissolve1
         k "Так и будете пялиться?"
-        hide k2 with dissolve1
+        hide kam_work2 with dissolve1
         show loran_black5 at size, left 
         l "А нельзя?"
         hide loran_black5 with dissolve1
 #смех кэм
-        show k5 at halfsize, right with dissolve1
+        show kam_work5 at halfsize, right with dissolve1
         k "..."
-        hide k5 with dissolve1
+        hide kam_work5 with dissolve1
         "Я отвожу глаза от его профиля и делаю еще один глоток."
         "Кэмерон переворачивает страницу, берет ручку и что-то записывает на полях."
         "На этот раз он несколько секунд изучает написанное, после чего перечитывает предыдущую страницу и только тогда закрывает папку."
@@ -11682,9 +11682,9 @@ label start:
         l "Вы всегда так работаете?"
         hide loran_black2 with dissolve1
     
-        show k1 at halfsize, right with dissolve1
+        show kam_work1 at halfsize, right with dissolve1
         k "Как?"
-        hide k1 with dissolve1
+        hide kam_work1 with dissolve1
     
         show loran_black5 at size, left with dissolve1
         l "Будто от того, насколько ровно лежат бумаги, зависит чья-то жизнь."
@@ -11692,9 +11692,9 @@ label start:
     
         "Он бросает короткий взгляд на стопку документов."
     
-        show k6 at halfsize, right with dissolve1
+        show kam_work6 at halfsize, right with dissolve1
         k "Мне так легче найти нужный файл."
-        hide k6 with dissolve1
+        hide kam_work6 with dissolve1
     
         show loran_black5 at size, left with dissolve1
         l "Никогда не пробовали складывать их в случайном порядке? Для разнообразия."
@@ -11714,25 +11714,25 @@ label start:
         l "А здесь, оказывается, умеют праздновать."
         hide loran_black1 with dissolve1
     
-        show k1 at halfsize, right with dissolve1
+        show kam_work1 at halfsize, right with dissolve1
         k "Что?"
-        hide k1 with dissolve1
+        hide kam_work1 with dissolve1
     
         show loran_black2 at size, left with dissolve1
-        l "Хэллоуин. Весь город украшен."
+        l "Хэллоуин. Весь город украшают."
         hide loran_black2 with dissolve1
     
-        show k5 at halfsize, right with dissolve1
-        k "Да. В этом году администрация особенно постаралась."
-        hide k5 with dissolve1
+        show kam_work5 at halfsize, right with dissolve1
+        k "Да. В этом году администрация особенно стараются."
+        hide kam_work5 with dissolve1
     
         show loran_black5 at size, left with dissolve1
         l "Даже тыквы у полицейского участка. Неожиданно."
         hide loran_black5 with dissolve1
     
-        show k2 at halfsize, right with dissolve1
+        show kam_work6 at halfsize, right with dissolve1
         k "Не думаю, что они представляют угрозу общественной безопасности."
-        hide k2 with dissolve1
+        hide kam_work6 with dissolve1
     
         show loran_black5 at size, left with dissolve1
         l "Не зарекайтесь. Выглядят подозрительно."
@@ -11742,7 +11742,7 @@ label start:
     
         "Несколько секунд просто смотрю на улицу."
     
-        "Люди куда-то идут, смеются, торопятся по своим делам. Для них сегодняшний вечер ничем не отличается от любого другого праздничного вечера."
+        "Люди куда-то идут, смеются, торопятся по своим делам. Для них сегодняшний день ничем не отличается от любого другого праздничного вечера."
     
         "А я сижу в полицейском участке с человеком, который еще несколько часов назад держал меня в объятиях."
     
@@ -11756,25 +11756,25 @@ label start:
     
         "Кэмерон продолжает заниматься бумагами, но, похоже, замечает мое движение."
     
-        show k1 at halfsize, right with dissolve1
+        show kam_work1 at halfsize, right with dissolve1
         k "Не трогайте."
-        hide k1 with dissolve1
+        hide kam_work1 with dissolve1
     
         show loran_black6 at size, left with dissolve1
         l "Я только смотрю."
         hide loran_black6 with dissolve1
     
-        show k2 at halfsize, right with dissolve1
+        show kam_work2 at halfsize, right with dissolve1
         k "Тогда смотрите, не снимая ничего с доски."
-        hide k2 with dissolve1
+        hide kam_work2 with dissolve1
     
         show loran_black1 at size, left with dissolve1
         l "Вы всегда такой подозрительный?"
         hide loran_black1 with dissolve1
     
-        show k6 at halfsize, right with dissolve1
+        show kam_work6 at halfsize, right with dissolve1
         k "Профессиональная деформация."
-        hide k6 with dissolve1
+        hide kam_work6 with dissolve1
     
         "Я хмыкаю и отхожу от стены."
     
@@ -11790,9 +11790,9 @@ label start:
         l "Что?"
         hide loran_black7 with dissolve1
     
-        show k2 at halfsize, right with dissolve1
+        show kam_work2 at halfsize, right with dissolve1
         k "Документы."
-        hide k2 with dissolve1
+        hide kam_work2 with dissolve1
     
         "Он указывает взглядом на мою руку."
     
@@ -11800,9 +11800,9 @@ label start:
         l "А. Простите. Не знала, что они настолько важные."
         hide loran_black6 with dissolve1
     
-        show k2 at halfsize, right with dissolve1
+        show kam_work2 at halfsize, right with dissolve1
         k "Это материалы дела."
-        hide k2 with dissolve1
+        hide kam_work2 with dissolve1
     
         "Я убираю руку. Кэмерон тут же забирает папку, выравнивает ее относительно остальных и возвращает на прежнее место."
     
@@ -11822,9 +11822,9 @@ label start:
     
         "Он поднимает глаза, встречаясь со мной взглядом."
     
-        show k1 at halfsize, right with dissolve1
+        show kam_work1 at halfsize, right with dissolve1
         k "Я знаю."
-        hide k1 with dissolve1
+        hide kam_work1 with dissolve1
     
         show loran_black6 at size, left with dissolve1
         l "И это все?"
@@ -11832,20 +11832,20 @@ label start:
     
         "Детектив медленно откладывает ручку."
     
-        show k2 at halfsize, right with dissolve1
+        show kam_work2 at halfsize, right with dissolve1
         k "Я разберусь с этим. Обещаю."
-        hide k2 with dissolve1
+        hide kam_work2 with dissolve1
     
         show loran_black6 at size, left with dissolve1
         l "Когда?"
         hide loran_black6 with dissolve1
     
-        show k1 at halfsize, right with dissolve1
+        show kam_work1 at halfsize, right with dissolve1
         k "Как только получу результаты осмотра и поговорю с сотрудниками."
-        hide k1
-        show k2 at halfsize
+        hide kam_work1
+        show kam_work2 at halfsize
         k "А сейчас мне нужно закончить другое дело, мисс Бахман."
-        hide k2 with dissolve1
+        hide kam_work2 with dissolve1
     
         "Я замираю."
     
@@ -11855,9 +11855,9 @@ label start:
         l "Опять?"
         hide loran_black6 with dissolve1
     
-        show k1 at halfsize, right with dissolve1
+        show kam_work1 at halfsize, right with dissolve1
         k "Что?"
-        hide k1 with dissolve1
+        hide kam_work1 with dissolve1
     
         show loran_black3 at size, left with dissolve1
         l "Мисс Бахман."
@@ -11870,9 +11870,9 @@ label start:
         l "Говорил, что все будет хорошо. А теперь опять это."
         hide loran_6 with dissolve1
     
-        show k4 at halfsize, right with dissolve1
+        show kam_work2 at halfsize, right with dissolve1
         k "Лоран..."
-        hide k4 with dissolve1
+        hide kam_work2 with dissolve1
     
         show loran_black3 at size, left with dissolve1
         l "Что?"
@@ -11881,25 +11881,25 @@ label start:
     
         "Кэмерон медленно выдыхает, проводит ладонью по лицу и снова опускает взгляд."
     
-        show k3 at halfsize, right with dissolve1
+        show kam_work6 at halfsize, right with dissolve1
         k "Я на работе."
-        hide k3 with dissolve1
+        hide kam_work6 with dissolve1
     
         show loran_black3 at size, left with dissolve1
         l "Я заметила."
         hide loran_black3 with dissolve1
     
-        show k2 at halfsize, right with dissolve1
+        show kam_work2 at halfsize, right with dissolve1
         k "И стараюсь придерживаться работы. У меня есть несколько вещей, которые нужно проверить, прежде чем я смогу дать вам какие-либо ответы."
-        hide k2 with dissolve1
+        hide kam_work2 with dissolve1
     
         show loran_black6 at size, left with dissolve1
         l "Мне не нужны ответы на все вопросы."
         hide loran_black6 with dissolve1
     
-        show k2 at halfsize, right with dissolve1
+        show kam_work2 at halfsize, right with dissolve1
         k "Тогда что вам нужно?"
-        hide k2 with dissolve1
+        hide kam_work2 with dissolve1
     
         "Я открываю рот, но на секунду не нахожу подходящих слов."
         "И это бесит еще сильнее."
@@ -11908,9 +11908,9 @@ label start:
         l "Может, хотя бы перестать разговаривать со мной так, будто мы едва знакомы?"
         hide loran_black3 with dissolve1
     
-        show k2 at halfsize, right with dissolve1
+        show kam_work2 at halfsize, right with dissolve1
         k "Я не разговариваю с вами как с незнакомкой."
-        hide k2 with dissolve1
+        hide kam_work2 with dissolve1
     
         show loran_black6 at size, left with dissolve1
         l "Да ну?"
@@ -11918,9 +11918,9 @@ label start:
     
         "Его челюсть заметно напрягается."
     
-        show k3 at halfsize, right with dissolve1
+        show kam_work6 at halfsize, right with dissolve1
         k "Лоран, я не могу просто отложить все дела и заниматься тем, что вы сейчас чувствуете."
-        hide k3 with dissolve1
+        hide kam_work6 with dissolve1
     
         "В кабинете становится тихо."
     
@@ -11932,9 +11932,9 @@ label start:
         l "Понятно."
         hide loran_black1 with dissolve1
     
-        show k2 at halfsize, right with dissolve1
+        show kam_work2 at halfsize, right with dissolve1
         k "Я не это имел в виду."
-        hide k2 with dissolve1
+        hide kam_work2 with dissolve1
     
         show loran_black1 at size, left with dissolve1
         l "Нет, все в порядке."
@@ -11942,16 +11942,16 @@ label start:
     
         "Я отступаю от стола."
     
-        show k2 at halfsize, right with dissolve1
+        show kam_work2 at halfsize, right with dissolve1
         k "Вы всегда так делаете?"
-        hide k2 with dissolve1
+        hide kam_work2 with dissolve1
         show loran_black3 at size, left with dissolve1
         l "?"
         hide loran_black3 with dissolve1
     
-        show k6 at halfsize, right with dissolve1
+        show kam_work6 at halfsize, right with dissolve1
         k "Придумываете за людей ответ, а потом злитесь на него?"
-        hide k6 with dissolve1
+        hide kam_work6 with dissolve1
     
         "На несколько секунд я просто смотрю на него."
     
@@ -11962,10 +11962,8 @@ label start:
         hide loran_black6 with dissolve1
     
         "Я забираю со спинки стула свою куртку."
-    
-        show k3 at halfsize, right with dissolve1
+
         k "Лоран."
-        hide k3 with dissolve1
     
         "Я даже не оборачиваюсь."
     
@@ -11977,7 +11975,7 @@ label start:
     
         stop ambience fadeout 1.0
     
-        scene cityday with fade
+        scene cityday_hell with fade
     
         "Холодный воздух встречает меня на улице."
     
@@ -12036,9 +12034,9 @@ label start:
         l "”Так. Погодите-ка...”"
         hide loran_1 with dissolve1
     
-        show ulia at size, right with dissolve1
+        show ulia_ at size, right with dissolve1
         "    Джулия" "..."
-        hide ulia with dissolve1
+        hide ulia_ with dissolve1
     
         show loran_6 at size, left with dissolve1
         l "”Черт. Только не она.”"
@@ -12320,7 +12318,7 @@ label start:
         l "”Пусть попереживает.”"
         hide loran_3 with dissolve1
     
-        scene citynight2 with fade
+        scene cityday_hell2 with fade
     
         "Мы едем по улицам Мемори Стоун."
     
@@ -12328,152 +12326,94 @@ label start:
     
         "Джулия ведет машину одной рукой, а другой время от времени набирает номера и ругается."
     
-        show ulia at size, right with dissolve1
         " Джулия" "Ты вообще любишь Хэллоуин?"
-        hide ulia with dissolve1
-    
-        show loran_1 at size, left with dissolve1
+
         l "Да."
-        hide loran_1 with dissolve1
     
         "Я поворачиваюсь к окну, разглядывая очередную витрину."
     
-        show loran_2 at size, left with dissolve1
         l "Пожалуй, это один из моих любимых праздников."
-        hide loran_2 with dissolve1
     
-        show ulia at size, right with dissolve1
         " Джулия" "Серьезно?"
-        hide ulia with dissolve1
-    
-        show loran_1 at size, left with dissolve1
+
         l "А что?"
-        hide loran_1 with dissolve1
     
-        show ulia at size, right with dissolve1
         " Джулия" "Не знаю. Просто ты выглядишь не как человек, который собирается отмечать."
-        hide ulia with dissolve1
-    
-        show loran_5 at size, left with dissolve1
+
         l "А как должен выглядеть человек, который собирается отмечать Хэллоуин?"
-        hide loran_5 with dissolve1
-    
-        show ulia at size, right with dissolve1
+
         " Джулия" "Ну... хотя бы немного счастливее."
-        hide ulia with dissolve1
-    
-        show loran_6 at size, left with dissolve1
+
         l "Буду иметь в виду."
-        hide loran_6 with dissolve1
     
         "Джулия улыбается, а затем поворачивает на другую улицу."
-    
-        show ulia at size, right with dissolve1
+
         " Джулия" "У нас сегодня будет небольшое мероприятие. Музыка, костюмы, конкурсы, вся эта праздничная ерунда."
         " Джулия" "Я должна там появиться хотя бы ненадолго."
-        hide ulia with dissolve1
     
-        show loran_1 at size, left with dissolve1
         l "Звучит неплохо."
-        hide loran_1 with dissolve1
-    
-        show ulia at size, right with dissolve1
+
         " Джулия" "Так поехали со мной."
-        hide ulia with dissolve1
     
         "Я поворачиваю голову."
-    
-        show loran_7 at size, left with dissolve1
+
         l "И что мне там делать?"
-        hide loran_7 with dissolve1
-    
-        show ulia at size, right with dissolve1
+
         " Джулия" "Не знаю, веселиться? Знакомиться?"
-        hide ulia with dissolve1
-    
-        show loran_6 at size, left with dissolve1
+
         l "У меня нет костюма."
-        hide loran_6 with dissolve1
     
         "Джулия на секунду задумывается."
-    
-        show ulia at size, right with dissolve1
+
         " Джулия" "И что?"
-        hide ulia with dissolve1
-    
-        show loran_7 at size, left with dissolve1
+ 
         l "Как ты себе представляешь Хэллоуин без костюма?"
-        hide loran_7 with dissolve1
     
-        show ulia at size, right with dissolve1
         " Джулия" "Ты права."
         " Джулия" "Но у меня дома кое-что осталось с прошлых праздников. Можно посмотреть."
-        hide ulia with dissolve1
     
         "Я поворачиваюсь к ней всем корпусом."
-    
-        show loran_7 at size, left with dissolve1
+
         l "Подожди."
         l "Ты сейчас предлагаешь мне поехать к тебе домой?"
-        hide loran_7 with dissolve1
-    
-        show ulia at size, right with dissolve1
+
         " Джулия" "Да."
-        hide ulia with dissolve1
     
         "Она отвечает так просто, будто предложила зайти в ближайший магазин."
     
-        show loran_6 at size, left with dissolve1
         l "Мы знакомы минут десять."
-        hide loran_6 with dissolve1
-    
-        show ulia at size, right with dissolve1
+
         " Джулия" "Одиннадцать, если считать разговор про юбку."
-        hide ulia with dissolve1
     
         "Я недоверчиво смотрю на нее."
-    
-        show loran_1 at size, left with dissolve1
+
         l "Не знаю... Вдруг я убийца?"
-        hide loran_1 with dissolve1
-    
-        show ulia at size, right with dissolve1
+
         " Джулия" "Ну, значит и костюм мне не понадобится."
-        hide ulia with dissolve1
-    
-        show loran_7 at size, left with dissolve1
+
         l "..."
-        hide loran_7 with dissolve1
-    
+
         "Джулия пожимает плечами."
-    
-        show ulia at size, right with dissolve1
+
         " Джулия" "Не каждый день встречаю девушку, которая сидит одна на ступеньках закрытой аптеки в Хэллоуин."
         " Джулия" "К тому же ты вроде нормальная."
-        hide ulia with dissolve1
-    
-        show loran_5 at size, left with dissolve1
+
         l "Вроде?"
-        hide loran_5 with dissolve1
-    
-        show ulia at size, right with dissolve1
+
         " Джулия" "Ну, я тебя пока не проверяла."
-        hide ulia with dissolve1
     
         "Я тихо смеюсь."
     
         "Это странно. Я не помню, когда в последний раз так легко разговаривала с женщиной, которую почти не знаю."
-    
-        show loran_2 at size, left with dissolve1
+
         l "”Что ж. Кажется, вечер начинает приобретать хоть какой-то смысл.”"
-        hide loran_2 with dissolve1
     
         "Машина сворачивает с главной улицы."
     
         "За окном становится тише. Праздничные огни остаются позади, сменяясь редкими фонарями и невысокими домами."
     
         "Джулия сбавляет скорость и паркуется у небольшого дома."
-    
+        scene ulia_houseday with fade
         "Она выключает двигатель, забирает папку с пассажирского сиденья и поворачивается ко мне."
     
         show ulia at size, right with dissolve1
@@ -12613,13 +12553,11 @@ label start:
     
         "Она подходит к столу, освобождает место от журналов и садится на край кровати."
     
-        "Я замечаю небольшую фотографию в рамке."
-    
-        "На ней — группа школьников. Все стоят в несколько неровных рядов перед каким-то зданием."
+        "Я замечаю фотографии на стене."
     
         "Среди них я узнаю Джулию."
     
-        "На фотографии она выглядит заметно моложе. Аккуратная прическа, большие очки и стопка книг, прижатая к груди."
+        "На фотографии она выглядит заметно моложе. Аккуратная прическа, большие очки."
     
         show loran_black7 at size, left with dissolve1
         l "Это ты?"
@@ -12639,8 +12577,6 @@ label start:
         " Джулия" "Я была ботаничкой."
         " Джулия" "Причем самой банальной. Книги, хорошие оценки, библиотека на переменах. Полный комплект."
         hide ulia with dissolve1
-    
-        "Она забирает у меня фотографию."
     
         show loran_black5 at size, left with dissolve1
         l "Не вижу ничего криминального."
@@ -12846,7 +12782,6 @@ label start:
         hide ulia with dissolve1
     
         "Мы снова ненадолго замолкаем."
-        #вкинуть что а вам работница не нужна если что. а резюме есть. не. ну лан позуй рук не хватает бушь помщницей. 
         "Я смотрю на фотографию, затем на книжные полки. На столе замечаю старую коробку с канцелярией, рядом лежат какие-то открытки."
     
         show loran_black2 at size, left with dissolve1
@@ -12991,7 +12926,6 @@ label start:
         "Через некоторое она возвращается."
     
         "Джулия уже успела переодеться в костюм Клеопатры, что ей довольно шло, и теперь рассматривает меня с таким видом, будто перед ней находится незаконченная картина."
-            #джул клеопатра?
         show ulia_hell at size, right with dissolve1
         "    Джулия" "О..."
         "    Джулия" "Я была права."
@@ -13005,7 +12939,6 @@ label start:
     
         "Джулия придвигает к себе небольшую косметичку и выкладывает на стол несколько кистей, карандаш и помаду."
     
-        # CG: Джулия начинает наносить макияж Лоран.
         scene cut_dracula_makeup with fade
     
         "Она убирает волосы с моего лица и внимательно рассматривает отражение."
@@ -13170,8 +13103,7 @@ label start:
         show ulia_hell at size, right with dissolve1
         "    Джулия" "А теперь смотри."
         hide ulia_hell with dissolve1
-    
-        # Финальная CG: Лоран полностью одета и накрашена, отражение в зеркале.
+ 
         scene cut_dracula_mirror with fade
     
         "Я смотрю на отражение."
@@ -13243,9 +13175,7 @@ label start:
         l "Убедительно."
         hide l_dracula1 with dissolve1
     
-        "Мы выходим из комнаты и направляемся к входной двери."
-    
-        scene ulia_house_night with fade
+        scene ulia_house with fade
     
         "Джулия запирает дверь, проверяет ключи и спускается по ступенькам."
     
@@ -13267,12 +13197,11 @@ label start:
     
         "Впервые за долгое время я действительно хочу туда попасть."
     
-        scene citynight2 with fade
+        scene citynight_hell with fade
     
         "Машина трогается с места."
     
-        "Мемори Стоун медленно проплывает за окном, украшенный к празднику,
-        которого я едва не лишилась сегодня вечером."
+        "Мемори Стоун медленно проплывает за окном, украшенный к празднику, которого я едва не лишилась сегодня вечером."
 
 
 
