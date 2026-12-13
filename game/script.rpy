@@ -7350,13 +7350,13 @@ label start:
     l "”Во всех смыслах.”"
     hide loran_2 with dissolve1
 
-    show gr_1 at size, right with dissolve1
+    show gr1 at size, right with dissolve1
     gr "Мы на месте."
-    hide gr_1
-    show gr_2 at size, right
+    hide gr1
+    show gr2 at size, right
     gr "У тебя минут двадцать от силы."
     gr "Тревога отключена. Охранник начал обход другого крыла."
-    hide gr_2 with dissolve1
+    hide gr2 with dissolve1
 
     "Я выскальзываю из машины."
     "Грейв остается за рулем, как невидимый наблюдатель. Его голос в ухе сейчас — единственная нить, связывающая с реальностью."
@@ -7557,25 +7557,25 @@ label start:
     "Я откидываюсь на сиденье, пытаясь перевести дух."
     "Сердце колотится, как сумасшедшее."
 
-    show gr_5 at size, right with dissolve1
+    show gr5 at size, right with dissolve1
     gr "Ну что, впечатляет?"
-    hide gr_5 with dissolve1
+    hide gr5 with dissolve1
 
     show loran_7 at size, left with dissolve1
     l "Ты сумасшедший. В этом не было необходимости."
     hide loran_7 with dissolve1
 
-    show gr_3 at size, right with dissolve1
+    show gr3 at size, right with dissolve1
     gr "Неблагодарная."
-    hide gr_3 with dissolve1
+    hide gr3 with dissolve1
     scene bg motel1 with fade
     "Когда машина наконец останавливается, и Грейв глушит двигатель возле нашего мотеля, я осознаю, что у меня не осталось сил даже выйти."
     "Мужчина выходит первым, обходя капот, и открывает мою дверь."
 
-    show gr3 at size, right with dissolve1
+    show gr1 at size, right with dissolve1
     gr "Ну же, солдат, вставай."
     gr "Война на сегодня окончена."
-    hide gr3 with dissolve1
+    hide gr1 with dissolve1
 
     "Он протягивает руку, чтобы помочь мне выйти." 
     "Мои ноги подкашиваются, и я на мгновение опираюсь на его плечо, чтобы не упасть."
