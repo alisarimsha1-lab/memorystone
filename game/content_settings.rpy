@@ -1,4 +1,4 @@
-﻿# Настройки содержания Memorial Stone.
+# Настройки содержания Memorial Stone.
 # Эти параметры сохраняются между запусками игры.
 
 default persistent.ms_content_allow_profanity = True
@@ -154,6 +154,7 @@ init -100 python:
             return
         setattr(persistent, field, bool(value))
         renpy.save_persistent()
+        renpy.restart_interaction()
 
     def ms_finish_content_setup():
         persistent.ms_content_setup_done = True
@@ -175,14 +176,14 @@ screen ms_content_option_card(number, heading, question, note, option,current_va
         padding (1, 1)
 
         frame:
-            xfill True
-            yfill True
+            xsize card_width - 2
+            ysize card_height - 2
             background Solid("#0b1722f2")
             padding (28, 25)
 
             vbox:
-                xfill True
-                yfill True
+                xsize card_width - 58
+                ysize card_height - 52
                 spacing 15
 
                 hbox:
@@ -248,7 +249,7 @@ screen ms_content_settings_body(first_run=False):
             spacing 22
 
             vbox:
-                xfill True
+                xsize 1380
                 spacing 10
 
                 text _("ПЕРЕД НАЧАЛОМ") style "ms_content_header"
@@ -298,7 +299,7 @@ screen ms_content_settings_body(first_run=False):
 
     else:
         vbox:
-            xfill True
+            xsize 1470
             spacing 22
 
             text _("Выберите, какие элементы содержания вы хотите видеть во время игры.") style "ms_content_intro_settings"

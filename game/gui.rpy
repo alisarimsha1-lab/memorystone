@@ -59,13 +59,13 @@ define gui.interface_text_color = '#ffffff'
 ## Шрифты и их размеры #########################################################
 
 ## Шрифт, используемый внутриигровым текстом.
-define gui.text_font = "Glanz.otf"
+define gui.text_font = "fonts/Spectral-Regular.ttf"
 
 ## Шрифт, используемый именами персонажей.
-define gui.name_text_font = "Glanz.otf"
+define gui.name_text_font = "fonts/Spectral-Regular.ttf"
 
 ## Шрифт, используемый текстом вне игры.
-define gui.interface_text_font = "Glanz.otf"
+define gui.interface_text_font = "fonts/Spectral-Regular.ttf"
 
 ## Размер нормального текста диалога.
 define gui.text_size = 30
@@ -244,7 +244,7 @@ define config.thumbnail_height = 216
 
 ## Количество колонок и рядов в таблице слотов.
 define gui.file_slot_cols = 3
-define gui.file_slot_rows = 2
+define gui.file_slot_rows = 3
 
 
 ## Позиционирование и Интервалы ################################################
@@ -283,7 +283,8 @@ define gui.slot_spacing = 15
 ## Позиция текста главного меню.
 define gui.main_menu_text_xalign = 1.0
 
-
+style default:
+    kerning -1
 ## Рамки #######################################################################
 ##
 ## Эти переменные контролируют вид рамок, содержащих компоненты

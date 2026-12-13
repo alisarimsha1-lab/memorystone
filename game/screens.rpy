@@ -1,4 +1,4 @@
-﻿################################################################################
+################################################################################
 ## Инициализация
 ################################################################################
 
@@ -243,8 +243,6 @@ style choice_button_text is default:
 ## внеигровым меню.
 
 screen quick_menu():
-
-    ## Горячая клавиша архива улик.
     key "i" action ShowMenu("ms_evidence_inventory")
 
     ## Гарантирует, что оно появляется поверх других экранов.
@@ -257,8 +255,6 @@ screen quick_menu():
             style "quick_menu"
 
             textbutton _("Назад") action Rollback()
-            textbutton _("История") action ShowMenu('history')
-            textbutton _("Улики [len(ms_evidence_found)]") action ShowMenu("ms_evidence_inventory")
             textbutton _("Пропуск") action Skip() alternate Skip(fast=True, confirm=True)
             textbutton _("Авто") action Preference("auto-forward", "toggle")
             textbutton _("Сохранить") action ShowMenu('save')
@@ -281,6 +277,7 @@ style quick_button_text is button_text
 style quick_menu:
     xalign 0.5
     yalign 1.0
+    yoffset 15
 
 style quick_button:
     properties gui.button_properties("quick_button")
@@ -427,7 +424,7 @@ style main_menu_version:
 ## экран предназначен для использования с одним или несколькими дочерними
 ## элементами, которые трансклюдируются (помещаются) внутрь него.
 
-screen game_menu(title, scroll=None, yinitial=0.0, spacing=0):
+screen game_menu(title, scroll=None, yinitial=0.0, spacing=0, show_navigation=True):
 
     style_prefix "game_menu"
 
@@ -441,27 +438,33 @@ screen game_menu(title, scroll=None, yinitial=0.0, spacing=0):
 
         hbox:
 
-            ## Резервирует пространство для навигации.
-            frame:
-                style "game_menu_navigation_frame"
+            if show_navigation:
+                frame:
+                    style "game_menu_navigation_frame"
 
             frame:
-                style "game_menu_content_frame"
+                if show_navigation:
+                    style "game_menu_content_frame"
+                else:
+                    style "game_menu_content_frame_wide"
 
                 if scroll == "viewport":
 
                     viewport:
+                        if show_navigation:
+                            style "game_menu_viewport"
+                        else:
+                            style "game_menu_viewport_wide"
+
                         yinitial yinitial
                         scrollbars "vertical"
                         mousewheel True
                         draggable True
                         pagekeys True
-
                         side_yfill True
 
                         vbox:
                             spacing spacing
-
                             transclude
 
                 elif scroll == "vpgrid":
@@ -469,26 +472,25 @@ screen game_menu(title, scroll=None, yinitial=0.0, spacing=0):
                     vpgrid:
                         cols 1
                         yinitial yinitial
-
                         scrollbars "vertical"
                         mousewheel True
                         draggable True
                         pagekeys True
-
                         side_yfill True
-
                         spacing spacing
-
                         transclude
 
                 else:
-
                     transclude
 
-    use navigation
+    if show_navigation:
+        use navigation
 
     textbutton _("Вернуться"):
-        style "return_button"
+        if show_navigation:
+            style "return_button"
+        else:
+            style "return_button_wide"
 
         action Return()
 
@@ -1554,7 +1556,6 @@ screen quick_menu():
             textbutton _("Назад") action Rollback()
             textbutton _("Пропуск") action Skip() alternate Skip(fast=True, confirm=True)
             textbutton _("Авто") action Preference("auto-forward", "toggle")
-            textbutton _("Улики") action ShowMenu("ms_evidence_inventory")
             textbutton _("Меню") action ShowMenu()
 
 

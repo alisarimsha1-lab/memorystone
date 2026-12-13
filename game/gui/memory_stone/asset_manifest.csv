@@ -38,3 +38,24 @@ decor/butterfly_specimen.png,rosary,"(996, 859, 140, 116)",188x164,0,Whole butte
 decor/paper_tape_fragments.png,rosary,"(1108, 926, 106, 67)",154x115,0,Whole torn-paper/tape accent.
 decor/round_cross_seal.png,gothic,"(1404, 540, 66, 65)",114x113,0,Whole circular cross seal.
 decor/polaroid_evidence_stack.png,gothic,"(34, 475, 531, 357)",579x405,0,Whole layered Polaroid and evidence-paper stack for archive screens.
+inventory/items/ambulance_form.png,generated item sprite sheet,isolated object crop,512x512,0,Transparent item icon for evidence inventory grid; dynamic title remains in Ren'Py.
+inventory/items/blueprints.png,generated item sprite sheet,isolated object crop,512x512,0,Transparent item icon for evidence inventory grid; dynamic title remains in Ren'Py.
+inventory/items/body_chart.png,generated item sprite sheet,isolated object crop,512x512,0,Transparent item icon for evidence inventory grid; dynamic title remains in Ren'Py.
+inventory/items/case_folder.png,generated item sprite sheet,isolated object crop,512x512,0,Transparent item icon for evidence inventory grid; dynamic title remains in Ren'Py.
+inventory/items/denim_fragment.png,generated item sprite sheet,isolated object crop,512x512,0,Transparent item icon for evidence inventory grid; dynamic title remains in Ren'Py.
+inventory/items/dna_sample.png,generated item sprite sheet,isolated object crop,512x512,0,Transparent item icon for evidence inventory grid; dynamic title remains in Ren'Py.
+inventory/items/doctor_note.png,generated item sprite sheet,isolated object crop,512x512,0,Transparent item icon for evidence inventory grid; dynamic title remains in Ren'Py.
+inventory/items/dossier.png,generated item sprite sheet,isolated object crop,512x512,0,Transparent item icon for evidence inventory grid; dynamic title remains in Ren'Py.
+inventory/items/empty_bottle.png,generated item sprite sheet,isolated object crop,512x512,0,Transparent item icon for evidence inventory grid; dynamic title remains in Ren'Py.
+inventory/items/family_photo.png,generated item sprite sheet,isolated object crop,512x512,0,Transparent item icon for evidence inventory grid; dynamic title remains in Ren'Py.
+inventory/items/identity_documents.png,generated item sprite sheet,isolated object crop,512x512,0,Transparent item icon for evidence inventory grid; dynamic title remains in Ren'Py.
+inventory/items/letters.png,generated item sprite sheet,isolated object crop,512x512,0,Transparent item icon for evidence inventory grid; dynamic title remains in Ren'Py.
+inventory/items/medical_form.png,generated item sprite sheet,isolated object crop,512x512,0,Transparent item icon for evidence inventory grid; dynamic title remains in Ren'Py.
+inventory/items/medical_report.png,generated item sprite sheet,isolated object crop,512x512,0,Transparent item icon for evidence inventory grid; dynamic title remains in Ren'Py.
+inventory/items/photo_cell.png,generated item sprite sheet,isolated object crop,512x512,0,Transparent item icon for evidence inventory grid; dynamic title remains in Ren'Py.
+inventory/items/police_credentials.png,generated item sprite sheet,isolated object crop,512x512,0,Transparent item icon for evidence inventory grid; dynamic title remains in Ren'Py.
+inventory/items/powder_vial.png,generated item sprite sheet,isolated object crop,512x512,0,Transparent item icon for evidence inventory grid; dynamic title remains in Ren'Py.
+inventory/items/printed_note.png,generated item sprite sheet,isolated object crop,512x512,0,Transparent item icon for evidence inventory grid; dynamic title remains in Ren'Py.
+inventory/items/school_photo.png,generated item sprite sheet,isolated object crop,512x512,0,Transparent item icon for evidence inventory grid; dynamic title remains in Ren'Py.
+inventory/items/toxicology_tube.png,generated item sprite sheet,isolated object crop,512x512,0,Transparent item icon for evidence inventory grid; dynamic title remains in Ren'Py.
+inventory/items/vhs_tape.png,generated item sprite sheet,isolated object crop,512x512,0,Transparent item icon for evidence inventory grid; dynamic title remains in Ren'Py.
