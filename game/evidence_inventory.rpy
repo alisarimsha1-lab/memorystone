@@ -297,7 +297,7 @@ init python:
     def ms_add_journal(entry_id):
         """Unlock a personal diary entry once; unrelated to evidence collection."""
         if entry_id not in store.ms_journal_entries:
-            renpy.log("Unknown Memorial Stone journal entry: {}".format(entry_id))
+            renpy.log("Unknown Memory Stone journal entry: {}".format(entry_id))
             return
         if entry_id not in store.ms_journal_found:
             store.ms_journal_found.append(entry_id)
@@ -308,7 +308,7 @@ init python:
         found = store.ms_evidence_found
 
         if evidence_id not in catalog:
-            renpy.log("Unknown Memorial Stone evidence id: {}".format(evidence_id))
+            renpy.log("Unknown Memory Stone evidence id: {}".format(evidence_id))
             return
 
         if evidence_id not in found:
@@ -343,7 +343,6 @@ init 20 python:
         config.overlay_screens.append("ms_inventory_launcher")
 
 
-# Inventory access: I key or the backpack icon already used by the project.
 screen ms_inventory_launcher():
     zorder 120
     if not main_menu and renpy.get_screen("game_menu") is None and renpy.get_screen("ms_evidence_inventory") is None:
@@ -360,22 +359,24 @@ screen ms_inventory_launcher():
 screen ms_evidence_inventory():
     modal True
     zorder 220
+
     default inventory_tab = "evidence"
     default inventory_page = 0
     default inventory_selected = None
     default journal_selected = None
 
-    $ page_size = 12
+    $ page_size = 6
     $ filtered_items = ms_evidence_filtered_ids()
     $ total_pages = max(1, (len(filtered_items) + page_size - 1) // page_size)
+
     if inventory_page >= total_pages:
         $ inventory_page = total_pages - 1
+
     $ page_items = ms_evidence_page_ids(inventory_page, page_size)
     $ selected_id = inventory_selected if inventory_selected in page_items else (page_items[0] if page_items else None)
     $ journal_items = [eid for eid in ms_journal_order if eid in ms_journal_found]
     $ journal_selected_id = journal_selected if journal_selected in journal_items else (journal_items[-1] if journal_items else None)
 
-    # The game remains visible beneath a dark veil; the board itself stays compact and centered.
     add Solid("#050910c9")
 
     frame:
@@ -395,19 +396,21 @@ screen ms_evidence_inventory():
                 ypos 91
                 xsize 42
                 ysize 42
-                text_size 32
-                text_font "fonts/Spectral-Medium.ttf"
+                text_size 34
+                text_font "fonts/beer money.ttf"
+                text_kerning 2.0
                 text_color "#aebbc4"
                 text_hover_color "#f0f3f5"
                 background None
                 action Hide("ms_evidence_inventory")
 
-            # Three main sections: evidence, relationships and the heroine's diary.
+            # Вкладки
+
             button:
-                xpos 98
-                ypos 115
-                xsize 164
-                ysize 50
+                xpos 606
+                ypos 59
+                xsize 130
+                ysize 52
                 padding (0, 0)
                 background "gui/memory_stone/inventory/tab_idle.png"
                 hover_background "gui/memory_stone/inventory/tab_hover.png"
@@ -417,14 +420,16 @@ screen ms_evidence_inventory():
                 text "УЛИКИ":
                     xalign 0.5
                     yalign 0.5
-                    size 18
-                    font "fonts/Spectral-Medium.ttf"
-                    color "#cbd4da"
+                    size 20
+                    font "fonts/beer money.ttf"
+                    kerning 2.0
+                    color "#9b9fa2"
+
             button:
-                xpos 272
-                ypos 115
-                xsize 164
-                ysize 50
+                xpos 746
+                ypos 59
+                xsize 130
+                ysize 52
                 padding (0, 0)
                 background "gui/memory_stone/inventory/tab_idle.png"
                 hover_background "gui/memory_stone/inventory/tab_hover.png"
@@ -434,14 +439,16 @@ screen ms_evidence_inventory():
                 text "СВЯЗИ":
                     xalign 0.5
                     yalign 0.5
-                    size 18
-                    font "fonts/Spectral-Medium.ttf"
-                    color "#cbd4da"
+                    size 20
+                    font "fonts/beer money.ttf"
+                    kerning 2.0
+                    color "#9b9fa2"
+
             button:
-                xpos 446
-                ypos 115
-                xsize 164
-                ysize 50
+                xpos 886
+                ypos 59
+                xsize 130
+                ysize 52
                 padding (0, 0)
                 background "gui/memory_stone/inventory/tab_idle.png"
                 hover_background "gui/memory_stone/inventory/tab_hover.png"
@@ -451,26 +458,30 @@ screen ms_evidence_inventory():
                 text "ДНЕВНИК":
                     xalign 0.5
                     yalign 0.5
-                    size 18
-                    font "fonts/Spectral-Medium.ttf"
-                    color "#cbd4da"
+                    size 20
+                    font "fonts/beer money.ttf"
+                    kerning 2.0
+                    color "#9b9fa2"
 
             if inventory_tab == "evidence":
-                text "МАТЕРИАЛЫ ДЕЛА":
-                    xpos 100
-                    ypos 189
-                    size 18
-                    color "#96a5b0"
-                    font "fonts/Spectral-Medium.ttf"
 
-                # One combined 4 x 3 grid for every kind of discovered evidence.
-                grid 4 3:
-                    xpos 116
+                text "МАТЕРИАЛЫ ДЕЛА":
+                    xpos 206
+                    ypos 164
+                    size 30
+                    color "#96a5b0"
+                    font "fonts/beer money.ttf"
+                    kerning 2.0
+
+                grid 2 3:
+                    xpos 206
                     ypos 215
                     spacing 12
+
                     for slot_index in range(page_size):
                         if slot_index < len(page_items):
                             $ evidence_id = page_items[slot_index]
+
                             button:
                                 xsize 130
                                 ysize 130
@@ -481,6 +492,7 @@ screen ms_evidence_inventory():
                                 selected (selected_id == evidence_id)
                                 hovered SetScreenVariable("inventory_selected", evidence_id)
                                 action SetScreenVariable("inventory_selected", evidence_id)
+
                                 fixed:
                                     xsize 130
                                     ysize 130
@@ -496,125 +508,153 @@ screen ms_evidence_inventory():
                                 null
 
                 if selected_id:
+
                     text ms_evidence_catalog[selected_id]["kind"]:
-                        xpos 733
-                        ypos 190
+                        xpos 653
+                        ypos 164
+                        xmaximum 310
+                        size 22
+                        color "#9baab4"
+                        font "fonts/beer money.ttf"
+                        kerning 2.0
+
+                    text ms_evidence_catalog[selected_id]["title"]:
+                        xpos 653
+                        ypos 375
                         xmaximum 310
                         size 18
-                        color "#9baab4"
-                        font "fonts/Spectral-Medium.ttf"
-                    text ms_evidence_catalog[selected_id]["title"]:
-                        xpos 733
-                        ypos 207
-                        xmaximum 310
-                        size 21
-                        color "#e0e5e8"
-                        font "fonts/Spectral-Medium.ttf"
+                        color "#7e8d95"
+                        font "fonts/Makan Hati.ttf"
+                        kerning 2.0
+
                     fixed:
-                        xpos 746
-                        ypos 257
+                        xpos 653
+                        ypos 203
                         xsize 300
                         ysize 169
+
                         add ms_evidence_preview(selected_id, large=True):
                             xpos 11
                             ypos 6
+
                         add Transform("gui/memory_stone/inventory/detail_photo_frame.png", xysize=(300, 169))
 
                     text "ОПИСАНИЕ":
-                        xpos 733
-                        ypos 438
-                        size 18
+                        xpos 653
+                        ypos 402
+                        size 26
                         color "#91a1ac"
-                        font "fonts/Spectral-Medium.ttf"
+                        font "fonts/beer money.ttf"
+                        kerning 2.0
+
                     viewport:
-                        xpos 733
-                        ypos 460
+                        xpos 653
+                        ypos 448
                         xsize 317
                         ysize 164
                         mousewheel True
-                        draggable True
-                        scrollbars "vertical"
+
                         vbox:
                             spacing 8
+
                             text ms_evidence_catalog[selected_id]["description"]:
-                                size 18
+                                size 20
                                 color "#d0d8dd"
-                                font "fonts/Spectral-Medium.ttf"
-                                line_spacing 2
+                                font "fonts/Makan Hati.ttf"
+                                kerning 2.0
+                                line_spacing 0
                                 xmaximum 305
+
                             text "ЗАМЕТКИ":
-                                size 18
+                                size 22
                                 color "#91a1ac"
-                                font "fonts/Spectral-Medium.ttf"
+                                font "fonts/beer money.ttf"
+                                kerning 2.0
+
                             text ms_evidence_catalog[selected_id]["note"]:
-                                size 18
+                                size 20
                                 color "#c2cdd4"
-                                font "fonts/Spectral-Medium.ttf"
-                                line_spacing 2
+                                font "fonts/Makan Hati.ttf"
+                                kerning 2.0
+                                line_spacing 0
                                 xmaximum 305
 
                     add "gui/memory_stone/inventory/archive_rule.png":
-                        xpos 733
+                        xpos 653
                         ypos 632
                         xsize 322
                         ysize 3
+
                     text "МЕСТО ОБНАРУЖЕНИЯ":
-                        xpos 733
+                        xpos 653
                         ypos 642
-                        size 18
+                        size 20
                         color "#91a1ac"
-                        font "fonts/Spectral-Medium.ttf"
+                        font "fonts/beer money.ttf"
+                        kerning 2.0
+
                     text ms_evidence_catalog[selected_id]["source"]:
-                        xpos 733
+                        xpos 653
                         ypos 663
                         xmaximum 310
-                        size 18
+                        size 20
                         color "#d2dbe0"
-                        font "fonts/Spectral-Medium.ttf"
+                        font "fonts/Makan Hati.ttf"
+                        kerning 2.0
+
                 else:
+
                     text "ПОКА НЕТ МАТЕРИАЛОВ":
-                        xpos 753
+                        xpos 653
                         ypos 350
                         xsize 290
                         text_align 0.5
-                        size 19
+                        size 20
                         color "#a7b3bb"
-                        font "fonts/Spectral-Medium.ttf"
+                        font "fonts/beer money.ttf"
+                        kerning 2.0
+
                     text "НАЙДЕННЫЕ ПРЕДМЕТЫ И ДОКУМЕНТЫ ПОЯВЯТСЯ ЗДЕСЬ":
-                        xpos 753
+                        xpos 653
                         ypos 390
                         xsize 290
                         text_align 0.5
-                        size 18
+                        size 20
                         color "#82919a"
-                        font "fonts/Spectral-Medium.ttf"
+                        font "fonts/Makan Hati.ttf"
+                        kerning 2.0
 
                 text "НАЙДЕНО: [len(ms_evidence_found)] / [len(ms_evidence_order)]":
-                    xpos 100
-                    ypos 737
+                    xpos 295
+                    ypos 770
                     size 14
                     color "#a4b1b9"
-                    font "fonts/Spectral-Medium.ttf"
+                    font "fonts/Makan Hati.ttf"
+                    kerning 2.0
+
                 imagebutton:
-                    xpos 306
-                    ypos 724
+                    xpos 231
+                    ypos 732
                     idle "gui/memory_stone/inventory/arrow_left.png"
                     hover "gui/memory_stone/inventory/arrow_left.png"
                     insensitive "gui/memory_stone/inventory/arrow_left.png"
                     xysize (38, 38)
                     sensitive inventory_page > 0
                     action [SetScreenVariable("inventory_page", max(0, inventory_page - 1)), SetScreenVariable("inventory_selected", None)]
+
                 text "[inventory_page + 1] / [total_pages]":
-                    xpos 356
-                    ypos 738
+                    xpos 343
+                    ypos 742
                     xsize 86
                     text_align 0.5
-                    size 16
+                    size 18
                     color "#d0d9de"
-                    font "fonts/Spectral-Medium.ttf"
+                    font "fonts/Makan Hati.ttf"
+                    kerning 2.0
+
                 imagebutton:
                     xpos 454
-                    ypos 724
+                    ypos 732
                     idle "gui/memory_stone/inventory/arrow_right.png"
                     hover "gui/memory_stone/inventory/arrow_right.png"
                     insensitive "gui/memory_stone/inventory/arrow_right.png"
@@ -623,132 +663,163 @@ screen ms_evidence_inventory():
                     action [SetScreenVariable("inventory_page", min(total_pages - 1, inventory_page + 1)), SetScreenVariable("inventory_selected", None)]
 
             elif inventory_tab == "bonds":
-                # Real route variables drive the bars; raw point values stay hidden.
-                $ kamer_score = max(0, min(7, int(kamer)))
-                $ grave_score = max(0, min(6, int(grave)))
-                $ taenada_score = max(0, min(7, int(taenada)))
-                $ kamer_fill = int(790 * kamer_score / 7.0)
-                $ grave_fill = int(790 * grave_score / 6.0)
-                $ taenada_fill = int(790 * taenada_score / 7.0)
-                $ moral_value = max(-10, min(10, int(evil)))
-                $ moral_fill = int(abs(moral_value) * 28)
 
-                text "ОТНОШЕНИЯ И ПУТЬ ГЕРОИНИ":
-                    xpos 110
-                    ypos 190
-                    size 20
+                $ kamer_score = max(0, min(7, int(kamer)))
+                $ grave_score = max(0, min(7, int(grave)))
+                $ taenada_score = max(0, min(7, int(taenada)))
+                $ kamer_fill = int(345 * kamer_score / 7.0)
+                $ grave_fill = int(345 * grave_score / 6.0)
+                $ taenada_fill = int(345 * taenada_score / 7.0)
+                $ moral_value = max(-10, min(10, int(evil)))
+                $ moral_fill = int(abs(moral_value) * 14)
+
+                text "НАСКОЛЬКО Я ИХ\n НЕНАВИЖУ ! ! ! !":
+                    xpos 194
+                    ypos 145
+                    size 32
                     color "#d0d9de"
-                    font "fonts/Spectral-Medium.ttf"
-                text "МЕНЯЮТСЯ ПО ХОДУ ИСТОРИИ И ЗАВИСЯТ ОТ ТВОИХ РЕШЕНИЙ":
-                    xpos 110
-                    ypos 220
-                    size 13
+                    font "fonts/beer money.ttf"
+                    kerning 2.0
+
+                text "версия мемори сроун":
+                    xpos 244
+                    ypos 225
+                    size 20
                     color "#8f9eaa"
-                    font "fonts/Spectral-Medium.ttf"
+                    font "fonts/Makan Hati.ttf"
+                    kerning 2.0
+
                 text "КЭМЕРОН РИД":
                     xpos 150
-                    ypos 278
-                    size 20
+                    ypos 258
+                    size 22
                     color "#d5dee3"
-                    font "fonts/Spectral-Medium.ttf"
+                    font "fonts/beer money.ttf"
+                    kerning 2.0
+
                 frame:
                     xpos 150
-                    ypos 312
-                    xsize 790
+                    ypos 292
+                    xsize 345
                     ysize 15
                     padding (0, 0)
-                    background Solid("#293743")
+                    background Solid("#121415")
+
                     frame:
                         xsize kamer_fill
                         ysize 15
                         padding (0, 0)
                         background Solid("#a9bfca")
+
                 text "ГРЕЙВ":
                     xpos 150
-                    ypos 378
-                    size 20
+                    ypos 358
+                    size 22
                     color "#d5dee3"
-                    font "fonts/Spectral-Medium.ttf"
+                    font "fonts/beer money.ttf"
+                    kerning 2.0
+
                 frame:
                     xpos 150
-                    ypos 412
-                    xsize 790
+                    ypos 392
+                    xsize 345
                     ysize 15
                     padding (0, 0)
-                    background Solid("#293743")
+                    background Solid("#121415")
+
                     frame:
                         xsize grave_fill
                         ysize 15
                         padding (0, 0)
                         background Solid("#a9bfca")
+
                 text "ТАЭНАДА":
                     xpos 150
-                    ypos 478
-                    size 20
+                    ypos 458
+                    size 22
                     color "#d5dee3"
-                    font "fonts/Spectral-Medium.ttf"
+                    font "fonts/beer money.ttf"
+                    kerning 2.0
+
                 frame:
                     xpos 150
-                    ypos 512
-                    xsize 790
+                    ypos 492
+                    xsize 345
                     ysize 15
                     padding (0, 0)
-                    background Solid("#293743")
+                    background Solid("#121415")
+
                     frame:
                         xsize taenada_fill
                         ysize 15
                         padding (0, 0)
                         background Solid("#a9bfca")
-                text "ПУТЬ ГЕРОИНИ":
-                    xpos 150
-                    ypos 592
-                    size 20
+
+                text "НАСКОЛЬКО МНЕ НАСРАТЬ":
+                    xpos 178
+                    ypos 532
+                    size 22
                     color "#d5dee3"
-                    font "fonts/Spectral-Medium.ttf"
-                text "СВЕТ":
-                    xpos 260
-                    ypos 630
-                    size 15
+                    font "fonts/beer money.ttf"
+                    kerning 2.0
+
+                text "НЕ НАСРАТЬ":
+                    xpos 150
+                    ypos 577
+                    size 14
                     color "#bdcbd3"
-                    font "fonts/Spectral-Medium.ttf"
-                text "ТЬМА":
-                    xpos 810
-                    ypos 630
-                    size 15
+                    font "fonts/Makan Hati.ttf"
+                    kerning 2.0
+
+                text "НАСРАТЬ":
+                    xpos 410
+                    ypos 577
+                    size 14
                     color "#bdcbd3"
-                    font "fonts/Spectral-Medium.ttf"
+                    font "fonts/Makan Hati.ttf"
+                    kerning 2.0
+
                 fixed:
-                    xpos 260
-                    ypos 660
-                    xsize 600
+                    xpos 177
+                    ypos 598
+                    xsize 280
                     ysize 18
-                    add Solid("#293743") xysize (600, 18)
+
+                    add Solid("#121415") xysize (280, 18)
+
                     if moral_value < 0:
-                        add Solid("#a9bfca") xpos (300 - moral_fill) ypos 0 xysize (moral_fill, 18)
+                        add Solid("#a9bfca") xpos (140 - moral_fill) ypos 0 xysize (moral_fill, 18)
                     elif moral_value > 0:
-                        add Solid("#8e7777") xpos 300 ypos 0 xysize (moral_fill, 18)
-                text "ПУТЬ ФОРМИРУЕТСЯ ТВОИМИ ПОСТУПКАМИ":
-                    xpos 260
-                    ypos 700
+                        add Solid("#8e7777") xpos 140 ypos 0 xysize (moral_fill, 18)
+
+                text "стоит следить за словами???":
+                    xpos 217
+                    ypos 650
                     xsize 600
                     text_align 0.5
-                    size 12
+                    size 20
                     color "#81919d"
-                    font "fonts/Spectral-Medium.ttf"
+                    font "fonts/Makan Hati.ttf"
+                    kerning 2.0
+
             else:
-                # Diary entries appear chronologically as the heroine experiences events.
+
                 text "ЛИЧНЫЙ ДНЕВНИК":
                     xpos 100
                     ypos 189
-                    size 20
+                    size 22
                     color "#d0d9de"
-                    font "fonts/Spectral-Medium.ttf"
+                    font "fonts/beer money.ttf"
+                    kerning 2.0
+
                 text "ЗАПИСИ ПО ХОДУ СОБЫТИЙ":
                     xpos 100
                     ypos 218
-                    size 13
+                    size 14
                     color "#8f9eaa"
-                    font "fonts/Spectral-Medium.ttf"
+                    font "fonts/Makan Hati.ttf"
+                    kerning 2.0
+
                 viewport:
                     xpos 100
                     ypos 248
@@ -757,9 +828,12 @@ screen ms_evidence_inventory():
                     mousewheel True
                     draggable True
                     scrollbars "vertical"
+
                     vbox:
                         spacing 7
+
                         for journal_id in journal_items:
+
                             button:
                                 xsize 305
                                 ysize 68
@@ -769,18 +843,25 @@ screen ms_evidence_inventory():
                                 selected_background Solid("#304452")
                                 selected (journal_selected_id == journal_id)
                                 action SetScreenVariable("journal_selected", journal_id)
+
                                 vbox:
                                     spacing 3
+
                                     text ms_journal_entries[journal_id]["title"]:
-                                        size 16
+                                        size 18
                                         color "#d2dce2"
-                                        font "fonts/Spectral-Medium.ttf"
+                                        font "fonts/beer money.ttf"
+                                        kerning 2.0
                                         xmaximum 278
+
                                     text ms_journal_entries[journal_id]["when"]:
-                                        size 11
+                                        size 12
                                         color "#91a3ae"
-                                        font "fonts/Spectral-Medium.ttf"
+                                        font "fonts/Makan Hati.ttf"
+                                        kerning 2.0
+
                 if journal_selected_id:
+
                     frame:
                         xpos 465
                         ypos 185
@@ -788,42 +869,54 @@ screen ms_evidence_inventory():
                         ysize 540
                         padding (26, 22)
                         background Solid("#101923d9")
+
                         vbox:
                             spacing 12
+
                             text "ЛИЧНАЯ ЗАПИСЬ":
-                                size 13
+                                size 14
                                 color "#91a1ac"
-                                font "fonts/Spectral-Medium.ttf"
+                                font "fonts/beer money.ttf"
+                                kerning 2.0
+
                             text ms_journal_entries[journal_selected_id]["title"]:
-                                size 24
+                                size 26
                                 color "#e0e5e8"
-                                font "fonts/Spectral-Medium.ttf"
+                                font "fonts/Makan Hati.ttf"
+                                kerning 2.0
                                 xmaximum 505
+
                             text ms_journal_entries[journal_selected_id]["when"]:
-                                size 12
+                                size 14
                                 color "#91a3ae"
-                                font "fonts/Spectral-Medium.ttf"
+                                font "fonts/Makan Hati.ttf"
+                                kerning 2.0
+
                             add "gui/memory_stone/inventory/archive_rule.png":
                                 xsize 500
                                 ysize 3
+
                             viewport:
                                 xsize 500
                                 ysize 385
                                 mousewheel True
                                 draggable True
                                 scrollbars "vertical"
+
                                 text ms_journal_entries[journal_selected_id]["text"]:
-                                    size 19
+                                    size 20
                                     color "#d0d8dd"
-                                    font "fonts/Spectral-Medium.ttf"
+                                    font "fonts/Makan Hati.ttf"
+                                    kerning 2.0
                                     line_spacing 4
                                     xmaximum 475
+
                 text "ЗАПИСЕЙ В ДНЕВНИКЕ: [len(journal_items)]":
                     xpos 100
                     ypos 737
-                    size 14
+                    size 16
                     color "#a4b1b9"
-                    font "fonts/Spectral-Medium.ttf"
+                    font "fonts/Makan Hati.ttf"
+                    kerning 2.0
 
     key "K_ESCAPE" action Hide("ms_evidence_inventory")
-
