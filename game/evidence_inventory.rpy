@@ -1,4 +1,4 @@
-﻿
+
 define ms_evidence_order = [
     "photo_cell",
     "mickey_case_fragment",
@@ -272,6 +272,7 @@ define ms_evidence_catalog = {
 default ms_inventory_blocked = False
 
 default ms_evidence_found = []
+default ms_evidence_migration_version = 0
 
 
 define ms_evidence_item_ids = [
@@ -290,6 +291,7 @@ define ms_evidence_document_ids = [
 
 
 default ms_journal_found = ["intro"]
+default ms_journal_migration_version = 0
 
 
 define ms_journal_order = [
@@ -595,6 +597,266 @@ init python:
         if entry_id not in store.ms_journal_found:
             store.ms_journal_found.append(entry_id)
 
+    def ms_migrate_legacy_journal():
+        """
+        Restore diary entries in saves created before the personal journal existed.
+
+        Ren'Py keeps a rolling history list, so an old entry may already have
+        fallen out of the save. For the linear part of the story, a later,
+        distinctive story line proves that the preceding checkpoints were
+        reached. Route-specific notes are restored only from their route flags
+        or matching dialogue, never merely because the player is far ahead.
+        """
+
+        if getattr(store, "ms_journal_migration_version", 0) >= 1:
+            return
+
+        history_entries = getattr(store, "_history_list", []) or []
+        history_parts = []
+
+        for entry in history_entries:
+            what = getattr(entry, "what", None)
+            if what:
+                history_parts.append(str(what))
+
+        history_text = ms__normalise_history_text(" ".join(history_parts))
+
+        def history_matches(alternatives):
+            for required_phrases in alternatives:
+                if all(
+                    ms__normalise_history_text(phrase) in history_text
+                    for phrase in required_phrases
+                ):
+                    return True
+            return False
+
+        # These checkpoints are reached in order in the main story. A later
+        # checkpoint is sufficient proof that the earlier checkpoints happened,
+        # even when their dialogue has fallen out of Ren'Py's 250-line history.
+        main_story_progress = [
+            ("motel_arrival", (
+                ("рюкзак с моего плеча глухо падает на пол",),
+                ("паспорт и скомканные купюры летят на стойку",),
+            )),
+            ("police_station_first", (
+                ("разумный выбор удачи мисс бахман",),
+                ("старший детектив рид", "я выхожу из участка"),
+            )),
+            ("police_exit", (
+                ("я выхожу из участка", "формально в клетке из правил"),
+                ("свет ударяет по глазам", "клетке из правил и постановлений"),
+            )),
+            ("motel_return", (
+                ("дверь с противным скрежетом поддается",),
+                ("я стою на парковке вцепившись в ремень рюкзака",),
+            )),
+            ("phone_call", (
+                ("я не сплю сижу на краю кровати вцепившись в край матраса",),
+                ("телефонный звонок посреди ночи",),
+                ("каждый шорох за тонкой стенкой", "та самая фотография"),
+            )),
+            ("first_night", (
+                ("я поднимаю фотографию с покрывала",),
+                ("пусть щитом от одного монстра станет другой",),
+            )),
+            ("morning_after", (
+                ("утренний свет пробивающийся через окна",),
+                ("я толкаю тяжелую дверь участка", "дежурные взгляды"),
+            )),
+            ("town_walk", (
+                ("живот неприятно сводит а потом раздается предательское урчание",),
+                ("не всем суждено получить спасение",),
+                ("господь ведь учил помогать ближнему",),
+            )),
+            ("grave_encounter", (
+                ("ну и ну мышка сама прибежала к кошке",),
+                ("прокладываю в сознании единственную спасательную траекторию", "кафе"),
+            )),
+            ("cafe_escape", (
+                ("я глубоко затягиваюсь сигаретой из пачки грейва",),
+                ("в мутном зеркале на меня смотрит перекошенное страхом лицо",),
+            )),
+            ("hospital", (
+                ("боже вызовите скорую",),
+                ("последнее что я вижу перед тем как сознание поглощает пелена",),
+            )),
+            ("hospital_escape", (
+                ("на двери в конце коридора надпись камера хранения",),
+                ("выскальзываю обратно в коридор к аварийному выходу",),
+            )),
+            ("nightmare_return", (
+                ("я дергаюсь всем телом ударившись головой о спинку кровати",),
+                ("в ушах все еще стоит вой постепенно переходящий в высокий",),
+            )),
+            ("small_things", (
+                ("я купила воду пачку самых дешевых сосисок хлеб",),
+                ("купила воду пачку самых дешевых сосисок",),
+            )),
+            ("motel_utility", (
+                ("мне нужно увидеть тело", "я возвращаюсь в номер"),
+                ("мне нужно увидеть тело узнать что нашли патологоанатомы",),
+            )),
+            ("morgue", (
+                ("пролистываю ее ничего нового официальная причина ножевое ранение",),
+                ("токсикология", "под ногтями жертвы обнаружены эпителиальные клетки"),
+            )),
+            ("morgue_escape", (
+                ("запах гари едкий и настоящий уже врывается в помещение",),
+                ("это мой план б", "уходи"),
+                ("машина грейва стоит точно там где он сказал",),
+            )),
+            ("festival", (
+                ("сумерки окрашивают небо в грязно лиловый цвет",),
+                ("воздух обычно спертый и неподвижный сегодня гудит от жизни",),
+            )),
+        ]
+
+        restored = []
+        reached_progress_index = -1
+
+        # Find the furthest reliable checkpoint still present in the save.
+        for index, (entry_id, markers) in enumerate(main_story_progress):
+            if history_matches(markers):
+                reached_progress_index = index
+
+        # Restore the linear notes up to that checkpoint.
+        if reached_progress_index >= 0:
+            for entry_id, _markers in main_story_progress[:reached_progress_index + 1]:
+                if entry_id in store.ms_journal_entries and entry_id not in store.ms_journal_found:
+                    ms_add_journal(entry_id)
+                    restored.append(entry_id)
+
+        # These entries are inside mutually exclusive route branches. Their
+        # variables are durable even after the related dialogue leaves history.
+        # Only infer them once the story has passed the point where those scenes
+        # finish; otherwise the normal scene call will unlock them later.
+        route_scenes_are_complete = reached_progress_index >= 12  # nightmare_return or later
+
+        if route_scenes_are_complete:
+            route_entries = []
+            if getattr(store, "chose_kam", 0) > 0:
+                route_entries.append("cameron_ride")
+            if getattr(store, "chose_grave", 0) > 0:
+                route_entries.extend(("bar_visit", "alley_after_bar"))
+            if getattr(store, "chose_tae_walk", 0) > 0:
+                route_entries.append("taenada_encounter")
+
+            for entry_id in route_entries:
+                if entry_id in store.ms_journal_entries and entry_id not in store.ms_journal_found:
+                    ms_add_journal(entry_id)
+                    restored.append(entry_id)
+
+        # Optional/route-specific scenes use exact history markers first.
+        optional_markers = {
+            "fortune_tent": (
+                ("три карты так и лежат передо мной",),
+                ("вот и все все три карты открыты",),
+                ("я выбираюсь из шатра обратно на шумную ярмарку",),
+            ),
+            "grave_room": (
+                ("я снова оказываюсь в его потрепанном номере",),
+                ("его рука вновь обхватывает мой локоть", "грэйв выходит"),
+            ),
+            "police_station_again": (
+                ("сознание возвращается постепенно сначала я слышу голоса",),
+                ("запах кофе старой бумаги и пончиков", "участок"),
+            ),
+            "police_interview": (
+                ("я сижу в коридоре на жестком пластиковом стуле",),
+                ("для протокола опишите что произошло сегодня вечером",),
+                ("мисс бахман заходите",),
+            ),
+            "taenada_identity": (
+                ("лицо чоэсо таэнада",),
+                ("стив миллер хан исыль", "одно и то же лицо"),
+            ),
+            "julia_house": (
+                ("джулия запирает дверь проверяет ключи",),
+                ("тогда будешь выглядеть очень драматично",),
+            ),
+            "halloween_night": (
+                ("впереди нас ждут огни музыка и целая толпа людей в нелепых костюмах",),
+                ("машина трогается с места", "празднику которого я едва не лишилась"),
+            ),
+            "cameron_house": (
+                ("за окном густые кроны деревьев",),
+                ("я беру целую горсть смакую каждую ягоду",),
+            ),
+            "cameron_files": (
+                ("я выключаю телевизор тишина возвращается но теперь она другая",),
+                ("все что я нашла в этом доме диагноз приказ о переводе",),
+            ),
+            "forest_clearing": (
+                ("перед нами расстилается небольшая залитая туманом поляна",),
+                ("над самой водой склоняется древнее могучее дерево",),
+            ),
+            "taenada_forest": (
+                ("грейв это еще кто",),
+                ("таэнада действительно таэнада",),
+            ),
+        }
+
+        for entry_id, markers in optional_markers.items():
+            if (
+                entry_id in store.ms_journal_entries
+                and entry_id not in store.ms_journal_found
+                and history_matches(markers)
+            ):
+                ms_add_journal(entry_id)
+                restored.append(entry_id)
+
+        # For saves whose ending dialogue has already rolled out of history,
+        # these route flags identify the branch that necessarily contained the
+        # corresponding diary scenes.
+        if getattr(store, "end_kamer", 0) == 1 and getattr(store, "all_known", 0) == 1:
+            kamer_score = getattr(store, "kamer", 0)
+            grave_score = getattr(store, "grave", 0)
+            tae_score = getattr(store, "taenada", 0)
+
+            if kamer_score == 7:
+                ending_entries = [
+                    "julia_house", "halloween_night", "cameron_house",
+                    "cameron_files", "forest_clearing",
+                ]
+                if getattr(store, "evil", 0) <= 0:
+                    ending_entries.append("police_station_again")
+            elif kamer_score <= 6 and kamer_score > grave_score and kamer_score > tae_score:
+                ending_entries = ["police_interview", "taenada_identity"]
+            else:
+                ending_entries = []
+
+            for entry_id in ending_entries:
+                if entry_id in store.ms_journal_entries and entry_id not in store.ms_journal_found:
+                    ms_add_journal(entry_id)
+                    restored.append(entry_id)
+
+        if (
+            getattr(store, "end_grave", 0) == 1
+            and getattr(store, "all_known", 0) == 1
+            and getattr(store, "grave", 0) >= 5
+            and getattr(store, "evil", 0) <= 0
+        ):
+            if "taenada_forest" in store.ms_journal_entries and "taenada_forest" not in store.ms_journal_found:
+                ms_add_journal("taenada_forest")
+                restored.append("taenada_forest")
+
+        # Keep the opening entry available even in a damaged/very old save.
+        if "intro" in store.ms_journal_entries and "intro" not in store.ms_journal_found:
+            ms_add_journal("intro")
+            restored.append("intro")
+
+        store.ms_journal_migration_version = 1
+
+        if restored:
+            renpy.log(
+                "Memory Stone legacy journal migration restored: {}".format(
+                    ", ".join(restored)
+                )
+            )
+
+        # The migration changes save data and must not be undone by rollback.
+        renpy.block_rollback()
+
 
     def ms_add_evidence(evidence_id, notify=True):
         """Add a discovered clue once; the list is stored in the current save."""
@@ -612,6 +874,161 @@ init python:
             if notify:
                 title = catalog[evidence_id]["title"]
                 renpy.notify("Новая улика: {}".format(title))
+
+
+    def ms__normalise_history_text(value):
+        """Normalise dialogue history so minor punctuation/quote changes do not break matching."""
+
+        value = str(value or "").lower().replace("ё", "е")
+
+        for char in (
+            "—", "–", "-", "«", "»", "„", "“", "”", "'", "’", "`",
+            ".", ",", ":", ";", "!", "?", "…", "(", ")", "[", "]",
+            "{", "}", "/", "\\", "№"
+        ):
+            value = value.replace(char, " ")
+
+        return " ".join(value.split())
+
+
+    def ms_migrate_legacy_evidence():
+        """
+        Restore evidence in saves created before the inventory was collecting clues.
+
+        Only dialogue actually present in the save's history is used as proof.
+        This avoids granting clues from branches the player did not visit.
+        """
+
+        if getattr(store, "ms_evidence_migration_version", 0) >= 1:
+            return
+
+        history_entries = getattr(store, "_history_list", []) or []
+        history_parts = []
+
+        for entry in history_entries:
+            what = getattr(entry, "what", None)
+            if what:
+                history_parts.append(str(what))
+
+        history_text = ms__normalise_history_text(" ".join(history_parts))
+
+        # Each tuple is a set of phrases that must all occur together.
+        # Several alternatives are supported for lines that changed between builds.
+        evidence_markers = {
+            "photo_cell": (
+                ("фотография та что в изоляторе",),
+                ("кажется у кого то проблемы",),
+            ),
+            "mickey_case_fragment": (
+                ("на другом листе напечатанное на машинке имя микки питтерсон",),
+            ),
+            "grave_photo": (
+                ("маленькую фотографию сделанную на полароид", "лежащую около револьвера"),
+                ("пластмассового предмета квадратной формы", "потайной карман"),
+            ),
+            "gladys_ambulance_form": (
+                ("20 10 1996 хэмсон глэдис", "предварительный диагноз острое желудочно кишечное расстройство"),
+            ),
+            "black_denim_fragment": (
+                ("клочок черной джинсы",),
+            ),
+            "unlabelled_bottle": (
+                ("подозрительный бутылек без этикетки", "южная корея"),
+            ),
+            "powder_vial": (
+                ("этикетка стерта", "белого порошка"),
+            ),
+            "clonazepam_printout": (
+                ("клоназепам в сочетании с алкоголем", "желудочно кишечных расстройств"),
+            ),
+            "morgue_autopsy_report": (
+                ("официальная причина ножевое ранение",),
+                ("заключение патологоанатома", "ножевое ранение"),
+            ),
+            "gladys_preliminary_epicrisis": (
+                ("поступление с симптомами острого отравления", "ушибленно рваная рана на затылке"),
+            ),
+            "gladys_toxicology_report": (
+                ("токсикология", "следы отравления"),
+            ),
+            "gladys_trauma_report": (
+                ("перелом ребер полученный в результате удара чрезвычайной силы",),
+                ("характер множественных оскольчатых переломов ребер",),
+            ),
+            "gladys_dna_samples": (
+                ("под ногтями жертвы обнаружены эпителиальные клетки", "днк анализ"),
+                ("под ногтями жертвы обнаружены клетки чужеродного эпителия", "днк экспертизу"),
+            ),
+            "grave_mikki": (
+                ("микки был хорошим парнем глупым но преданным", "я отправил его найти тебя и вернуть домой"),
+            ),
+            "grave_kent": (
+                ("я послал за тобой человека", "украл их и сбежал"),
+            ),
+            "cameron_dossier": (
+                ("лежит досье на меня", "я листаю его"),
+            ),
+            "eleanor_letters": (
+                ("подпись элеонора рид",),
+            ),
+            "cameron_psychiatrist_note": (
+                ("справка от частного психиатра из сиэтла", "избегать триггерных сред"),
+            ),
+            "cameron_family_photo": (
+                ("переворачиваю фотографию и вижу дату", "20 07 1978"),
+            ),
+            "cameron_school_photo": (
+                ("школа мемори стоун",),
+            ),
+            "cameron_house_plans": (
+                ("архитектурные планы этого дома", "снести стену перегородку крыльцо"),
+            ),
+            "cameron_career_documents": (
+                ("приказ о назначении старшим детективом", "временном переводе в мемори стоун"),
+            ),
+            "cameron_vhs_tape": (
+                ("самодельной наклейке", "мы 1990"),
+            ),
+            "taenada_identity_documents": (
+                ("лицо чоэсо таэнада",),
+            ),
+        }
+
+        restored = []
+
+        for evidence_id, alternatives in evidence_markers.items():
+            if evidence_id not in store.ms_evidence_catalog:
+                continue
+
+            already_found = evidence_id in store.ms_evidence_found
+            if already_found:
+                continue
+
+            matched = False
+
+            for required_phrases in alternatives:
+                if all(
+                    ms__normalise_history_text(phrase) in history_text
+                    for phrase in required_phrases
+                ):
+                    matched = True
+                    break
+
+            if matched:
+                ms_add_evidence(evidence_id, notify=False)
+                restored.append(evidence_id)
+
+        store.ms_evidence_migration_version = 1
+
+        if restored:
+            renpy.log(
+                "Memory Stone legacy evidence migration restored: {}".format(
+                    ", ".join(restored)
+                )
+            )
+
+        # The migration changes save data and must not be undone by rollback.
+        renpy.block_rollback()
 
 
     def ms_evidence_preview(evidence_id, large=False):
@@ -682,15 +1099,15 @@ init python:
         )
 
         if value < 0:
-            # Бабочки слева, правая половина остаётся пустой.
+            # Бабочки слева, справа остаётся только непроявленная плёнка.
             return Composite(
                 (280, 41),
-                (0, 0), base,
+                (140, 0), Crop((140, 0, 140, 41), base),
                 (0, 0), Crop((0, 0, 140, 41), way)
             )
 
         else:
-            # Огонь справа, левая половина остаётся пустой.
+            # Огонь справа, слева остаётся только непроявленная плёнка.
             return Composite(
                 (280, 41),
                 (0, 0), Crop((0, 0, 140, 41), base),
@@ -1558,3 +1975,9 @@ screen ms_evidence_inventory():
 
 
     key "K_ESCAPE" action Hide("ms_evidence_inventory")
+
+
+label after_load:
+    $ ms_migrate_legacy_evidence()
+    $ ms_migrate_legacy_journal()
+    return
