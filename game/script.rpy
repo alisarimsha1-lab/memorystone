@@ -18513,6 +18513,55 @@ label start:
 
     
     return
+
+
+screen tekken2_minigame(round_num, loran_score, julia_score):
+
+    modal True
+
+    add "gui/overlay/confirm.png" alpha 0.3
+
+    frame:
+        xalign 0.5
+        yalign 0.5
+        xsize 800
+        ysize 500
+
+        vbox:
+            spacing 25
+            xalign 0.5
+            yalign 0.5
+
+            text "TEKKEN 2" size 45 xalign 0.5
+            text "Раунд [round_num]" size 28 xalign 0.5
+
+            hbox:
+                spacing 100
+                xalign 0.5
+
+                vbox:
+                    text "Лоран" size 25
+                    text "[loran_score] / 3" size 30
+
+                vbox:
+                    text "Джулия" size 25
+                    text "[julia_score] / 3" size 30
+
+            text "Выбери свой приём:" size 28 xalign 0.5
+
+            hbox:
+                spacing 20
+                xalign 0.5
+
+                textbutton "Удар рукой":
+                    action Return("punch")
+
+                textbutton "Удар ногой":
+                    action Return("kick")
+
+                textbutton "Блок":
+                    action Return("block")
+
 label julia_tekken_game:
     $ tekken_loran_score = 0
     $ tekken_julia_score = 0
