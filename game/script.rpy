@@ -816,6 +816,8 @@ label start:
     $ dream_kam = 0
     $ cops = 0
     $ tae_friend = 0
+    $ ms_kamer_known = False
+    $ ms_taenada_known = False
     play music "backgroundstart.mp3" volume 0.4 fadein 3.0 fadeout 3.0
     scene 2
     pause
@@ -1461,6 +1463,7 @@ label start:
     "Останавливается напротив, достает удостоверение и подносит к свету."
     "Медальон поблескивает, а взгляд незнакомца пронзает меня насквозь."
     k "Старший детектив управления уголовного розыска департамента полиции Сиэтла. Кэмерон Рид." 
+    $ ms_kamer_known = True
     play sound "folder.mp3"
     "Он убирает документ, и на стол, прямо передо мной, бросает тонкую папку из плотной серой бумаги."
     scene department1 with fade
@@ -2260,6 +2263,7 @@ label start:
     show t10 at size, right with dissolve1
     tae "Можно просто Таэнада."
     hide t10 with dissolve1
+    $ ms_taenada_known = True
 
     scene black with fade
     scene camera with fade

@@ -271,6 +271,12 @@ define ms_evidence_catalog = {
 
 default ms_inventory_blocked = False
 
+# Знакомство с персонажами для вкладки «Связи».
+# У Грейва отдельный постоянный стартовый бонус отображается только на шкале.
+default ms_kamer_known = False
+default ms_taenada_known = False
+default ms_relationship_migration_version = 0
+
 default ms_evidence_found = []
 default ms_evidence_migration_version = 0
 
@@ -858,6 +864,85 @@ init python:
         renpy.block_rollback()
 
 
+    def ms_migrate_legacy_relationships():
+        """Restore acquaintance visibility in saves created before these flags existed."""
+
+        if getattr(store, "ms_relationship_migration_version", 0) >= 1:
+            return
+
+        history_entries = getattr(store, "_history_list", []) or []
+        history_parts = []
+
+        for entry in history_entries:
+            what = getattr(entry, "what", None)
+            if what:
+                history_parts.append(str(what))
+
+        history_text = ms__normalise_history_text(" ".join(history_parts))
+
+        def history_contains(phrase):
+            return ms__normalise_history_text(phrase) in history_text
+
+        # Реплики знакомства и последующие упоминания — подтверждение того,
+        # что Лоран уже встретила персонажа, даже если первая реплика выпала
+        # из ограниченной истории Ren'Py.
+        if (
+            history_contains("Кэмерон Рид")
+            or history_contains("Кэмерон")
+            or history_contains("Старший детектив управления уголовного розыска департамента полиции Сиэтла")
+        ):
+            store.ms_kamer_known = True
+
+        if (
+            history_contains("Чоэсо Таэнада")
+            or history_contains("Можно просто Таэнада")
+            or history_contains("Таэнада")
+        ):
+            store.ms_taenada_known = True
+
+        # В старых сохранениях реплики знакомства могли уже выпасть из
+        # ограниченной истории. Сюжетные флаги и очки отношений подтверждают,
+        # что соответствующее знакомство состоялось.
+        if (
+            getattr(store, "kamer", 0) > 0
+            or getattr(store, "chose_kam", 0) > 0
+            or getattr(store, "end_kamer", 0) > 0
+        ):
+            store.ms_kamer_known = True
+
+        if (
+            getattr(store, "taenada", 0) > 0
+            or getattr(store, "chose_tae", 0) > 0
+            or getattr(store, "chose_tae_walk", 0) > 0
+            or getattr(store, "tae_friend", 0) > 0
+            or getattr(store, "end_tae", 0) > 0
+        ):
+            store.ms_taenada_known = True
+
+        # Таэнада появляется позже Кэмерона, поэтому любой подтверждённый
+        # прогресс по его ветке также доказывает знакомство с Кэмероном.
+        if store.ms_taenada_known:
+            store.ms_kamer_known = True
+
+        # Эти флаги выставляются уже после обеих первых встреч.
+        later_story_flags = (
+            getattr(store, "chose_grave", 0) > 0
+            or getattr(store, "chose_kam", 0) > 0
+            or getattr(store, "end_grave", 0) > 0
+            or getattr(store, "end_kamer", 0) > 0
+            or getattr(store, "end_tae", 0) > 0
+            or getattr(store, "all_known", 0) > 0
+        )
+
+        if later_story_flags:
+            store.ms_kamer_known = True
+            store.ms_taenada_known = True
+
+        store.ms_relationship_migration_version = 1
+
+        renpy.block_rollback()
+
+
     def ms_add_evidence(evidence_id, notify=True):
         """Add a discovered clue once; the list is stored in the current save."""
 
@@ -1099,15 +1184,15 @@ init python:
         )
 
         if value < 0:
-            # Бабочки слева, справа остаётся только непроявленная плёнка.
+            # Бабочки слева, правая половина остаётся пустой.
             return Composite(
                 (280, 41),
-                (140, 0), Crop((140, 0, 140, 41), base),
+                (0, 0), base,
                 (0, 0), Crop((0, 0, 140, 41), way)
             )
 
         else:
-            # Огонь справа, слева остаётся только непроявленная плёнка.
+            # Огонь справа, левая половина остаётся пустой.
             return Composite(
                 (280, 41),
                 (0, 0), Crop((0, 0, 140, 41), base),
@@ -1640,8 +1725,15 @@ screen ms_evidence_inventory():
             elif inventory_tab == "bonds":
 
                 $ kamer_score = max(0, min(7, int(kamer)))
-                $ grave_score = max(0, min(7, int(grave)))
+                # Стартовый бонус Грейва — только визуальный след общего прошлого.
+                # Переменная grave не меняется, поэтому на выборы и концовки бонус не влияет.
+                $ grave_score = max(0.0, min(7.0, float(grave) + 0.75))
                 $ taenada_score = max(0, min(7, int(taenada)))
+
+                $ visible_bond_count = 1 + int(bool(ms_kamer_known)) + int(bool(ms_taenada_known))
+                $ bond_y = 360 if visible_bond_count == 1 else (298 if visible_bond_count == 2 else 258)
+                $ bond_spacing = 130 if visible_bond_count == 2 else 100
+                $ bond_bar_y = bond_y + 34
 
                 text "НАСКОЛЬКО Я ИХ\n НЕНАВИЖУ!!!!":
 
@@ -1663,35 +1755,11 @@ screen ms_evidence_inventory():
                     kerning 2.0
 
 
-                # КЭМЕРОН РИД.
-
-                text "КЭМЕРОН РИД":
-
-                    xpos 150
-                    ypos 258
-                    size 22
-                    color "#d5dee3"
-                    font "fonts/beer money.ttf"
-                    kerning 2.0
-
-
-                add ms_film_relationship(
-                    "ms_film_kamer",
-                    "ms_film_kamer_full",
-                    kamer_score,
-                    7
-                ):
-
-                    xpos 150
-                    ypos 292
-
-
-                # ГРЕЙВ.
-
+                # ГРЕЙВ — виден с самого начала из-за общего прошлого.
                 text "ГРЕЙВ":
 
                     xpos 150
-                    ypos 358
+                    ypos bond_y
                     size 22
                     color "#d5dee3"
                     font "fonts/beer money.ttf"
@@ -1706,30 +1774,62 @@ screen ms_evidence_inventory():
                 ):
 
                     xpos 150
-                    ypos 392
+                    ypos bond_bar_y
 
 
-                # ТАЭНАДА.
+                $ bond_y += bond_spacing
+                $ bond_bar_y = bond_y + 34
 
-                text "ТАЭНАДА":
+                # КЭМЕРОН появляется только после знакомства в участке.
+                if ms_kamer_known:
 
-                    xpos 150
-                    ypos 458
-                    size 22
-                    color "#d5dee3"
-                    font "fonts/beer money.ttf"
-                    kerning 2.0
+                    text "КЭМЕРОН РИД":
+
+                        xpos 150
+                        ypos bond_y
+                        size 22
+                        color "#d5dee3"
+                        font "fonts/beer money.ttf"
+                        kerning 2.0
 
 
-                add ms_film_relationship(
-                    "ms_film_taenada",
-                    "ms_film_taenada_full",
-                    taenada_score,
-                    7
-                ):
+                    add ms_film_relationship(
+                        "ms_film_kamer",
+                        "ms_film_kamer_full",
+                        kamer_score,
+                        7
+                    ):
 
-                    xpos 150
-                    ypos 492
+                        xpos 150
+                        ypos bond_bar_y
+
+
+                    $ bond_y += bond_spacing
+                    $ bond_bar_y = bond_y + 34
+
+
+                # ТАЭНАДА появляется, когда представляется Лоран.
+                if ms_taenada_known:
+
+                    text "ТАЭНАДА":
+
+                        xpos 150
+                        ypos bond_y
+                        size 22
+                        color "#d5dee3"
+                        font "fonts/beer money.ttf"
+                        kerning 2.0
+
+
+                    add ms_film_relationship(
+                        "ms_film_taenada",
+                        "ms_film_taenada_full",
+                        taenada_score,
+                        7
+                    ):
+
+                        xpos 150
+                        ypos bond_bar_y
 
 
                 text "НАСКОЛЬКО МНЕ НАСРАТЬ":
@@ -1980,4 +2080,5 @@ screen ms_evidence_inventory():
 label after_load:
     $ ms_migrate_legacy_evidence()
     $ ms_migrate_legacy_journal()
+    $ ms_migrate_legacy_relationships()
     return
