@@ -463,7 +463,8 @@ screen ms_evidence_inventory():
 
     $ page_items = ms_evidence_page_ids(inventory_page, page_size)
 
-    $ selected_id = inventory_selected if inventory_selected in page_items else (page_items[0] if page_items else None)
+    # Ничего не показываем справа, пока игрок сам не выберет улику.
+    $ selected_id = inventory_selected if inventory_selected in page_items else None
 
     $ journal_items = [eid for eid in ms_journal_order if eid in ms_journal_found]
 
@@ -490,22 +491,41 @@ screen ms_evidence_inventory():
             xsize 1120
             ysize 840
 
-            textbutton "×":
+            # Кнопка закрытия нарисована двумя линиями, а не символом шрифта:
+            # так вместо крестика не появится квадрат из-за отсутствующего глифа.
+            button:
 
-                xpos 1040
-                ypos 91
+                xpos 1028
+                ypos 99
                 xsize 42
                 ysize 42
-
-                text_size 34
-                text_font "fonts/beer money.ttf"
-                text_kerning 2.0
-                text_color "#aebbc4"
-                text_hover_color "#f0f3f5"
+                padding (0, 0)
 
                 background None
+                hover_background None
 
                 action Hide("ms_evidence_inventory")
+
+                fixed:
+
+                    xsize 42
+                    ysize 42
+
+                    add Transform(
+                        Solid("#97907bc9"),
+                        xysize=(3, 25),
+                        rotate=45
+                    ):
+                        xalign 0.5
+                        yalign 0.5
+
+                    add Transform(
+                        Solid("#97907bc9"),
+                        xysize=(3, 25),
+                        rotate=-45
+                    ):
+                        xalign 0.5
+                        yalign 0.5
 
 
             # ВКЛАДКИ.
@@ -638,8 +658,7 @@ screen ms_evidence_inventory():
 
                                 selected (selected_id == evidence_id)
 
-                                hovered SetScreenVariable("inventory_selected", evidence_id)
-
+                                # Выбор происходит только по клику, не при наведении.
                                 action SetScreenVariable("inventory_selected", evidence_id)
 
                                 fixed:
@@ -796,11 +815,39 @@ screen ms_evidence_inventory():
                         kerning 2.0
 
 
+                elif page_items:
+
+                    # Улики уже есть, но правая панель остаётся пустой,
+                    # пока игрок не нажмёт на одну из них слева.
+                    text "ВЫБЕРИТЕ УЛИКУ":
+
+                        xpos 749
+                        ypos 350
+                        xsize 290
+                        text_align 0.5
+                        size 22
+                        color "#a7b3bb"
+                        font "fonts/beer money.ttf"
+                        kerning 2.0
+
+
+                    text "НАЖМИТЕ НА ПРЕДМЕТ СЛЕВА, ЧТОБЫ ПРОЧИТАТЬ ЕГО ОПИСАНИЕ":
+
+                        xpos 684
+                        ypos 390
+                        xsize 290
+                        text_align 0.5
+                        size 18
+                        color "#82919a"
+                        font "fonts/Makan Hati.ttf"
+                        kerning 2.0
+
+
                 else:
 
                     text "ПОКА НЕТ МАТЕРИАЛОВ":
 
-                        xpos 634
+                        xpos 749
                         ypos 350
                         xsize 290
                         text_align 0.5
@@ -812,7 +859,7 @@ screen ms_evidence_inventory():
 
                     text "НАЙДЕННЫЕ ПРЕДМЕТЫ И ДОКУМЕНТЫ ПОЯВЯТСЯ ЗДЕСЬ":
 
-                        xpos 634
+                        xpos 684
                         ypos 390
                         xsize 290
                         text_align 0.5
