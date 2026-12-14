@@ -1,4 +1,5 @@
-﻿define ms_evidence_order = [
+﻿
+define ms_evidence_order = [
     "photo_cell",
     "mickey_case_fragment",
     "gladys_ambulance_form",
@@ -162,8 +163,6 @@ define ms_evidence_catalog = {
 default ms_evidence_found = []
 
 
-# Three tabs mirror the reference: physical items, all clues, and documents.
-
 define ms_evidence_item_ids = [
     "photo_cell", "mickey_case_fragment", "black_denim_fragment",
     "unlabelled_bottle", "powder_vial", "cameron_family_photo",
@@ -179,10 +178,8 @@ define ms_evidence_document_ids = [
 ]
 
 
-# Personal diary: entries are independent from evidence and unlock only when
-# the story reaches the corresponding narrative beat.
-
 default ms_journal_found = ["intro"]
+
 
 define ms_journal_order = [
     "intro",
@@ -261,6 +258,44 @@ define ms_journal_entries = {
 }
 
 
+################################################################################
+## СТИЛИ ДНЕВНИКА И ПОЛОС ПРОКРУТКИ.
+################################################################################
+
+init -5:
+
+    # Полупрозрачные карточки дневника.
+
+    style ms_diary_entry_button:
+        background Solid("#17232cbb")
+        hover_background Solid("#34434dbb")
+        selected_background Solid("#46545dbb")
+        padding (14, 9)
+
+    style ms_diary_entry_title:
+        font "fonts/beer money.ttf"
+        size 18
+        color "#d2dce2"
+        kerning 2.0
+
+    style ms_diary_entry_date:
+        font "fonts/Makan Hati.ttf"
+        size 12
+        kerning 2.0
+        color "#91a3ae"
+
+    # Неброский вертикальный бегунок.
+    # Стиль применяется только к viewport, где явно указаны
+    # соответствующие vscrollbar_* свойства.
+
+    style ms_archive_vscrollbar is vscrollbar:
+        xsize 6
+        base_bar Solid("#71808a30")
+        thumb Solid("#aebbc477")
+        hover_thumb Solid("#d0dbe0bb")
+        unscrollable "hide"
+
+
 init python:
 
     def ms_add_journal(entry_id):
@@ -308,8 +343,6 @@ init python:
 
 
     def ms_evidence_filtered_ids(tab_name="evidence"):
-        # All discovered materials are shown together in the single Evidence tab.
-
         return [
             eid for eid in store.ms_evidence_order
             if eid in store.ms_evidence_found
@@ -343,6 +376,7 @@ init python:
             )
         )
 
+
     def ms_way_relationship(value):
 
         value = int(value)
@@ -375,6 +409,7 @@ init python:
                 (0, 0), Crop((0, 0, 140, 41), base),
                 (140, 0), Crop((140, 0, 140, 41), way)
             )
+
 
 image ms_film_kamer = "gui/memory_stone/inventory/films/film.png"
 image ms_film_kamer_full = "gui/memory_stone/inventory/films/kameron_film_full.png"
@@ -446,7 +481,7 @@ screen ms_evidence_inventory():
 
         background (
             "gui/memory_stone/inventory/archive_panel_clean.png"
-            if inventory_tab == ("bonds")
+            if inventory_tab == "bonds"
             else "gui/memory_stone/inventory/archive_panel.png"
         )
 
@@ -473,7 +508,7 @@ screen ms_evidence_inventory():
                 action Hide("ms_evidence_inventory")
 
 
-            # Вкладки.
+            # ВКЛАДКИ.
 
             button:
 
@@ -563,7 +598,9 @@ screen ms_evidence_inventory():
                     color "#9b9fa2"
 
 
-            # ВКЛАДКА УЛИК.
+            ####################################################################
+            ## ВКЛАДКА УЛИК.
+            ####################################################################
 
             if inventory_tab == "evidence":
 
@@ -686,7 +723,17 @@ screen ms_evidence_inventory():
                         ypos 448
                         xsize 317
                         ysize 164
+
                         mousewheel True
+                        draggable True
+                        scrollbars "vertical"
+
+                        vscrollbar_xsize 6
+                        vscrollbar_base_bar Solid("#71808a30")
+                        vscrollbar_thumb Solid("#aebbc477")
+                        vscrollbar_hover_thumb Solid("#d0dbe0bb")
+                        vscrollbar_unscrollable "hide"
+                        side_spacing 6
 
                         vbox:
 
@@ -699,7 +746,7 @@ screen ms_evidence_inventory():
                                 font "fonts/Makan Hati.ttf"
                                 kerning 2.0
                                 line_spacing 0
-                                xmaximum 305
+                                xmaximum 290
 
 
                             text "ЗАМЕТКИ":
@@ -717,7 +764,7 @@ screen ms_evidence_inventory():
                                 font "fonts/Makan Hati.ttf"
                                 kerning 2.0
                                 line_spacing 0
-                                xmaximum 305
+                                xmaximum 290
 
 
                     add "gui/memory_stone/inventory/archive_rule.png":
@@ -835,10 +882,11 @@ screen ms_evidence_inventory():
                     ]
 
 
-            # ВКЛАДКА СВЯЗЕЙ.
+            ####################################################################
+            ## ВКЛАДКА СВЯЗЕЙ.
+            ####################################################################
 
             elif inventory_tab == "bonds":
-
 
                 $ kamer_score = max(0, min(7, int(kamer)))
                 $ grave_score = max(0, min(7, int(grave)))
@@ -979,7 +1027,11 @@ screen ms_evidence_inventory():
                     color "#81919d"
                     font "fonts/Makan Hati.ttf"
                     kerning 2.0
-            # ВКЛАДКА ДНЕВНИКА.
+
+
+            ####################################################################
+            ## ВКЛАДКА ДНЕВНИКА.
+            ####################################################################
 
             else:
 
@@ -1003,6 +1055,9 @@ screen ms_evidence_inventory():
                     kerning 2.0
 
 
+                # СПИСОК ЗАПИСЕЙ.
+                # Полупрозрачные карточки вместо обычных квадратных фонов.
+
                 viewport:
 
                     xpos 150
@@ -1011,47 +1066,76 @@ screen ms_evidence_inventory():
                     ysize 462
 
                     mousewheel True
+                    draggable True
+                    scrollbars "vertical"
+
+                    vscrollbar_xsize 6
+                    vscrollbar_base_bar Solid("#71808a30")
+                    vscrollbar_thumb Solid("#aebbc477")
+                    vscrollbar_hover_thumb Solid("#d0dbe0bb")
+                    vscrollbar_unscrollable "hide"
+                    side_spacing 6
 
                     vbox:
 
-                        spacing 7
+                        spacing 2
 
                         for journal_id in journal_items:
 
                             button:
 
-                                xsize 338
+                                xsize 326
                                 ysize 90
-                                padding (12, 7)
+                                padding (14, 9)
 
-                                background Solid("#14202a")
-                                hover_background Solid("#263744")
-                                selected_background Solid("#304452")
+                                background Transform(
+                                    "gui/memory_stone/inventory/diary_card_idle.png",
+                                    xysize=(326, 90)
+                                )
+
+                                hover_background Transform(
+                                    "gui/memory_stone/inventory/diary_card_hover.png",
+                                    xysize=(326, 90)
+                                )
+
+                                selected_background Transform(
+                                    "gui/memory_stone/inventory/diary_card_selected.png",
+                                    xysize=(326, 90)
+                                )
 
                                 selected (journal_selected_id == journal_id)
 
                                 action SetScreenVariable("journal_selected", journal_id)
 
-                                vbox:
+                                fixed:
 
-                                    spacing 3
+                                    xsize 298
+                                    ysize 72
 
-                                    text ms_journal_entries[journal_id]["title"]:
+                                    add Solid("#91a3ae66"):
 
-                                        size 18
-                                        color "#d2dce2"
-                                        font "fonts/beer money.ttf"
-                                        kerning 2.0
-                                        xmaximum 278
+                                        xpos 0
+                                        ypos 5
+                                        xsize 2
+                                        ysize 60
+
+                                    vbox:
+
+                                        xpos 13
+                                        ypos 3
+                                        spacing 1
+
+                                        text ms_journal_entries[journal_id]["title"]:
+
+                                            style "ms_diary_entry_title"
+                                            xmaximum 278
+
+                                        text ms_journal_entries[journal_id]["when"]:
+
+                                            style "ms_diary_entry_date"
 
 
-                                    text ms_journal_entries[journal_id]["when"]:
-
-                                        size 12
-                                        color "#91a3ae"
-                                        font "fonts/Makan Hati.ttf"
-                                        kerning 2.0
-
+                # СОДЕРЖИМОЕ ВЫБРАННОЙ ЗАПИСИ.
 
                 if journal_selected_id:
 
@@ -1063,7 +1147,10 @@ screen ms_evidence_inventory():
                         ysize 560
                         padding (26, 22)
 
-                        background Solid("#10192390")
+                        background Transform(
+                            "gui/memory_stone/inventory/diary_paper_background.png",
+                            xysize=(448, 560)
+                        )
 
                         vbox:
 
@@ -1106,6 +1193,15 @@ screen ms_evidence_inventory():
                                 ysize 396
 
                                 mousewheel True
+                                draggable True
+                                scrollbars "vertical"
+
+                                vscrollbar_xsize 6
+                                vscrollbar_base_bar Solid("#71808a30")
+                                vscrollbar_thumb Solid("#aebbc477")
+                                vscrollbar_hover_thumb Solid("#d0dbe0bb")
+                                vscrollbar_unscrollable "hide"
+                                side_spacing 6
 
                                 text ms_journal_entries[journal_selected_id]["text"]:
 
@@ -1114,7 +1210,7 @@ screen ms_evidence_inventory():
                                     font "fonts/Makan Hati.ttf"
                                     kerning 2.0
                                     line_spacing 1
-                                    xmaximum 393
+                                    xmaximum 365
 
 
                 text "ЗАПИСЕЙ В ДНЕВНИКЕ: [len(journal_items)]":
