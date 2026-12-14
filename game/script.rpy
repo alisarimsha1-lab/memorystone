@@ -10052,7 +10052,7 @@ label start:
     
     $ taro_finished = False
     
-        while not taro_finished:
+    while not taro_finished:
 
         menu:
 
