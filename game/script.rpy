@@ -1,4 +1,4 @@
-﻿define l = Character('   Лоран', color="#ffffff")
+define l = Character('   Лоран', color="#ffffff")
 define g = Character('   Старуха', color="#ffffff")
 define m1 = Character('   Полицейский', color="#ffffff")
 define m2 = Character('   Мэллон', color="#ffffff")
@@ -788,6 +788,7 @@ screen tarot_table(base_image, opened_images, hover_images, captions, opened_car
                 action Return(i)
 
 label start:
+    $ ms_set_inventory_blocked(True)
     $ persistent.ms_content_setup_done = False
 
     if not persistent.ms_content_setup_done:
@@ -1093,6 +1094,7 @@ label start:
     "Я панически озираюсь по сторонам, жадно загребаю деньги обратно и заваливаюсь в комнату."
     
     scene bg motelroom with fade
+    $ ms_add_journal("motel_arrival")
     play sound "door1.mp3"
 
     play sound "panic.mp3" fadein 0.5
@@ -1250,6 +1252,7 @@ label start:
     "И в этой темноте я остаюсь наедине с призраками, которых сама же и вызвала."
 
     scene room with fade
+    $ ms_set_inventory_blocked(False)
     play music "THE TOWN THAT FORGOT.mp3" volume 0.4 fadein 1.0
     "Просыпаюсь с ощущением, будто меня не просто переехал грузовик, а протащил несколько миль по щебню."
     "Сознание возвращается медленно, как будто прибирается сквозь густой сироп. Каждая клетка тела кричит о протесте."
@@ -1289,7 +1292,6 @@ label start:
     "Я заставляю свое тело подняться, и каждое движение отзывается острой пронзительной болью в мышцах."
     "Схватив рюкзак, я направляюсь в ванную. Походка неуверенная, как у новорожденного олененка."
 
-    $ ms_add_journal("small_things")
     scene bathroom with fade
     play sound "door.mp3"
     "В воздухе висит пыль и запах затхлости, вперемешку с ароматом дешевого освежителя."
@@ -2646,13 +2648,15 @@ label start:
     "Свет ударяет по глазам, заставив щуриться." 
     "Фактически я на свободе, но формально в клетке из правил и постановлений. Это захолустье стало моей тюрьмой под открытым небом."
 
-    $ ms_add_journal("motel_arrival")
+    $ ms_add_journal("police_station_first")
+    $ ms_add_journal("police_exit")
     scene motel with fade
     "Я стою на парковке, вцепившись в ремень рюкзака, и смотрю на облезлое здание."
     play sound "door.mp3"
     "Дверь с противным скрежетом поддается, впустив меня в знакомое пекло затхлости и старого табака."
     
     scene bg motel2 with fade
+    $ ms_add_journal("motel_return")
 
     "За стойкой, будто не двигалась все эти дни, стоит старуха."
 
@@ -2873,6 +2877,7 @@ label start:
     "КАЖЕТСЯ, У КОГО-ТО ПРОБЛЕМЫ =)"
     $ ms_add_evidence("photo_cell")
 
+    $ ms_set_inventory_blocked(True)
     scene black with fade
     play music "phone.mp3" volume 0.7 fadein 2.0
     scene telephone1 with fade
@@ -2979,6 +2984,8 @@ label start:
         pause
     
     scene bg motelroom with fade
+    $ ms_add_journal("phone_call")
+    $ ms_set_inventory_blocked(False)
     "Я не сплю." 
     "Сижу на краю кровати, вцепившись в край матраса так, что пальцы затекли, и смотрю на ту самую фотографию, которая валяется на полу."
     "Словно она мина, тикающая в такт моему сердцу."
@@ -3554,7 +3561,6 @@ label start:
     hide loran_1 with dissolve1
     stop music fadeout 1.5
 
-    $ ms_add_journal("grave_encounter")
     scene grave1 with fade
     pause
     play music "FAMILY BUSINESS.mp3" volume 0.4 fadein 1.0 fadeout 1.0 
@@ -3567,6 +3573,7 @@ label start:
     gr "Ну и ну, мышка сама прибежала к кошке."
 
     scene cityday with fade
+    $ ms_add_journal("grave_encounter")
 
     "Я мгновенно срываюсь с места, ослепленная собственным страхом, а гулкая пульсация в висках полностью заглушает боль в голове."
 
@@ -3731,6 +3738,7 @@ label start:
     "Я глубоко затягиваюсь сигаретой из пачки Грейва. Горький дым обжигает легкие, но помогает заглушить тремор."
 
     scene cafe with fade
+    $ ms_add_journal("cafe_escape")
     play music "SOMETHING IS WRONG WITH ME.mp3" volume 0.4 fadein 1.0
     play ambience "cafe.mp3" volume 0.4 fadein 1.0 loop
     "Когда я выхожу из туалета, в зале вижу ту самую официантку, которую я сбила с ног. Она смотрит на меня широко раскрытыми глазами."
@@ -3830,8 +3838,9 @@ label start:
     scene black with dissolve
     "А потом — тишина и пустота."
 
-    $ ms_add_journal("hospital")
+    $ ms_set_inventory_blocked(True)
     scene loran_hospital with flashbulb
+    $ ms_add_journal("hospital")
     "Сознание возвращается ко мне не сразу."
     "Оно пришло не образами, а ощущениями."
     "Первое — боль. Не острая, а глухая. Она разливается свинцом в висках и отдает тупым эхом под черепом."
@@ -3847,6 +3856,7 @@ label start:
     "Каждая минута, проведенная в этой лживой безопасности — это потеря времени, которого у меня и так нет."
 
     scene hospital with fade 
+    $ ms_set_inventory_blocked(False)
     play sound "door_open.mp3"
     "Шаги за дверью заставляют меня замереть. Дверь открывается, и в палату входит мужчина в форме врача."
     "Мое внимание привлекает его бейджик: «Доктор Эванс»."
@@ -4031,6 +4041,7 @@ label start:
     "Прижимаю его к себе, не задерживаюсь ни секунды и выскакиваю обратно в коридор к аварийному выходу, который заметила ранее."
 
     scene cityday with fade
+    $ ms_add_journal("hospital_escape")
     play music "THE TOWN THAT FORGOT.mp3" volume 0.4 fadein 1.5
 
     "Оглушительная тревога ревет, но я уже на улице." 
@@ -4491,7 +4502,6 @@ label start:
 
             play ambience "road_cam.mp3" volume 0.4 loop
             
-            $ ms_add_journal("cameron_house")
             scene cameron_car1 with fade
             "Мы выезжаем на пустынную дорогу."
             "Я ловлю в зеркале заднего вида взгляд собаки — умный, внимательный, все еще полный служебного рвения."
@@ -4577,6 +4587,7 @@ label start:
                 stop music fadeout 2.0
                 play music "THE DETECTIVE REED.mp3" volume 0.4 fadein 2.0
 
+            $ ms_add_journal("cameron_ride")
             scene department2 with fade
             stop ambience fadeout 2.0
             stop sound fadeout 2.0
@@ -4995,6 +5006,7 @@ label start:
             play sound "hit2.mp3"
             "Дверь бара громко хлопает за моей спиной."
             scene citynight2 with fade
+            $ ms_add_journal("bar_visit")
             "Я почти бегом следую в переулок за углом бара."
             "Прислоняюсь спиной к кирпичной стене и медленно сползаю на грязный асфальт."
             "Пытаюсь вдохнуть поглубже, но воздух словно застревает где-то в горле."
@@ -5050,6 +5062,7 @@ label start:
             show loran_1 at size, left with dissolve1
             l "Пайк-стрит..."
             hide loran_1 with dissolve1
+            $ ms_add_journal("alley_after_bar")
 
     scene citynight with fade
     "Бар виднеется на противоположной стороне улицы. Я замедляю шаг, разглядывая тусклую вывеску и людей за запотевшими окнами."
@@ -5683,6 +5696,7 @@ label start:
             "Наше своеобразное свидание заставляет меня вспомнить былые дни."
             "Мне было семнадцать, и я сбегала от Грейва."
             "К Нему."
+            $ ms_set_inventory_blocked(True)
             scene memory41 with dissolve
             "Парню на мотоцикле, с марихуаной в кармане куртки и улыбкой, от которой я почему-то теряла способность думать."
             scene memory42 with dissolve
@@ -5714,6 +5728,8 @@ label start:
             "Именно в тот момент я окончательно решила, что могу доверять только семье. Только она могла меня защитить."
             "Хотя сейчас я понимаю, что здесь больше подходит фраза: «Я тебя не дам в обиду. Я обижу тебя сам»."
             scene pereulok with fade
+            $ ms_set_inventory_blocked(False)
+            $ ms_add_journal("taenada_encounter")
             "Поток воспоминаний разбивается о легкий удар ботинка Таэнада о мой."
             "Я поворачиваюсь, чтобы возмутиться, но он лишь протягивает мне самокрутку."
             "Я забираю ее, затягиваюсь, чувствуя, как дурман окончательно размывает границы." 
@@ -5966,6 +5982,7 @@ label start:
     
     play music "IF I COULD REMEMBER.mp3" volume 0.4 fadein 1.0
 
+    $ ms_set_inventory_blocked(True)
     scene memory16 with fade
     "Мать — стриптизерша в засаленном халате. Ее запах — дешевые духи, смешанные с водкой."
             
@@ -6010,6 +6027,7 @@ label start:
     stop music fadeout 2.0
     "А теперь темнота."
 
+    $ ms_set_inventory_blocked(True)
     scene black with fade
     play music "phone.mp3" volume 0.7 fadein 2.0
     scene telephone2 with fade
@@ -6357,6 +6375,8 @@ label start:
     "Нужно за что-то зацепиться. За боль, за простыню, за собственное дыхание."
 
     scene room with fade
+    $ ms_add_journal("nightmare_return")
+    $ ms_set_inventory_blocked(False)
     play music "THE TOWN THAT FORGOT.mp3" volume 0.4 fadein 2.0
 
     show loran__7 at size, left with dissolve1
@@ -6755,6 +6775,7 @@ label start:
     scene black with fade
     "Урчащий живот заставил меня таки подняться, чтобы сходить в магазин."
     "Я купила воду, пачку самых дешевых сосисок, хлеб, новую пачку сигарет и бутылку пива."
+    $ ms_add_journal("small_things")
 
     scene room with fade
     "Вернувшись в номер, я уплетаю завтрак гурмана под единственный рабочий канал."
@@ -6932,6 +6953,7 @@ label start:
         "Мне нужно понять, как и кто ее убил. Я чувствую, что это все связано."
         "Мне нужно увидеть тело."
 
+    $ ms_add_journal("motel_utility")
     scene room with fade
     "Я возвращаюсь в номер. Дверь захлопывается, и я прислоняюсь к ней спиной, будто могу таким образом отгородиться от навязчивой мысли."
 
@@ -7538,6 +7560,7 @@ label start:
                 l "”Как же вовремя я сбежала из его паутины.”"
                 hide loran_2 with dissolve1
 
+    $ ms_add_journal("morgue")
     "Я медленно задвигаю труп обратно в камеру."
     "Грейв не отвечает на мои слова. Не услышал?"
 
@@ -7558,6 +7581,7 @@ label start:
     "Я бросаюсь к выходу."
 
     scene morg4 with fade
+    $ ms_add_journal("morgue_escape")
     "В стороне от главного входа, из окна одного из корпусов, уже валит густой черный дым."
     "Отражаясь в лужах, пляшут оранжевые отсветы пламени."
     "Машина Грейва стоит точно там, где он сказал."
@@ -7634,6 +7658,7 @@ label start:
         "Дверь захлопывается за моей спиной, и я остаюсь одна в тишине, с отчетливым пониманием, что моя свобода временна."
     
     scene fair1 with fade
+    $ ms_add_journal("festival")
     stop music fadeout 2.0
     "Сумерки окрашивают небо в грязно-лиловый цвет, когда я выхожу на главную улицу."
     play music "FAIR IS UNFAIR.mp3" volume 0.4 fadein 2.0
@@ -8022,6 +8047,7 @@ label start:
                 $ evil += 1
             $ taenada += 1
         #музыка грустняк
+            $ ms_set_inventory_blocked(True)
             scene cut_tonel_taenada with fade
             l "Расскажи мне о своем прошлом."
 
@@ -8036,6 +8062,7 @@ label start:
             t "Мой отец был дилером."
 
             "Я поворачиваю голову. Он смотрит куда-то поверх моей головы."
+            $ ms_set_inventory_blocked(True)
             t "Он часто прятал товар в моих игрушках."
             scene cut_tonel_taenada2 with fade
             "Вспышка света выхватывает его напряженные пальцы, сжимающие край лодки."
@@ -8090,6 +8117,7 @@ label start:
                 t "И верил, что родители любят меня. В своей извращенной манере, но любят. Иначе было совсем невыносимо."
 
             scene tonel_taenada with fade
+            $ ms_set_inventory_blocked(False)
             "Наступает тишина, нарушаемая лишь скрипом лодки. Он отводит взгляд к механическим рукам."
 
             show t__2 at size, right with dissolve1
@@ -8189,6 +8217,7 @@ label start:
                     $ evil += 1
                 $ taenada += 1
                 
+                $ ms_set_inventory_blocked(True)
                 scene cut_roof1 with fade
                 stop music fadeout 1.5
                 "Он медленно, давая мне время отстраниться, наклоняется ближе."
@@ -8215,6 +8244,7 @@ label start:
                 "Я резко отворачиваю голову, разрывая поцелуй."
 
                 scene roof_taenada with fade
+                $ ms_set_inventory_blocked(False)
                 "Губы горят. Грудь вздымается, ловя воздух, которого внезапно перестало хватать."
 
                 show t__2 at size, right with dissolve1
@@ -8311,6 +8341,7 @@ label start:
             "Может, останемся здесь?":
                 if evil > 0:
                     $ evil += 1
+                $ ms_set_inventory_blocked(True)
                 $ taenada += 1
                 scene cut_roof1 with fade
                 "Он медленно, давая мне время отстраниться, наклоняется ближе."
@@ -8336,6 +8367,7 @@ label start:
                 "Он не станет брать то, что ему не принадлежит полностью."
 
                 scene roof_taenada with fade
+                $ ms_set_inventory_blocked(False)
                 "Мы сидим еще несколько минут, но настроение безвозвратно испорчено."
                 "Да и крыша перестала быть убежищем."
                 show l__2 at size, left with dissolve1
@@ -10286,6 +10318,7 @@ label start:
     "Не стоит придавать этому значение."
     "Я поправляю одежду и направляюсь дальше."
     scene fair1 with fade
+    $ ms_add_journal("fortune_tent")
     "В толпе я узнаю знакомую одежду."
     "Грейв стоит спиной ко мне, разговаривает с кем-то."
     "В голове проскальзывает шальная мысль — небольшая вольность, которую я не позволила бы себе в другое время: запрыгнуть ему на плечи и увидеть, как он удивится."
@@ -10322,9 +10355,11 @@ label start:
     "Я рефлекторно вырываюсь и тыльной стороной ладони пытаюсь стереть сопли и слезы."
     "Проморгавшись, вижу, как Грейв сидит передо мной на корточках и протягивает руку."
     
+    $ ms_set_inventory_blocked(True)
     scene memory7
     $ renpy.pause(0.2)
     scene fair1
+    $ ms_set_inventory_blocked(False)
     show l__4 at size, left with dissolve1
     l "..."
     hide l__4 with dissolve1
@@ -10375,6 +10410,7 @@ label start:
     "Его рука вновь обхватывает мой локоть, направляя к двери."
     
     scene gr_room1 with fade
+    $ ms_add_journal("grave_room")
     "Я снова оказываюсь в его потрепанном номере, но в этот раз разруха кажется больше притягательной, нежели отталкивающей."
     "Мой взгляд утыкается в ковролин."
     show l__4 at size, left with dissolve1
@@ -10744,6 +10780,7 @@ label start:
     "Я на автомате следую на его кровать. Боюсь, что рухну прямо у входа."
     "Еле двигающимися глазами я наблюдаю, как Грейв — вернее сказать, два Грейва — отходит в ванную комнату."
     "Голова невероятно болит, будто кто-то прижал раскаленные тиски по обе стороны моего черепа."
+    $ ms_set_inventory_blocked(True)
     scene cutgr_hands with fade
     "Я не успеваю даже понять, в какой момент передо мной появляется дилер с ваткой."
     "Я тянусь к нему, а он перехватывает мои ладони, и начинает мягко их обрабатывать."
@@ -10876,9 +10913,11 @@ label start:
                 "Ведь я сама хотела, чтобы он меня заметил. Но теперь от этой мысли не становится легче."
                 "За дверью шумит вода. Кажется, Грейв пытается смыть с себя мой запах."
                 "Я с трудом поднимаюсь с кровати, нахожу мятую рубашку Грейва и накидываю ее поверх одежды."
+            $ ms_set_inventory_blocked(False)
             if kamer == 6:
                 "Одежда цепляется за синяки. Я морщусь, но продолжаю одеваться."
 
+                $ ms_set_inventory_blocked(True)
                 scene bg motel1 with fade
                 "На улице холодно. Я прислоняюсь к стене мотеля и достаю сигареты."
                 "Зажигалка выпадает из пальцев с первой попытки. Со второй удается прикурить."
@@ -10985,6 +11024,7 @@ label start:
                 "Настала пора возвращаться к тому, кого я заслужила."
 
                 scene gr_room1 with fade
+                $ ms_set_inventory_blocked(False)
             
             "Шум воды прекращается. Грейв останавливается позади меня."
             show gr_1_ at size, right with dissolve1
@@ -11225,6 +11265,7 @@ label start:
             if bird == 2:
                 "Я медленно подхожу к окну и раздвигаю плотную штору."
                     
+                $ ms_set_inventory_blocked(True)
                 scene cut_bird with fade
                 "За стеклом, на узком карнизе, сидит маленькая птичка. Пухлый, серенький комочек с белой грудкой."
                 "Она сидит неестественно, одно крыло безвольно опущено."
@@ -11238,10 +11279,12 @@ label start:
                 "Она судорожно взмахивает крыльями — и, к моему удивлению, срывается с карниза и улетает в тьму."
                 
                 scene bg motelroom with fade
+                $ ms_set_inventory_blocked(False)
                 "Я еще секунду смотрю ей вслед, а потом улыбаюсь."
                     
             else:
                 "Я резко дергаю штору в сторону."
+                $ ms_set_inventory_blocked(True)
                     
                 scene cut_bird with fade
                 "На карнизе, за стеклом, бьется какая-то серая птица."
@@ -11256,6 +11299,7 @@ label start:
                 "Я инстинктивно вскрикиваю и отдергиваю руку. Птица исчезает в темноте."
                     
                 scene bg motelroom with fade
+                $ ms_set_inventory_blocked(False)
                 "Я смотрю на крошечную каплю крови, выступившую на пальце."
                     
                 show loran__3 at size, left with dissolve1
@@ -11396,6 +11440,7 @@ label start:
                         hide loran__7 with dissolve1
                         "Слова вылетают пулеметной очередью, срываются на истеричный шепот, потом на крик. Меня трясет так, что я едва могу говорить."
 
+                        $ ms_set_inventory_blocked(True)
                         scene cut_hugkam1 with fade
                         "И тогда он прижимает меня к себе так, что у меня перехватывает дыхание."
                         if evil > 0:
@@ -11447,6 +11492,7 @@ label start:
                         l "Я... я не знаю. Я слышала кого-то..." 
                         "Мой голос срывается, слова путаются, картина снова расплывается в паническом тумане."
                         l "Стучали... так громко... а потом... дверь..."
+                        $ ms_set_inventory_blocked(True)
                         
                         scene cut_hugkam1 with fade
                         "Он снова притягивает меня к себе. Я не отпускаю его рук, боюсь, если разожму — Кэмерон исчезнет, и я рассыплюсь в прах."
@@ -11478,6 +11524,7 @@ label start:
                         hide loran__4 with dissolve1
                         "Я открываю глаза."
                         scene bg motelroom with fade
+                        $ ms_set_inventory_blocked(False)
                         "Никого."
                         "Только пыльная штора, безумно хлопающая на сквозняке из распахнутой настежь входной двери."
                         "Я встаю на ноги, шатаясь, и подхожу к проему. Выглядываю в комнату."
@@ -11519,6 +11566,7 @@ label start:
 
     if all_known == 1 and kamer == 7 and evil <= 0 and end_kamer == 1:
 
+        $ ms_set_inventory_blocked(True)
         scene memory26 with fade
         "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
         "«Бог посылает ангелов, чтобы защитить нас»."
@@ -11564,6 +11612,8 @@ label start:
 
     
         scene kam_office with fade 
+        $ ms_set_inventory_blocked(False)
+        $ ms_add_journal("police_station_again")
         stop music fadeout 2.0
         play ambience "police_back2.mp3" volume 0.4 loop
         play music "THE DETECTIVE REED.mp3" volume 0.3 fadein 2.0 fadeout 2.0
@@ -12950,6 +13000,7 @@ label start:
     
         "Джулия придвигает к себе небольшую косметичку и выкладывает на стол несколько кистей, карандаш и помаду."
     
+        $ ms_set_inventory_blocked(True)
         scene cut_dracula_makeup with fade
     
         "Она убирает волосы с моего лица и внимательно рассматривает отражение."
@@ -13086,6 +13137,7 @@ label start:
         l "Я постараюсь."
     
         scene ulia_room with fade
+        $ ms_set_inventory_blocked(False)
     
         "Джулия отходит к шкафу, чтобы убрать косметику."
     
@@ -13115,6 +13167,7 @@ label start:
         "    Джулия" "А теперь смотри."
         hide ulia_hell with dissolve1
  
+        $ ms_set_inventory_blocked(True)
         scene cut_dracula_mirror with fade
     
         "Я смотрю на отражение."
@@ -13150,6 +13203,7 @@ label start:
         "    Джулия" "Посмотрим, как пойдет вечер."
     
         scene ulia_room with fade
+        $ ms_set_inventory_blocked(False)
 
         "Джулия берет сумочку и смотрит на часы."
         show ulia_hell at size, right with dissolve1
@@ -13187,6 +13241,7 @@ label start:
         hide l_dracula1 with dissolve1
     
         scene ulia_house with fade
+        $ ms_add_journal("julia_house")
     
         "Джулия запирает дверь, проверяет ключи и спускается по ступенькам."
     
@@ -13209,6 +13264,7 @@ label start:
         "Впервые за долгое время я действительно хочу туда попасть."
     
         scene citynight_hell with fade
+        $ ms_add_journal("halloween_night")
     
         "Машина трогается с места."
     
@@ -13260,6 +13316,7 @@ label start:
             "Я беру целую горсть, смакую каждую ягоду, ощущая непривычную сладость на языке."
 
         scene kameron_house_day with fade
+        $ ms_add_journal("cameron_house")
         "За окном — густые кроны деревьев."
         "Выхожу из дома, и легкие тут же обжигает холодный, свежий воздух."
         "Вокруг ни души. В памяти всплывают обрывки вчерашнего: мы ехали вдалеке от города, вдоль лесополосы."
@@ -13557,6 +13614,7 @@ label start:
         "В гардеробной стоит кожаный чемодан. Все, что он привез с собой."
         "На самой верхней полке, в слое пыли, лежит картонная коробка."
         "Я нахожу в ней фотографии. Семейный портрет."
+        $ ms_set_inventory_blocked(True)
         #КАТ 
         "Строгий мужчина, женщина с идеальной улыбкой, трое детей. Маленькая девочка с куклой, мальчик с бабочкой на шее. Но Кэмерона я узнаю сразу."
         "Кэмерон, лет двенадцати. Его поза уже тогда выглядела вымученно-идеальной, а во взгляде читается преждевременная усталость."
@@ -13566,6 +13624,7 @@ label start:
         "Нахожу еще одно фото. Футбольная команда средней школы, подростки в одинаковой форме, и пара симаптичных чирлидерш."
         "На стене, за их спинами, кричащая растяжка: «Школа Мемори Стоун»."
         $ ms_add_evidence("cameron_school_photo", notify=False)
+        $ ms_set_inventory_blocked(False)
         show loran_black7 at halfsize, left with dissolve1
         l "”Он вырос здесь...”"
         hide loran_black7 with dissolve1
@@ -13592,6 +13651,7 @@ label start:
         scene kam_living_room with fade
         "В гостиной, под телевизором с огромным кинескопом, стоит тот самый плеер. Я вставляю кассету. Экран вспыхивает синим, затем мигает, и..."
         "Комната оживает. Я вижу кухню, солнечный свет, хаос на столе."
+        $ ms_set_inventory_blocked(True)
         scene loran_tv with fade
         "Я узнаю это помещение."
         "Поворачиваю голову и вижу изо дверного проема кухонный стол. Тот же, что на пленке, но давно заброшенный."
@@ -13616,6 +13676,8 @@ label start:
         "Все, что я нашла в этом доме — диагноз, приказ о переводе, письма матери и эту чертову кассету — это коллекция его ран."
         "И самое ужасное, что теперь, глотая эту горькую жалость, смешанную с ревностью, я понимаю — я еще один экспонат в этом музее его падений."
         scene kam_living_room with fade
+        $ ms_set_inventory_blocked(False)
+        $ ms_add_journal("cameron_files")
         "Я медленно поднимаюсь. Мои движения заторможены, но полны мрачной решимости."
         "Алкоголь и ярость слились в единый сплав, и теперь он требует выхода."
         play sound "falling_bools.mp3"
@@ -13751,6 +13813,7 @@ label start:
             show loran_black6 at halfsize, left with dissolve1
             l "Пф..."
             hide loran_black6 with dissolve1
+            $ ms_set_inventory_blocked(True)
             scene kam_kiss_sex with fade
             "Но он не дает сказать и слова."
             "Наши губы наконец сталкиваются с отчаянной силой."
@@ -13824,6 +13887,7 @@ label start:
             "Я чувствую его присутствие рядом и постепенно проваливаюсь в сон."
         if persistent.ms_content_show_sexual:
             scene cam_room with fade
+            $ ms_set_inventory_blocked(False)
             "Меня ослепляет назойливый дневной свет, пробивающийся сквозь шторы. Я тянусь рукой к краю пледа, чтобы натянуть его на лицо, закрыться от нового дня."
             "Но ткань не поддается."
             "Я приоткрываю глаза, и в туманном зрении проступают очертания."
@@ -13947,6 +14011,7 @@ label start:
         "И, наконец, он останавливается."
         "Я обхожу его широкую спину и застываю рядом."
         scene forest_kacheli with fade
+        $ ms_add_journal("forest_clearing")
         "Перед нами расстилается небольшая, залитая туманом поляна, подступающая к темной глади лесного озера."
         "Но главный в этом пейзаже не вид. Над самой водой склоняется древнее, могучее дерево, его ветви простираются над озером."
         "И на одной из них раскачивается деревянная доска — простые, самодельные качели, почерневшие от времени и непогоды."
@@ -14005,6 +14070,7 @@ label start:
         "Он убирает руку, оставляя после себя холод."
         "Я чувствую себя отверженной и стремлюсь сменить тему."
         scene forest_kacheli with fade
+        $ ms_add_journal("forest_clearing")
         show loran_2 at size, left with dissolve1
         l "Кэмерон, это... то, что ты нашел, я..."
         hide loran_2 with dissolve1
@@ -14087,6 +14153,7 @@ label start:
         "Боль в голове заставляет меня вырывать себе волосы."
         "Вспышка."
 
+        $ ms_set_inventory_blocked(True)
         scene memory32 with flashbulb
 
         "Я вижу свои руки в крови."
@@ -14361,6 +14428,8 @@ label start:
 
     elif all_known == 1 and kamer == 7 and evil > 0 and end_kamer == 1:
         
+        $ ms_set_inventory_blocked(True)
+        
         scene memory26 with fade
         "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
         "«Бог посылает ангелов, чтобы защитить нас»."
@@ -14447,6 +14516,7 @@ label start:
             "Я беру целую горсть, смакую каждую ягоду, ощущая непривычную сладость на языке."
 
         scene kameron_house_day with fade
+        $ ms_add_journal("cameron_house")
         "За окном — густые кроны деревьев."
         "Выхожу из дома, и легкие тут же обжигает холодный, свежий воздух."
         "Вокруг ни души. В памяти всплывают обрывки вчерашнего: мы ехали вдалеке от города, вдоль лесополосы."
@@ -14741,6 +14811,7 @@ label start:
         "В гардеробной стоит кожаный чемодан. Все, что он привез с собой."
         "На самой верхней полке, в слое пыли, лежит картонная коробка."
         "Я нахожу в ней фотографии. Семейный портрет."
+        $ ms_set_inventory_blocked(True)
         #КАТ 
         "Строгий мужчина, женщина с идеальной улыбкой, трое детей. Маленькая девочка с куклой, мальчик с бабочкой на шее. Но Кэмерона я узнаю сразу."
         "Кэмерон, лет двенадцати. Его поза уже тогда выглядела вымученно-идеальной, а во взгляде читается преждевременная усталость."
@@ -14749,6 +14820,7 @@ label start:
         #КАТ
         "Нахожу еще одно фото. Класс младшей школы, дети в одинаковых футболках. И на стене, за их спинами, кричащая растяжка: «Школа Мемори Стоун»."
         $ ms_add_evidence("cameron_school_photo", notify=False)
+        $ ms_set_inventory_blocked(False)
         show loran_black7 at halfsize, left with dissolve1
         l "”Он вырос здесь...”"
         hide loran_black7 with dissolve1
@@ -14775,6 +14847,7 @@ label start:
         scene kam_living_room with fade
         "В гостиной, под телевизором с огромным кинескопом, стоит тот самый плеер. Я вставляю кассету. Экран вспыхивает синим, затем мигает, и..."
         "Комната оживает. Я вижу кухню, солнечный свет, хаос на столе."
+        $ ms_set_inventory_blocked(True)
         scene loran_tv with fade
         "Я узнаю это помещение."
         "Поворачиваю голову и вижу изо дверного проема кухонный стол. Тот же, что на пленке, но давно заброшенный."
@@ -14799,6 +14872,8 @@ label start:
         "Все, что я нашла в этом доме — диагноз, приказ о переводе, письма матери и эту чертову кассету — это коллекция его ран."
         "И самое ужасное, что теперь, глотая эту горькую жалость, смешанную с ревностью, я понимаю — я еще один экспонат в этом музее его падений."
         scene kam_living_room with fade
+        $ ms_set_inventory_blocked(False)
+        $ ms_add_journal("cameron_files")
         "Я медленно поднимаюсь. Мои движения заторможены, но полны мрачной решимости."
         "Алкоголь и ярость слились в единый сплав, и теперь он требует выхода."
         play sound "falling_bools.mp3"
@@ -14923,6 +14998,7 @@ label start:
             "Я лишь прыснула."
             show loran_black5 at halfsize, left with dissolve1
             l "Пф..."
+            $ ms_set_inventory_blocked(True)
             hide loran_black5 with dissolve1
             scene kam_kiss_sex with fade
             "Но он не дает сказать и слова."
@@ -14996,6 +15072,7 @@ label start:
             "Позже мы лежим рядом в тишине. Ни один из нас не спешит говорить."
             "Я чувствую его присутствие рядом и постепенно проваливаюсь в сон."
         scene cam_room with fade
+        $ ms_set_inventory_blocked(False)
         "Меня ослепляет назойливый дневной свет, пробивающийся сквозь шторы. Я тянусь рукой к краю пледа, чтобы натянуть его на лицо, закрыться от нового дня."
         "Но ткань не поддается."
         "Я приоткрываю глаза, и в туманном зрении проступают очертания."
@@ -15084,6 +15161,7 @@ label start:
         "И, наконец, он останавливается."
         "Я обхожу его широкую спину и застываю рядом."
         scene forest_kacheli with fade
+        $ ms_add_journal("forest_clearing")
         "Перед нами расстилается небольшая, залитая туманом поляна, подступающая к темной глади лесного озера."
         "Но главный в этом пейзаже не вид. Над самой водой склоняется древнее, могучее дерево, его ветви простираются над озером."
         "И на одной из них раскачивается деревянная доска — простые, самодельные качели, почерневшие от времени и непогоды."
@@ -15145,6 +15223,7 @@ label start:
         k "Лоран, я начинаю верить. И это пугает меня больше, чем любое дело."
 
         scene forest_kacheli with fade
+        $ ms_add_journal("forest_clearing")
         show loran_2 at size, left with dissolve1
         l "Кэмерон, про таблетки... это не я."
         hide loran_2 with dissolve1
@@ -15235,6 +15314,7 @@ label start:
         "Боль в голове заставляет меня вырывать себе волосы."
         "Вспышка."
 
+        $ ms_set_inventory_blocked(True)
         scene memory32 with flashbulb
 
         "Я вижу свои руки в крови."
@@ -15548,6 +15628,7 @@ label start:
 
     
     elif all_known == 1 and kamer <= 6 and kamer > grave and kamer > taenada and evil <= 0 and end_kamer == 1:
+        $ ms_set_inventory_blocked(True)
         scene memory26 with fade
         "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
         "«Бог посылает ангелов, чтобы защитить нас»."
@@ -15589,8 +15670,8 @@ label start:
         l "”Господи, пожалуйста, пусть все будет хорошо.”"
         hide ll1__1 with dissolve1
 
-        $ ms_add_journal("police_interview")
         scene police4 with fade
+        $ ms_add_journal("police_interview")
         "Сознание возвращается не плавной волной, а резким толчком, будто кто-то насильно выдергивает вилку из розетки, выключая мой сон. Очнувшись, я не вижу тусклых обоев мотеля."
         "Тишина здесь другая. Густая, нарушаемая лишь приглушенными голосами из-за дверей."
         "Я сижу в коридоре на жестком пластиковом стуле, ожидая, когда меня пригласят."
@@ -15701,6 +15782,7 @@ label start:
         "И под каждым из этих вымышленных имен  — одно и то же лицо."
         "Лицо Чоэсо Таэнада."
         $ ms_add_evidence("taenada_identity_documents")
+        $ ms_add_journal("taenada_identity")
 
         "В этот самый момент вижу вспышку."
         "Не свет. Звук. Оглушительный, рвущий барабанные перепонки."
@@ -15716,6 +15798,7 @@ label start:
         "Боль в голове заставляет меня вырывать себе волосы."
         "Вспышка."
 
+        $ ms_set_inventory_blocked(True)
         scene memory32 with flashbulb
 
         "Я вижу свои руки в крови."
@@ -15966,7 +16049,7 @@ label start:
 
 
     elif all_known == 1 and kamer <= 6 and kamer > grave and kamer > taenada and evil > 0 and end_kamer == 1:
-        scene memory26 with fade
+        $ ms_set_inventory_blocked(True)
         scene memory26 with fade
         "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
         "«Бог посылает ангелов, чтобы защитить нас»."
@@ -16120,6 +16203,7 @@ label start:
         "И под каждым из этих вымышленных имен  — одно и то же лицо."
         "Лицо Чоэсо Таэнада."
         $ ms_add_evidence("taenada_identity_documents")
+        $ ms_add_journal("taenada_identity")
 
         "В этот самый момент вижу вспышку."
         "Не свет. Звук. Оглушительный, рвущий барабанные перепонки."
@@ -16135,6 +16219,7 @@ label start:
         "Боль в голове заставляет меня вырывать себе волосы."
         "Вспышка."
 
+        $ ms_set_inventory_blocked(True)
         scene memory32 with flashbulb
 
         "Я вижу свои руки в крови."
@@ -16437,6 +16522,7 @@ label start:
         #анимация где лоран сидит на океане с роем и птички поют 
 
     elif all_known == 1 and taenada >= 6 and evil > 0 and end_tae == 1:
+        $ ms_set_inventory_blocked(True)
         scene memory26 with fade
         play music "taenada.mp3" volume 0.4 fadein 1.5 fadeout 3.5
         "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
@@ -16957,24 +17043,28 @@ label start:
             scene black with fade
             "В какой-то момент слова больше не нужны."
     elif all_known == 1 and taenada == 7 and evil < 0 and end_tae == 1:
+        $ ms_set_inventory_blocked(True)
         scene memory26 with fade
         "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
         "«Бог посылает ангелов, чтобы защитить нас»."
         "Я ей верила. Пока не поняла, что ангелов не бывает. Бывают только люди. И они всегда уходят."
 
     elif all_known == 1 and taenada <= 5 and taenada > grave and taenada > kamer and evil > 0 and end_tae == 1:
+        $ ms_set_inventory_blocked(True)
         scene memory26 with fade
         "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
         "«Бог посылает ангелов, чтобы защитить нас»."
         "Я ей верила. Пока не поняла, что ангелов не бывает. Бывают только люди. И они всегда уходят."
     
     elif all_known == 1 and taenada <= 5 and taenada > grave and taenada > kamer and evil < 0 and end_tae == 1:
+        $ ms_set_inventory_blocked(True)
         scene memory26 with fade
         "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
         "«Бог посылает ангелов, чтобы защитить нас»."
         "Я ей верила. Пока не поняла, что ангелов не бывает. Бывают только люди. И они всегда уходят."
 
     elif all_known == 1 and grave >= 5 and evil > 0 and end_grave == 1:
+        $ ms_set_inventory_blocked(True)
         scene memory26 with fade
         "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
         "«Бог посылает ангелов, чтобы защитить нас»."
@@ -17184,6 +17274,7 @@ label start:
         "В ушах начинает звенеть."
         "Щелчок. Вспышка пламени."
 #звуки
+        $ ms_set_inventory_blocked(True)
         scene memory32 with flashbulb
 
         "Я стою на коленях. Руки в чем-то липком, темном. Земля. Я рою. Слепо, отчаянно. Закапываю нож. Закапываю окровавленные пачки денег. Этот ужас. Этот стыд. Это..."
@@ -17573,6 +17664,7 @@ label start:
 
             
     elif all_known == 1 and grave >= 5 and evil <= 0 and end_grave == 1:
+        $ ms_set_inventory_blocked(True)
         scene memory26 with fade
         "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
         "«Бог посылает ангелов, чтобы защитить нас»."
@@ -17773,6 +17865,7 @@ label start:
         "Он поворачивается, снова садится на кровать, оставив меня стоять посреди комнаты с ощущением, что с меня содрали кожу. Я ощущаю себя голой, беззащитной и абсолютно одинокой."
         "Его рука тянется к пачке, он достает сигарету. Щелчок зажигалки режет тишину."
         "Я смотрю на него и начинаю вспоминать..."
+        $ ms_set_inventory_blocked(True)
         scene memory32 with flashbulb
 
         "Я стою на коленях. Руки в чем-то липком, темном. Земля. Я рою. Слепо, отчаянно. Закапываю нож. Закапываю окровавленные пачки денег. Этот ужас. Этот стыд. Это..."
@@ -18092,6 +18185,7 @@ label start:
         "Я поднимаю глаза наверх и вижу знакомое лицо моего старого — нового? — товарища."
 
         scene taenada_loran_forest with fade 
+        $ ms_add_journal("taenada_forest")
         l "Таэнада?.. Я думала, ты... ну..."
         t "Я что?"
         "Его голос звучит так, словно он действительно не понимает, о чем я говорю."
@@ -18113,102 +18207,119 @@ label start:
 
 
     elif all_known == 1 and grave <= 6 and grave > taenada and grave > kamer and evil > 0 and end_grave == 1:
+        $ ms_set_inventory_blocked(True)
         scene memory26 with fade
         "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
         "«Бог посылает ангелов, чтобы защитить нас»."
         "Я ей верила. Пока не поняла, что ангелов не бывает. Бывают только люди. И они всегда уходят."
     
     elif all_known == 1 and grave <= 6 and grave > taenada and grave > kamer and evil < 0 and end_grave == 1:
+        $ ms_set_inventory_blocked(True)
         scene memory26 with fade
         "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
         "«Бог посылает ангелов, чтобы защитить нас»."
         "Я ей верила. Пока не поняла, что ангелов не бывает. Бывают только люди. И они всегда уходят."
 
     elif all_known == 0 and kamer == 7 and evil < 0 and end_kamer == 1:
+        $ ms_set_inventory_blocked(True)
         scene memory26 with fade
         "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
         "«Бог посылает ангелов, чтобы защитить нас»."
         "Я ей верила. Пока не поняла, что ангелов не бывает. Бывают только люди. И они всегда уходят."
 
     elif all_known == 0 and kamer == 7 and evil > 0 and end_kamer == 1:
+        $ ms_set_inventory_blocked(True)
         scene memory26 with fade
         "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
         "«Бог посылает ангелов, чтобы защитить нас»."
         "Я ей верила. Пока не поняла, что ангелов не бывает. Бывают только люди. И они всегда уходят."
     
     elif all_known == 0 and kamer <= 6 and kamer > grave and kamer > taenada and evil < 0 and end_kamer == 1:
+        $ ms_set_inventory_blocked(True)
         scene memory26 with fade
         "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
         "«Бог посылает ангелов, чтобы защитить нас»."
         "Я ей верила. Пока не поняла, что ангелов не бывает. Бывают только люди. И они всегда уходят."
 
     elif all_known == 0 and kamer <= 6 and kamer > grave and kamer > taenada and evil > 0 and end_kamer == 1:
+        $ ms_set_inventory_blocked(True)
         scene memory26 with fade
         "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
         "«Бог посылает ангелов, чтобы защитить нас»."
         "Я ей верила. Пока не поняла, что ангелов не бывает. Бывают только люди. И они всегда уходят."
 
     elif all_known == 0 and taenada == 7 and evil > 0 and end_tae == 1:
+        $ ms_set_inventory_blocked(True)
         scene memory26 with fade
         "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
         "«Бог посылает ангелов, чтобы защитить нас»."
         "Я ей верила. Пока не поняла, что ангелов не бывает. Бывают только люди. И они всегда уходят."
     
     elif all_known == 0 and taenada == 7 and evil < 0 and end_tae == 1:
+        $ ms_set_inventory_blocked(True)
         scene memory26 with fade
         "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
         "«Бог посылает ангелов, чтобы защитить нас»."
         "Я ей верила. Пока не поняла, что ангелов не бывает. Бывают только люди. И они всегда уходят."
 
     elif all_known == 0 and taenada <= 6 and taenada > grave and taenada > kamer and evil > 0 and end_tae == 1:
+        $ ms_set_inventory_blocked(True)
         scene memory26 with fade
         "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
         "«Бог посылает ангелов, чтобы защитить нас»."
         "Я ей верила. Пока не поняла, что ангелов не бывает. Бывают только люди. И они всегда уходят."
     
     elif all_known == 0 and taenada <= 6 and taenada > grave and taenada > kamer and evil < 0 and end_tae == 1:
+        $ ms_set_inventory_blocked(True)
         scene memory26 with fade
         "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
         "«Бог посылает ангелов, чтобы защитить нас»."
         "Я ей верила. Пока не поняла, что ангелов не бывает. Бывают только люди. И они всегда уходят."
 
     elif all_known == 0 and grave >= 5 and evil > 0 and end_grave == 1:
+        $ ms_set_inventory_blocked(True)
         scene memory26 with fade
         "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
         "«Бог посылает ангелов, чтобы защитить нас»."
         "Я ей верила. Пока не поняла, что ангелов не бывает. Бывают только люди. И они всегда уходят."
     
     elif all_known == 0 and grave >= 5 and evil < 0 and end_grave == 1:
+        $ ms_set_inventory_blocked(True)
         scene memory26 with fade
         "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
         "«Бог посылает ангелов, чтобы защитить нас»."
         "Я ей верила. Пока не поняла, что ангелов не бывает. Бывают только люди. И они всегда уходят."
 
     elif all_known == 0 and grave <= 5 and grave > taenada and grave > kamer and evil > 0 and end_grave == 1:
+        $ ms_set_inventory_blocked(True)
         scene memory26 with fade
         "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
         "«Бог посылает ангелов, чтобы защитить нас»."
         "Я ей верила. Пока не поняла, что ангелов не бывает. Бывают только люди. И они всегда уходят."
     
     elif all_known == 0 and grave <= 5 and grave > taenada and grave > kamer and evil < 0 and end_grave == 1:
+        $ ms_set_inventory_blocked(True)
         scene memory26 with fade
         "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
         "«Бог посылает ангелов, чтобы защитить нас»."
         "Я ей верила. Пока не поняла, что ангелов не бывает. Бывают только люди. И они всегда уходят."
 
     elif all_known == 1 and (grave == kamer or kamer == taenada or taenada == grave) and evil > 0:
+        $ ms_set_inventory_blocked(True)
         scene memory26 with fade
         "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
         "«Бог посылает ангелов, чтобы защитить нас»."
         "Я ей верила. Пока не поняла, что ангелов не бывает. Бывают только люди. И они всегда уходят."
 
     elif all_known == 1 and (grave == kamer or kamer == taenada or taenada == grave) and evil < 0:
+        $ ms_set_inventory_blocked(True)
         scene memory26 with fade
         "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
         "«Бог посылает ангелов, чтобы защитить нас»."
         "Я ей верила. Пока не поняла, что ангелов не бывает. Бывают только люди. И они всегда уходят."
 
     elif all_known == 0 and (grave == kamer or kamer == taenada or taenada == grave):
+        $ ms_set_inventory_blocked(True)
         scene memory26 with fade
         "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
         "«Бог посылает ангелов, чтобы защитить нас»."
