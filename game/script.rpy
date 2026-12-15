@@ -593,6 +593,9 @@ image cityday_hell2 = Transform("cityday_hell2.png", size=(config.screen_width, 
 image kam_office = Transform("kam_office.png", size=(config.screen_width, config.screen_height))
 image ulia_kitchen = Transform("ulia_kitchen.png", size=(config.screen_width, config.screen_height))
 image ulia_room = Transform("ulia_room.png", size=(config.screen_width, config.screen_height))
+image loran_gr_flashback = Transform("loran_gr_flashback.png", size=(config.screen_width, config.screen_height))
+image toilet_fair2 = Transform("toilet_fair2.png", size=(config.screen_width, config.screen_height))
+image ulia_houseday = Transform("ulia_houseday.png", size=(config.screen_width, config.screen_height))
 
 define dissolve1 = Dissolve(0.2)
 
@@ -7717,7 +7720,7 @@ label start:
             "На обратном пути я замечаю синие переносные кабинки."
             "Место лучше не придумаешь."
 
-            scene toilet_fair with fade #замена тубза
+            scene toilet_fair with fade
             "Внутри пахнет сыростью."
             "На стенах кто-то оставил номера телефонов, признания в любви и несколько особенно подробных оскорблений."
             "Я захлопываю дверь кабинки и достаю пакетик."
@@ -7725,7 +7728,7 @@ label start:
             "Кручу одну между пальцами. На вид ничего особенного."
             "Снаружи доносится смех. Кто-то хлопает дверью соседней кабинки."
             "Я прислоняюсь затылком к двери и на секунду закрываю глаза."
-                
+            play toilet_fair2 with fade
             menu:
                 "Принять.":
                     $ took_pills += 1
@@ -10749,10 +10752,10 @@ label start:
             hide gr_young with dissolve1
 
             "Он быстро подхватил меня под руку и повел в ванную."
+            scene loran_gr_flashback with fade
+            "Я едва успела наклониться над унитазом. Грейв собрал мои волосы рукой и придержал их, пока меня выворачивало."
 
-            "Я едва успела наклониться над раковиной. Грейв собрал мои волосы рукой и придержал их, пока меня выворачивало."
-
-            "Когда все закончилось, я осталась стоять, опираясь на раковину."
+            "Когда все закончилось, я осталась сидеть, уперевшись о край унитаза."
 
             show gr_young at size, right with dissolve1
             gr "Ну и нахера столько пить?"
@@ -10783,7 +10786,7 @@ label start:
             show gr_young at size, right with dissolve1
             gr "Давай, пошли, пока ты тут опять не решила прилечь."
             hide gr_young with dissolve1
-
+            scene gr_coridor with fade 
             "Он придерживал меня за локоть, пока мы шли по коридору."
 
             scene loran_room with fade
