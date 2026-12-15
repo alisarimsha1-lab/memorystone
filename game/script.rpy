@@ -13633,10 +13633,427 @@ label start:
         "Она слегка касается моего плеча и уходит в сторону беседки."
 
         "Я остаюсь одна посреди двора, оглядывая толпу."
+        "Уже собираюсь отвернуться, когда замечаю знакомый профиль у дальнего стола."
+
+        show k_hell1 at size, right with dissolve1
+        pause
+        hide k_hell1 with dissolve1
+
+        "Я невольно опускаю взгляд на собственный костюм."
+
+        show l_dracula6 at size, left with dissolve1
+        l "”Дракула и Ван Хельсинг. Очень смешно.”"
+        hide l_dracula6 with dissolve1
+
+        "Он стоит в небольшой компании мужчин и о чем-то разговаривает с ними. Один из собеседников оживленно рассказывает какую-то историю, размахивая руками. Кэмерон слушает, изредка кивая."
+
+        "В какой-то момент мужчина заканчивает особенно выразительным жестом, и Кэмерон усмехается. Коротко, но вполне искренне."
+
+        "Следом к ним присоединяется женщина. Она что-то спрашивает, и Кэмерон поворачивается к ней, давая договорить. Отвечает спокойно, без своей привычной сухости, даже слегка наклоняет голову, чтобы расслышать ее сквозь музыку."
+        show l_dracula6 at size, left with dissolve1
+        l "”Ну надо же. А я-то думала, он разучился разговаривать с людьми.”"
+        hide l_dracula6 with dissolve1
+
+        "Я задерживаю на нем взгляд чуть дольше, чем собиралась."
+        show k_hell5 at size, right with dissolve1
+        pause
+        hide k_hell5 with dissolve1
+
+        show l_dracula10 at size, left with dissolve1
+        pause
+        hide l_dracula10 with dissolve1
+
+        "Он выглядит вполне непринужденно. Не то чтобы душа компании, но и не человек, которого сюда привели против его воли."
+
+        "Забавно. Со мной он обычно умудряется превратить даже обычный разговор в допрос."
+
+        "Я уже собираюсь переключить внимание на что-нибудь более интересное, когда Кэмерон поднимает глаза."
+        show k_hell1 at size, right with dissolve1
+        pause
+        hide k_hell1 with dissolve1
+        show l_dracula10 at size, left with dissolve1
+        pause
+        hide l_dracula10 with dissolve1
+
+        "Он на мгновение замолкает. Выражение его лица слегка меняется, и он поворачивается в мою сторону."
+        show k_hell7 at size, right with dissolve1
+        pause
+        hide k_hell7 with dissolve1
+        show l_dracula2 at size, left with dissolve1
+        pause
+        hide l_dracula2 with dissolve1
+
+        "Кажется, узнал."
+
+        "Кэмерон что-то коротко говорит мужчине рядом и делает шаг в мою сторону."
+
+        "Я остаюсь на месте. Не улыбаюсь, не машу рукой. Просто смотрю на него, ожидая, что он сделает дальше."
+
+        "Но со стороны крыльца его окликают. Какой-то мужчина машет ему рукой, указывая куда-то за спину."
+
+        "Кэмерон оборачивается."
+        show k_hell2 at size, right with dissolve1
+        pause
+        hide k_hell2 with dissolve1
+        "На секунду задерживает взгляд на мне, словно оценивая, стоит ли прерываться, затем все-таки поворачивается к окликнувшему."
+
+        "Он выслушивает его, кивает и направляется в другую сторону."
+
+        show l_dracula6 at size, left with dissolve1
+        l "”Что ж. Попытка засчитана.”"
+        hide l_dracula6 with dissolve1
+
+        "Впрочем, я не настолько заинтересована в разговоре с ним, чтобы расстраиваться из-за его отсутствия."
+
+        "Хотя небольшое раздражение все-таки остается. И дело совершенно не в том, что он передумал подходить."
+
+        "Я отворачиваюсь, стараясь больше не искать его глазами."
+
+        "В конце концов, на вечеринке есть чем заняться помимо наблюдения за охотниками на вампиров."
 
         "Ладно. Что тут у нас?"
         
         call halloween_event_menu from _call_halloween_event_menu
+
+            #добавить наверно диалог с доктором самым последним и вообще убрать из выбора чтоб сразу был конфликт сразу в сюжет +отн и ниже тож
+
+        #+отн
+            "Я оглядываю двор и довольно быстро нахожу его глазами."
+
+            "Он стоит в компании нескольких человек."
+
+            show l_dracula3 at size, left with dissolve1
+            l "”Мало того что этот человек умудряется влезать в мои дела, так теперь еще и оплачивает их.”"
+            l "”Прекрасно.”"
+            hide l_dracula3 with dissolve1
+
+            "Я направляюсь в его сторону."
+
+            if evil >= 0:
+
+                "С каждым шагом раздражение только нарастает."
+
+                "Я даже не пытаюсь дождаться, пока он закончит разговор."
+
+                show l_dracula1 at size, left with dissolve1
+                l "Кэмерон!"
+                hide l_dracula1 with dissolve1
+                "Все мужчины оборачиваются."
+
+                show k_hell7 at size, right with dissolve1
+                k "Лоран?"
+                hide k_hell7 with dissolve1
+
+                show l_dracula3 at size, left with dissolve1
+                l "Ты вообще понимаешь, что творишь?!"
+                hide l_dracula3 with dissolve1
+
+                "Несколько человек вокруг замолкают и оборачиваются в нашу сторону."
+
+                "Кэмерон бросает короткий взгляд на окружающих, затем снова смотрит на меня."
+
+                show k__6 at size, right with dissolve1
+                k "Пройдемся."
+                hide k__6 with dissolve1
+
+                "Он делает шаг навстречу, слегка касается моего локтя и направляет в сторону дома."
+
+            else:
+
+                "Я подхожу к компании, стараясь не выглядеть так, будто собираюсь устроить здесь маленькую показательную казнь."
+
+                show l_dracula5 at size, left with dissolve1
+                l "Извините, я украду у вас охотника на минуту."
+                hide l_dracula5 with dissolve1
+
+                "Один из мужчин переводит взгляд с меня на Кэмерона, а затем усмехается."
+                show npc1 at size, right with dissolve1
+                "   Фредди Крюгер" "О черт, Кэм! Это ты должен отводить вампиров, а не они тебя."
+                hide npc1 with dissolve1
+
+                "Кэмерон смотрит на меня. На его лице появляется едва заметная, почти невидимая усмешка."
+
+                show k_hell5 at size, right with dissolve1
+                k "Похоже, сегодня правила немного изменились."
+                hide k_hell5 with dissolve1
+
+                "Он коротко кивает остальным и отходит от компании."
+
+                "Я не собираюсь объяснять ему при всех, что именно меня не устраивает."
+
+                "Просто разворачиваюсь и направляюсь к боковой части дома, ожидая, что он последует за мной."
+
+            "Мы останавливаемся чуть в стороне от двора, за живой изгородью, где музыка становится значительно тише."
+
+            "Кэмерон останавливается напротив меня."
+
+                    if evil > 0:
+                        "Он убирает руку от моего локтя и скрещивает руки на груди."
+                    else:
+                        "Он спокойно ждет, пока я сама повернусь к нему."
+
+            show l_dracula3 at size, left with dissolve1
+            l "Зачем ты погасил мою страховку?"
+            hide l_dracula3 with dissolve1
+
+            show k_hell7 at size, right with dissolve1
+            pause
+            hide k_hell7 with dissolve1
+            show k_hell2 at size, right with dissolve1
+            k "Доктор Эванс рассказал?"
+            hide k_hell2 with dissolve1
+
+            show l_dracula3 at size, left with dissolve1
+            l "Зачем ты это сделал?"
+            hide l_dracula3 with dissolve1
+
+            "Кэмерон на секунду отводит взгляд."
+
+            show k_hell7 at size, right with dissolve1
+            k "Не думал, что ты хочешь оказаться за решеткой еще раз."
+            hide k_hell7 with dissolve1
+
+            "Я смотрю на него, не сразу находя ответ."
+
+            show l_dracula1 at size, left with dissolve1
+            l "Но и быть в долгу у тебя я не хотела."
+            hide l_dracula1 with dissolve1
+
+            show k_hell2 at size, right with dissolve1
+            k "Ты и не в долгу."
+            hide k_hell2 with dissolve1
+
+            show l_dracula6 at size, left with dissolve1
+            l "Так нельзя, Кэмерон."
+            l "Ты не можешь просто взять и заплатить за меня, ничего не сказав!"
+            hide l_dracula6 with dissolve1
+
+            "Он смотрит на меня спокойно, но я замечаю, как немного напрягается его челюсть."
+
+            show k_hell6 at size, right with dissolve1
+            k "Я закрыл счет. Только и всего."
+            hide k_hell6 with dissolve1
+
+            show l_dracula3 at size, left with dissolve1
+            l "Для тебя, может быть."
+            l "А для меня это немного другая история."
+            hide l_dracula3 with dissolve1
+
+            show k_hell1 at size, right with dissolve1
+            k "Мне не нужно возращать деньги."
+            hide k_hell1 with dissolve1
+
+            show l_dracula3 at size, left with dissolve1
+            l "Да дело не в деньгах!"
+            hide l_dracula3 with dissolve1
+
+            "Я провожу ладонью по лицу, пытаясь подобрать слова."
+
+            show l_dracula4 at size, left with dissolve1
+            l "Ты просто взял и решил все за меня."
+            l "Даже не подумал спросить."
+            hide l_dracula4 with dissolve1
+
+            show k_hell2 at size, right with dissolve1
+            k "Ты бы согласилась?"
+            hide k_hell7 with dissolve1
+
+            show l_dracula7 at size, left with dissolve1
+            l "Нет... Но... Зачем?"
+            hide l_dracula7 with dissolve1
+
+            "Он чуть наклоняет голову."
+
+            show k__1 at size, right with dissolve1
+            k "Я не собираюсь спорить о том, стоило ли оплачивать больничный счет."
+            hide k__1
+
+            show k__2 at size, right 
+            k "Я хотел, чтобы у тебя не появилось еще одна проблема."
+            hide k__2 with dissolve1
+
+            "Я отвожу взгляд."
+
+            "Вот ведь придурок."
+
+            "И самое раздражающее — он действительно не понимает, что сделал что-то не так."
+
+            show l_dracula1 at size, left with dissolve1
+            l "Я могла разобраться сама."
+            hide l_dracula1 with dissolve1
+
+            show k_hell1 at size, right with dissolve1
+            k "Я знаю."
+            hide k_hell1 with dissolve1
+
+            "Отвечает он совершенно спокойно."
+
+            "Несколько секунд мы молчим."
+
+            "Злость понемногу отступает, хотя приятнее от этого не становится."
+
+            "Я поправляю воротник плаща и собираюсь что-то добавить, но Кэмерон опережает меня."
+
+            show k_hell1 at size, right with dissolve1
+            k "И ты хотя бы могла предупредить, что уедешь."
+            hide k_hell1 with dissolve1
+
+            "Я поднимаю на него глаза."
+
+            show l_dracula7 at size, left with dissolve1
+            l "Что?"
+            hide l_dracula7 with dissolve1
+
+            show k_hell2 at size, right with dissolve1
+            k "Из участка."
+            k "Просто развернулась и ушла. Даже не сказала, куда направляешься."
+            hide k_hell2 with dissolve1
+
+            show l_dracula6 at size, left with dissolve1
+            l "Я не обязана перед тобой отчитываться."
+            hide l_dracula6 with dissolve1
+
+            show k_hell6 at size, right with dissolve1
+            k "Я и не просил отчета."
+            hide k_hell6 with dissolve1
+
+            show l_dracula1 at size, left with dissolve1
+            l "Тогда в чем проблема?"
+            hide l_dracula1 with dissolve1
+
+            "Кэмерон на секунду замолкает."
+
+            "Его взгляд задерживается на моем лице."
+
+            show k_hell1 at size, right with dissolve1
+            k "Я бы хотел знать, где ты находишься."
+            hide k_hell1 
+            show k_hell6 at size, right
+            k "У меня ведь даже твоего телефона нет."
+            hide k_hell6 with dissolve1
+
+            show l_dracula1 at size, left with dissolve1
+            l "У меня нет телефона."
+            hide l_dracula1 with dissolve1
+
+            show k_hell7 at size, right with dissolve1
+            pause
+            hide k_hell7 with dissolve1
+            show l_dracula3 at size, left with dissolve1
+            l "Но даже если бы и был, не за что бы не дала тебе!"
+            hide l_dracula3 with dissolve1
+
+            show k_hell6 at size, right with dissolve1
+            k "Лоран, Бога ради, что за психи?"
+            hide k_hell6 with dissolve1
+
+            show l_dracula3 at size, left with dissolve1
+            l "Мне надоело!"
+            hide l_dracula3
+            show l_dracula6 at size, left 
+            l "Я вообще не просила тебя ни о чем!"
+            hide l_dracula6 
+            show l_dracula3 at size, left 
+            l "Вообще больше никогда не разговаривай со мной!"
+            hide l_dracula3 with dissolve1
+
+            "Злость не утихает. И я уже начинаю путаться, почему именно я в такой ярости на него."
+
+            show l_dracula3 at size, left with dissolve1
+            l "”Да что у нас вообще происходит?”"
+            l "”То мы ведем себя так, будто между нами что-то есть, то он смотрит на меня как на совершенно чужого человека.”"
+            hide l_dracula3
+            show l_dracula2 at size, left
+            l "”Сколько еще это будет продолжаться?”"
+            l "”Я уже устала пытаться понять, что у него в голове.”"
+            hide l_dracula2
+            show l_dracula4 at size, left
+            l "”Терпеть его уже не могу.”"
+            hide l_dracula4
+            show l_dracula3 at size, left
+            l "”Хочется просто врезать ему. Прямо по этой самодовольной роже.”"
+            l "”Идиот.”"
+            l "”Придурок!”"
+            hide l_dracula3 with dissolve1
+
+            "Некоторое время Кэмерон молчит."
+
+            "И почему-то это молчание раздражает сильнее любого замечания."
+            show k_hell4 at size, right with dissolve1
+            k "Лоран..."
+            hide k_hell4 with dissolve1
+
+            "Но договорить он не успевает."
+
+            "Из колонок раздается резкий визг микрофона."
+
+            "    Ведущий" "А теперь, дамы и господа! Пришло время нашего конкурса костюмов!"
+
+            "Я поворачиваю голову в сторону двора."
+
+            "Кто-то начинает аплодировать. Несколько человек сдвигаются ближе к небольшой сцене."
+
+            "И прежде чем я успеваю снова повернуться к Кэмерону, из-за угла появляется Джулия."
+
+            show ulia_hell at size, right with dissolve1
+            "    Джулия" "Вот вы где!"
+            hide ulia_hell with dissolve1
+
+            "Она переводит взгляд с меня на Кэмерона, а затем довольно улыбается."
+
+            show ulia_hell at size, right with dissolve1
+            "    Джулия" "Идеально! Я как раз вас ищу."
+            hide ulia_hell with dissolve1
+
+            "Джулия хватает меня за руку."
+
+            show l_dracula7 at size, left with dissolve1
+            l "Джулия, подожди..."
+            hide l_dracula7 with dissolve1
+
+            show ulia_hell at size, right with dissolve1
+            "    Джулия" "Никаких подожди! У нас конкурс костюмов, а вы двое просто обязаны участвовать!"
+            hide ulia_hell with dissolve1
+
+            "Она указывает свободной рукой сначала на меня, потом на Кэмерона."
+
+            show ulia_hell at size, right with dissolve1
+            "    Джулия" "Ты — Дракула, он — Ван Хельсинг. Вы вообще понимаете, насколько это идеально смотрится вместе?"
+            hide ulia_hell with dissolve1
+
+            "Я бросаю короткий взгляд на Кэмерона."
+
+            "Кажется, он тоже не ожидал такого поворота."
+
+            show k_hell7 at size, right with dissolve1
+            k "Джулия, я не уверен, что..."
+            hide k_hell7 with dissolve1
+
+            show ulia_hell at size, right with dissolve1
+            "    Джулия" "Кэм, даже не начинай. Я уже все решила."
+            hide ulia_hell with dissolve1
+
+            "Она снова тянет меня за руку."
+
+            show l_dracula2 at size, left with dissolve1
+            l "Вообще-то мы..."
+            hide l_dracula2 with dissolve1
+
+            show ulia_hell at size, right with dissolve1
+            "    Джулия" "Потом! У вас будет куча времени поговорить после конкурса. А сейчас марш на сцену!"
+            hide ulia_hell with dissolve1
+
+            "Я открываю рот, но Джулия уже разворачивается и буквально утаскивает меня обратно к толпе."
+
+            "Кэмерон идет следом. Судя по всему, спорить с ней он тоже не собирается."
+
+            "Я оборачиваюсь через плечо и бросаю на него недовольный взгляд."
+
+            "Он встречается со мной глазами."
+
+            "Хэллоуин определенно начинает надо мной издеваться."
+
+                   
 
         "Тишина здесь другая. Густая, спокойная, нарушаемая лишь мерным тиканьем часов. Воздух пахнет кофе, дорогим мылом и... им."
         "Кэмероном."
