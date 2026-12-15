@@ -13070,7 +13070,7 @@ label start:
         " Джулия" "Попадешь — твоя бойцуха врежет моей. Ошибешься или замешкаешься — моя врежет твоей. Все честно. Почти."
         hide ulia with dissolve1
 
-        call julia_ringzero_game
+        call julia_ringzero_game from _call_julia_ringzero_game
 
         scene ulia_kitchen with fade
 
@@ -13103,7 +13103,7 @@ label start:
         "Центральный парк Мемори Стоун выглядит совсем иначе, чем улицы вокруг. Осенние деревья уже сбросили часть листвы, вдоль главной аллеи стоят фонари, а возле беседки сложены коробки с украшениями."
         "Сами деревья и площадка пока почти пустуют. Похоже, администрация решила не украшать все заранее — Джулия хочет закончить оформление до приезда остальных."
 
-        call julia_park_decoration_game
+        call julia_park_decoration_game from _call_julia_park_decoration_game
 
         scene ulia_room with fade
 
@@ -13636,7 +13636,7 @@ label start:
 
         "Ладно. Что тут у нас?"
         
-        call halloween_event_menu
+        call halloween_event_menu from _call_halloween_event_menu
 
         "Тишина здесь другая. Густая, спокойная, нарушаемая лишь мерным тиканьем часов. Воздух пахнет кофе, дорогим мылом и... им."
         "Кэмероном."
@@ -19502,7 +19502,7 @@ label halloween_event_menu:
                 l "И с кем же мне из этого цирка начать разговор?"
                 hide l_dracula1 with dissolve1
 
-                call halloween_people_menu
+                call halloween_people_menu from _call_halloween_people_menu
 
             "Пойти поискать Джулию":
                 "Я бросаю последний взгляд на толпу и решаю, что пора найти Джулию."
