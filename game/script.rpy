@@ -11679,7 +11679,7 @@ label start:
         play sound "arguing.MP3"
         "Громкий, пьяный голос отца и сдавленные рыдания матери."
         "Я сижу на кровати, поджав колени к подбородку."
-        show ll1__1 at ssssss, left with dissolve1
+        show ll1__1 at size, left with dissolve1
         l "..."
         hide ll1__1 with dissolve1
         "Я не плачу. Просто жду, когда это закончится."
@@ -11688,14 +11688,14 @@ label start:
         "Он шатается."
         "В его глазах лишь слабая, беспомощная пустота."
 
-        show batya_lo1 at ssssss, right with dissolve1
+        show batya_lo1 at size, right with dissolve1
         dad "Ты чего тут сидишь, как мышь?"
         hide batya_lo1 with dissolve1
 
         "Он делает шаг внутрь, тяжело опускается на корточки передо мной."
         "Я вжимаю голову в плечи, ожидая удар."
 
-        show batya_lo1 at ssssss, right with dissolve1
+        show batya_lo1 at size, right with dissolve1
         dad "Слушай сюда, Ло. Вся эта дрянь — продажи... Я бросаю. Слышишь?"
         dad "Слышишь? Бросаю. Из-за тебя!"
         dad "Чтобы у тебя все... все по-другому было."
@@ -11703,12 +11703,12 @@ label start:
 
         "Отец протягивает руку, чтобы коснуться моих волос. Его пальцы дрожат."
         "Я замираю, чувствуя смесь страха и робкой, острой надежды."
-        show ll1__1 at ssssss, left with dissolve1
+        show ll1__1 at size, left with dissolve1
         l "”Он останется? Все изменится?”"
         hide ll1__1 with dissolve1
         "Но его рука не достигает цели. Он резко одергивает ее, словно обжегшись, и с трудом поднимается."
 
-        show ll1__1 at ssssss, left with dissolve1
+        show ll1__1 at size, left with dissolve1
         l "”Обещания... Он постоянно мне что-то обещает.”"
         l "”Господи, пожалуйста, пусть все будет хорошо.”"
         hide ll1__1 with dissolve1
@@ -12023,7 +12023,7 @@ label start:
             k "Как только осмотрят мотель и поговорят с сотрудниками."
             hide kam_work1
 
-        show kam_work2 at halfsize
+        show kam_work2 at halfsize, right with dissolve1
         k "А сейчас мне нужно закончить другое дело, мисс Бахман."
         hide kam_work2 with dissolve1
         if kamer == 7:
@@ -13015,11 +13015,11 @@ label start:
         hide ulia with dissolve1
     
         show ulia at size, right with dissolve1
-        " Джулия" "Кстати, до начала вечеринки ещё девять часов."
+        " Джулия" "Кстати, до начала вечеринки еще девять часов."
         hide ulia with dissolve1
 
         show loran_black5 at size, left with dissolve1
-        l "Девять? И чем ты предлагаешь занять нас всё это время?"
+        l "Девять? И чем ты предлагаешь занять нас все это время?"
         hide loran_black5 with dissolve1
 
         show ulia at size, right with dissolve1
@@ -13029,7 +13029,7 @@ label start:
         scene ulia_kitchen with fade
 
         "Гостиная соединена с кухней, поэтому далеко идти не приходится. У стены стоит телевизор, а под ним — небольшая тумба с видеоприставкой."
-        "Джулия опускается на ковёр перед телевизором и вытаскивает из ящика два серых контроллера."
+        "Джулия опускается на ковер перед телевизором и вытаскивает из ящика два серых контроллера."
 
         show ulia at size, right with dissolve1
         " Джулия" "Ты играла в PlayStation?"
@@ -13044,10 +13044,10 @@ label start:
         hide ulia with dissolve1
 
         "Она вставляет диск и включает приставку. Телевизор на мгновение гаснет, затем экран заполняет заставка игры."
-        "На обложке диска крупными буквами написано: TEKKEN 2."
+        "На обложке диска крупными буквами написано: RING//ZERO."
 
         show loran_black1 at size, left with dissolve1
-        l "И что, мне нужно просто нажимать на всё подряд?"
+        l "И что, мне нужно просто нажимать на все подряд?"
         hide loran_black1 with dissolve1
 
         show ulia at size, right with dissolve1
@@ -13056,17 +13056,18 @@ label start:
         hide ulia with dissolve1
 
         "Она показывает мне кнопки на контроллере, а затем выбирает персонажа для себя. Я беру второго бойца."
-        "Поначалу всё выглядит довольно просто. Два человека на экране стоят друг напротив друга, музыка гремит из динамиков, а вверху медленно уменьшаются полоски здоровья."
+        "Джулия включает какой-то особый режим тренировки. На экране вспыхивает надпись о смертельном поединке, а над бойцами загораются две длинные полосы здоровья."
 
         show loran_black2 at size, left with dissolve1
-        l "Подожди. Почему она не делает то, что я хочу?"
+        l "Подожди. Мне теперь самой драться?"
         hide loran_black2 with dissolve1
 
         show ulia at size, right with dissolve1
-        " Джулия" "Потому что ты опять нажала не туда. Давай ещё раз. Не торопись."
+        " Джулия" "Ага. Только не выбирай приемы — реагируй. На экране будет появляться буква. Увидела — сразу нажала. Потом пойдут комбинации."
+        " Джулия" "Попадешь — твоя бойцуха врежет моей. Ошибешься или замешкаешься — моя врежет твоей. Все честно. Почти."
         hide ulia with dissolve1
 
-        call julia_tekken_game
+        call julia_ringzero_game
 
         scene ulia_kitchen with fade
 
@@ -13074,8 +13075,8 @@ label start:
         "Джулия откидывается на ладони и смотрит на часы."
 
         show ulia at size, right with dissolve1
-        " Джулия" "Чёрт. Я совсем забыла. Мне ещё нужно в центральный парк."
-        " Джулия" "Там сегодня будет основная часть праздника, а украшения до сих пор не расставлены. Я должна проверить всё до приезда остальных."
+        " Джулия" "Черт. Я совсем забыла. Мне еще нужно в центральный парк."
+        " Джулия" "Там сегодня будет основная часть праздника, а украшения до сих пор не расставлены. Я должна проверить все до приезда остальных."
         hide ulia with dissolve1
 
         show loran_black1 at size, left with dissolve1
@@ -13103,8 +13104,8 @@ label start:
 
         scene ulia_room with fade
 
-        "Мы проводим в парке несколько часов. Когда всё наконец расставлено, Джулия проверяет список в папке и удовлетворённо выдыхает."
-        "К дому мы возвращаемся уже ближе к вечеру. За окном быстро темнеет, а до начала праздника остаётся куда меньше времени, чем было утром."
+        "Мы проводим в парке несколько часов. Когда все наконец расставлено, Джулия проверяет список в папке и удовлетворенно выдыхает."
+        "К дому мы возвращаемся уже ближе к вечеру. За окном быстро темнеет, а до начала праздника остается куда меньше времени, чем было утром."
 
         "Вернувшись в комнату, Джулия первым делом направляется к большому шкафу у стены."
     
@@ -13595,7 +13596,7 @@ label start:
         hide ulia_hell with dissolve1
 
         show l_dracula1 at size, left with dissolve1
-        l "Ты всё предусмотрела."
+        l "Ты все предусмотрела."
         hide l_dracula1 with dissolve1
 
         show ulia_hell at size, right with dissolve1
@@ -18690,107 +18691,567 @@ label start:
     
     return
 
+image fight_arena = "images/fight/arena.png"
+image fight_loran_idle = "images/fight/loran_idle.png"
+image fight_julia_idle = "images/fight/julia_idle.png"
 
-screen tekken2_minigame(round_num, loran_score, julia_score):
+# Короткие покадровые атаки. В конце каждого движения персонаж возвращается
+# в стойку, поэтому отдельный кадр возврата не нужен.
+image fight_loran_attack:
+    "images/fight/loran_attack_01.png"
+    pause 0.10
+    "images/fight/loran_attack_02.png"
+    pause 0.10
+    "images/fight/loran_attack_03.png"
+    pause 0.13
+    "images/fight/loran_idle.png"
+
+image fight_julia_hurt:
+    "images/fight/julia_hurt_01.png"
+    pause 0.12
+    "images/fight/julia_hurt_02.png"
+    pause 0.13
+    "images/fight/julia_idle.png"
+
+image fight_julia_attack:
+    "images/fight/julia_attack_01.png"
+    pause 0.10
+    "images/fight/julia_attack_02.png"
+    pause 0.10
+    "images/fight/julia_attack_03.png"
+    pause 0.13
+    "images/fight/julia_idle.png"
+
+image fight_loran_hurt:
+    "images/fight/loran_hurt_01.png"
+    pause 0.12
+    "images/fight/loran_hurt_02.png"
+    pause 0.13
+    "images/fight/loran_idle.png"
+
+# Для K.O. удерживается последний кадр реакции на удар.
+image fight_julia_ko:
+    "images/fight/julia_hurt_01.png"
+    pause 0.12
+    "images/fight/julia_hurt_02.png"
+
+image fight_loran_ko:
+    "images/fight/loran_hurt_01.png"
+    pause 0.12
+    "images/fight/loran_hurt_02.png"
+
+
+# Кастомные элементы интерфейса RING//ZERO '98.
+# Все PNG в images/fight/ui/ должны иметь прозрачный фон.
+image fight_ui_hud_shift = "images/fight/ui/hud_shift.png"
+image fight_ui_hud_tempo = "images/fight/ui/hud_tempo.png"
+image fight_ui_hud_center = "images/fight/ui/hud_center.png"
+image fight_ui_qte_panel = "images/fight/ui/qte_panel.png"
+image fight_ui_keycap = "images/fight/ui/keycap.png"
+image fight_ui_feedback_panel = "images/fight/ui/feedback_panel.png"
+image fight_ui_ko_panel = "images/fight/ui/ko_panel.png"
+image fight_ui_countdown_panel = "images/fight/ui/countdown_panel.png"
+image fight_ui_result_panel = "images/fight/ui/result_panel.png"
+image fight_ui_button_again_idle = "images/fight/ui/button_again_idle.png"
+image fight_ui_button_again_hover = "images/fight/ui/button_again_hover.png"
+image fight_ui_button_exit_idle = "images/fight/ui/button_exit_idle.png"
+image fight_ui_button_exit_hover = "images/fight/ui/button_exit_hover.png"
+screen ringzero_fight_arena(mode, loran_hp, julia_hp, match_no, left_image, right_image, qte_key="", qte_step=0, qte_total=0, qte_time=0.8, animation_time=0.7, result_text=""):
 
     modal True
+    zorder 200
+    key "game_menu" action NullAction()
 
-    add "gui/overlay/confirm.png" alpha 0.3
+    add "fight_arena"
 
-    frame:
+    # Бойцы.
+    add left_image:
+        xalign 0.22
+        yalign 1.0
+        zoom 0.88
+
+    add right_image:
+        xalign 0.78
+        yalign 1.0
+        zoom 0.88
+
+    # HUD SHIFT.
+    add "fight_ui_hud_shift":
+        xpos 32
+        ypos 24
+
+    text "SHIFT":
+        xpos 88
+        ypos 60
+        size 27
+        font "fonts/EpilepsySansBold.ttf"
+        color "#edf1f4"
+
+    bar:
+        value loran_hp
+        range 100
+        xpos 77
+        ypos 109
+        xsize 574
+        ysize 18
+        left_bar Solid("#560910")
+        right_bar Solid("#1a2023")
+        thumb None
+
+    text "[loran_hp] / 100":
+        xpos 80
+        ypos 109
+        size 17
+        font "fonts/EpilepsySans.ttf"
+        color "#d8cbd0"
+
+    # HUD TEMPO.
+    add "fight_ui_hud_tempo":
+        xpos 1168
+        ypos 24
+
+    text "TEMPO":
+        xpos 1832
+        xanchor 1.0
+        ypos 60
+        size 27
+        font "fonts/EpilepsySansBold.ttf"
+        color "#edf1f4"
+
+    bar:
+        value julia_hp
+        range 100
+        xpos 1271
+        ypos 109
+        xsize 574
+        ysize 18
+        bar_invert True
+        left_bar Solid("#d94352")
+        right_bar Solid("#1a2023")
+        thumb None
+
+    text "[julia_hp] / 100":
+        xpos 1840
+        xanchor 1.0
+        ypos 109
+        size 17
+        font "fonts/EpilepsySans.ttf"
+        color "#d8cbd0"
+
+    # Центральная панель.
+    add "fight_ui_hud_center":
         xalign 0.5
-        yalign 0.5
-        xsize 800
-        ysize 500
+        ypos 18
+
+    text "RING//ZERO":
+        xalign 0.5
+        ypos 44
+        size 34
+        font "fonts/EpilepsySansBold.ttf"
+        color "#f4f0e9"
+
+    text "ПОЕДИНОК [match_no]":
+        xalign 0.5
+        ypos 106
+        size 15
+        font "fonts/EpilepsySans.ttf"
+        color "#c2c7cb"
+
+    # Кнопка выхода.
+    if mode != "result":
+        textbutton "                                 ВЫЙТИ":
+            xpos 1725
+            xanchor 0.5
+            ypos 998
+            yanchor 0.5
+            xsize 300
+            ysize 88
+            padding (0, 0)
+            background "fight_ui_button_exit_idle"
+            hover_background "fight_ui_button_exit_hover"
+            text_size 23
+            text_font "fonts/EpilepsySans.ttf"
+            text_align 0.5
+            text_color "#f3e8e7"
+            text_hover_color "#ffffff"
+            action Return("quit")
+
+    # QTE.
+    if mode == "qte":
+        add "fight_ui_qte_panel":
+            xalign 0.5
+            yalign 0.59
+
+        text "ЖМИ БЫСТРО":
+            xalign 0.5
+            ypos 454
+            size 25
+            font "fonts/EpilepsySansBold.ttf"
+            color "#e5e8e9"
+
+        add "fight_ui_keycap":
+            xalign 0.5
+            ypos 505
+
+        text "[qte_key]":
+            xalign 0.5
+            ypos 530
+            xsize 120
+            text_align 0.5
+            size 100
+            font "fonts/EpilepsySansBold.ttf"
+            color "#fff8ef"
+
+        text "КОМБО  [qte_step] / [qte_total]":
+            xalign 0.5
+            ypos 631
+            size 20
+            font "fonts/EpilepsySans.ttf"
+            color "#d0d5d8"
+
+        bar:
+            value AnimatedValue(0, 100, qte_time, old_value=100)
+            range 100
+            xalign 0.5
+            ypos 724
+            xsize 450
+            ysize 28
+            left_bar Solid("#95c0d99e")
+            right_bar Solid("#060d14")
+            thumb None
+
+        timer qte_time action Return("timeout")
+
+        # Любая неверная кнопка из игрового набора тоже считается промахом.
+        key "K_q" action Return("Q")
+        key "K_w" action Return("W")
+        key "K_e" action Return("E")
+        key "K_r" action Return("R")
+        key "K_t" action Return("T")
+        key "K_y" action Return("Y")
+
+    # Анимация попадания.
+    elif mode == "animation":
+        add "fight_ui_feedback_panel":
+            xalign 0.5
+            yalign 0.63
+
+        text result_text:
+            xalign 0.5
+            ypos 640
+            xmaximum 650
+            text_align 0.5
+            size 35
+            font "fonts/EpilepsySansBold.ttf"
+            color "#fff8f2"
+
+        timer animation_time action Return("done")
+
+    # Нокаут.
+    elif mode == "ko":
+        add "fight_ui_ko_panel":
+            xalign 0.5
+            yalign 0.55
 
         vbox:
-            spacing 25
             xalign 0.5
-            yalign 0.5
+            ypos 485
+            spacing 40
 
-            text "TEKKEN 2" size 45 xalign 0.5
-            text "Раунд [round_num]" size 28 xalign 0.5
-
-            hbox:
-                spacing 100
+            text "DOWN!":
                 xalign 0.5
+                size 90
+                font "fonts/EpilepsySansBold.ttf"
+                color "#f3e6e3"
 
-                vbox:
-                    text "Лоран" size 25
-                    text "[loran_score] / 3" size 30
-
-                vbox:
-                    text "Джулия" size 25
-                    text "[julia_score] / 3" size 30
-
-            text "Выбери свой приём:" size 28 xalign 0.5
-
-            hbox:
-                spacing 20
+            text result_text:
                 xalign 0.5
+                xmaximum 760
+                text_align 0.5
+                size 27
+                font "fonts/EpilepsySans.ttf"
+                color "#fff8f2"
 
-                textbutton "Удар рукой":
-                    action Return("punch")
+            text "МАТЧ ОКОНЧЕН":
+                xalign 0.5
+                size 17
+                font "fonts/EpilepsySans.ttf"
+                color "#c4c6c8"
 
-                textbutton "Удар ногой":
-                    action Return("kick")
+        timer animation_time action Return("done")
 
-                textbutton "Блок":
-                    action Return("block")
+    # Обратный отсчет.
+    elif mode == "countdown":
+        add "fight_ui_countdown_panel":
+            xalign 0.5
+            yalign 0.55
 
-label julia_tekken_game:
-    $ tekken_loran_score = 0
-    $ tekken_julia_score = 0
-    $ tekken_round = 1
-    $ tekken_loran_won = 0
+        vbox:
+            xalign 0.5
+            yalign 0.55
+            spacing 12
 
-    while tekken_loran_score < 3 and tekken_julia_score < 3:
-        call screen tekken2_minigame(tekken_round, tekken_loran_score, tekken_julia_score)
-        $ tekken_player_move = _return
-        $ tekken_julia_move = renpy.random.choice(["punch", "kick", "block"])
-        $ tekken_round += 1
+            text "ПРИГОТОВЬСЯ":
+                xalign 0.5
+                size 26
+                font "fonts/EpilepsySansBold.ttf"
+                color "#d8dfe0"
 
-        if tekken_player_move == tekken_julia_move:
-            "Оба персонажа одновременно выбирают один и тот же приём. Они сталкиваются и отскакивают друг от друга."
-            show ulia at size, right with dissolve1
-            " Джулия" "Ничья. Ну, по крайней мере, ты уже не нажимаешь все кнопки сразу."
-            hide ulia with dissolve1
+            text result_text:
+                xalign 0.5
+                size 112
+                font "fonts/EpilepsySansBold.ttf"
+                color "#fff8ef"
 
-        elif (tekken_player_move == "punch" and tekken_julia_move == "kick") or (tekken_player_move == "kick" and tekken_julia_move == "block") or (tekken_player_move == "block" and tekken_julia_move == "punch"):
-            $ tekken_loran_score += 1
-            "Мой персонаж ловко перехватывает атаку и проводит удачный приём. На экране вспыхивает короткая надпись о попадании."
-            show ulia at size, right with dissolve1
-            " Джулия" "Ого. Ладно, это было неплохо."
-            hide ulia with dissolve1
+        timer animation_time action Return("done")
 
+    # Результат матча.
+    elif mode == "result":
+        add "fight_ui_result_panel":
+            xalign 0.5
+            yalign 0.56
+
+        # Результат боя — верхняя узкая секция.
+        text result_text:
+            xalign 0.5
+            ypos 390
+            xmaximum 700
+            text_align 0.5
+            size 25
+            font "fonts/EpilepsySans.ttf"
+            color "#fff8f2"
+
+        # Заголовок — центральная секция.
+        text "ЕЩЁ РАЗ?":
+            xalign 0.5
+            ypos 510
+            size 48
+            font "fonts/EpilepsySansBold.ttf"
+            color "#f2e7e2"
+
+        # Кнопки.
+        hbox:
+            xalign 0.5
+            ypos 637
+            spacing 100
+
+            textbutton "ЕЩЁ!":
+                xsize 300
+                ysize 88
+                padding (0, 0)
+                background "fight_ui_button_again_idle"
+                hover_background "fight_ui_button_again_hover"
+                text_size 30
+                text_font "fonts/EpilepsySans.ttf"
+                text_xalign 0.5
+                text_yalign 0.5
+                text_color "#fff8ef"
+                text_hover_color "#ffffff"
+                action Return("again")
+
+            textbutton "ВЫЙТИ":
+                xsize 300
+                ysize 88
+                padding (0, 0)
+                background "fight_ui_button_exit_idle"
+                hover_background "fight_ui_button_exit_hover"
+                text_size 26
+                text_font "fonts/EpilepsySans.ttf"
+                text_xalign 0.5
+                text_yalign 0.5
+                text_color "#f3e8e7"
+                text_hover_color "#ffffff"
+                action Return("quit")
+
+        # Нижняя секция.
+        text "АВТОМАТИЧЕСКИЙ РЕВАНШ ЧЕРЕЗ 3 СЕКУНДЫ":
+            xalign 0.5
+            ypos 741
+            size 16
+            font "fonts/EpilepsySans.ttf"
+            color "#bfc5c9"
+
+    timer 3.0 action Return("again")
+
+label julia_ringzero_game:
+    $ ringzero_loran_hp = 100
+    $ ringzero_julia_hp = 100
+    $ ringzero_match = 1
+    $ ringzero_streak = 0
+    $ ringzero_exit = False
+    $ ringzero_loran_won = False
+    $ ringzero_keys = ["Q", "W", "E", "R", "T", "Y"]
+
+    # Однократный отсчет перед началом первого матча.
+    $ ringzero_countdown_value = 3
+    while ringzero_countdown_value > 0 and not ringzero_exit:
+        $ ringzero_countdown_text = str(ringzero_countdown_value) + "..."
+        call screen ringzero_fight_arena(
+            mode="countdown",
+            loran_hp=ringzero_loran_hp,
+            julia_hp=ringzero_julia_hp,
+            match_no=ringzero_match,
+            left_image="fight_loran_idle",
+            right_image="fight_julia_idle",
+            animation_time=0.85,
+            result_text=ringzero_countdown_text
+        )
+
+        if _return == "quit":
+            $ ringzero_exit = True
         else:
-            $ tekken_julia_score += 1
-            "Я нажимаю слишком поздно. Персонаж Джулии проводит атаку, и мой боец отлетает к краю экрана."
-            show ulia at size, right with dissolve1
-            " Джулия" "Вот! Видишь? Не надо просто стоять и ждать, пока тебя побьют."
-            hide ulia with dissolve1
+            $ ringzero_countdown_value -= 1
 
-    if tekken_loran_score > tekken_julia_score:
-        $ tekken_loran_won = 1
+    while not ringzero_exit:
+
+        # После двух удачных серий подряд комбинация становится длиннее.
+        # Окно реакции постепенно сокращается, но не становится меньше 0.52 с.
+        $ ringzero_combo_length = 2 if ringzero_streak < 2 else 3
+        $ ringzero_qte_time = max(0.52, 0.88 - min(ringzero_streak, 5) * 0.055)
+        $ ringzero_combo = [renpy.random.choice(ringzero_keys) for _ in range(ringzero_combo_length)]
+        $ ringzero_combo_success = True
+        $ ringzero_step = 0
+
+        # В Ren'Py сценарии используем while с индексом вместо Python for/break.
+        # Любая неверная кнопка или истекшее время прерывают серию через флаг.
+        while ringzero_step < ringzero_combo_length and ringzero_combo_success and not ringzero_exit:
+            $ ringzero_expected_key = ringzero_combo[ringzero_step]
+            $ ringzero_step += 1
+
+            call screen ringzero_fight_arena(
+                mode="qte",
+                loran_hp=ringzero_loran_hp,
+                julia_hp=ringzero_julia_hp,
+                match_no=ringzero_match,
+                left_image="fight_loran_idle",
+                right_image="fight_julia_idle",
+                qte_key=ringzero_expected_key,
+                qte_step=ringzero_step,
+                qte_total=ringzero_combo_length,
+                qte_time=ringzero_qte_time
+            )
+
+            $ ringzero_answer = _return
+
+            if ringzero_answer == "quit":
+                $ ringzero_exit = True
+            elif ringzero_answer != ringzero_expected_key:
+                $ ringzero_combo_success = False
+
+        # Если игрок не вышел из мини-игры, разыгрываем результат QTE.
+        if not ringzero_exit:
+            if ringzero_combo_success:
+                # Успешная комбинация наносит Джулии урон. Чем длиннее комбо,
+                # тем сильнее попадание.
+                $ ringzero_damage = 13 + (ringzero_combo_length * 2)
+                $ ringzero_julia_hp = max(0, ringzero_julia_hp - ringzero_damage)
+                $ ringzero_streak += 1
+
+                $ ringzero_feedback = "ПОПАДАНИЕ!  -" + str(ringzero_damage) + " HP"
+                call screen ringzero_fight_arena(
+                    mode="animation",
+                    loran_hp=ringzero_loran_hp,
+                    julia_hp=ringzero_julia_hp,
+                    match_no=ringzero_match,
+                    left_image="fight_loran_attack",
+                    right_image="fight_julia_hurt",
+                    animation_time=0.72,
+                    result_text=ringzero_feedback
+                )
+
+                if _return == "quit":
+                    $ ringzero_exit = True
+
+            else:
+                # Ошибка или истекшее время — Джулия тут же контратакует.
+                $ ringzero_damage = 14
+                $ ringzero_loran_hp = max(0, ringzero_loran_hp - ringzero_damage)
+                $ ringzero_streak = 0
+
+                $ ringzero_feedback = "КОНТРАТАКА!  -" + str(ringzero_damage) + " HP"
+                call screen ringzero_fight_arena(
+                    mode="animation",
+                    loran_hp=ringzero_loran_hp,
+                    julia_hp=ringzero_julia_hp,
+                    match_no=ringzero_match,
+                    left_image="fight_loran_hurt",
+                    right_image="fight_julia_attack",
+                    animation_time=0.72,
+                    result_text=ringzero_feedback
+                )
+
+                if _return == "quit":
+                    $ ringzero_exit = True
+
+        # Нокаут завершает только текущий матч, а не мини-игру.
+        # Здоровье восстанавливается, и можно продолжать сколько угодно.
+        if not ringzero_exit:
+            if ringzero_loran_hp <= 0 or ringzero_julia_hp <= 0:
+                if ringzero_julia_hp <= 0:
+                    $ ringzero_loran_won = True
+                    $ ringzero_ko_text = "ТЕМПО ПРОИГРАЛА. ШИФТ ПОБЕЖДАЕТ!"
+                    $ ringzero_ko_left = "fight_loran_idle"
+                    $ ringzero_ko_right = "fight_julia_ko"
+                else:
+                    $ ringzero_loran_won = False
+                    $ ringzero_ko_text = "ШИФТ ПРОИГРАЛА. ТЕМПО ПОБЕЖДАЕТ!"
+                    $ ringzero_ko_left = "fight_loran_ko"
+                    $ ringzero_ko_right = "fight_julia_idle"
+
+                call screen ringzero_fight_arena(
+                    mode="ko",
+                    loran_hp=ringzero_loran_hp,
+                    julia_hp=ringzero_julia_hp,
+                    match_no=ringzero_match,
+                    left_image=ringzero_ko_left,
+                    right_image=ringzero_ko_right,
+                    animation_time=1.35,
+                    result_text=ringzero_ko_text
+                )
+
+                if _return == "quit":
+                    $ ringzero_exit = True
+                else:
+                    # Отдельное окно после победы/поражения.
+                    # ЕЩе! запускает реванш сразу, ВЫЙТИ завершает мини-игру.
+                    # Без нажатий реванш начнется автоматически через 3 секунды.
+                    call screen ringzero_fight_arena(
+                        mode="result",
+                        loran_hp=ringzero_loran_hp,
+                        julia_hp=ringzero_julia_hp,
+                        match_no=ringzero_match,
+                        left_image=ringzero_ko_left,
+                        right_image=ringzero_ko_right,
+                        result_text=ringzero_ko_text
+                    )
+
+                    if _return == "quit":
+                        $ ringzero_exit = True
+                    else:
+                        $ ringzero_loran_hp = 100
+                        $ ringzero_julia_hp = 100
+                        $ ringzero_match += 1
+                        $ ringzero_streak = 0
+
+    if ringzero_loran_won:
         show ulia at size, right with dissolve1
-        " Джулия" "Нет, подожди. Ты правда выиграла?"
-        " Джулия" "Я вообще-то собиралась тебя научить, а не проиграть тебе."
+        "Джулия" "А ты точно раньше не играла?!"
         hide ulia with dissolve1
-        "Я откладываю контроллер с самым невинным видом, на который способна."
-        l "Может, у меня талант."
-        "Джулия фыркает и легонько толкает меня плечом."
-        " Джулия" "Не зазнавайся. Реванш будет позже."
     else:
-        $ tekken_loran_won = 0
         show ulia at size, right with dissolve1
-        " Джулия" "Ну вот. Теперь хотя бы понятно, почему я не даю тебе выбирать украшения без присмотра."
+        "Джулия" "Сдаешься?"
         hide ulia with dissolve1
-        "Я смотрю на экран, где мой персонаж снова валяется на полу."
-        l "Я просто дала тебе почувствовать себя победительницей."
-        "Джулия смеётся и забирает у меня контроллер."
-        " Джулия" "Конечно. Очень великодушно с твоей стороны."
+
+        show loran_black5 at size, left with dissolve1
+        l "Я предпочитаю называть это стратегическим выходом."
+        hide loran_black5 with dissolve1
+
+        show ulia at size, right with dissolve1
+        "Джулия" "Конечно. В следующий раз я тебя все равно добью."
+        hide ulia with dissolve1
 
     return
+
 
 
 label julia_park_decoration_game:
@@ -18798,7 +19259,7 @@ label julia_park_decoration_game:
 
     "Джулия указывает на первую часть плана — площадку у главной аллеи."
     show ulia at size, right with dissolve1
-    " Джулия" "Начнём с тыкв. Их привезли слишком много, а места у входа не так уж много. Как бы ты их расставила?"
+    " Джулия" "Начнем с тыкв. Их привезли слишком много, а места у входа не так уж много. Как бы ты их расставила?"
     hide ulia with dissolve1
 
     menu:
@@ -18818,11 +19279,11 @@ label julia_park_decoration_game:
 
     "Мы переходим к следующему пункту. Джулия поднимает голову и смотрит на фонарные столбы вдоль аллеи."
     show ulia at size, right with dissolve1
-    " Джулия" "Вот здесь всё ещё хуже. Чем украсим фонари?"
+    " Джулия" "Вот здесь все еще хуже. Чем украсим фонари?"
     hide ulia with dissolve1
 
     menu:
-        "Повесить чёрные силуэты летучих мышей и завязать у основания столбов бордовые и оранжевые ленты":
+        "Повесить черные силуэты летучих мышей и завязать у основания столбов бордовые и оранжевые ленты":
             $ park_decoration_score += 1
             "Джулия улыбается."
             " Джулия" "Вот! Контрастно, аккуратно и не слишком вычурно. Беру."
@@ -18856,21 +19317,21 @@ label julia_park_decoration_game:
             "Джулия кивает, хотя и без особого энтузиазма."
             " Джулия" "Просто, зато быстро. На случай, если нам опять не хватит времени."
 
-    "Последним остаётся проход от главной аллеи к беседке. По нему будут идти дети и гости."
+    "Последним остается проход от главной аллеи к беседке. По нему будут идти дети и гости."
     show ulia at size, right with dissolve1
     " Джулия" "И последнее. Чем обозначим дорожку?"
     hide ulia with dissolve1
 
     menu:
-        "Развесить между деревьями небольшие бумажные привидения и добавить гирлянды с тёплыми оранжевыми лампочками":
+        "Развесить между деревьями небольшие бумажные привидения и добавить гирлянды с теплыми оранжевыми лампочками":
             $ park_decoration_score += 1
-            "Джулия смотрит вдоль аллеи, будто уже представляет, как всё будет выглядеть после захода солнца."
+            "Джулия смотрит вдоль аллеи, будто уже представляет, как все будет выглядеть после захода солнца."
             " Джулия" "Да. Вечером это должно смотреться здорово. И не будет мешать проходу."
 
         "Затянуть проход искусственной паутиной так, чтобы она свисала прямо на уровне лиц":
             $ park_decoration_score -= 1
             "Джулия сразу качает головой."
-            " Джулия" "Нет. Люди будут цепляться за неё волосами и одеждой. И дети тоже."
+            " Джулия" "Нет. Люди будут цепляться за нее волосами и одеждой. И дети тоже."
 
         "Поставить вдоль дорожки несколько обычных указателей с нарисованными тыквами":
             "Джулия разглядывает схему и пожимает плечами."
@@ -18885,7 +19346,7 @@ label julia_park_decoration_game:
 
     elif park_decoration_score >= 1:
         show ulia at size, right with dissolve1
-        " Джулия" "Знаешь, получилось вполне прилично. В паре мест я бы всё-таки сделала по-своему, но это уже похоже на план."
+        " Джулия" "Знаешь, получилось вполне прилично. В паре мест я бы все-таки сделала по-своему, но это уже похоже на план."
         hide ulia with dissolve1
 
     elif park_decoration_score <= -2:
@@ -18898,7 +19359,7 @@ label julia_park_decoration_game:
 
     else:
         show ulia at size, right with dissolve1
-        " Джулия" "Получилось неоднозначно. Но, знаешь, в этом даже есть что-то живое. Не всё же должно быть идеально."
+        " Джулия" "Получилось неоднозначно. Но, знаешь, в этом даже есть что-то живое. Не все же должно быть идеально."
         hide ulia with dissolve1
 
     return
@@ -19139,7 +19600,7 @@ label halloween_people_menu:
                     hide doc1_hell with dissolve1
 
                     show l_dracula1 at size, left with dissolve1
-                    l "”Прекрасно. Теперь я ещё и должна ему.”"
+                    l "”Прекрасно. Теперь я еще и должна ему.”"
                     hide l_dracula1 with dissolve1
 
                     show l_dracula1 at size, left with dissolve1
@@ -19147,7 +19608,7 @@ label halloween_people_menu:
                     hide l_dracula1 with dissolve1
 
                     show doc1_hell at size, right with dissolve1
-                    doc "Полагаю, он не счёл нужным вас об этом предупреждать."
+                    doc "Полагаю, он не счел нужным вас об этом предупреждать."
                     hide doc1_hell with dissolve1
 
                     show l_dracula1 at size, left with dissolve1
@@ -19175,11 +19636,11 @@ label halloween_people_menu:
                     hide l_dracula1 with dissolve1
 
                     show docwife_hell at size, right with dissolve1
-                    "   Элизабет" "Дик говорил, что вы перенесли непростой период. Надеюсь, сейчас всё действительно хорошо."
+                    "   Элизабет" "Дик говорил, что вы перенесли непростой период. Надеюсь, сейчас все действительно хорошо."
                     hide docwife_hell with dissolve1
 
                     show l_dracula1 at size, left with dissolve1
-                    l "Всё нормально. Спасибо."
+                    l "Все нормально. Спасибо."
                     hide l_dracula1 with dissolve1
 
                     show docwife_hell at size, right with dissolve1
@@ -19187,7 +19648,7 @@ label halloween_people_menu:
                     hide docwife_hell with dissolve1
 
                     show doc1_hell at size, right with dissolve1
-                    doc "И не забывайте беречь себя. Я серьёзно."
+                    doc "И не забывайте беречь себя. Я серьезно."
                     hide doc1_hell with dissolve1
 
                     show l_dracula1 at size, left with dissolve1
@@ -19224,7 +19685,7 @@ label halloween_people_menu:
 
                     show doc1_hell at size, right with dissolve1
                     doc "Ну, насколько я помню, вы покинули больницу без разрешения врача."
-                    doc "И, насколько мне известно, до сих пор не оплатили своё пребывание."
+                    doc "И, насколько мне известно, до сих пор не оплатили свое пребывание."
                     hide doc1_hell with dissolve1
 
                     show l_dracula1 at size, left with dissolve1
@@ -19237,11 +19698,11 @@ label halloween_people_menu:
 
                     show doc1_hell at size, right with dissolve1
                     doc "Не сомневаюсь. Но я уже обратился куда следует. Думаю, с вами свяжутся."
-                    doc "А пока не будем портить вам вечер. Всё-таки Хэллоуин."
+                    doc "А пока не будем портить вам вечер. Все-таки Хэллоуин."
                     hide doc1_hell with dissolve1
 
                     show l_dracula1 at size, left with dissolve1
-                    l "”Прекрасно. Значит, теперь у меня ещё и официальные неприятности.”"
+                    l "”Прекрасно. Значит, теперь у меня еще и официальные неприятности.”"
                     hide l_dracula1 with dissolve1
 
                     show l_dracula1 at size, left with dissolve1
@@ -19249,7 +19710,7 @@ label halloween_people_menu:
                     hide l_dracula1 with dissolve1
 
                     show doc1_hell at size, right with dissolve1
-                    doc "И всё же рад, что вы поправились. Надеюсь, вы чувствуете себя лучше."
+                    doc "И все же рад, что вы поправились. Надеюсь, вы чувствуете себя лучше."
                     hide doc1_hell with dissolve1
 
                     show l_dracula1 at size, left with dissolve1
@@ -19268,11 +19729,11 @@ label halloween_people_menu:
                     hide l_dracula1 with dissolve1
 
                     show docwife_hell at size, right with dissolve1
-                    "   Элизабет" "Дик говорил, что вы перенесли непростой период. Надеюсь, сейчас всё действительно хорошо."
+                    "   Элизабет" "Дик говорил, что вы перенесли непростой период. Надеюсь, сейчас все действительно хорошо."
                     hide docwife_hell with dissolve1
 
                     show l_dracula1 at size, left with dissolve1
-                    l "Всё нормально. Спасибо."
+                    l "Все нормально. Спасибо."
                     hide l_dracula1 with dissolve1
 
                     show docwife_hell at size, right with dissolve1
@@ -19280,7 +19741,7 @@ label halloween_people_menu:
                     hide docwife_hell with dissolve1
 
                     show doc1_hell at size, right with dissolve1
-                    doc "И не забывайте беречь себя. Я серьёзно."
+                    doc "И не забывайте беречь себя. Я серьезно."
                     hide doc1_hell with dissolve1
 
                     show l_dracula1 at size, left with dissolve1
