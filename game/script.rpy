@@ -17,6 +17,63 @@ define dad = Character('   Отец', color="#ffffff")
 define mom = Character('   Мать', color="#ffffff")
 define fortune = Character('   Гадалка', color="#ffffff")
 
+image bathroom_grave = Transform("bathroom_grave.png", size=(config.screen_width, config.screen_height))
+image broken_arm = Transform("broken_arm.png", size=(config.screen_width, config.screen_height))
+image dance_kamlor = Transform("dance_kamlor.png", size=(config.screen_width, config.screen_height))
+image dance_kamlor2 = Transform("dance_kamlor2.png", size=(config.screen_width, config.screen_height))
+image dance_kamlor3 = Transform("dance_kamlor3.png", size=(config.screen_width, config.screen_height))
+image dance_kamlor4 = Transform("dance_kamlor4.png", size=(config.screen_width, config.screen_height))
+image dance_kamlor5 = Transform("dance_kamlor5.png", size=(config.screen_width, config.screen_height))
+image grave_road = Transform("grave_road.png", size=(config.screen_width, config.screen_height))
+image grave_road2 = Transform("grave_road2.png", size=(config.screen_width, config.screen_height))
+image grave_road3 = Transform("grave_road3.png", size=(config.screen_width, config.screen_height))
+image hell_contest2 = Transform("hell_contest2.jpg", size=(config.screen_width, config.screen_height))
+image hell_contest3 = Transform("hell_contest3.png", size=(config.screen_width, config.screen_height))
+image hell_contest4 = Transform("hell_contest4.png", size=(config.screen_width, config.screen_height))
+image hell_contest_bride = Transform("hell_contest_bride.jpg", size=(config.screen_width, config.screen_height))
+image hell_contest_frank = Transform("hell_contest_frank.jpg", size=(config.screen_width, config.screen_height))
+image hell_contest_other = Transform("hell_contest_other.png", size=(config.screen_width, config.screen_height))
+image hell_contest_sabine = Transform("hell_contest_sabine.png", size=(config.screen_width, config.screen_height))
+image hell_house_living = Transform("hell_house_living.png", size=(config.screen_width, config.screen_height))
+image hell_stage = Transform("hell_stage.png", size=(config.screen_width, config.screen_height))
+image hugs_loran_grave = Transform("hugs_loran_grave.png", size=(config.screen_width, config.screen_height))
+image jullor_hell = Transform("jullor_hell.png", size=(config.screen_width, config.screen_height))
+image jullor_hell2 = Transform("jullor_hell2.png", size=(config.screen_width, config.screen_height))
+image jullor_hell3 = Transform("jullor_hell3.png", size=(config.screen_width, config.screen_height))
+image kam_behind = Transform("kam_behind.png", size=(config.screen_width, config.screen_height))
+image kam_death = Transform("kam_death.png", size=(config.screen_width, config.screen_height))
+image kam_death_dog = Transform("kam_death_dog.png", size=(config.screen_width, config.screen_height))
+image kam_dopros = Transform("kam_dopros.png", size=(config.screen_width, config.screen_height))
+image kam_gun_loran = Transform("kam_gun_loran.png", size=(config.screen_width, config.screen_height))
+image kam_naruchniki = Transform("kam_naruchniki.png", size=(config.screen_width, config.screen_height))
+image kam_tae_end = Transform("kam_tae_end.png", size=(config.screen_width, config.screen_height))
+image legent1 = Transform("legent1.png", size=(config.screen_width, config.screen_height))
+image legent2 = Transform("legent2.png", size=(config.screen_width, config.screen_height))
+image legent3 = Transform("legent3.png", size=(config.screen_width, config.screen_height))
+image legent4 = Transform("legent4.png", size=(config.screen_width, config.screen_height))
+image legent5 = Transform("legent5.png", size=(config.screen_width, config.screen_height))
+image legent6 = Transform("legent6.png", size=(config.screen_width, config.screen_height))
+image legent7 = Transform("legent7.png", size=(config.screen_width, config.screen_height))
+image legent8 = Transform("legent8.png", size=(config.screen_width, config.screen_height))
+image loran_alone = Transform("loran_alone.png", size=(config.screen_width, config.screen_height))
+image loran_digs = Transform("loran_digs.png", size=(config.screen_width, config.screen_height))
+image loran_grave_blood = Transform("loran_grave_blood.png", size=(config.screen_width, config.screen_height))
+image loran_grave_blood2 = Transform("loran_grave_blood2.png", size=(config.screen_width, config.screen_height))
+image loran_grave_end_car = Transform("loran_grave_end_car.png", size=(config.screen_width, config.screen_height))
+image loran_grave_forest = Transform("loran_grave_forest.png", size=(config.screen_width, config.screen_height))
+image loran_grave_knee = Transform("loran_grave_knee.png", size=(config.screen_width, config.screen_height))
+image loran_kills_grave = Transform("loran_kills_grave.png", size=(config.screen_width, config.screen_height))
+image loran_kills_grave2 = Transform("loran_kills_grave2.png", size=(config.screen_width, config.screen_height))
+image loran_kills_grave3 = Transform("loran_kills_grave3.png", size=(config.screen_width, config.screen_height))
+image loran_kills_kam = Transform("loran_kills_kam.png", size=(config.screen_width, config.screen_height))
+image loran_kiss_kam = Transform("loran_kiss_kam.png", size=(config.screen_width, config.screen_height))
+image loran_smoke = Transform("loran_smoke.png", size=(config.screen_width, config.screen_height))
+image mafia = Transform("mafia.png", size=(config.screen_width, config.screen_height))
+image ocean_final = Transform("ocean_final.png", size=(config.screen_width, config.screen_height))
+image police_cam = Transform("police_cam.png", size=(config.screen_width, config.screen_height))
+image road_end = Transform("road_end.png", size=(config.screen_width, config.screen_height))
+image taenada_loran_forest = Transform("taenada_loran_forest.png", size=(config.screen_width, config.screen_height))
+
 image bg car = "bg car.png"
 image bg car2 = "bg car2.png"
 image bg rabbit = "bg rabbit.png"
@@ -597,11 +654,11 @@ image loran_gr_flashback = Transform("loran_gr_flashback.png", size=(config.scre
 image toilet_fair2 = Transform("toilet_fair2.png", size=(config.screen_width, config.screen_height))
 image ulia_houseday = Transform("ulia_houseday.png", size=(config.screen_width, config.screen_height))
 image gr_bag = Transform("gr_bag.png", size=(config.screen_width, config.screen_height))
-image citynight_hell = Transform("citynight_hell.png", size=(config.screen_width, config.screen_height))
+image citynight_hell = Transform("citynight_hell.jpg", size=(config.screen_width, config.screen_height))
 image cut_dracula_makeup = Transform("cut_dracula_makeup.png", size=(config.screen_width, config.screen_height))
 image cut_dracula_mirror = Transform("cut_dracula_mirror.png", size=(config.screen_width, config.screen_height))
-image hell_house_night = Transform("hell_house_night.png", size=(config.screen_width, config.screen_height))
-image hell_house_yard = Transform("hell_house_yard.png", size=(config.screen_width, config.screen_height))
+image hell_house_night = Transform("hell_house_night.jpg", size=(config.screen_width, config.screen_height))
+image hell_house_yard = Transform("hell_house_yard.jpg", size=(config.screen_width, config.screen_height))
 image ulia_house = Transform("ulia_house.png", size=(config.screen_width, config.screen_height))
 
 define dissolve1 = Dissolve(0.2)
@@ -14079,15 +14136,15 @@ label start:
             hide l_dracula5 with dissolve1
 
             "Ведущий просит всех участников выстроиться перед площадкой. Судя по количеству людей, желающих показать свои костюмы, вечер обещает затянуться."
-            scene hell_contest with fade 
+            scene hell_contest_bride with fade 
             # КАТ-СЦЕНА: — участники по очереди выходят к сцене, ведущий объявляет их номера, зрители аплодируют. Можно использовать короткий монтаж или несколько отдельных кадров.
 
             "Сначала на площадку выходит девушка в старом свадебном платье. Белая фата закрывает половину ее лица, под глазами размазана черная тушь, а подол платья испачкан темной краской."
-
+            scene hell_contest_frank with dissolve
             "Следом появляется высокий парень с зеленым лицом, болтами на шее и тяжелой походкой. В роли монстра Франкенштейна он выглядит довольно убедительно."
-
+            scene hell_contest_other with dissolve
             "Еще несколько участников показывают свои костюмы: ведьма с огромной шляпой, скелет в ковбойской одежде и мужчина в черном плаще с искусственными клыками."
-
+            scene hell_contest_sabine with dissolve
             "Последние двое явно готовились заранее. Парень в ярко-желтом костюме с зеленым гримом и его спутница в красном атласном платье выглядят так, будто случайно сбежали с кинопленки."
 
             "Она эффектно кружится перед ним, а он делает преувеличенно галантный поклон. Толпа встречает их особенно громкими аплодисментами."
@@ -14971,7 +15028,7 @@ label start:
         "Джулия поворачивается ко мне и приподнимает брови."
 
         show ulia_hell at size, right with dissolve1
-            "    Джулия" "Ну что? Проверим, насколько хорошо ты умеешь врать?"
+        "    Джулия" "Ну что? Проверим, насколько хорошо ты умеешь врать?"
         hide ulia_hell with dissolve1
 
         show l_dracula5 at size, left with dissolve1
@@ -15009,7 +15066,7 @@ label start:
         l "”Интересно...”"
         hide l_dracula2 with dissolve1
         
-            +отн
+        if kamer == 7:
             "Кэмерон поворачивается ко мне."
 
             show k_hell5 at size, right with dissolve1
@@ -15041,7 +15098,7 @@ label start:
         hide ulia_hell with dissolve1
 
         show m21_hell at size, right with dissolve1
-        "    Мэллон" "У нас сегодня два мафиози, комиссар, доктор и остальные мирные жители. Все понятно?"
+        "    Мэллон" "У нас сегодня три мафиози, комиссар, доктор и остальные мирные жители. Все понятно?"
         hide m21_hell with dissolve1
 
         "Кто-то утвердительно кивает, кто-то просит повторить правила."
@@ -15051,7 +15108,7 @@ label start:
         show l_dracula1 at size, left with dissolve1
         l "”Ну, посмотрим, насколько хорошо я умею врать.”"
         hide l_dracula1 with dissolve1
-            +отн
+        if kamer == 7:
             "Кэмерон забирает свою карту и, прежде чем перевернуть ее, бросает на меня короткий взгляд."
 
             show k_hell5 at size, right with dissolve1
@@ -15071,18 +15128,8 @@ label start:
         "По кругу проносится несколько смешков."
 
         "Я переворачиваю свою карту."
-    #Кэм, лоран джул доктор жена, мэлон уокер + 1 нпс. все рассказывают о себе знакомство (смотря какая роль то и скажет персонаж. ночь. лоран всегда активный игрок и кэмерон тоже. игрок может выбрать ночью кого угодно за лоран. второй день умер кто-то и все по порядку говорят кто что видел где были. лоран может спросить 3х персонажей и тех она и будет подозревать и выбор постаивть их на голосование. когда задают вопрос лоран игроку дается 3 варианта ответа на вопрос 1 это 100% подозрение 2 это 50% и 3 это 10% они выпадают в случайном порядке всегда. то есть игрок даже если переигрывает то он не поймет что надо выбрать это 3 сильные реплики из словаря реплик у нее 12 реплик и будет выпадать случайные три из них и рандомно проценты на доверие жителей.)
-    #есть особенные правила из игры в игру: лоран и кэмерон всегда активные роли (доктор комисар мафия) если джулия доктор она всегда лечит или кэмерона или лоран шанс 60%, если кэмерон комиссар он проверяет лоран только если она на вопрос ответила самый подозрительный вариант. если джулия комиссар она не проверяет лоран но проверяет кэмерона во 2-3 ночь. если кэм доктор он всегда лечит лоран и джулию 50 на 50. если кэмерон мафия то джулию может убить после 3 ночи, лоран 50 на 50. если джулия мафия то она просто всех убивает всегда. если лоран мафия в первые 2 ночи кэмерона лечит доктор, его убить первые 2 ночи нельзя. если лоран комисар игрок думает сам выбирает сам и решает выстрелить проверить итд. и если лоран доктор тоже решает сама.
-    #остальные - мэллон, уокер, доктор и жена доктора и Джон действуют самостоятельно (ДЖОН ВСЕГДА МИРНЫЙ ЖИТЕЛЬ). для каждого напиши свой пак реплик массивом, из которого они будут таскать реплики. по каждому из путей комиссар мирный доктор мафия, придумай им каждому свой уникальный отыгрыш. и при этом чтоб доверие к их словам так же как и в случае с лоран на рандом. 
-    #игроков 8 - Кэмерон, Лоран, Джулия, Мэллон, Уокер, Доктор Эванс, Жена доктора, Джон (лох) 3 мафии, комиссар, доктор. список уникальных реакций на поражение и выигрыш, в зависимости от того кто убил, с кем остался в выигрыше, кем ты был и так далее.
-        scene mafia 
+        call mafia_party_game
 
-        
-
-            
-
-            
-                   
         "Тишина здесь другая. Густая, спокойная, нарушаемая лишь мерным тиканьем часов. Воздух пахнет кофе, дорогим мылом и... им."
         "Кэмероном."
         "Я лежу на огромной кровати, укрытая до подбородка тяжелым, мягким одеялом."
@@ -20794,12 +20841,12 @@ label julia_park_decoration_game:
                     "image": "park_path_pumpkin_stakes.png",
                     "reaction": "Отлично. Дорожка сразу становится праздничной, но люди всё ещё могут спокойно пройти."
                 },
-                # {
-                #     "name": "Бумажные привидения",
-                #     "description": "Лёгкие белые фигурки, подвешенные высоко над краем дорожки, вне прохода.",
-                #     "image": "park_path_ghosts.png",
-                #     "reaction": "Ха! Эти привидения довольно милые. Надеюсь, подрядчик не решит, что они должны пугать прохожих лично."
-                # },
+                {
+                    "name": "Бумажные привидения",
+                    "description": "Лёгкие белые фигурки, подвешенные высоко над краем дорожки, вне прохода.",
+                    "image": "park_path_ghosts.png",
+                    "reaction": "Ха! Эти привидения довольно милые. Надеюсь, подрядчик не решит, что они должны пугать прохожих лично."
+                },
                 {
                     "name": "Маленькие фонарики",
                     "description": "Невысокие декоративные фонарики, расставленные по газону вдоль аллеи.",
@@ -20807,32 +20854,32 @@ label julia_park_decoration_game:
                     "reaction": "Красиво. Когда стемнеет, они обозначат дорожку и добавят света у самой травы."
                 }
             ]
+        },
+        {
+            "title": "Вход в праздничную зону",
+            "dialogue": "И последнее — вход. Хочется, чтобы люди сразу понимали, где начинается праздник. Как оформим эту часть?",
+            "hint": "Это финальный акцент: заметный с главной аллеи, но достаточно простой для городской бригады.",
+            "options": [
+                {
+                    "name": "Праздничная растяжка",
+                    "description": "Широкая оранжево-чёрная тканевая растяжка между двумя стойками, без мелкого текста.",
+                    "image": "park_entrance_banner.png",
+                    "reaction": "Да, это сразу задаёт нужное настроение. И не нужно городить огромную конструкцию."
+                },
+                {
+                    "name": "Осенняя арка",
+                    "description": "Две стойки с сухими кукурузными листьями, ветками и небольшими тыквами у основания.",
+                    "image": "park_entrance_harvest_arch.png",
+                    "reaction": "Ого. Получилось даже наряднее, чем я представляла. Только прослежу, чтобы всё закрепили как следует."
+                },
+                {
+                    "name": "Ящики с тыквами",
+                    "description": "Невысокая композиция из деревянных ящиков, тыкв и пары тюков соломы сбоку от входа.",
+                    "image": "park_entrance_pumpkin_crates.png",
+                    "reaction": "Просто и по делу. Мне нравится, что это выглядит так, будто всё действительно подготовили сотрудники парка."
+                }
+            ]
         }
-        # {
-        #     "title": "Вход в праздничную зону",
-        #     "dialogue": "И последнее — вход. Хочется, чтобы люди сразу понимали, где начинается праздник. Как оформим эту часть?",
-        #     "hint": "Это финальный акцент: заметный с главной аллеи, но достаточно простой для городской бригады.",
-        #     "options": [
-        #         {
-        #             "name": "Праздничная растяжка",
-        #             "description": "Широкая оранжево-чёрная тканевая растяжка между двумя стойками, без мелкого текста.",
-        #             "image": "park_entrance_banner.png",
-        #             "reaction": "Да, это сразу задаёт нужное настроение. И не нужно городить огромную конструкцию."
-        #         },
-        #         {
-        #             "name": "Осенняя арка",
-        #             "description": "Две стойки с сухими кукурузными листьями, ветками и небольшими тыквами у основания.",
-        #             "image": "park_entrance_harvest_arch.png",
-        #             "reaction": "Ого. Получилось даже наряднее, чем я представляла. Только прослежу, чтобы всё закрепили как следует."
-        #         },
-        #         {
-        #             "name": "Ящики с тыквами",
-        #             "description": "Невысокая композиция из деревянных ящиков, тыкв и пары тюков соломы сбоку от входа.",
-        #             "image": "park_entrance_pumpkin_crates.png",
-        #             "reaction": "Просто и по делу. Мне нравится, что это выглядит так, будто всё действительно подготовили сотрудники парка."
-        #         }
-        #     ]
-        # }
     ]
 
     $ park_step_index = 0
