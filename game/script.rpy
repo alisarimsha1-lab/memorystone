@@ -11780,7 +11780,8 @@ label start:
         l "”Обещания... Он постоянно мне что-то обещает.”"
         l "”Господи, пожалуйста, пусть все будет хорошо.”"
         hide ll1__1 with dissolve1
-
+        scene black with fade
+        pause
     
         scene kam_office with fade 
         $ ms_set_inventory_blocked(False)
@@ -11808,18 +11809,18 @@ label start:
         "Я некоторое время наблюдаю за ним, пытаясь понять, заметил ли он, что я проснулась."
         "Судя по всему, нет."
         "Его пальцы поправляют край папки. Он берет кружку, делает глоток, ставит ее точно на прежнее место и снова возвращается к бумагам."
-        show loran_black6 at size, left with dissolve1
+        show loran_black5 at size, left with dissolve1
         l "”Интересно, он и кофе пьет по расписанию?”"
-        hide loran_black6 with dissolve1
+        hide loran_black5 with dissolve1
     
         "За окном мелькают оранжевые огоньки. Я поворачиваю голову."
         "На улице уже совсем темно. В окнах соседних зданий видны праздничные украшения, на дверях висят венки, а на подоконниках выстроились небольшие тыквы."
         "Хэллоуин."
         "Совсем забыла."
     
-        show loran_black6 at size, left with dissolve1
+        show loran_black1 at size, left with dissolve1
         l "Вы собираетесь так просидеть до утра?"
-        hide loran_black6 with dissolve1
+        hide loran_black1 with dissolve1
     
         "Кэмерон поднимает глаза от бумаг."
     
@@ -11913,15 +11914,15 @@ label start:
         "На этот раз он несколько секунд изучает написанное, после чего перечитывает предыдущую страницу и только тогда закрывает папку."
     
         show loran_black2 at size, left with dissolve1
-        l "Вы всегда так работаете?"
+        l "Забавный способ организации пространства."
         hide loran_black2 with dissolve1
     
         show kam_work1 at halfsize, right with dissolve1
-        k "Как?"
+        k "Какой способ?"
         hide kam_work1 with dissolve1
     
         show loran_black5 at size, left with dissolve1
-        l "Будто от того, насколько ровно лежат бумаги, зависит чья-то жизнь."
+        l "Раскладывать бумажки по линеечке."
         hide loran_black5 with dissolve1
     
         "Он бросает короткий взгляд на стопку документов."
@@ -11965,11 +11966,11 @@ label start:
         hide loran_black5 with dissolve1
     
         show kam_work6 at halfsize, right with dissolve1
-        k "Не думаю, что они представляют угрозу общественной безопасности."
+        k "Полицейские тоже умеют развлекаться."
         hide kam_work6 with dissolve1
     
         show loran_black5 at size, left with dissolve1
-        l "Не зарекайтесь. Выглядят подозрительно."
+        l "Ну да, ну да."
         hide loran_black5 with dissolve1
     
         "Я слышу за спиной тихий выдох, похожий на сдержанный смешок."
@@ -12004,7 +12005,7 @@ label start:
         hide kam_work2 with dissolve1
     
         show loran_black1 at size, left with dissolve1
-        l "Вы всегда такой подозрительный?"
+        l "Вы во всем видите злой умысел?"
         hide loran_black1 with dissolve1
     
         show kam_work6 at halfsize, right with dissolve1
@@ -12036,30 +12037,25 @@ label start:
         "Он указывает взглядом на мою руку."
     
         show loran_black6 at size, left with dissolve1
-        l "А. Простите. Не знала, что они настолько важные."
+        l "А. Простите. Не заметила."
         hide loran_black6 with dissolve1
     
         show kam_work2 at halfsize, right with dissolve1
-        k "Это материалы дела."
+        k "Руку."
         hide kam_work2 with dissolve1
     
-        "Я убираю руку. Кэмерон тут же забирает папку, выравнивает ее относительно остальных и возвращает на прежнее место."
+        "Я поднимаю ладонь. Кэмерон тут же забирает папку, выравнивает ее относительно остальных и возвращает на прежнее место."
     
-        "Я смотрю на него еще некоторое время."
-    
-        "И вдруг понимаю, что все это время пыталась не задавать один вполне очевидный вопрос."
+        "Я смотрю на него еще некоторое время и ловлю себя на мысли, что все это время пыталась не задавать один вполне очевидный вопрос."
     
         "Почему он делает вид, будто ничего не произошло?"
-    
-        "Мое настроение незаметно портится."
     
         show loran_black3 at size, left with dissolve1
         l "Меня чуть не убили."
         hide loran_black3 with dissolve1
     
         "Кэмерон перестает писать."
-    
-        "Он поднимает глаза, встречаясь со мной взглядом."
+
     
         show kam_work1 at halfsize, right with dissolve1
         k "Я знаю."
@@ -12099,23 +12095,23 @@ label start:
         
             "Несколько секунд смотрю на него, пытаясь понять, не послышалось ли мне."
         
-            show loran_black6 at size, left with dissolve1
+            show loran_black3 at size, left with dissolve1
             l "Опять?"
-            hide loran_black6 with dissolve1
+            hide loran_black3 with dissolve1
         
             show kam_work1 at halfsize, right with dissolve1
             k "Что?"
             hide kam_work1 with dissolve1
         
-            show loran_black3 at size, left with dissolve1
+            show loran_black6 at size, left with dissolve1
             l "Мисс Бахман."
-            hide loran_black3 with dissolve1
+            hide loran_black6 with dissolve1
         
             "Он молчит, явно не понимая, к чему я веду."
         
             show loran_black6 at size, left with dissolve1
-            l "Пару часов назад ты обнимал меня, Кэмерон."
-            l "Говорил, что все будет хорошо. А теперь опять это."
+            l "Пару часов назад мы..."
+            l "Ты говорил, что все будет хорошо. А теперь опять это."
             hide loran_black6 with dissolve1
         
             show kam_work2 at halfsize, right with dissolve1
@@ -12191,7 +12187,7 @@ label start:
             "Я отступаю от стола."
         
             show kam_work2 at halfsize, right with dissolve1
-            k "Вы всегда так делаете?"
+            k "Зачем вы это делаете?"
             hide kam_work2 with dissolve1
             show loran_black3 at size, left with dissolve1
             l "?"
@@ -12215,9 +12211,9 @@ label start:
         
             "Я даже не оборачиваюсь."
         
-            show loran_6 at size, left with dissolve1
+            show loran_3 at size, left with dissolve1
             l "Хорошего дня, {i}мистер Рид{/i}."
-            hide loran_6 with dissolve1
+            hide loran_3 with dissolve1
 
         else:
             show loran_black6 at size, left with dissolve1
@@ -12290,9 +12286,9 @@ label start:
         l "”Так. Погодите-ка...”"
         hide loran_1 with dissolve1
     
-        show ulia_ at size, right with dissolve1
+        show ulia at size, right with dissolve1
         "    Джулия" "..."
-        hide ulia_ with dissolve1
+        hide ulia with dissolve1
     
         show loran_6 at size, left with dissolve1
         l "”Черт. Только не она.”"
@@ -12313,10 +12309,10 @@ label start:
     
         "Медленно поворачиваю голову."
     
-        show ulia at size, right with dissolve1
+        show ulia_5 at size, right with dissolve1
         "    Джулия" "Да точно! Ты была на ярмарке!"
         "    Джулия" "Без секси юбки я тебя не узнала."
-        hide ulia with dissolve1
+        hide ulia_5 with dissolve1
     
         "Я невольно опускаю взгляд на собственную одежду, а затем снова смотрю на девушку."
     
@@ -12349,9 +12345,9 @@ label start:
     
         "Девушка на секунду замирает, а затем тихо смеется."
     
-        show ulia at size, right with dissolve1
+        show ulia_5 at size, right with dissolve1
         "    Джулия" "Ладно. Засчитано."
-        hide ulia with dissolve1
+        hide ulia_5 with dissolve1
     
         "Она переводит взгляд на ступеньки, затем на погашенную вывеску аптеки."
     
@@ -12404,9 +12400,9 @@ label start:
         
             "Она снова смеется."
         
-            show ulia at size, right with dissolve1
+            show ulia_5 at size, right with dissolve1
             "    Джулия" "Нет, я вообще-то не полицейская."
-            hide ulia with dissolve1
+            hide ulia_5 with dissolve1
         
             "Девушка поднимает папку, которую до этого держала под мышкой."
         
@@ -12418,10 +12414,10 @@ label start:
             show loran_1 at size, left with dissolve1
             l "В администрации или откуда ты там."
             hide loran_1 with dissolve1
-            show ulia at size, right with dissolve1
+            show ulia_5 at size, right with dissolve1
             "   Джулия" "Ну типа."
             "   Джулия" "Сегодня проверяю, как тут все украсили к празднику."
-            hide ulia with dissolve1
+            hide ulia_5 with dissolve1
 
             
         "Я перевожу взгляд на фонарь, который она так яростно критиковала."
@@ -12441,9 +12437,9 @@ label start:
         l "Сочувствую."
         hide loran_2 with dissolve1
     
-        show ulia at size, right with dissolve1
+        show ulia_5 at size, right with dissolve1
         "    Джулия" "Спасибо. Хоть кто-то."
-        hide ulia with dissolve1
+        hide ulia_5 with dissolve1
     
         "Она убирает папку под мышку и прислоняется плечом к фонарному столбу, на который еще несколько минут назад ругалась."
     
@@ -12459,16 +12455,18 @@ label start:
         "    Джулия" "Ну хоть имя узнала, а то Кэм называл тебя мисс Бахман."
         hide ulia with dissolve1
         
-        show loran_6 at size, left with dissolve1
         if kamer == 7:
+            show loran_6 at size, left with dissolve1
             l "”Ну конечно. Снова Кэм.”"
+            hide loran_6
+        show loran_1 at size, left with dissolve1
         l "Вы с ним давно знакомы?"
-        hide loran_6 with dissolve1
+        hide loran_1 with dissolve1
     
-        show ulia at size, right with dissolve1
+        show ulia_2 at size, right with dissolve1
         "    Джулия" "Да я дружила с его братом."
         "    Джулия" "Часто видела его. Достаточно, чтобы знать, насколько он бывает невыносим."
-        hide ulia with dissolve1
+        hide ulia_2 with dissolve1
     
         show loran_7 at size, left with dissolve1
         l "Не ожидала услышать такое признание."
@@ -12508,9 +12506,9 @@ label start:
     
         "Вместо этого смотрит на улицу, словно обдумывая что-то."
     
-        show ulia at size, right with dissolve1
+        show ulia_2 at size, right with dissolve1
         "    Джулия" "Понимаю."
-        hide ulia with dissolve1
+        hide ulia_2 with dissolve1
     
         "Несколько секунд мы молчим."
     
@@ -12533,9 +12531,9 @@ label start:
         l "А они обычно отвечают?"
         hide loran_5 with dissolve1
     
-        show ulia at size, right with dissolve1
+        show ulia_5 at size, right with dissolve1
         "    Джулия" "К сожалению, нет. Хотя некоторые из них явно умнее подрядчиков."
-        hide ulia with dissolve1
+        hide ulia_5 with dissolve1
     
         "Я усмехаюсь и качаю головой."
     
@@ -12543,24 +12541,19 @@ label start:
         l "Ты всех встречных приглашаешь на прогулку?"
         hide loran_5 with dissolve1
     
-        show ulia at size, right with dissolve1
+        show ulia_5 at size, right with dissolve1
         "    Джулия" "Только тех, кому это необходимо."
-        hide ulia with dissolve1
+        hide ulia_5 with dissolve1
     
         show loran_2 at size, left with dissolve1
         pause
         hide loran_2 with dissolve1
+
     
-        show ulia at size, right with dissolve1
-        "    Джулия" "..."
-        hide ulia with dissolve1
-    
-        "Она смотрит на меня с легкой улыбкой."
-    
-        show ulia at size, right with dissolve1
+        show ulia_5 at size, right with dissolve1
         "    Джулия" "Ну так что? Поехали?"
         "    Джулия" "Обещаю, никаких странных мест. И постараюсь не убивать тебя скучными рассказами о муниципальном благоустройстве."
-        hide ulia with dissolve1
+        hide uliulia_5a with dissolve1
     
         "Я смотрю на нее, затем на полицейский участок через дорогу."
     
@@ -12572,9 +12565,9 @@ label start:
         l "Только если ты не собираешься заставлять меня развешивать эти украшения."
         hide loran_5 with dissolve1
     
-        show ulia at size, right with dissolve1
+        show ulia_5 at size, right with dissolve1
         "    Джулия" "Черт, спалила."
-        hide ulia with dissolve1
+        hide ulia_5 with dissolve1
     
         "Она подхватывает папку и направляется к припаркованной неподалеку машине."
     
@@ -12646,8 +12639,6 @@ label start:
 
         "    Джулия" "Да."
     
-        "Она отвечает так просто, будто предложила зайти в ближайший магазин."
-    
         l "Мы знакомы минут десять."
 
         "    Джулия" "Одиннадцать, если считать разговор про юбку."
@@ -12683,9 +12674,9 @@ label start:
         scene ulia_houseday with fade
         "Она выключает двигатель, забирает папку с пассажирского сиденья и поворачивается ко мне."
     
-        show ulia at size, right with dissolve1
+        show ulia_5 at size, right with dissolve1
         "    Джулия" "Добро пожаловать."
-        hide ulia with dissolve1
+        hide ulia_5 with dissolve1
     
         show loran_5 at size, left with dissolve1
         l "Надеюсь, у тебя есть что-нибудь получше той мишуры на фонарях."
@@ -12724,10 +12715,10 @@ label start:
     
         "Джулия бросает папку на стол и направляется к холодильнику."
     
-        show ulia at size, right with dissolve1
+        show ulia_2 at size, right with dissolve1
         "    Джулия" "Так... Дай подумать."
         "    Джулия" "Есть проблема."
-        hide ulia with dissolve1
+        hide ulia_2 with dissolve1
     
         show loran_black1 at size, left with dissolve1
         l "Звучит многообещающе."
@@ -12739,10 +12730,10 @@ label start:
     
         "Она открывает холодильник и некоторое время изучает его содержимое."
     
-        show ulia at size, right with dissolve1
+        show ulia_2 at size, right with dissolve1
         "    Джулия" "Так. Молоко, полпачки масла... Что-то, что подозрительно напоминает сыр."
         "    Джулия" "А, и лапша."
-        hide ulia with dissolve1
+        hide ulia_2 with dissolve1
     
         show loran_black2 at size, left with dissolve1
         l "Лапша?"
@@ -12759,9 +12750,9 @@ label start:
     
         "Джулия оборачивается и смеется."
     
-        show ulia at size, right with dissolve1
+        show ulia_5 at size, right with dissolve1
         "    Джулия" "Господи, какая ты милая."
-        hide ulia with dissolve1
+        hide ulia_5 with dissolve1
     
         show loran_black10 at size, left with dissolve1
         pause
@@ -12778,7 +12769,7 @@ label start:
         hide ulia with dissolve1
     
         show loran_black5 at size, left with dissolve1
-        l "Выглядит почти съедобно."
+        l "Выглядит съедобно."
         hide loran_black5 with dissolve1
     
         show ulia at size, right with dissolve1
@@ -12832,18 +12823,18 @@ label start:
     
         "Джулия прослеживает мой взгляд и поворачивается к фотографии."
     
-        show ulia at size, right with dissolve1
+        show ulia_5 at size, right with dissolve1
         "    Джулия" "О боже. Нет."
-        hide ulia with dissolve1
+        hide ulia_5 with dissolve1
     
         show loran_black9 at size, left with dissolve1
         l "Это ты!"
         hide loran_black9 with dissolve1
     
-        show ulia at size, right with dissolve1
+        show ulia_2 at size, right with dissolve1
         "    Джулия" "Я была ботаничкой."
         "    Джулия" "Причем самой банальной. Книги, хорошие оценки, библиотека на переменах. Полный комплект."
-        hide ulia with dissolve1
+        hide ulia_2 with dissolve1
     
         show loran_black5 at size, left with dissolve1
         l "Не вижу ничего криминального."
@@ -12864,10 +12855,10 @@ label start:
         l "Серьезно?"
         hide loran_black7 with dissolve1
     
-        show ulia at size, right with dissolve1
+        show ulia_2 at size, right with dissolve1
         "    Джулия" "Еще как. Богатые бездари с золотой ложкой в заднице — вот как я бы описала большую часть его компании."
         "    Джулия" "Ему, видимо, казалось ужасно смешным цепляться ко мне из-за того, что я предпочитала читать книжки, а не тратить время на всякую ерунду."
-        hide ulia with dissolve1
+        hide ulia_2 with dissolve1
     
         show loran_6 at size, left with dissolve1
         l "Полагаю, чтение действительно опасное занятие. Особенно для людей, лишенных способности думать."
@@ -12875,10 +12866,10 @@ label start:
     
         "Джулия запрокидывает голову и смеется."
     
-        show ulia at size, right with dissolve1
+        show ulia_5 at size, right with dissolve1
         "    Джулия" "Вот! Именно!"
         "    Джулия" "Жаль, что я не додумалась сказать ему это тогда."
-        hide ulia with dissolve1
+        hide ulia_5 with dissolve1
     
         show loran_black5 at size, left with dissolve1
         l "Можешь попробовать сейчас. Вдруг он до сих пор не поумнел."
@@ -12960,9 +12951,9 @@ label start:
             "    Джулия" "Но он хороший. Правда."
             #вкинуть что он печалик друг умер на службе он ему цветочки носит сам себя не простил
             hide ulia with dissolve1
-            show loran_black1 at size, left with dissolve1
+            show loran_black7 at size, left with dissolve1
             pause
-            hide loran_black1 with dissolve1
+            hide loran_black7 with dissolve1
         
             show ulia at size, right with dissolve1
             "    Джулия" "Работа у него, конечно, на первом месте. Бывает, что он буквально тонет в делах и забывает обо всем остальном."
@@ -12973,9 +12964,9 @@ label start:
             l "Весело?"
             hide loran_black7 with dissolve1
         
-            show ulia at size, right with dissolve1
+            show ulia_5 at size, right with dissolve1
             "    Джулия" "Представь себе."
-            hide ulia with dissolve1
+            hide ulia_5 with dissolve1
         
             "Я невольно вспоминаю его рассказы о семье."
         
@@ -13028,9 +13019,9 @@ label start:
     
         "Джулия слегка наклоняет голову."
     
-        show ulia at size, right with dissolve1
+        show ulia_2 at size, right with dissolve1
         "    Джулия" "Не страшно было?"
-        hide ulia with dissolve1
+        hide ulia_2 with dissolve1
     
         show loran_black2 at size, left with dissolve1
         l "Скорее утомительно."
@@ -13156,9 +13147,9 @@ label start:
         l "Я уже здесь. Заодно посмотрю, что у вас там за мишура на фонарях."
         hide loran_black5 with dissolve1
 
-        show ulia at size, right with dissolve1
+        show ulia_5 at size, right with dissolve1
         "    Джулия" "Ладно. Но предупреждаю: у меня будет право вето на твои идеи."
-        hide ulia with dissolve1
+        hide ulia_5 with dissolve1
 
         scene park_halloween_base with fade
 
@@ -14324,7 +14315,6 @@ label start:
             "Выглядит действительно здорово. Даже немного обидно, что они так хорошо подготовились."
 
             scene hell_contest4 with fade 
-            # франкенш у микро 
 
             "Следующим выходит Франкенштейн."
 
@@ -15127,9 +15117,6 @@ label start:
         hide m21_hell with dissolve1
 
         "По кругу проносится несколько смешков."
-
-        "Я переворачиваю свою карту."
-        call mafia_party_game
 
         "Тишина здесь другая. Густая, спокойная, нарушаемая лишь мерным тиканьем часов. Воздух пахнет кофе, дорогим мылом и... им."
         "Кэмероном."
@@ -20757,127 +20744,127 @@ label julia_park_decoration_game:
 
     $ park_decoration_steps = [
         {
-            "title": "Гирлянды между деревьями",
-            "dialogue": "Для начала — гирлянды. Подрядчик привез несколько вариантов. Что повесим над главной аллеей?",
-            "hint": "Выбери оформление, которое будет заметно вечером, но не превратит парк в ярмарочный склад.",
+            "title": "Водоем",
+            "dialogue": "Начнем с речки. Ночью в воде очень красиво отражаются звезды, главное не слишком перегрузить.",
+            "hint": "Ни одна рыба не пострадала.",
             "options": [
                 {
-                    "name": "Тёплые лампочки",
-                    "description": "Классические небольшие лампы на тёмном проводе. Спокойный и уютный свет.",
-                    "image": "park_garland_warm_bulbs.png",
-                    "reaction": "Вот это мне нравится. Ничего лишнего, зато вечером под ними будет очень уютно."
-                },
-                {
-                    "name": "Бумажные фонарики",
-                    "description": "Небольшие оранжевые фонарики, равномерно развешанные между ветвями.",
-                    "image": "park_garland_paper_lanterns.png",
-                    "reaction": "Симпатично. Чуть более празднично, чем обычные лампочки, но всё ещё вполне прилично."
-                },
-                {
-                    "name": "Чёрно-оранжевые флажки",
-                    "description": "Небольшие тканевые флажки на верёвке — заметный, но простой декор.",
-                    "image": "park_garland_pennants.png",
-                    "reaction": "Хорошо. Сразу понятно, что сегодня Хэллоуин, а не очередное собрание садоводов."
-                }
-            ]
-        },
-        {
-            "title": "Фонарные столбы",
-            "dialogue": "Теперь фонари. Они стоят вдоль всей дорожки, и оставить их совсем голыми было бы странно. Чем украсим?",
-            "hint": "Украшения крепятся к самим столбам и не мешают проходу или работе фонарей.",
-            "options": [
-                {
-                    "name": "Силуэты летучих мышей",
-                    "description": "Плоские чёрные фигурки, закреплённые на столбах небольшими группами.",
-                    "image": "park_lamppost_bats.png",
-                    "reaction": "О, да. Издалека будет смотреться отлично. И подрядчику не придётся неделю с этим возиться."
-                },
-                {
-                    "name": "Бордовые и оранжевые банты",
-                    "description": "Широкие тканевые ленты, аккуратно завязанные под фонарями.",
-                    "image": "park_lamppost_ribbons.png",
-                    "reaction": "Очень аккуратно. Может, не самый страшный Хэллоуин в истории, зато выглядит опрятно."
-                },
-                {
-                    "name": "Осенние венки",
-                    "description": "Небольшие венки из сухих листьев, веточек и оранжевых лент.",
-                    "image": "park_lamppost_wreaths.png",
-                    "reaction": "Мне нравится. Немного осеннего настроения, и при этом не приходится обматывать весь столб мишурой."
-                }
-            ]
-        },
-        {
-            "title": "Площадка у беседки",
-            "dialogue": "А вот здесь будет центр праздника. Люди станут фотографироваться, дети — крутиться вокруг, так что нужно что-то заметное. Что поставим?",
-            "hint": "Композиция должна выглядеть как временное оформление городского мероприятия, а не декорации частного дома ужасов.",
-            "options": [
-                {
-                    "name": "Пугало и соломенные тюки",
-                    "description": "Соломенные тюки, пугало в старой клетчатой рубашке и пара корзин с яблоками.",
+                    "name": "Великий Тыквенный",
+                    "description": "Резиной утенок, ты мой единственный...",
                     "image": "park_gazebo_scarecrow.png",
-                    "reaction": "Вот! Получилась почти маленькая осенняя выставка. Детям точно понравится пугало."
+                    "reaction": "Вот! Детям точно понравится."
                 },
                 {
-                    "name": "Композиция из тыкв",
-                    "description": "Резные и обычные тыквы разных размеров, расставленные на деревянных ящиках.",
+                    "name": "Ужас Амитивилля",
+                    "description": "Мотель Бейтс и кладбище домашних животных.",
                     "image": "park_gazebo_pumpkins.png",
-                    "reaction": "Классика. Зато тыквы настоящие, а не те пластиковые ужасные штуки, которые нам пытались продать."
+                    "reaction": "Классика. Зато дерево не потонет."
                 },
                 {
-                    "name": "Кукурузные снопы и листья",
-                    "description": "Связки сухой кукурузы, осенние ветви и несколько корзин у опор беседки.",
+                    "name": "Леди озера",
+                    "description": "Если присмотреться, наверняка найдется старик в водолазном костюме, который просто пытается распугать туристов.",
                     "image": "park_gazebo_harvest.png",
-                    "reaction": "Хорошо сочетается с самой беседкой. И не выглядит так, будто мы пытались напугать половину города."
+                    "reaction": "Ого, мне даже при свете дня жутковато."
                 }
             ]
         },
         {
-            "title": "Края главной дорожки",
-            "dialogue": "Осталась дорожка к беседке. По ней будут идти семьи с детьми, поэтому ничего под ноги ставить не будем. Но можно украсить края.",
+            "title": "Украшения моста",
+            "dialogue": "Теперь мост. Подрядчик привез несколько вариантов. Что повесим над главной рекой?",
+            "hint": "Выбери оформление, которое будет заметно вечером.",
+            "options": [
+                {
+                    "name": "Скелеты на выезде",
+                    "description": "Славные ребята... Были. ",
+                    "image": "park_garland_warm_bulbs.png",
+                    "reaction": "Это был мой фаворит! Тут всего по чуть-чуть, самое то."
+                },
+                {
+                    "name": "Город-призрак",
+                    "description": "Не такие привлекательные, как Патрик Суэйзи.",
+                    "image": "park_garland_paper_lanterns.png",
+                    "reaction": "Симпатично. В темноте, наверняка, заставят куда-то попугаться."
+                },
+                {
+                    "name": "Арахниды в Штатах",
+                    "description": "Ад для арахнофоба.",
+                    "image": "park_garland_pennants.png",
+                    "reaction": "Бр-р, ужас. Я даже подходить туда не хочу."
+                }
+            ]
+        },
+        {
+            "title": "Дорога к мосту",
+            "dialogue": "Теперь дорожка. Театр выделил нам пару реквизитов с постановок. Чем украсим?",
+            "hint": "Украшения крепятся к самой земле.",
+            "options": [
+                {
+                    "name": "Костлявая",
+                    "description": "Бессмертная классика. Выглядит так, словно сейчас позовет танцевать.",
+                    "image": "park_lamppost_bats.png",
+                    "reaction": "О, да. Издалека будет смотреться отлично."
+                },
+                {
+                    "name": "Ночь пугала",
+                    "description": "Похоже, парень все еще в поиске мозгов.",
+                    "image": "park_lamppost_ribbons.png",
+                    "reaction": "Очень мило. Может, не самый страшный Хэллоуин в истории, зато вороны тыкву не поклюют."
+                },
+                {
+                    "name": "Хранитель склепа",
+                    "description": "Ему бы полосатый костюм.",
+                    "image": "park_lamppost_wreaths.png",
+                    "reaction": "Мне нравится. Детям точно зайдет."
+                }
+            ]
+        },
+        {
+            "title": "Беседки",
+            "dialogue": "Осталось украсить беседки. Сильно париться не будем, все равно тут важнее проходимость.",
             "hint": "Все элементы остаются за пределами прохода и не цепляются за одежду прохожих.",
             "options": [
                 {
-                    "name": "Тыквы на невысоких подставках",
-                    "description": "Небольшие тыквы на деревянных подставках вдоль края газона.",
+                    "name": "Очумелые ручки",
+                    "description": "Классика школьного спортзала перед Хэллоуином. Не хватает только миски с яблоками в воде.",
                     "image": "park_path_pumpkin_stakes.png",
-                    "reaction": "Отлично. Дорожка сразу становится праздничной, но люди всё ещё могут спокойно пройти."
+                    "reaction": "Отлично. Беседка сразу становится праздничной, но люди всё ещё могут спокойно пройти."
                 },
                 {
-                    "name": "Бумажные привидения",
-                    "description": "Лёгкие белые фигурки, подвешенные высоко над краем дорожки, вне прохода.",
+                    "name": "Дети кукурузы",
+                    "description": "Выглядит уютно, если не думать о том, сколько в этом сене пауков.",
                     "image": "park_path_ghosts.png",
-                    "reaction": "Ха! Эти привидения довольно милые. Надеюсь, подрядчик не решит, что они должны пугать прохожих лично."
+                    "reaction": "Ха! Год будет урожайным."
                 },
                 {
-                    "name": "Маленькие фонарики",
-                    "description": "Невысокие декоративные фонарики, расставленные по газону вдоль аллеи.",
+                    "name": "Друзья Каспера",
+                    "description": "Главное — не произносить их имена три раза подряд",
                     "image": "park_path_lanterns.png",
-                    "reaction": "Красиво. Когда стемнеет, они обозначат дорожку и добавят света у самой травы."
+                    "reaction": "Красиво. Когда стемнеет, они обозначат беседку и добавят света у самой травы."
                 }
             ]
         },
         {
-            "title": "Вход в праздничную зону",
-            "dialogue": "И последнее — вход. Хочется, чтобы люди сразу понимали, где начинается праздник. Как оформим эту часть?",
+            "title": "Праздничная зона",
+            "dialogue": "И последнее — общий декор. Хочется, чтобы люди сразу понимали, где начинается праздник. Как оформим общую часть?",
             "hint": "Это финальный акцент: заметный с главной аллеи, но достаточно простой для городской бригады.",
             "options": [
                 {
-                    "name": "Праздничная растяжка",
-                    "description": "Широкая оранжево-чёрная тканевая растяжка между двумя стойками, без мелкого текста.",
+                    "name": "Питер, Питер, пожиратель тыкв",
+                    "description": "Серьезно, в этом городе вообще выращивают что-то другое?",
                     "image": "park_entrance_banner.png",
                     "reaction": "Да, это сразу задаёт нужное настроение. И не нужно городить огромную конструкцию."
                 },
                 {
-                    "name": "Осенняя арка",
-                    "description": "Две стойки с сухими кукурузными листьями, ветками и небольшими тыквами у основания.",
+                    "name": "Страшила и тыквы",
+                    "description": "Отличный антураж для дешевого слэшера: пугало, тыквы и ни одной живой души вокруг.",
                     "image": "park_entrance_harvest_arch.png",
                     "reaction": "Ого. Получилось даже наряднее, чем я представляла. Только прослежу, чтобы всё закрепили как следует."
                 },
                 {
-                    "name": "Ящики с тыквами",
-                    "description": "Невысокая композиция из деревянных ящиков, тыкв и пары тюков соломы сбоку от входа.",
+                    "name": "Бедный Йорик",
+                    "description": "Не хватает только пары скрещенных сабель — и можно поднимать пиратский флаг",
                     "image": "park_entrance_pumpkin_crates.png",
-                    "reaction": "Просто и по делу. Мне нравится, что это выглядит так, будто всё действительно подготовили сотрудники парка."
+                    "reaction": "Просто и по делу. Мне нравится."
                 }
             ]
         }
@@ -20915,7 +20902,7 @@ label julia_park_decoration_game:
     call screen park_decoration_finished(park_decoration_layers)
 
     show ulia at size, right with dissolve1
-    "    Джулия" "Вот теперь другое дело. Парк выглядит празднично, но не так, будто мы проиграли спор с магазином карнавальных товаров."
+    "    Джулия" "Вот теперь другое дело. Спасибо за помощь."
     hide ulia with dissolve1
 
     "Джулия делает несколько снимков для отчёта, а затем убирает план обратно в папку."
