@@ -14937,7 +14937,7 @@ label start:
         show ulia_hell at size, right with dissolve1
         "    Джулия" "Нет, Лоран. Не слышала."
         "    Джулия" "И не собираюсь специально проверять."
-        hide ulia_hell with dissolve1
+        hide ulia_hell with dissolve1 
 
         if hell_drink == "punch":
             "Я делаю еще один глоток пунша и понимаю, что он оказался крепче, чем казался сначала."
@@ -14947,162 +14947,11 @@ label start:
 
         "В этот момент из соседней комнаты доносится громкий голос."
 
-        show m21_hell at size, right with dissolve1
-        "    Мэллон" "Так, народ, у кого-нибудь есть желание немного испортить себе репутацию?"
-        hide m21_hell with dissolve1
-
-        "Джулия поворачивает голову в его сторону."
-
-        show ulia_hell at size, right with dissolve1
-        "    Джулия" "О, только не говори, что опять мафия."
-        hide ulia_hell with dissolve1
-    
-        show m21_hell at size, right with dissolve1
-        "    Мэллон" "Именно она. Только в этот раз с небольшими улучшениями."
-        hide m21_hell with dissolve1
-
-        show ulia_hell at size, right with dissolve1
-        "    Джулия" "Улучшениями?"
-        hide ulia_hell with dissolve1
-
-        show m21_hell at size, right with dissolve1
-        "    Мэллон" "Пьяная мафия. Кто выбывает — пьет. Кто ошибается с обвинением — тоже."
-        "    Мэллон" "А если мафия победит, мирные оплачивают следующий раунд."
-        hide m21_hell with dissolve1
-
-        show l_dracula5 at size, left with dissolve1
-        l "Звучит как очень эффективный способ испортить дружбу."
-        hide l_dracula5 with dissolve1
-
-        show ulia_hell at size, right with dissolve1
-        "    Джулия" "Именно поэтому все так любят эту игру."
-        hide ulia_hell with dissolve1
-
-        "Мэллон уже начинает расставлять стулья вокруг журнального столика."
-
-        "К нему подходит Уокер с небольшим бумажным стаканчиком в руке. Ее нимб немного съехал набок."
-
-        show m1_hell at size, right with dissolve1
-        "    Уокер" "Я слышала слово «мафия». И я здесь."
-        hide m1_hell with dissolve1
-
-        "Следом появляются доктор и Элизабет. Доктор держит в руке стакан, а его жена окидывает взглядом собирающуюся компанию."
-
-        show docwife_hell at size, right with dissolve1
-        "   Элизабет" "Дик, даже не думай. Я не собираюсь объяснять завтра, почему ты вернулся домой с обвинениями в убийстве."
-        hide docwife_hell with dissolve1
-
-        show doc1_hell at size, right with dissolve1
-        doc "Я врач. У меня есть алиби."
-        hide doc1_hell with dissolve1
-
-        "Мэллон вытаскивает из кармана небольшую колоду карт и кладет ее на стол."
-
-        show m21_hell at size, right with dissolve1
-        "    Мэллон" "Нам нужно хотя бы восемь человек. Кто с нами?"
-        hide m21_hell with dissolve1
-
-        "Джулия поворачивается ко мне и приподнимает брови."
-
-        show ulia_hell at size, right with dissolve1
-        "    Джулия" "Ну что? Проверим, насколько хорошо ты умеешь врать?"
-        hide ulia_hell with dissolve1
-
-        show l_dracula5 at size, left with dissolve1
-        l "Я думала, мы сегодня отдыхаем от преступлений."
-        hide l_dracula5 with dissolve1
-
-        show ulia_hell at size, right with dissolve1
-        "    Джулия" "Это не преступление. Это игра."
-        hide ulia_hell with dissolve1
-
-        "В гостиную постепенно подтягиваются новые люди. Кто-то приносит дополнительные стулья, кто-то освобождает журнальный столик от стаканов и тарелок."
-        show k_hell1 at size, right with dissolve1
-        k "Еще есть свободное место?"
-        hide k_hell1 with dissolve1
-
-        "Я поворачиваю голову."
-
-        "Кэмерон подходит к компании, держа в руке стакан."
-
-        show m21_hell at size, right with dissolve1
-        "    Мэллон" "Конечно, мистер Рид. Присаживайтесь. Мэр уже уехал?"
-        hide m21_hell with dissolve1
-        show k_hell5 at size, right with dissolve1
-        k "Да. Честно признать, это было сложно."
-        hide k_hell5 with dissolve1
-        show m21_hell at size, right with dissolve1
-        "    Мэллон" "Зато зачтется, не зря выслуживали."
-        hide m21_hell with dissolve1
-
-        "Кэмерон устало садится на кресло рядом со мной."
-        show k_hell5 at size, right with dissolve1
-        k "Надеюсь."
-        hide k_hell5 with dissolve1
-        show l_dracula2 at size, left with dissolve1
-        l "”Интересно...”"
-        hide l_dracula2 with dissolve1
         
-        if kamer == 7:
-            "Кэмерон поворачивается ко мне."
+        #правда или выпивка мизинчики лоран кэм
+        #она ответит на какой-то вопрос так что упомянет бога, мэллон говорит хуйня ваш бог, она немного спорит что люди верят не потому что тупые а потому что у них есть надежда. он говорит нет вы тупые, она увидит что ее никто не защищает и скажет да пошли вы. 
+        #уходит на беседку, кэм почему они тебя не забрали, а там они хотели но родители говно и дед умер бабушка боролась то тоже умерла
 
-            show k_hell5 at size, right with dissolve1
-            k "Привет."
-            hide k_hell5 with dissolve1
-            "Я слышу странную манеру речи и запах алкоголя, поэтому сразу кривлюсь."
-            show l_dracula5 at size, left with dissolve1
-            l "О боже. Кэмерон Рид пьян?"
-            hide l_dracula5 with dissolve1
-            "Чтобы не привлекать лишнее внимание, я стараюсь произность это полушепотом."
-            show k_hell1 at size, right with dissolve1
-            k "Я выпил немного."
-            hide k_hell1 with dissolve1
-        
-            show l_dracula6 at size, left with dissolve1
-            l "”Интересно, с чем же это связано.”"
-            hide l_dracula6 with dissolve1
-
-            "Я отвожу взгляд, делая вид, что меня гораздо больше интересует происходящее за столом."
-
-        "Мэллон несколько раз стучит пальцами по колоде, привлекая внимание."
-
-        show m21_hell at size, right with dissolve1
-        "    Мэллон" "Так, раз все собрались, давайте начинать. Напоминаю: свои карты никому не показываем. Даже самым близким друзьям."
-        hide m21_hell with dissolve1
-
-        show ulia_hell at size, right with dissolve1
-        "    Джулия" "Особенно самым близким друзьям."
-        hide ulia_hell with dissolve1
-
-        show m21_hell at size, right with dissolve1
-        "    Мэллон" "У нас сегодня три мафиози, комиссар, доктор и остальные мирные жители. Все понятно?"
-        hide m21_hell with dissolve1
-
-        "Кто-то утвердительно кивает, кто-то просит повторить правила."
-
-        "Мэллон начинает раздавать карты по кругу. Одна за другой они оказываются перед каждым участником."
-
-        show l_dracula1 at size, left with dissolve1
-        l "”Ну, посмотрим, насколько хорошо я умею врать.”"
-        hide l_dracula1 with dissolve1
-        if kamer == 7:
-            "Кэмерон забирает свою карту и, прежде чем перевернуть ее, бросает на меня короткий взгляд."
-
-            show k_hell5 at size, right with dissolve1
-            k "Удачи, Дракула."
-            hide k_hell5 with dissolve1
-
-            show l_dracula5 at size, left with dissolve1
-            l "Постарайся не умереть слишком быстро, охотник."
-            hide l_dracula5 with dissolve1 
-
-        "Мэллон дожидается, пока все получат карты, и обводит компанию взглядом."
-
-        show m21_hell at size, right with dissolve1
-        "    Мэллон" "Ну что, господа и дамы. Готовы узнать, кто из вас сегодня окажется убийцей?"
-        hide m21_hell with dissolve1
-
-        "По кругу проносится несколько смешков."
 
         "Тишина здесь другая. Густая, спокойная, нарушаемая лишь мерным тиканьем часов. Воздух пахнет кофе, дорогим мылом и... им."
         "Кэмероном."
