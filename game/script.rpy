@@ -17,6 +17,7 @@ define dad = Character('   Отец', color="#ffffff")
 define mom = Character('   Мать', color="#ffffff")
 define fortune = Character('   Гадалка', color="#ffffff")
 
+image hell_food = Transform("hell_food.jpg", size=(config.screen_width, config.screen_height))
 image bathroom_grave = Transform("bathroom_grave.png", size=(config.screen_width, config.screen_height))
 image broken_arm = Transform("broken_arm.png", size=(config.screen_width, config.screen_height))
 image dance_kamlor = Transform("dance_kamlor.png", size=(config.screen_width, config.screen_height))
@@ -20926,7 +20927,7 @@ label halloween_event_menu:
 
         menu:
             "Перекусить":
-                #фон ням ням и пить
+                scene hell_food with fade
                 "Я направляюсь к столу с едой. На больших подносах лежат куски тыквенного пирога, хот-доги, бутерброды и несколько мисок с конфетами."
 
                 "Беру бумажную тарелку и выбираю кусок пирога."
@@ -20936,7 +20937,7 @@ label halloween_event_menu:
                 "Откусываю немного, оглядывая двор."
 
             "Взять что-нибудь выпить":
-                #фон ням ням и пить
+                scene hell_food with fade
                 "У стола с напитками стоят несколько больших кувшинов. В одном — яблочный сидр, в другом — красный пунш."
 
                 "Я наливаю себе стакан сидра."
