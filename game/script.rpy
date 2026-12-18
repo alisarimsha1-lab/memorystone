@@ -16,6 +16,9 @@ define torch = Character('   Барыга', color="#ffffff")
 define dad = Character('   Отец', color="#ffffff")
 define mom = Character('   Мать', color="#ffffff")
 define fortune = Character('   Гадалка', color="#ffffff")
+define viki = Character('   Вики', color="#ffffff")
+define john = Character('   Джон', color="#ffffff")
+define kparty = Character('   Кэмерон', color="#ffffff")
 
 image hell_food = Transform("hell_food.jpg", size=(config.screen_width, config.screen_height))
 image bathroom_grave = Transform("bathroom_grave.png", size=(config.screen_width, config.screen_height))
@@ -36,6 +39,7 @@ image hell_contest_frank = Transform("hell_contest_frank.jpg", size=(config.scre
 image hell_contest_other = Transform("hell_contest_other.png", size=(config.screen_width, config.screen_height))
 image hell_contest_sabine = Transform("hell_contest_sabine.png", size=(config.screen_width, config.screen_height))
 image hell_house_living = Transform("hell_house_living.png", size=(config.screen_width, config.screen_height))
+image hell_house_living2 = Transform("hell_house_living2.png", size=(config.screen_width, config.screen_height))
 image hell_stage = Transform("hell_stage.png", size=(config.screen_width, config.screen_height))
 image hugs_loran_grave = Transform("hugs_loran_grave.png", size=(config.screen_width, config.screen_height))
 image jullor_hell = Transform("jullor_hell.png", size=(config.screen_width, config.screen_height))
@@ -680,6 +684,38 @@ style choice_button_text:
     properties gui.text_properties("choice_button")
     xalign 0.5
     text_align 0.5
+
+
+# --- Глобальная типографика и курсор ---
+init python:
+    import re
+
+    def ms_prevent_hanging_words(text):
+        """Склеивает короткие союзы и предлоги со следующим словом."""
+        hanging_words = (
+            # Союзы.
+            r"и|а|но|да|или|либо|что|чтобы|если|хотя|когда|пока|будто|словно|" 
+            # Предлоги.
+            r"в|во|к|ко|с|со|у|о|об|обо|от|ото|до|за|на|над|по|под|" 
+            r"из|изо|при|про|без|для|через|между|перед|после|около|вокруг|" 
+            r"среди|ради|сквозь|вне|внутри|вдоль|вместо|вследствие|" 
+            r"благодаря|несмотря|согласно|навстречу|напротив|вблизи"
+        )
+        pattern = r'(?iu)(?<!\w)(' + hanging_words + r')[ \t]+(?=(?:\{[^}]+\})*\w)'
+        return re.sub(
+            pattern,
+            lambda match: match.group(1) + u"\u00a0",
+            text
+        )
+
+    config.say_menu_text_filters.append(ms_prevent_hanging_words)
+    config.replace_text = ms_prevent_hanging_words
+
+    # Тонкий крестик в холодной сине-серебристой палитре игры.
+    # Точка клика находится в центре символа.
+    config.mouse = {
+        "default": [("images/cursor_cross.png", 16, 16)]
+    }
 
 default evil = 0
 default kamer = 0
@@ -2503,7 +2539,7 @@ label start:
                                     l "А он с тебя?"
                                     tae "Я бы занервничал."
 
-                                "Если бы ты остался с ним один на один, чувствовал бы себя в безопасности?":
+                                "Был бы в безопасности один на один?":
                                     tae "Зависит от того, по какую сторону двери я бы оказался."
                                     tae "Или вопрос не по теме, и ты просто волнуешься за меня?"
                                     l "Придурок."
@@ -6932,6 +6968,7 @@ label start:
             "Клочек черной джинсы."
             $ ms_add_evidence("black_denim_fragment")
             l "...?"
+            scene motel with fade
 
     if found_medical_report == 1:
         scene bg motel2 with fade
@@ -6961,6 +6998,7 @@ label start:
                 "Теперь мне нужно понять, как и кто ее убил."
                 "Я чувствую, что это все связано."
                 "Мне нужно увидеть тело."
+                
             
             "Проверить холодильник в подсобке.":
                 scene utility_room with fade
@@ -7466,7 +7504,7 @@ label start:
 
     "Я выскальзываю из машины."
     "Грейв остается за рулем, как невидимый наблюдатель. Его голос в ухе сейчас — единственная нить, связывающая с реальностью."
-    "Не стала спрашивать откуда у него эти штуки для передачи связи или откуда информация об обходах охраны."
+    "Не стала спрашивать, откуда у него эти штуки для передачи связи или откуда информация об обходах охраны."
     "Слишком много вопросов — и Грейв пошлет меня."
     "Пробираясь к задней двери здания, я медленно опускаю ручку, стараясь не издать ни звука."
 
@@ -8893,7 +8931,7 @@ label start:
                 show l__3 at size, left
                 l "”Извини?!”"
                 l "”Они настолько близки, что он называет ее по имени?..”"
-                hide l__6 with dissolve1
+                hide l__3 with dissolve1
                 show ulia at size, right with dissolve1
                 "    Джулия" "Конечно. Надеюсь, с вами все хорошо."
                 hide ulia with dissolve1
@@ -10118,7 +10156,6 @@ label start:
     "Она достает колоду карт и несколько раз перетасовывает ее."
     "Затем кладет передо мной три карты рубашкой вверх."
     scene tarot with fade
-    stop music fadeout 1.0
     fortune "О чем хотите узнать?"
     
     $ taro_finished = False
@@ -10822,35 +10859,23 @@ label start:
 
             "Когда все закончилось, я осталась сидеть, уперевшись о край унитаза."
 
-            show gr_young at size, right with dissolve1
             gr "Ну и нахера столько пить?"
-            hide gr_young with dissolve1
 
-            show l_young at size, left with dissolve1
             l "От жизни... поганой..."
-            hide l_young with dissolve1
 
             "Он открыл кран, набрал воды в стакан и протянул мне."
 
-            show gr_young at size, right with dissolve1
             gr "Прополощи сначала. Потом попей."
-            hide gr_young with dissolve1
 
             "Я сделала, как он сказал. Вода была холодной. Я выпила немного и поморщилась."
 
-            show l_young at size, left with dissolve1
             l "Фу."
-            hide l_young with dissolve1
 
-            show gr_young at size, right with dissolve1
             gr "Не нравится? Могу принести виски."
-            hide gr_young with dissolve1
 
             "Я невольно хихикнула, хотя голова все еще кружилась."
 
-            show gr_young at size, right with dissolve1
             gr "Давай, пошли, пока ты тут опять не решила прилечь."
-            hide gr_young with dissolve1
             scene gr_coridor with fade 
             "Он придерживал меня за локоть, пока мы шли по коридору."
 
@@ -11199,10 +11224,10 @@ label start:
             hide gr_1_ with dissolve1
             "Грейв ложится на кровать рядом и берет пульт."
             show l__1gr at size, left with dissolve1
-            l "Леон?"
+            l "«Леон»?"
             hide l__1gr with dissolve1
             show gr_7_ at size, right with dissolve1
-            gr "Ты не смотрела Леона?"
+            gr "Ты не смотрела?"
             hide gr_7_ with dissolve1
             "Я разглядываю задник с аннотацией к фильму."
             show l__5gr at size, left with dissolve1
@@ -11221,7 +11246,7 @@ label start:
             "Я не хочу тешить эго Грейва расспросами про этого «бизона», и, убирая обложку в другую сторону, хватаю кассету со знакомым названием."
             "Прыгаю на кровать под звуки заставки."
             show gr_1_ at size, right with dissolve1
-            gr "Это {i}не{/i} Леон."
+            gr "Это {i}не{/i} «Леон»."
             hide gr_1_ with dissolve1
             
             show l__5gr at size, left with dissolve1
@@ -11400,7 +11425,7 @@ label start:
                 show l__2 at size, left with dissolve1
                 l "”Интересно, что будет, когда все закончится?”"
                 l "”Может, он подскажет недорогое жилье в Сиэтле.”"
-                pause
+                hide l__2
                 show l__10 at size, left
                 l "”И будет заходить на кофе.”"
                 hide l__10 
@@ -13646,9 +13671,9 @@ label start:
         "Я остаюсь одна посреди двора, оглядывая толпу."
         "Уже собираюсь отвернуться, когда замечаю знакомый профиль у дальнего стола."
 
-        show k_hell1 at size, right with dissolve1
+        show k_hell_fr at size, right with dissolve1
         pause
-        hide k_hell1 with dissolve1
+        hide k_hell_fr with dissolve1
 
         "Я невольно опускаю взгляд на собственный костюм."
 
@@ -13667,9 +13692,9 @@ label start:
         hide l_dracula6 with dissolve1
 
         "Я задерживаю на нем взгляд чуть дольше, чем собиралась."
-        show k_hell5 at size, right with dissolve1
+        show k_hell_fr2 at size, right with dissolve1
         pause
-        hide k_hell5 with dissolve1
+        hide k_hell_fr2 with dissolve1
 
         show l_dracula3 at size, left with dissolve1
         pause
@@ -13680,9 +13705,9 @@ label start:
         "Тварь. А со мной он язык из жопы достать не может."
 
         "Я даже не скрываю, что смотрю на него, когда Кэмерон поднимает глаза."
-        show k_hell1 at size, right with dissolve1
+        show k_hell_fr3 at size, right with dissolve1
         pause
-        hide k_hell1 with dissolve1
+        hide k_hell_fr3 with dissolve1
         show l_dracula3 at size, left with dissolve1
         pause
         hide l_dracula3 with dissolve1
@@ -14283,9 +14308,9 @@ label start:
 
             "Я выискиваю Джулию в толпе и прожигаю ее взглядом."
             "За это лишь получаю воздушный поцелуй."
-            show ulia_hell at size, right with dissolve1
+            show ulia_hell5 at size, right with dissolve1
             pause
-            hide ulia_hell with dissolve1
+            hide ulia_hell5 with dissolve1
 
             scene hell_contest3 with fade 
             # КАТ-СЦЕНА: подружка алисы и ее парень? пара в костюмах маски и тины? 
@@ -14534,7 +14559,12 @@ label start:
             "Он указывает на мужчину в желтом костюме и его спутницу."
 
             "Толпа ликует. Девушка прикрывает рот ладонью, а мужчина вскидывает руки, словно только что выиграл чемпионский титул."
-
+            show sabine at size, right with dissolve1
+            pause
+            hide sabine with dissolve1
+            show vasya at size, right with dissolve1
+            pause
+            hide vasya with dissolve1
             "Им вручают небольшой приз и сертификат. Они благодарят жюри, фотографируются и наконец покидают сцену."
 
             "Я выдыхаю."
@@ -14948,9 +14978,7 @@ label start:
         "В этот момент из соседней комнаты доносится громкий голос."
 
         
-        #правда или выпивка мизинчики лоран кэм
-        #она ответит на какой-то вопрос так что упомянет бога, мэллон говорит хуйня ваш бог, она немного спорит что люди верят не потому что тупые а потому что у них есть надежда. он говорит нет вы тупые, она увидит что ее никто не защищает и скажет да пошли вы. 
-        #уходит на беседку, кэм почему они тебя не забрали, а там они хотели но родители говно и дед умер бабушка боролась то тоже умерла
+        call hell_truth_or_drink from _call_hell_truth_or_drink
 
 
         "Тишина здесь другая. Густая, спокойная, нарушаемая лишь мерным тиканьем часов. Воздух пахнет кофе, дорогим мылом и... им."
@@ -21143,3 +21171,985 @@ label halloween_people_menu:
 
         "Вернуться к остальным":
             return
+
+
+label hell_truth_or_drink:
+
+    scene hell_house_living2 with dissolve
+
+    show ulia_hell5 at size, right with dissolve1
+    "    Джулия" "Кажется, началось."
+    hide ulia_hell5 with dissolve1
+
+    show l_dracula7 at size, left with dissolve1
+    l "Что началось?"
+    hide l_dracula7 with dissolve1
+
+    show ulia_hell5 at size, right with dissolve1
+    "    Джулия" "Сейчас увидишь. Пойдем."
+    hide ulia_hell5 with dissolve1
+
+    "Я заглядываю в гостиную. На диване и вокруг низкого стола расположилась небольшая компания."
+
+    show l_dracula1 at size, left with dissolve1
+    l "У вас тут собрание полиции Мемори Стоун?"
+    hide l_dracula1 with dissolve1
+
+    show k_hell5 at size, right with dissolve1
+    kparty "Скорее тех, кого сегодня не удалось разогнать по домам."
+    hide k_hell5 with dissolve1
+
+    show l_dracula5 at size, left with dissolve1
+    l "Тогда я по адресу."
+    hide l_dracula5 with dissolve1
+
+    "Джулия смеется и указывает на свободное место между собой и Кэмероном."
+    "Я замечаю, что места вокруг хватает, но она почему-то оставляет свободным именно это. Задерживаюсь на секунду и все-таки сажусь."
+    "Наши с Кэмероном руки оказываются на столе почти рядом. Я делаю вид, что не замечаю."
+
+    show ulia_hell at size, right with dissolve1
+    "    Джулия" "Итак, играем в «Правду или выпивку». Задаешь вопрос — человек либо отвечает, либо пьет. Не хочешь отвечать — никто не пристает."
+    "    Джулия" "И давайте без допросов. Мы вроде как отдыхаем."
+    hide ulia_hell with dissolve1
+
+    show l_dracula5 at size, left with dissolve1
+    l "Вот так и рождаются слухи в Мемори Стоун."
+    hide l_dracula5 with dissolve1
+
+    show ulia_hell5 at size, right with dissolve1
+    "    Джулия" "Начинаешь вливаться. Для начала разомнемся. Кто здесь хуже всех переносит проигрыш?"
+    hide ulia_hell5 with dissolve1
+
+    "Несколько человек почти одновременно смотрят на Мэллона."
+
+    show m21_hell5 at size, right with dissolve1
+    m2 "Очень смешно."
+    hide m21_hell5 with dissolve1
+
+    show npc15 at size, right with dissolve1
+    john "То есть ты."
+    hide npc15 with dissolve1
+
+    show m21_hell5 at size, right with dissolve1
+    m2 "Я уже жалею, что согласился."
+    hide m21_hell5 with dissolve1
+
+    show ulia_hell5 at size, right with dissolve1
+    "    Джулия" "Поздно."
+    hide ulia_hell5 with dissolve1
+
+    "Кэмерон делает небольшой глоток и прячет улыбку за стаканом."
+
+    show ulia_hell at size, right with dissolve1
+    "    Джулия" "Я начну. Вики, почему ты вообще пошла в полицию?"
+    hide ulia_hell with dissolve1
+
+    show m1_hell4 at size, right with dissolve1
+    viki "В школе была девочка, над которой постоянно издевались. Все знали, даже учителя, но никто не хотел вмешиваться."
+    viki "Я тоже сначала молчала. А потом стало противно от самой себя. В какой-то момент подумала: если все решили, что это не их дело, то чье тогда?"
+    hide m1_hell4 with dissolve1
+
+    show npc1 at size, right with dissolve1
+    john "И ты пошла разбираться?"
+    hide npc1 with dissolve1
+
+    show m1_hell at size, right with dissolve1
+    viki "Попробовала. Получила по полной. Я тогда была мелкой черной девчонкой, не то чтобы все бросались меня слушать."
+    hide m1_hell
+
+    show m1_hell5 at size, righ
+    viki "Зато теперь у меня есть значок и пистолет. До полиции, конечно, дошла не сразу, но, видимо, с тех пор ничего не изменилось."
+    hide m1_hell5 with dissolve1
+
+    "Джон усмехается. Несколько человек за столом тоже смеются."
+
+    show m1_hell5 at size, right with dissolve1
+    viki "Теперь моя очередь. Мэллон."
+    hide m1_hell5 with dissolve1
+
+    show m21_hell5 at size, right with dissolve1
+    m2 "О черт. Как будто мы в участке мало общаемся."
+    hide m21_hell5 with dissolve1
+
+    show m1_hell5 at size, right with dissolve1
+    viki "Кто женщина на фотографии у тебя в шкафчике?"
+    hide m1_hell5 with dissolve1
+
+    "Мэллон смотрит на Вики, потом поднимает стакан и выпивает."
+
+    show l_dracula7 at size, left with dissolve1
+    l "”Ого. Даже не попытался отшутиться.”"
+    hide l_dracula7 with dissolve1
+
+    show m21_hell at size, right with dissolve1
+    m2 "Моя очередь. Рид, чего ты боишься?"
+    hide m21_hell with dissolve1
+
+    "Кэмерон крутит стакан в пальцах. Некоторое время смотрит на него, прежде чем ответить."
+
+    show k_hell4 at size, right with dissolve1
+    kparty "Что однажды стану таким, как люди, которых всю жизнь презирал. И не замечу, когда это случится."
+    kparty "И что однажды проснусь в сорок лет, а позвонить будет некому."
+    hide k_hell4 with dissolve1
+
+    show ulia_hell at size, right with dissolve1
+    "    Джулия" "Я рассчитывала на что-то менее серьезное."
+    hide ulia_hell with dissolve1
+
+    show k_hell5 at size, right with dissolve1
+    kparty "Тогда меняю ответ на пауков."
+    hide k_hell5 with dissolve1
+
+    "Джон тихо смеется. Мэллон усмехается и отпивает из стакана."
+
+    show k_hell2 at size, right with dissolve1
+    kparty "Джон, что ты себе до сих пор не можешь простить?"
+    hide k_hell2 with dissolve1
+
+    show npc15 at size, right with dissolve1
+    john "Ого. А я-то думал, мы будем спрашивать про любимые фильмы и кто с кем спал."
+    john "Ладно."
+    hide npc15
+
+    show npc14 at size, right
+    john "У меня был старший брат. Мы не разговаривали с тех пор, как он переехал."
+    john "Мы не ссорились, ничего такого. Просто знаете, да, как это бывает?"
+    john "Слишком много дел. Думаешь, что у каждого своя жизнь, да и не так много всего нас объединяет."
+    john "Однажды он позвонил. Вообще он достаточно часто звонил, когда был пьян. Рассказывал о своей жизни, травил байки, спрашивал о личной жизни."
+    john "Я решил не брать трубку, потому что был не в настроении общаться с родственниками."
+    john "На следующий день мне сообщили, что он погиб в аварии."
+    john "Ехал домой по трассе, а какой-то пьяный ублюдок выскочил на встречку."
+    hide npc14 with dissolve1
+    "Он залпом выпивает все содержимое бокала."
+    show npc14 at size, right with dissolve1
+    john "С тех пор я всегда отвечаю на звонки."
+    hide npc14 with dissolve1
+
+    "Джулия пододвигает к Джону бутылку. Он благодарно кивает и наливает себе еще немного."
+
+    show npc15 at size, right with dissolve1
+    john "Все, не смотрите так. Я давно прорабатываю это с психологом."
+    john "Лоран, а ты когда-нибудь была замужем? Или хотя бы в серьезных отношениях?"
+    hide npc15 with dissolve1
+
+    "Я чуть приподнимаю бровь."
+
+    show l_dracula1 at size, left with dissolve1
+    l "Замужем — нет. Отношения были, но надолго меня не хватало. Когда человек подходит слишком близко, я начинаю искать повод его оттолкнуть. Иногда нахожу."
+    hide l_dracula1 with dissolve1
+
+    "Я пожимаю плечом."
+
+    show ulia_hell at size, right with dissolve1
+    "    Джулия" "О, мне знакомо. Только я обычно заранее показываю человеку все свои худшие стороны, чтоб потом не удивлялся."
+    hide ulia_hell with dissolve1
+
+    show l_dracula5 at size, left with dissolve1
+    l "И помогает?"
+    hide l_dracula5 with dissolve1
+
+    show ulia_hell5 at size, right with dissolve1
+    "    Джулия" "Пока нет. Но я не теряю надежды."
+    hide ulia_hell5 with dissolve1
+
+    show npc15 at size, right with dissolve1
+    john "Поня-я-ятно. Спасибо, что ответила."
+    hide npc15 with dissolve1
+
+    show l_dracula5 at size, left with dissolve1
+    l "Должен будешь."
+    hide l_dracula5 with dissolve1
+
+    "Несколько человек смеются, и напряжение немного отпускает. Я поворачиваюсь к Джулии."
+
+    show l_dracula1 at size, left with dissolve1
+    l "Тогда мой вопрос. Почему ты помогла мне сегодня утром? Ты же сказала, что не любишь показывать людям хорошую сторону."
+    hide l_dracula1 with dissolve1
+
+    show ulia_hell at size, right with dissolve1
+    "    Джулия" "Эй, это не одно и то же. Ты сейчас используешь мои слова против меня."
+    hide ulia_hell with dissolve1
+
+    show l_dracula5 at size, left with dissolve1
+    l "Ты не говорила, что так нельзя."
+    hide l_dracula5 with dissolve1
+
+    show ulia_hell5 at size, right with dissolve1
+    "    Джулия" "В школе у меня почти не было друзей. Одна девчонка из художественного кружка однажды подсела ко мне и позвала помогать с декорациями."
+    "    Джулия" "Она была не подарок, и натворила много хрени, но все-таки... Я до сих пор помню, как она подвинула мне стул и сунула в руки кисть."
+    "    Джулия" "Утром я увидела тебя на ступеньках и вспомнила об этом. Только кисти у меня не было."
+    hide ulia_hell5 with dissolve1
+
+    show l_dracula1 at size, left with dissolve1
+    l "Вы до сих пор общаетесь?"
+    hide l_dracula1 with dissolve1
+
+    show ulia_hell2 at size, right with dissolve1
+    "    Джулия" "Нет. И это уже совсем другая история."
+    hide ulia_hell2 with dissolve1
+
+    show l_dracula5 at size, left with dissolve1
+    l "Поняла. В любом случае спасибо."
+    hide l_dracula5 with dissolve1
+
+    show ulia_hell5 at size, right with dissolve1
+    "    Джулия" "Да брось. Тебе спасибо, что у нас за столом есть кто-то, кто еще не знает всех наших худших историй."
+    hide ulia_hell5 with dissolve1
+
+    "Кэмерон тихо усмехается, когда Джулия поворачивается к нему."
+
+    show ulia_hell at size, right with dissolve1
+    "    Джулия" "Кэм, теперь ты. Есть какой-нибудь фетиш, о котором ты не рассказываешь на первом свидании? Или что-то, что тебе нравится в постели, но ты предпочитаешь не афишировать?"
+    hide ulia_hell with dissolve1
+
+    "Я невольно напрягаюсь. Мой взгляд сам собой перемещается на Кэмерона."
+    "Уголок его рта медленно приподнимается."
+
+    show k_hell5 at size, right with dissolve1
+    kparty "Джулия-Джулия..."
+    hide k_hell5 with dissolve1
+
+    "Он спокойно подносит стакан к губам и делает глоток."
+
+    show ulia_hell5 at size, right with dissolve1
+    "    Джулия" "Ну конечно. В следующий раз будем играть в «Просто правду»."
+    hide ulia_hell5 with dissolve1
+
+    show m21_hell5 at size, right with dissolve1
+    m2 "Тогда я не приду."
+    hide m21_hell5 with dissolve1
+
+    show k_hell5 at size, right with dissolve1
+    kparty "Неужели тебе неинтересно узнать цвет чужих трусов?"
+    hide k_hell5 with dissolve1
+
+    "Компания смеется. Я тоже улыбаюсь, хотя внутри неприятно тянет."
+
+    show k_hell1 at size, right with dissolve1
+    kparty "Лоран. Какая у тебя любимая книга?"
+    hide k_hell1 with dissolve1
+
+    "Я замираю. В голове абсолютно пусто."
+
+    show l_dracula5 at size, left with dissolve1
+    l "Пусть останется секретом."
+    hide l_dracula5 with dissolve1
+
+    "Я поднимаю стакан и делаю несколько глотков."
+
+    show l_dracula4 at size, left with dissolve1
+    l "”Господи, я никогда не читала ничего длиннее газеты, и то обычно пропускала половину статей.”"
+    hide l_dracula4 with dissolve1
+
+    show npc15 at size, right with dissolve1
+    john "Кажется, не я один фанат Бертрис Смолл."
+    hide npc15 with dissolve1
+
+    show m1_hell5 at size, right with dissolve1
+    viki "О господи, только не при Мэллоне."
+    hide m1_hell5 with dissolve1
+
+    show m21_hell5 at size, right with dissolve1
+    m2 "Что? По-вашему, после шестидесяти жизнь заканчивается? Я сейчас в постели получше, чем в тридцать."
+    hide m21_hell5 with dissolve1
+
+    show m1_hell5 at size, right with dissolve1
+    viki "Но ни одна не выжила, чтобы это подтвердить?"
+    hide m1_hell5 with dissolve1
+
+    "Все за столом смеются. Мэллон лишь довольно приподнимает бровь."
+
+    show l_dracula1 at size, left with dissolve1
+    l "Теперь я. Вики, какой секрет ты скрываешь от остальных?"
+    hide l_dracula1 with dissolve1
+
+    "Вики смотрит на меня, потом поднимает руки к волосам. Снимает нимб, а вместе с ним — парик."
+    "На несколько секунд за столом становится тихо."
+
+    show m1_hell6 at size, right with dissolve1
+    viki "У меня алопеция. Волосы начали выпадать, сначала понемногу, потом почти все."
+    viki "Лечение было тяжелым, а из-за гормональных препаратов я сильно поправилась, лицо отекло и изменилось."
+    viki "Спасибо ребятам, что никак не комментировали изменения и не задавали вопросов."
+    viki "Не смотрите на меня так жалобно. Это не опухоль, я не умираю."
+    hide m1_hell6 with dissolve1
+
+    show ulia_hell at size, right with dissolve1
+    "    Джулия" "Ты все равно красавица. Правда."
+    hide ulia_hell with dissolve1
+
+    show m1_hell6 at size, right with dissolve1
+    viki "Спасибо, дорогая. Я просто еще сама к себе привыкаю."
+    hide m1_hell6 with dissolve1
+
+    show l_dracula5 at size, left with dissolve1
+    l "Мне кажется, что тебе очень идет твоя голова."
+    hide l_dracula5 with dissolve1
+
+    "Вики на секунду смотрит на меня, а потом громко смеется."
+
+    show m1_hell6 at size, right with dissolve1
+    viki "Знаешь, я уже подумываю совсем отказаться от парика."
+    hide m1_hell6 with dissolve1
+
+    show m21_hell5 at size, right with dissolve1
+    m2 "Я за. Половине города тоже не помешало бы снять свои."
+    hide m21_hell5 with dissolve1
+
+    show ulia_hell5 at size, right with dissolve1
+    "    Джулия" "Старый подхалим."
+    hide ulia_hell5 with dissolve1
+
+    "Мэллон подмигивает Вики. Та опускает глаза и прячет улыбку."
+    "Я перевожу взгляд на Кэмерона. Он замечает мой интерес и едва заметно прикрывает глаза, словно говоря: «Это то, о чем ты подумала»."
+
+    show ulia_hell5 at size, right with dissolve1
+    "    Джулия" "Так, давайте вопрос попроще. Что вы первым замечаете во внешности человека?"
+    hide ulia_hell5 with dissolve1
+
+    show npc15 at size, right with dissolve1
+    john "Без подвоха?"
+    hide npc15 with dissolve1
+
+    show k_hell5 at size, right with dissolve1
+    kparty "Без подвоха не бывает."
+    hide k_hell5 with dissolve1
+
+    show m1_hell5 at size, right with dissolve1
+    viki "Мне нравятся руки. По жестикуляциям многое понятно. Как человек держит чашку, поправляет рукав, касается чужого плеча."
+    hide m1_hell5 with dissolve1
+
+    show npc15 at size, right with dissolve1
+    john "И что ты можешь сказать про мои?"
+    hide npc15 with dissolve1
+
+    show m1_hell5 at size, right with dissolve1
+    viki "Что ты любишь убивать детишек в их снах."
+    hide m1_hell5 with dissolve1
+
+    "Джон демонстративно вытягивает перед собой перчатку с лезвиями. Потом тянется за орешками, цепляет салфетку и едва не стаскивает все на пол. Кэмерон придерживает миску от падения."
+
+    show npc15 at size, right with dissolve1
+    john "Я контролировал ситуацию."
+    hide npc15 with dissolve1
+
+    show m1_hell5 at size, right with dissolve1
+    viki "Разумеется."
+    hide m1_hell5 with dissolve1
+
+    "Джон осторожно снимает салфетку с лезвия. За столом смеются."
+
+    show ulia_hell at size, right with dissolve1
+    "    Джулия" "А ты, Джон?"
+    hide ulia_hell with dissolve1
+
+    show npc15 at size, right with dissolve1
+    john "Буфера. Не буду строить из себя поэта. Памела Андерсон, Сальма Хайек, Анна Николь Смит — вот это я понимаю."
+    hide npc15 with dissolve1
+
+    show m1_hell5 at size, right with dissolve1
+    viki "Какой сюрприз."
+    hide m1_hell5 with dissolve1
+
+    "Джулия качает головой."
+
+    show ulia_hell at size, right with dissolve1
+    "    Джулия" "Мэллон, теперь ты."
+    hide ulia_hell with dissolve1
+
+    show m21_hell at size, right with dissolve1
+    m2 "Сначала замечаю, насколько дорого человек одет. Это многое говорит о нем."
+    hide m21_hell with dissolve1
+
+    show ulia_hell at size, right with dissolve1
+    "    Джулия" "А если костюм дорогой, а часы дешевые?"
+    hide ulia_hell with dissolve1
+
+    show m21_hell5 at size, right with dissolve1
+    m2 "Значит, у человека нет вкуса."
+    hide m21_hell5 with dissolve1
+
+    "Мэллон закатывает рукав пиджака и выставляет напоказ Rolex."
+
+    show ulia_hell5 at size, right with dissolve1
+    "    Джулия" "А мне такие купишь?"
+    hide ulia_hell5 with dissolve1
+
+    show m21_hell5 at size, right with dissolve1
+    m2 "Подумаю, если сама ответишь на следующий вопрос."
+    hide m21_hell5 with dissolve1
+
+    show ulia_hell at size, right with dissolve1
+    "    Джулия" "Вот поэтому я и не отвечаю."
+    hide ulia_hell with dissolve1
+
+    "Джулия делает большой глоток."
+
+    show l_dracula5 at size, left with dissolve1
+    l "Зачем задавать вопросы, на которые сама не хочешь отвечать?"
+    hide l_dracula5 with dissolve1
+
+    show ulia_hell5 at size, right with dissolve1
+    "    Джулия" "Мемори Стоун пока не готов к тому, что позволяется в Сиэтле."
+    hide ulia_hell5 with dissolve1
+
+    "Она поворачивается к Кэмерону."
+
+    show ulia_hell at size, right with dissolve1
+    "    Джулия" "Кэ-э-эм. Два предложения. Что тебе нравится во внешности женщин?"
+    hide ulia_hell with dissolve1
+
+    show k_hell1 at size, right with dissolve1
+    kparty "Наверное, мне нравятся женщины, у которых есть свой вкус."
+    kparty "Не обязательно красивые по каким-то общим меркам, просто смотришь и понимаешь, что она знает, как хочет выглядеть..."
+    kparty "...и как хочет себя вести."
+    hide k_hell1 with dissolve1
+
+    show l_dracula5 at size, left with dissolve1
+    l "А мне показалось, что вы сажаете подобных."
+    hide l_dracula5 with dissolve1
+
+    show k_hell5 at size, right with dissolve1
+    kparty "Только если они сами просятся."
+    hide k_hell5 with dissolve1
+
+    "Джулия тихо фыркает."
+
+    show ulia_hell5 at size, right with dissolve1
+    "    Джулия" "Лоран, теперь ты."
+    hide ulia_hell5 with dissolve1
+
+    show l_dracula1 at size, left with dissolve1
+    l "У меня нет какого-то типажа. Мне нравится, когда человек надежный, и когда не приходится гадать, интересна я ему или нет."
+    hide l_dracula1 with dissolve1
+
+    show k_hell2 at size, right with dissolve1
+    kparty "Открытый интерес иногда легко спутать с желанием произвести впечатление."
+    hide k_hell2 with dissolve1
+
+    show l_dracula5 at size, left with dissolve1
+    l "Возможно. Но это все равно лучше, чем гадать."
+    hide l_dracula5 with dissolve1
+
+    "Кэмерон чуть сдвигает руку по столу. Его мизинец легко касается моей руки."
+    "Я замираю."
+
+    show ulia_hell at size, right with dissolve1
+    "    Джулия" "Хорошо. А теперь вопрос на засыпку. Кто-нибудь из присутствующих вообще подходит под ваш тип?"
+    hide ulia_hell with dissolve1
+
+    show m21_hell5 at size, right with dissolve1
+    m2 "Для таких вопросов я еще недостаточно пьян."
+    hide m21_hell5 with dissolve1
+
+    show ulia_hell5 at size, right with dissolve1
+    "    Джулия" "Отказ засчитан. Пей."
+    hide ulia_hell5 with dissolve1
+
+    "Мэллон с невозмутимым видом поднимает стакан."
+
+    show m1_hell5 at size, right with dissolve1
+    viki "Я тоже, пожалуй, пропущу."
+    hide m1_hell5 with dissolve1
+
+    show npc15 at size, right with dissolve1
+    john "А я отвечу. Если бы мы встретились не здесь, а в баре, я бы попытал счастья с Лоран."
+    hide npc15 with dissolve1
+
+    show l_dracula7 at size, left with dissolve1
+    l "Вот так просто?"
+    hide l_dracula7 with dissolve1
+
+    show ulia_hell at size, right with dissolve1
+    "    Джулия" "Эй! Ты украл мой ответ."
+    hide ulia_hell with dissolve1
+
+    "Джон выставляет пальцы-лезвия в сторону Джулии."
+
+    show npc15 at size, right with dissolve1
+    john "Значит, будем бороться."
+    hide npc15 with dissolve1
+
+    show ulia_hell5 at size, right with dissolve1
+    "    Джулия" "Договорились."
+    hide ulia_hell5 with dissolve1
+
+    "Все взгляды постепенно переходят к Кэмерону."
+
+    show k_hell2 at size, right with dissolve1
+    kparty "Да."
+    hide k_hell2 with dissolve1
+
+    show npc15 at size, right with dissolve1
+    john "Что значит «да»?"
+    hide npc15 with dissolve1
+    show k_hell5 at size, right with dissolve1
+    kparty "Кто-то из присутствующих подходит под мой типаж."
+    hide k_hell5 with dissolve1
+    show ulia_hell at size, right with dissolve1
+    "    Джулия" "Кэм! Ну хоть намекни."
+    hide ulia_hell with dissolve1
+
+    show l_dracula5 at size, left with dissolve1
+    l "Пейте, мистер Рид."
+    hide l_dracula5 with dissolve1
+
+    "Кэмерон усмехается и послушно отпивает. Джулия хлопает ладонью по колену."
+
+    show ulia_hell5 at size, right with dissolve1
+    "    Джулия" "Какой послушный сегодня."
+    hide ulia_hell5 with dissolve1
+
+    "Я отвожу взгляд. Кажется, щеки до сих пор горят."
+
+    show ulia_hell at size, right with dissolve1
+    "    Джулия" "Лоран? А ты?"
+    hide ulia_hell with dissolve1
+
+    show l_dracula1 at size, left with dissolve1
+    l "Нет. Здесь нет никого, на кого я бы обратила внимание."
+    hide l_dracula1 with dissolve1
+
+    show m21_hell5 at size, right with dissolve1
+    m2 "Похоже, Джону придется пережить отказ. Какая трагедия."
+    hide m21_hell5 with dissolve1
+
+    show l_dracula5 at size, left with dissolve1
+    l "Памела Андерсон будет безутешна."
+    hide l_dracula5 with dissolve1
+
+    "За столом снова смеются."
+
+    show ulia_hell at size, right with dissolve1
+    "    Джулия" "Ладно. Что может сразу отбить у вас желание продолжать общение?"
+    hide ulia_hell with dissolve1
+
+    show l_dracula1 at size, left with dissolve1
+    l "Жалость. Помочь — пожалуйста, только не надо смотреть на меня как на бедняжку."
+    hide l_dracula1 with dissolve1
+
+    show m1_hell at size, right with dissolve1
+    viki "Когда за меня решают, что для меня лучше. Особенно если потом еще обижаются, что я не благодарна."
+    hide m1_hell with dissolve1
+
+    show npc15 at size, right with dissolve1
+    john "Когда рядом нельзя дурачиться. Не обязательно смеяться над каждой моей шуткой, но если человек все время смотрит так, будто я его утомляю, я и сам быстро устану."
+    hide npc15 with dissolve1
+
+    show m1_hell5 at size, right with dissolve1
+    viki "Ты просто хочешь, чтобы над твоими шутками смеялись."
+    hide m1_hell5 with dissolve1
+
+    show npc14 at size, right with dissolve1
+    john "Я хочу, чтобы их хотя бы дослушивали."
+    hide npc14 with dissolve1
+
+    show m21_hell at size, right with dissolve1
+    m2 "Навязчивость. Если человек хочет следить за мной, пусть устроится в полицию."
+    hide m21_hell with dissolve1
+
+    show ulia_hell5 at size, right with dissolve1
+    "    Джулия" "Запомнила. Звонить тебе нельзя."
+    hide ulia_hell5 with dissolve1
+
+    show m21_hell at size, right with dissolve1
+    m2 "А остальные?"
+    hide m21_hell with dissolve1
+
+    show ulia_hell at size, right with dissolve1
+    "    Джулия" "Презрение. Можно злиться, спорить, даже наговорить лишнего, но если человек систематически унижает тебя, а потом говорит, что просто честен, я не останусь."
+    hide ulia_hell with dissolve1
+
+    show k_hell1 at size, right with dissolve1
+    kparty "Ложь."
+    hide k_hell1 with dissolve1
+
+    show l_dracula5 at size, left with dissolve1
+    l "А если человек просто не хочет рассказывать о чем-то? Это тоже ложь?"
+    hide l_dracula5 with dissolve1
+
+    show k_hell2 at size, right with dissolve1
+    kparty "Нет. У каждого должно быть что-то свое. Но одно дело — не рассказывать, другое — заставлять человека верить в то, чего на самом деле нет."
+    hide k_hell2 with dissolve1
+
+    show ulia_hell at size, right with dissolve1
+    "    Джулия" "Вы двое когда-нибудь разговариваете прямо?"
+    hide ulia_hell with dissolve1
+
+    show l_dracula5 at size, left with dissolve1
+    l "Мы едва знакомы."
+    hide l_dracula5 with dissolve1
+
+    show k_hell5 at size, right with dissolve1
+    kparty "Именно. Представьте, что будет, когда познакомимся."
+    hide k_hell5 with dissolve1
+
+    "Смех вокруг стола возвращается. На этот раз я тоже не прячу улыбку."
+
+    show m1_hell4 at size, right with dissolve1
+    viki "Кэмерон, можно спросить?.. Про Роберта."
+    hide m1_hell4 with dissolve1
+
+    "Кэмерон перестает вращать стакан."
+
+    show k_hell2 at size, right with dissolve1
+    kparty "Все было именно так, как говорят."
+    kparty "У Роберта не было шансов выбраться, мы несколько часов вели ответный огонь."
+    kparty "Был приказ брать Хини живым."
+    hide k_hell2 with dissolve1
+
+    "Он говорит ровно, но большим пальцем скребет край стакана."
+
+    show m21_hell at size, right with dissolve1
+    m2 "Мы читали рапорт, шеф. Ты сделал, что мог."
+    hide m21_hell with dissolve1
+
+    show k_hell1 at size, right with dissolve1
+    kparty "Я знаю. Но каждый месяц все равно отправляю десять процентов зарплаты его детям. Не знаю, помогает ли им это. Наверное, мне самому так немного легче."
+    hide k_hell1 with dissolve1
+
+    show ulia_hell at size, right with dissolve1
+    "    Джулия" "Они, наверное, рады, что ты не забыл о них."
+    hide ulia_hell with dissolve1
+
+    "Кэмерон коротко кивает и делает глоток. Джулия не торопится менять тему, но и не пытается вытянуть из него больше."
+
+    show ulia_hell at size, right with dissolve1
+    "    Джулия" "Ладно, сменим тему. Как думаете, можно переспать с человеком и утром не захотеть узнать о нем вообще ничего?"
+    hide ulia_hell with dissolve1
+
+    show m21_hell5 at size, right with dissolve1
+    m2 "Можно. Иногда это даже удобнее."
+    hide m21_hell5 with dissolve1
+
+    show npc15 at size, right with dissolve1
+    john "Я бы не смог. Если после всего хочется поскорее одеться и уйти, значит, что-то пошло не так. Мне хотя бы кофе вместе выпить надо."
+    hide npc15 with dissolve1
+
+    show m1_hell4 at size, right with dissolve1
+    viki "Мне важно, чтобы рядом с человеком было спокойно. Без этого вся химия быстро заканчивается."
+    hide m1_hell4 with dissolve1
+
+    show ulia_hell5 at size, right with dissolve1
+    "    Джулия" "Я за то, чтобы человек мог после всего спокойно спросить, не заказать ли нам еще пиццу. Если это невозможно, у нас проблемы."
+    hide ulia_hell5 with dissolve1
+
+    show m21_hell5 at size, right with dissolve1
+    m2 "Вот так и умерла романтика. Ее убила пицца."
+    hide m21_hell5 with dissolve1
+
+    show l_dracula5 at size, left with dissolve1
+    l "А вы что думаете, мистер Рид?"
+    hide l_dracula5 with dissolve1
+
+    "Кэмерон чуть поворачивается ко мне."
+
+    show k_hell5 at size, right with dissolve1
+    kparty "Мне сложно представить, что меня потянет к человеку, с которым не о чем поговорить."
+    hide k_hell5 with dissolve1
+
+    show ulia_hell5 at size, right with dissolve1
+    "    Джулия" "Какой неожиданный ответ от человека, который минуту назад отказался рассказывать о своих предпочтениях."
+    hide ulia_hell5 with dissolve1
+
+    show k_hell1 at size, right with dissolve1
+    kparty "Я не отказывался, просто не собирался обсуждать это со всем отделом сразу."
+    hide k_hell1 with dissolve1
+
+    show l_dracula5 at size, left with dissolve1
+    l "Угу."
+    hide l_dracula5 with dissolve1
+
+    show k_hell5 at size, right with dissolve1
+    kparty "Вы ведь не хотите, чтобы я начал отвечать?"
+    hide k_hell5 with dissolve1
+
+    show l_dracula5 at size, left with dissolve1
+    l "Похоже, вы сами рветесь высказаться."
+    hide l_dracula5 with dissolve1
+
+    show k_hell5 at size, right with dissolve1
+    kparty "Пока держусь."
+    hide k_hell5 with dissolve1
+
+    "Джон протяжно присвистывает."
+
+    show ulia_hell5 at size, right with dissolve1
+    "    Джулия" "Так, сейчас искры полетят. Я вас предупредила."
+    hide ulia_hell5 with dissolve1
+
+    "Кэмерон качает головой, но улыбку не скрывает. Выпитое явно сделало его чуть свободнее."
+    "Я обращаю внимание на то, что наши мизинцы все еще касаются друг друга, и спешно одергиваю руку."
+
+    show k_hell2 at size, right with dissolve1
+    kparty "Ладно, мой вопрос. Лоран, что для тебя хуже: когда человек уходит или когда остается, но смотрит уже по-другому?"
+    hide k_hell2 with dissolve1
+
+    show l_dracula1 at size, left with dissolve1
+    l "А вам что труднее — попросить о помощи или признать, что она вам нужна?"
+    hide l_dracula1 with dissolve1
+
+    show k_hell1 at size, right with dissolve1
+    kparty "Вы играете не по правилам."
+    hide k_hell1 with dissolve1
+
+    show l_dracula5 at size, left with dissolve1
+    l "Как и вы."
+    hide l_dracula5 with dissolve1
+
+    show k_hell1 at size, right with dissolve1
+    kparty "Я просто играю в игру."
+    hide k_hell1 with dissolve1
+
+    show l_dracula1 at size, left with dissolve1
+    l "Попробуйте хотя бы иногда переставать."
+    hide l_dracula1 with dissolve1
+
+    show ulia_hell at size, right with dissolve1
+    "    Джулия" "Все, передаю слово Джону."
+    hide ulia_hell with dissolve1
+
+    show npc1 at size, right with dissolve1
+    john "Хорошо. Тогда вопрос всем. Можно ли нарушить закон ради человека, которого любишь? Например, чтобы его защитить?"
+    hide npc1 with dissolve1
+
+    show k_hell1 at size, right with dissolve1
+    kparty "Иногда — да. Но хорошая причина не отменяет последствий и не освобождает от ответственности за то, что ты сделал."
+    hide k_hell1 with dissolve1
+
+    show m21_hell3 at size, right with dissolve1
+    m2 "А иногда сам закон защищает не тех, кого следовало бы. Значок еще никого правым не делал."
+    hide m21_hell3 with dissolve1
+
+    show m1_hell at size, right with dissolve1
+    viki "Но если каждый начнет сам решать, какие законы ему подходят, пострадают те, кто не может за себя постоять!"
+    hide m1_hell with dissolve1
+
+    show ulia_hell at size, right with dissolve1
+    "    Джулия" "А если человек не может ждать, пока система соизволит сработать? Ему ведь не объяснишь, что надо подать заявление и прийти через две недели."
+    hide ulia_hell with dissolve1
+
+    show m21_hell3 at size, right with dissolve1
+    m2 "Вот поэтому люди и перестают ждать."
+    hide m21_hell3 with dissolve1
+
+    show npc14 at size, right with dissolve1
+    john "Я только за то, чтобы потом никто не делал вид, будто ничего не произошло. Обычно решение принимает один, а последствия достаются всем вокруг."
+    hide npc14 with dissolve1
+
+    show l_dracula1 at size, left with dissolve1
+    l "А когда ты ребенок, вообще никакой системы рядом не чувствуешь. Есть взрослые, которые умеют говорить правильные вещи, и никто не хочет слушать тебя."
+    l "Поэтому я не могу сказать, что закон защищает всегда и всех. Но хорошо, что есть люди, которые хотя бы пытаются заставить его работать."
+    hide l_dracula1 with dissolve1
+
+    show m1_hell4 at size, right with dissolve1
+    viki "Мы правда пытаемся. Но иногда приходится выбирать между двумя плохими вариантами и потом жить с тем, что выбрала."
+    hide m1_hell4 with dissolve1
+
+    show k_hell2 at size, right with dissolve1
+    kparty "Наверное, хуже всего, когда человек уверен, что не может ошибаться. Особенно если у него есть власть заставить остальных с ним согласиться."
+    hide k_hell2 with dissolve1
+
+    show m21_hell5 at size, right with dissolve1
+    m2 "Красиво сказано."
+    hide m21_hell5 with dissolve1
+
+    show k_hell5 at size, right with dissolve1
+    kparty "Стараюсь."
+    hide k_hell5 with dissolve1
+
+    show ulia_hell at size, right with dissolve1
+    "    Джулия" "Лоран, а тот крестик у тебя настоящий?"
+    hide ulia_hell with dissolve1
+
+    show l_dracula1 at size, left with dissolve1
+    l "Настоящий. Я католичка. Бабушка и дедушка по маминой линии были из Гвадалахары. У них дома стоял небольшой алтарь со свечами, и каждый год мы отмечали День мертвых."
+    l "Наверное, поэтому мне так нравится Хэллоуин. Хотя это, конечно, разные праздники."
+    hide l_dracula1 with dissolve1
+
+    show m1_hell at size, right with dissolve1
+    viki "Ты сейчас ходишь в церковь?"
+    hide m1_hell with dissolve1
+
+    show l_dracula1 at size, left with dissolve1
+    l "Редко. Но я молюсь каждый день. Знаю, звучит странно, но мне кажется, что меня слышат. Иногда я чувствую, что какие-то вещи получаются слишком удачно для меня, хоть я прилагаю минимум усилий."
+    hide l_dracula1 with dissolve1
+
+    "Я смотрю на Джулию с улыбкой и та, краснея, улыбается мне в ответ."
+
+    show m21_hell5 at size, right with dissolve1
+    m2 "Удобно. Если все хорошо — помог Бог. Если плохо — значит, таков был план."
+    hide m21_hell5 with dissolve1
+
+    show l_dracula2 at size, left with dissolve1
+    l "Я не говорю, что все устроено именно так, и не пытаюсь вас убедить. Просто это важно для меня."
+    hide l_dracula2 with dissolve1
+
+    show m21_hell at size, right with dissolve1
+    m2 "А откуда ты знаешь, что тебя слышат?"
+    hide m21_hell with dissolve1
+
+    show l_dracula2 at size, left with dissolve1
+    l "Никак. Я не могу это доказать. Я просто верю."
+    hide l_dracula2 with dissolve1
+
+    show m21_hell at size, right with dissolve1
+    m2 "Тогда почему говоришь об этом так, будто это факт?"
+    hide m21_hell with dissolve1
+
+    show l_dracula2 at size, left with dissolve1
+    l "Я сказала, что мне так кажется."
+    hide l_dracula2 with dissolve1
+
+    show m21_hell5 at size, right with dissolve1
+    m2 "Вот именно. Тебе кажется. Люди замечают то, что хотят замечать."
+    hide m21_hell5 with dissolve1
+
+    show l_dracula2 at size, left with dissolve1
+    l "Я не говорила, что каждое хорошее событие — его заслуга."
+    hide l_dracula2 with dissolve1
+
+    show m21_hell3 at size, right with dissolve1
+    m2 "А когда ты молишься о чем-то действительно важном, а ничего не происходит? Что тогда? Он не услышал? Не захотел помочь? Или у него были дела поважнее?"
+    hide m21_hell3 with dissolve1
+
+    show l_dracula2 at size, left with dissolve1
+    l "Я не знаю. Не на все вопросы есть ответы."
+    hide l_dracula2 with dissolve1
+
+    show m21_hell3 at size, right with dissolve1
+    m2 "Именно. Но вместо того чтобы признать, что ты чего-то не знаешь, ты придумываешь объяснение, которое невозможно проверить."
+    hide m21_hell3 with dissolve1
+
+    show l_dracula3 at size, left with dissolve1
+    l "А тебе обязательно нужно, чтобы все было чем-то объяснено?"
+    hide l_dracula3 with dissolve1
+
+    show m21_hell5 at size, right with dissolve1
+    m2 "Нет. Я вполне спокойно живу с тем, что чего-то не знаю. В отличие от людей, которым непременно нужно придумать, что за старец там наверху за всем присматривает."
+    hide m21_hell5 with dissolve1
+
+    "Мэллон делает глоток и обводит взглядом остальных."
+
+    show m21_hell3 at size, right with dissolve1
+    m2 "И что вы все притихли? Вы же примерно того же мнения. Мы это обсуждали не раз. Чего сейчас языки проглотили?"
+    hide m21_hell3 with dissolve1
+
+    show npc1 at size, right with dissolve1
+    john "Не надо нас сюда втягивать."
+    hide npc1 with dissolve1
+
+    show m21_hell3 at size, right with dissolve1
+    m2 "Вы теперь решили, что религию нельзя обсуждать в присутствии верующих?"
+    hide m21_hell3 with dissolve1
+
+    show ulia_hell at size, right with dissolve1
+    "    Джулия" "Да никто не говорил, что нельзя. Просто ты уже минут пять пытаешься доказать ей, что она дура."
+    hide ulia_hell with dissolve1
+
+    show m21_hell5 at size, right with dissolve1
+    m2 "Я ни разу не назвал ее дурой, это твои слова. Я просто говорю, что не вижу в ее убеждениях никакой логики. Это, по-моему, разные вещи."
+    hide m21_hell5 with dissolve1
+
+    show m1_hell at size, right with dissolve1
+    viki "Ты прекрасно понимаешь, что она имеет в виду."
+    hide m1_hell with dissolve1
+
+    show m21_hell5 at size, right with dissolve1
+    m2 "Хорошо. Давайте спросим Рида. Кэмерон, мы с тобой об этом говорили. Ты ведь тоже не веришь во всю эту историю?"
+    hide m21_hell5 with dissolve1
+
+    "Кэмерон некоторое время молчит, глядя на Мэллона."
+
+    show k_hell2 at size, right with dissolve1
+    kparty "Не верю."
+    hide k_hell2 with dissolve1
+
+    "Я невольно перевожу на него взгляд."
+
+    show m21_hell5 at size, right with dissolve1
+    m2 "Вот! Наконец-то хоть кто-то сказал прямо. А то я уже начал думать, что у нас здесь собрание прихожан."
+    hide m21_hell5 with dissolve1
+
+    show k_hell1 at size, right with dissolve1
+    kparty "Я сказал, что не верю в Бога, а не то, что согласен с тобой во всем остальном."
+    hide k_hell1 with dissolve1
+
+    "Мэллон усмехается, но не спешит отвечать."
+
+    show l_dracula2 at size, left with dissolve1
+    l "Я не просила никого из вас со мной соглашаться."
+    hide l_dracula2 with dissolve1
+
+    show m21_hell5 at size, right with dissolve1
+    m2 "Тогда в чем проблема?"
+    hide m21_hell5 with dissolve1
+
+    show l_dracula2 at size, left with dissolve1
+    l "В том, что ты агрессируешь."
+    hide l_dracula2 with dissolve1
+
+    show m21_hell5 at size, right with dissolve1
+    m2 "Я не агрессирую. Ты сама признала, что не можешь объяснить, почему веришь. Это уже говорит о многом."
+    hide m21_hell5 with dissolve1
+
+    "Я собираюсь ответить, но так и не нахожу подходящих слов."
+
+    show m21_hell3 at size, right with dissolve1
+    m2 "Можешь молиться хоть каждый вечер. Это твое дело. Но от этого Бог не становится реальнее, и уж точно не становится доказательством того, что ты права."
+    hide m21_hell3 with dissolve1
+
+    "Несколько секунд никто не произносит ни слова."
+
+    show k_hell2 at size, right with dissolve1
+    kparty "На этом достаточно."
+    hide k_hell2 with dissolve1
+
+    show m21_hell5 at size, right with dissolve1
+    m2 "Что? Я же просто высказал мнение."
+    hide m21_hell5 with dissolve1
+
+    "Мэллон откидывается на спинку стула и поднимает стакан."
+
+    show ulia_hell at size, right with dissolve1
+    "    Джулия" "Господи, можно мы уже вернемся к игре?"
+    hide ulia_hell with dissolve1
+
+    "Я медленно поворачиваюсь к Джулии."
+
+    show l_dracula3 at size, left with dissolve1
+    l "А ты ведь знала, что так будет, да?"
+    hide l_dracula3 with dissolve1
+
+    show ulia_hell at size, right with dissolve1
+    "    Джулия" "Лоран..."
+    hide ulia_hell with dissolve1
+
+    show l_dracula3 at size, left with dissolve1
+    l "Мэллон сказал, что вы много раз это обсуждали."
+    hide l_dracula3 with dissolve1
+
+    "Джулия отводит взгляд."
+    show l_dracula3 at size, left with dissolve1
+    l "И все равно решила спросить меня про крестик. Зачем? Просто хотела посмотреть, чем это закончится?"
+    hide l_dracula3 with dissolve1
+
+    "Джулия открывает рот, но ничего не отвечает."
+
+    show l_dracula3 at size, left with dissolve1
+    l "Я ведь нормально ответила. Рассказала про бабушку, про семью. Не пыталась никому ничего доказывать. А в итоге сижу здесь и оправдываюсь за то, во что верю."
+    hide l_dracula3 with dissolve1
+
+    show m21_hell3 at size, right with dissolve1
+    m2 "Тебя никто не заставлял оправдываться."
+    hide m21_hell3 with dissolve1
+
+    "Я отодвигаю стул и поднимаюсь."
+
+    show l_dracula3 at size, left with dissolve1
+    l "Да пошли вы все."
+    hide l_dracula3 with dissolve1
+
+    scene hell_house_yard with fade
+
+    scene black with fade
+    return

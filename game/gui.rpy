@@ -134,7 +134,7 @@ define gui.namebox_tile = False
 ## значения в пикселях слева и сверху от текстового окна или процентное
 ## отношение, например, 0.5 для центрирования.
 define gui.dialogue_xpos = 420
-define gui.dialogue_ypos = 80
+define gui.dialogue_ypos = 57
 
 ## Максимальная ширина текста диалога в пикселях.
 define gui.dialogue_width = 1116
