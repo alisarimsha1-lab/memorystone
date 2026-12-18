@@ -19,7 +19,12 @@ define fortune = Character('   Гадалка', color="#ffffff")
 define viki = Character('   Вики', color="#ffffff")
 define john = Character('   Джон', color="#ffffff")
 define kparty = Character('   Кэмерон', color="#ffffff")
+truth_or_drink1
 
+
+image truth_or_drink1 = Transform("truth_or_drink1.jpg", size=(config.screen_width, config.screen_height))
+image truth_or_drink2 = Transform("truth_or_drink2.jpg", size=(config.screen_width, config.screen_height))
+image truth_or_drink3 = Transform("truth_or_drink3.jpg", size=(config.screen_width, config.screen_height))
 image hell_food = Transform("hell_food.jpg", size=(config.screen_width, config.screen_height))
 image bathroom_grave = Transform("bathroom_grave.png", size=(config.screen_width, config.screen_height))
 image broken_arm = Transform("broken_arm.png", size=(config.screen_width, config.screen_height))
