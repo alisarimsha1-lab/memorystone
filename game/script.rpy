@@ -17140,17 +17140,17 @@ label start:
 
             "Он не обращает внимания. Продолжает говорить, улыбаясь мне так, будто все это совершенно нормально."
 
-            show l_seattle4 with size, left with dissolve1
+            show l_seattle11 with size, left with dissolve1
             l "Кэмерон?.."
-            hide l_seattle4 with dissolve1
+            hide l_seattle11 with dissolve1
 
             "Я перевожу взгляд за его плечо."
 
             "Еще недавно солнце заливало всю набережную. Теперь его почти не видно. Над водой собираются тяжелые тучи, заслоняя свет."
 
-            show l_seattle4 with size, left with dissolve1
+            show l_seattle11 with size, left with dissolve1
             l "Что-то не так..."
-            hide l_seattle4 with dissolve1
+            hide l_seattle11 with dissolve1
 
             "Кэмерон продолжает говорить. Его голос звучит все отчетливее, но слова почему-то перестают складываться в предложения."
 
