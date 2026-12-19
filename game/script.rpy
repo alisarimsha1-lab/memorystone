@@ -17002,1434 +17002,1442 @@ label start:
         scene black with fade
         #звонок фон "глава 5 гремучие змеи"
 
-        scene seattle with fade
-        #звук океана чаек детей
-        "Теплый ветер внезапно подхватывает подол моего платья. Я резко придерживаю юбку обеими руками."
-        show l_seattle1 with size, left with dissolve1
-        l "Стоило посмотреть прогноз ветра, прежде чем надевать такое платье."
-        hide l_seattle1 with dissolve1
-        show k_seattle2 at size, right with dissolve1
-        kparty "Давай я хотя бы сзади пойду."
-        hide k_seattle2 with dissolve1
-        show l_seattle7 with size, left with dissolve1
-        l "Зачем?"
-        hide l_seattle7 with dissolve1
-        show k_seattle5 at size, right with dissolve1
-        pause
-        hide k_seattle5 with dissolve1
-        show l_seattle5 with size, left with dissolve1
-        l "Иди ты."
-        hide l_seattle5 with dissolve1
-
-        "Я усмехаюсь и, прежде чем он успевает что-нибудь ответить, притягиваю Кэмерона за руку обратно к себе."
-
-        "Мимо нас с визгом пробегают дети. У каждого в руках по водяному пистолету. Один из них явно не слишком хорошо целится — несколько капель попадают мне на ногу, а Кэмерону прямо на рубашку."
-
-        show k_seattle2 at size, right with dissolve1
-        kparty "Сегодня удивительно жарко."
-        hide k_seattle2 with dissolve1
-        show l_seattle5 with size, left with dissolve1
-        l "А я говорила, что стоило взять плавки."
-        hide l_seattle5 with dissolve1
-
-        "Мы продолжаем идти вдоль набережной. Солнце отражается в воде, а от берега тянет теплым соленым воздухом. Через некоторое время мы останавливаемся возле небольшой лавки и берем по лимонаду."
-
-        "Кэмерон успевает сделать всего пару глотков, когда в кармане его брюк начинает вибрировать телефон."
-
-        show k_seattle2 at size, right with dissolve1
-        kparty "Слушаю."
-        hide k_seattle2 with dissolve1
-
-        "Он отворачивается чуть в сторону, слушая собеседника."
-
-        "Я разглядываю витрину соседнего магазинчика, пока он молча отвечает кому-то на другом конце провода."
-
-        show k_seattle2 at size, right with dissolve1
-        kparty "Хорошо. Передам ей."
-        hide k_seattle2 with dissolve1
-
-        "Он убирает телефон обратно в карман."
-
-        show l_seattle1 with size, left with dissolve1
-        l "Кто там?"
-        hide l_seattle1 with dissolve1
-        show k_seattle2 at size, right with dissolve1
-        kparty "Есть одна плозая и одна хорошая новость. С какой начнем?"
-        hide k_seattle2 with dissolve1
-        show l_seattle1 with size, left with dissolve1
-        l "Давай с плохой."
-        hide l_seattle1 with dissolve1
-        show k_seattle1 at size, right with dissolve1
-        kparty "Мы с тобой будем меньше видеться."
-        hide k_seattle1 with dissolve1
-        show l_seattle1 with size, left with dissolve1
-        l "Обнадеживает. А хорошая?"
-        hide l_seattle1 with dissolve1
-
-        show k_seattle5 at size, right with dissolve1
-        kparty "Тебя приняли к нам в отдел. В Records Division. Будешь заниматься регистрацией дел, рапортами, архивом и всей той бумажной работой, которую никто из нас терпеть не может."
-        hide k_seattle5 with dissolve1
-        show l_seattle7 with size, left with dissolve1
-        l "Ты шутишь?"
-        hide l_seattle7 with dissolve1
-        show k_seattle5 at size, right with dissolve1
-        kparty "Нет."
-        hide k_seattle5 with dissolve1
-        show l_seattle7 with size, left with dissolve1
-        l "Да?.."
-        hide l_seattle7 with dissolve1
-        show k_seattle5 at size, right with dissolve1
-        kparty "Да."
-        hide k_seattle5 with dissolve1
-        show l_seattle5 with size, left with dissolve1
-        l "ДА-А-А!"
-        hide l_seattle5 with dissolve1
-
-        "Я бросаюсь к Кэмерону на шею. Лимонад опасно накреняется в моей руке, несколько капель выплескиваются на рубашку Кэмерона."
-        show k_seattle5 at size, right with dissolve1
-        kparty "Осторожно!" 
-        hide k_seattle5 with dissolve1
-        show l_seattle7 with size, left with dissolve1
-        l "Боже, Кэми! Спасибо! Спасибо-спасибо!"
-        hide l_seattle7 
-        show l_seattle5 with size, left
-        l "Я буду самой лучшей сотрудницей вашего отдела!"
-        hide l_seattle5 with dissolve1
-        show k_seattle5 at size, right with dissolve1
-        kparty "Не сомневаюсь."
-        hide k_seattle5 with dissolve1
-
-        "Он улыбается, поправляя мой стакан, который я едва не уронила."
-        show k_seattle5 at size, right with dissolve1
-        kparty "К тому же, у тебя будет возможность познакомиться со всеми поближе."
-        kparty "Начнешь с регистрации входящих материалов, постепенно освоишься с системой."
-        kparty "Там есть несколько человек, которые могут показать тебе, что к чему."
-        hide k_seattle5 with dissolve1
-        show l_seattle7 with size, left with dissolve1
-        l "А ты?"
-        hide l_seattle7 with dissolve1
-        show k_seattle5 at size, right with dissolve1
-        kparty "А я, к сожалению, не смогу сидеть рядышком и держать тебя за руку."
-        hide k_seattle5 with dissolve1
-        show l_seattle7 with size, left with dissolve1
-        l "Жаль, я уже расчитывала на особые условия."
-        hide l_seattle7 with dissolve1
-        show k_seattle5 at size, right with dissolve1
-        kparty "Боюсь, здесь уже придется наработать на это самостоятельно."
-        kparty "Зато теперь у тебя будет собственный пропуск. И, возможно, даже стол. Хотя насчет стола я бы не обольщался."
-        hide k_seattle5
-        show k_seattle5 at size, right 
-        kparty "Серьезно, Лоран. Это хорошая возможность. Ты сможешь увидеть, как все устроено изнутри. Разобраться в материалах, научиться работать с документами."
-        kparty "А если проявишь себя, со временем сможешь претендовать на что-нибудь посерьезнее."
-        hide k_seattle5 with dissolve1
-        show l_seattle7 with size, left with dissolve1
-        l "Думаешь у меня получится?"
-        hide l_seattle7 with dissolve1
-        show k_seattle5 at size, right with dissolve1
-        kparty "Я бы не стал рекомендовать тебя, если бы было иначе."
-        hide k_seattle5 with dissolve1
-
-        "Он продолжает что-то говорить. Кажется, о моем будущем рабочем месте, о том, кому меня представят в первый день, и о том, что мне не стоит опаздывать."
-
-        "Я киваю, но постепенно перестаю вслушиваться."
-
-        show l_seattle1 with size, left with dissolve1
-        l "Кэмерон?"
-        hide l_seattle1 with dissolve1
-
-        "Он не обращает внимания. Продолжает говорить, улыбаясь мне так, будто все это совершенно нормально."
-
-        show l_seattle4 with size, left with dissolve1
-        l "Кэмерон?.."
-        hide l_seattle4 with dissolve1
-
-        "Я перевожу взгляд за его плечо."
-
-        "Еще недавно солнце заливало всю набережную. Теперь его почти не видно. Над водой собираются тяжелые тучи, заслоняя свет."
-
-        show l_seattle4 with size, left with dissolve1
-        l "Что-то не так..."
-        hide l_seattle4 with dissolve1
-
-        "Кэмерон продолжает говорить. Его голос звучит все отчетливее, но слова почему-то перестают складываться в предложения."
-
-        "Я смотрю на океан."
-
-        show l_seattle11 with size, left with dissolve1
-        l "Это не по настоящему..."
-        hide l_seattle11 with dissolve1
-        show k_seattle1 at size, right with dissolve1
-        pause
-        hide k_seattle1 with dissolve1
-
-        show l_seattle1 with size, left with dissolve1
-        l "Я ухожу."
-        hide l_seattle1 with dissolve1
-
-        play sound "thunder.wav"
-
-        "Где-то над водой раздается раскат грома."
-        scene kam_room with fade
-
-        "Голова гудит."
-        "Я с трудом открываю глаза, но тут же щурюсь от дневного света."
-        "И только тогда осознаю где я..."
-        "Я лежу на огромной кровати, укрытая до подбородка тяжелым, мягким одеялом."
-        "Сон висит в воздухе комом."
-        show l_police2 at size, left with dissolve1
-        l "”Это было так реально...”"
-        hide l_police2 with dissolve1
-        
-        "Я переворачиваюсь на бок. На прикроватной тумбочке стоит стакан воды и таблетка."
-        "Рядом — фрукты на тарелке. И записка, написанная четким, узнаваемым почерком:"
-        "«Таблетка от головной боли. Я уехал, оставил ключ в двери»"
-        "Я смотрю на бумажку, и мои щеки заметно вспыхивают."
-
-        show l_police7 at size, left with dissolve1
-        l "”О...”"
-        l "”Боже...”"
-        l "Мой...”"
-        hide l_police7 with dissolve1
-
-        "Я оглядываю комнату. И только сейчас я осознаю где я."
-        "И что было вчера."
-        show l_police7 at size, left with dissolve1
-        l "”Твою мать!”"
-        hide l_police7 with dissolve1
-        "Я подрываюсь с кровати."
-        "И у меня тут же темнеет в глазах, я сажусь на кровать, опуская голову на руки."
-
-        show l_police2 at size, left with dissolve1
-        l "”Что вчера было?”"
-        hide l_police2 with dissolve1
-
-        "Я перевожу взгляд на зеркало у двери и мои глаза расширяются."
-        "Опускаю глаза на свою одежду."
-        show l_police7 at size, left with dissolve1
-        l "”Что, мать вашу, вчера было?”"
-        hide l_police7 with dissolve1
-
-        "От напряжения моя нога начинает дергаться."
-        "Я тянусь за обезбаливающей таблеткой и запиваю ее."
-        "Нужно подумать."
-        "Я встаю с кровати и на цыпочках иду к двери."
-        "Выглядываю из комнаты."
-        show l_police2 at size, left with dissolve1
-        l "”Еще не пришел?”"
-        hide l_police2 with dissolve1
-
-        scene kam_living_room with fade 
-
-        "Я вижу на столике пустую бутылку джина, стаканы."
-        "От запаха алкоголя начинает мутить."
-        "Прохожу дальше, замечаю касету музыкального проигрывателя."
-        show l_police2 at size, left with dissolve1
-        l "”Мда. Это был не сон.”"
-        hide l_police2 with dissolve1
-        "Я оглядываюсь и замечаю телефон в дальнем углу гостиной."
-        "Быстро подбегаю к нему."
-        show l_police2 at size, left with dissolve1
-        l "”Блять, и кому мне звонить?”"
-        l "”Привет, Грейв, я послала тебя, можешь забрать меня из дома {i}копа{/i}?”"
-        l "”Да-да, от которого ты говорил держаться подальше.”"
-        hide l_police2 
-        show l_police6 at size, left
-        l "”Приветик, Таэнада, чей номер я не знаю.”"
-        l "”Помнишь типа, который нас запер в изоляторе?”"
-        l "”Я с ним, похоже, потрахалась, заберешь меня от него?”"
-        hide l_police6 with dissolve1
-        show l_police2 at size, left with dissolve1
-        l "”Сука, какой абсурд.”"
-        hide l_police2 with dissolve1
-        "Я кладу трубку на место."
-        "Смотрю в окно."
-        "Небо пасмурное, вокруг лес. Вдали вижу раскаты молний."
-        show l_police2 at size, left with dissolve1
-        l "”Бежать в одной футболке и трусах через лес в дождь?”"
-        l "”В принципе, и не из такого дерьма вылезала.”"
-        hide l_police2 with dissolve1
-        "Я закусываю губу."
-        show l_police2 at size, left with dissolve1
-        l "”Значит пешочком.”"
-        hide l_police2 with dissolve1
-
-        scene kameron_house_day with fade
-        $ ms_add_journal("cameron_house")
-        
-        "Выхожу из дома, и легкие тут же обжигает холодный, свежий воздух."
-        "Вокруг ни души. В памяти всплывают обрывки вчерашнего: мы ехали вдалеке от города, вдоль лесополосы."
-
-        if bird == 2:
-            "Пройдя немного, я вдруг слышу, как сзади что-то приближается ко мне."
-            play sound "falling_loran.MP3"
-            "Не успев сообразить, что происходит, я падаю на землю, сбитая с ног тяжелым, виляющим телом."
-            show roy3 at size, right with dissolve1
+        if kamer == 7 and all_known == 1:
+            scene seattle with fade
+            #звук океана чаек детей
+            "Теплый ветер внезапно подхватывает подол моего платья. Я придерживаю юбку обеими руками."
+            show l_seattle1 with size, left with dissolve1
+            l "Стоило посмотреть прогноз погоды, прежде чем надевать такое платье."
+            hide l_seattle1 with dissolve1
+            show k_seattle2 at size, right with dissolve1
+            kparty "Давай я хотя бы сзади пойду."
+            hide k_seattle2 with dissolve1
+            show l_seattle7 with size, left with dissolve1
+            l "Зачем?"
+            hide l_seattle7 with dissolve1
+            show k_seattle5 at size, right with dissolve1
             pause
-            hide roy3 with dissolve1
-            "Пес тут же начинает играть, облизывая мое лицо, отчего я непроизвольно начинаю смеяться и пытаться вывернуться."
-            play sound "doodle.mp3"
-            "Раздается свист и команда:"
-            
-            show k_1 at size, right with dissolve1
-            k "Рой! Место!"
-            hide k_1 with dissolve1
-            
-            "Пес мгновенно отскакивает и послушно бежит к хозяину."
-            "Надо мной возвышается Кэмерон и протягивает руку. Он легко поднимает меня на ноги, будто я невесома."
-            
-            show k_2 at size, right with dissolve1
-            k "Извини, не знаю, что на него нашло."
-            hide k_2 with dissolve1
-            
-            "Я улыбаюсь, глядя на пса, который весело виляет хвостом, словно просит прощения."
+            hide k_seattle5 with dissolve1
+            show l_seattle5 with size, left with dissolve1
+            l "Иди ты."
+            hide l_seattle5 with dissolve1
+
+            "Я усмехаюсь и, прежде чем он успевает что-нибудь ответить, притягиваю Кэмерона за руку обратно к себе."
+
+            "Мимо нас с визгом пробегают дети. У каждого в руках по водяному пистолету. Один из них явно не слишком хорошо целится — несколько капель попадают мне на ногу, а Кэмерону прямо на рубашку."
+
+            show k_seattle2 at size, right with dissolve1
+            kparty "Сегодня удивительно жарко."
+            hide k_seattle2 with dissolve1
+            show l_seattle5 with size, left with dissolve1
+            l "А я говорила, что стоило взять плавки."
+            hide l_seattle5 with dissolve1
+
+            "Мы продолжаем идти вдоль набережной. Солнце отражается в воде, а от берега тянет теплым соленым воздухом. Через некоторое время мы останавливаемся возле небольшой лавки и берем по лимонаду."
+
+            "Кэмерон успевает сделать всего пару глотков, когда в кармане его брюк начинает вибрировать телефон."
+
+            show k_seattle2 at size, right with dissolve1
+            kparty "Слушаю."
+            hide k_seattle2 with dissolve1
+
+            "Он отворачивается чуть в сторону, слушая собеседника."
+
+            "Я разглядываю витрину соседнего магазинчика, пока он молча отвечает кому-то на другом конце провода."
+
+            show k_seattle2 at size, right with dissolve1
+            kparty "Хорошо. Передам ей."
+            hide k_seattle2 with dissolve1
+
+            "Он убирает телефон обратно в карман."
+
+            show l_seattle1 with size, left with dissolve1
+            l "Кто там?"
+            hide l_seattle1 with dissolve1
+            show k_seattle2 at size, right with dissolve1
+            kparty "Есть одна плохая и одна хорошая новость. С какой начнем?"
+            hide k_seattle2 with dissolve1
+            show l_seattle1 with size, left with dissolve1
+            l "Давай с плохой."
+            hide l_seattle1 with dissolve1
+            show k_seattle1 at size, right with dissolve1
+            kparty "Мы с тобой будем меньше видеться."
+            hide k_seattle1 with dissolve1
+            show l_seattle1 with size, left with dissolve1
+            l "Обнадеживает. А хорошая?"
+            hide l_seattle1 with dissolve1
+
+            show k_seattle5 at size, right with dissolve1
+            kparty "Тебя приняли к нам в отдел. Будешь заниматься регистрацией дел, рапортами, архивом и всей той бумажной работой, которую никто из нас терпеть не может."
+            hide k_seattle5 with dissolve1
+            show l_seattle7 with size, left with dissolve1
+            l "Ты шутишь?"
+            hide l_seattle7 with dissolve1
+            show k_seattle5 at size, right with dissolve1
+            kparty "Нет."
+            hide k_seattle5 with dissolve1
+            show l_seattle7 with size, left with dissolve1
+            l "Да?.."
+            hide l_seattle7 with dissolve1
+            show k_seattle5 at size, right with dissolve1
+            kparty "Да."
+            hide k_seattle5 with dissolve1
+            show l_seattle5 with size, left with dissolve1
+            l "ДА-А-А!"
+            hide l_seattle5 with dissolve1
+
+            "Я бросаюсь к Кэмерону на шею. Лимонад опасно накреняется в моей руке, несколько капель выплескиваются на рубашку Кэмерона."
+            show k_seattle5 at size, right with dissolve1
+            kparty "Осторожно!" 
+            hide k_seattle5 with dissolve1
+            show l_seattle7 with size, left with dissolve1
+            l "Боже, Кэми! Спасибо! Спасибо-спасибо!"
+            hide l_seattle7 
+            show l_seattle5 with size, left
+            l "Я буду самой лучшей сотрудницей вашего отдела!"
+            hide l_seattle5 with dissolve1
+            show k_seattle5 at size, right with dissolve1
+            kparty "Не сомневаюсь."
+            hide k_seattle5 with dissolve1
+
+            "Он улыбается, поправляя мой стакан, который я едва не уронила."
+            show k_seattle5 at size, right with dissolve1
+            kparty "К тому же, у тебя будет возможность познакомиться со всеми поближе."
+            kparty "Начнешь с регистрации входящих материалов, постепенно освоишься с системой."
+            kparty "Там есть несколько человек, которые могут показать тебе, что к чему."
+            hide k_seattle5 with dissolve1
+            show l_seattle7 with size, left with dissolve1
+            l "А ты?"
+            hide l_seattle7 with dissolve1
+            show k_seattle5 at size, right with dissolve1
+            kparty "А я, к сожалению, не смогу сидеть рядышком и держать тебя за руку."
+            hide k_seattle5 with dissolve1
+            show l_seattle7 with size, left with dissolve1
+            l "Жаль, я уже расчитывала на особые условия."
+            hide l_seattle7 with dissolve1
+            show k_seattle5 at size, right with dissolve1
+            kparty "Боюсь, здесь уже придется наработать на это самостоятельно."
+            kparty "Зато теперь у тебя будет собственный пропуск. И, возможно, даже стол. Хотя насчет стола я бы не обольщался."
+            hide k_seattle5
+            show k_seattle5 at size, right 
+            kparty "Серьезно, Лоран. Это хорошая возможность. Ты сможешь увидеть, как все устроено изнутри. Разобраться в материалах, научиться работать с документами."
+            kparty "А если проявишь себя, со временем сможешь претендовать на что-нибудь посерьезнее."
+            hide k_seattle5 with dissolve1
+            show l_seattle7 with size, left with dissolve1
+            l "Думаешь, у меня получится?"
+            hide l_seattle7 with dissolve1
+            show k_seattle5 at size, right with dissolve1
+            kparty "Я бы не стал рекомендовать тебя, если бы было иначе."
+            hide k_seattle5 with dissolve1
+
+            "Он продолжает что-то говорить. Кажется, о моем будущем рабочем месте, о том, кому меня представят в первый день, и о том, что мне не стоит опаздывать."
+
+            "Я киваю, но постепенно перестаю вслушиваться."
+
+            show l_seattle1 with size, left with dissolve1
+            l "Кэмерон?"
+            hide l_seattle1 with dissolve1
+
+            "Он не обращает внимания. Продолжает говорить, улыбаясь мне так, будто все это совершенно нормально."
+
+            show l_seattle4 with size, left with dissolve1
+            l "Кэмерон?.."
+            hide l_seattle4 with dissolve1
+
+            "Я перевожу взгляд за его плечо."
+
+            "Еще недавно солнце заливало всю набережную. Теперь его почти не видно. Над водой собираются тяжелые тучи, заслоняя свет."
+
+            show l_seattle4 with size, left with dissolve1
+            l "Что-то не так..."
+            hide l_seattle4 with dissolve1
+
+            "Кэмерон продолжает говорить. Его голос звучит все отчетливее, но слова почему-то перестают складываться в предложения."
+
+            "Я смотрю на океан."
+
+            show l_seattle11 with size, left with dissolve1
+            l "Это не по настоящему..."
+            hide l_seattle11 with dissolve1
+            show k_seattle1 at size, right with dissolve1
+            pause
+            hide k_seattle1 with dissolve1
+
+            show l_seattle1 with size, left with dissolve1
+            l "Я ухожу."
+            hide l_seattle1 with dissolve1
+
+            play sound "thunder.wav"
+
+            "Где-то над водой раздается раскат грома."
+            scene kam_room with fade
+
+            "Голова гудит."
+            "Я с трудом открываю глаза, но тут же щурюсь от дневного света."
+            "Я лежу на огромной кровати, укрытая до подбородка тяжелым, мягким одеялом."
+            "Сон висит в воздухе комом."
             show l_police2 at size, left with dissolve1
-            l "Ничего..."
+            l "”Это было так реально...”"
+            hide l_police2 with dissolve1
+            
+            "Я переворачиваюсь на бок. На прикроватной тумбочке стоит стакан воды и таблетка."
+            "Рядом — фрукты на тарелке и записка, написанная четким почерком:"
+            "«Выпей ибупрофен. Я уехал, оставил ключ в двери»"
+            "Я смотрю на бумажку, и мои щеки заметно вспыхивают."
+
+            show l_police7 at size, left with dissolve1
+            l "”О...”"
+            l "”Боже...”"
+            l "”Мой...”"
+            hide l_police7 with dissolve1
+
+            "Я оглядываю комнату и только сейчас осознаю, где я..."
+            "... и что было вчера."
+            show l_police7 at size, left with dissolve1
+            l "”Твою мать!”"
+            hide l_police7 with dissolve1
+            "Я подрываюсь с кровати."
+            "У меня тут же темнеет в глазах, я сажусь на кровать, опуская голову на руки."
+
+            show l_police2 at size, left with dissolve1
+            l "”Что вчера было?”"
             hide l_police2 with dissolve1
 
-        else:
-            "Пройдя немного, я слышу оглушительный лай."
-            play sound "bark.MP3"
-            "Оборачиваюсь и вижу, как пес Кэмерона несется прямо на меня. Я замираю, инстинктивно вытягиваю руки перед собой, когда он приближается."
-            show roy5 at size, right with dissolve1
+            "Я перевожу взгляд на зеркало у двери и мои глаза расширяются."
+            "Опускаю глаза на свою одежду."
+            show l_police7 at size, left with dissolve1
+            l "”Что, мать вашу, вчера было?”"
+            hide l_police7 with dissolve1
+
+            "От напряжения моя нога начинает дергаться."
+            "Я тянусь за обезболивающей таблеткой и запиваю ее."
+            "Нужно подумать."
+
+            show l_police2 at size, left with dissolve1
+            l "”Ну отлично...”"
+            l "”Я точно помню, как мы приехали сюда, много выпили, поцеловались, легли на кровать...”"
+            l "”И я абсолютно точно была в платье Джулии.”"
+            hide l_police2
+            show l_police7 at size, left
+            pause 1.0
+            hide l_police7
+            show l_police3 at size, left
+            l "”Молодец, Лоран! Дала бухая парню на первом свидании.”"
+            hide l_police3
+            show l_police6 at size, left
+            l "”Сейчас придет и выкинет отсюда.”"
+            hide l_police6
+            show l_police4 at size, left
+            l "”Я шлюха.”"
+            hide l_police4
+
+            "Я встаю с кровати и на цыпочках иду к двери."
+            "Выглядываю из комнаты."
+            show l_police2 at size, left with dissolve1
+            l "”Еще не пришел?”"
+            hide l_police2 with dissolve1
+
+            scene kam_living_room with fade 
+
+            "Замечаю на столике пустую бутылку джина, стаканы."
+            "От запаха алкоголя начинает мутить."
+            "Прохожу дальше, вижу кассету музыкального проигрывателя."
+            show l_police4 at size, left with dissolve1
+            l "”Прощай, лучший день моей жизни.”"
+            hide l_police4 with dissolve1
+            "Я оглядываюсь и замечаю телефон в дальнем углу гостиной."
+            "Быстро подбегаю к нему."
+            show l_police2 at size, left with dissolve1
+            l "”Блять, и кому мне звонить?”"
+            l "”Привет, Грейв, я послала тебя, можешь забрать меня из дома {i}копа{/i}?”"
+            l "”Да-да, от которого ты говорил держаться подальше.”"
+            hide l_police2 
+            show l_police6 at size, left
+            l "”Приветик, Таэнада, чей номер я не знаю.”"
+            l "”Помнишь типа, который нас запер в изоляторе?”"
+            l "”Он меня, похоже, теперь ненавидит, подкинешь до мотеля?”"
+            hide l_police6
+            show l_police2 at size, left
+            l "”Сука, какой абсурд.”"
+            hide l_police2 with dissolve1
+            "Я кладу трубку на место."
+            "Смотрю в окно."
+            "Небо пасмурное, вокруг лес. Вдали вижу раскаты молний."
+            show l_police2 at size, left with dissolve1
+            l "”Бежать в одной футболке и трусах через лес в дождь?”"
+            l "”В принципе, все лучше, чем видеть его жалость ко мне.”"
+            l "”Небось еще до мотеля предложить подбросить...”"
+            l "”Позор.”"
+            hide l_police2 with dissolve1
+            "Я закусываю губу."
+            show l_police2 at size, left with dissolve1
+            l "”Значит, пешочком.”"
+            hide l_police2 with dissolve1
+
+            scene kameron_house_day with fade
+            $ ms_add_journal("cameron_house")
+            
+            "Выхожу из дома, и легкие тут же обжигает холодный, свежий воздух."
+            "Вокруг ни души. В памяти всплывают обрывки вчерашнего: мы ехали вдалеке от города, вдоль лесополосы."
+
+            if bird == 2:
+                "Пройдя немного, я вдруг слышу, как сзади что-то приближается ко мне."
+                play sound "falling_loran.MP3"
+                "Не успев сообразить, что происходит, я падаю на землю, сбитая с ног тяжелым, виляющим телом."
+                show roy3 at size, right with dissolve1
+                pause
+                hide roy3 with dissolve1
+                "Пес тут же начинает играть, облизывая мое лицо, отчего я непроизвольно начинаю смеяться и пытаться вывернуться."
+                play sound "doodle.mp3"
+                "Раздается свист и команда:"
+                
+                show k_1 at size, right with dissolve1
+                k "Рой! Место!"
+                hide k_1 with dissolve1
+                
+                "Пес мгновенно отскакивает и послушно бежит к хозяину."
+                "Надо мной возвышается Кэмерон и протягивает руку. Он легко поднимает меня на ноги, будто я невесома."
+                
+                show k_2 at size, right with dissolve1
+                k "Извини, не знаю, что на него нашло."
+                hide k_2 with dissolve1
+                
+                "Я улыбаюсь, глядя на пса, который весело виляет хвостом, словно просит прощения."
+                show l_police2 at size, left with dissolve1
+                l "Ага..."
+                hide l_police2 with dissolve1
+
+            else:
+                "Пройдя немного, я слышу оглушительный лай."
+                play sound "bark.MP3"
+                "Оборачиваюсь и вижу, как пес Кэмерона несется прямо на меня. Я замираю, инстинктивно вытягиваю руки перед собой, когда он приближается."
+                show roy5 at size, right with dissolve1
+                pause
+                hide roy5 with dissolve1
+                play sound "doodle.mp3"
+                "Раздается резкий свист и властная команда:"
+                
+                show k_3 at size, right with dissolve1
+                k "Рой! Место!"
+                hide k_3 with dissolve1
+                
+                "Пес тут же останавливается, низко опускает голову и нехотя возвращается к хозяину."
+                show k_2 at size, right with dissolve1
+                k "Извини, не знаю, что на него нашло."
+                hide k_2 with dissolve1
+                
+                "Я хмурюсь в ответ, глядя на пса, который смотрит на меня с недобрым оскалом."
+                show l_police6 at size, left with dissolve1
+                l "Ага."
+                hide l_police6 with dissolve1
+
+            show roy2 at size, right with dissolve1
             pause
-            hide roy5 with dissolve1
-            play sound "doodle.mp3"
-            "Раздается резкий свист и властная команда:"
-            
-            show k_3 at size, right with dissolve1
-            k "Рой! Место!"
-            hide k_3 with dissolve1
-            
-            "Пес тут же останавливается, низко опускает голову и нехотя возвращается к хозяину."
-            show k_2 at size, right with dissolve1
-            k "Извини, не знаю, что на него нашло."
-            hide k_2 with dissolve1
-            
-            "Я хмурюсь в ответ, глядя на пса, который смотрит на меня с недобрым оскалом."
-            show l_police6 at size, left with dissolve1
-            l "Ничего. У всех бывает плохое настроение."
-            hide l_police6 with dissolve1
+            hide roy2 with dissolve1
+            "Рой обводит нас умным взглядом и убегает обратно в дом."
+            "Мое внимание возвращается к Кэмерону."
+            "Он смотрит на мой внешний вид."
+        
+            show k_7 at size, right with dissolve1
+            k "Ну... Там мое пальто висело."
+            hide k_7 with dissolve1
+            show l_police7 at size, left with dissolve1
+            pause
+            hide l_police7 with dissolve1
 
-        show roy2 at size, right with dissolve1
-        pause
-        hide roy2 with dissolve1
-        "Рой обводит нас умным взглядом и убегает обратно в дом."
-        "Мое внимание возвращается к Кэмерону."
-        "Он смотрит на мой внешний вид."
-    
-        show k_7 at size, right with dissolve1
-        k "Ну... Там мое пальто висело."
-        hide k_7 with dissolve1
-        show l_police6 at size, left with dissolve1
-        pause
-        hide l_police6 with dissolve1
+            "Он протягивает мой рюкзак и куртку."
+            show k_1 at size, right with dissolve1
+            k "Я отвозил Джулии ее машину. Это, кажется, твое?"
+            hide k_1 with dissolve1
 
-        "Он протягивает мой рюкзак и куртку."
-        show k_1 at size, right with dissolve1
-        k "Я отвозил Джулии ее машину. Это, кажется, твое?"
-        hide k_1 with dissolve1
+            show l_police2 at size, left with dissolve1
+            l "”Слава Богу.”"
+            hide l_police2 with dissolve1
+            "Телефон Кэмерона начинает звонить."
+            "Он приветствует звонящего и кивает мне в сторону дома."
 
-        show l_police2 at size, left with dissolve1
-        l "”Слава Богу.”"
-        hide l_police2 with dissolve1
+            scene cam_room with fade 
+        
+            if took_pills == 3:
+                "Закончив переодеваться, я снова залезаю в рюкзак и нахожу блистер."
+                "Две таблетки летят в рот без лишних раздумий."
+                "Я чувствую, как мозг и тело почти мгновенно отзываются привычным, обманчивым расслаблением, получая долгожданную отраву."
+            else:
+                "Закончив переодеваться, я выпиваю стакан воды и кладу в рот пару ягод винограда с тарелки."
+                "Он сладкий, без косточек. Я не ожидала, что будет так вкусно, и от удивления тихо мурлычу себе под нос."
+                show loran_7 at size, left with dissolve1
+                l "Ммм..."
+                hide loran_7 with dissolve1
+                "Я беру целую горсть, смакую каждую ягоду, ощущая непривычную сладость на языке."
 
-        scene cam_room with fade 
-       
-        if took_pills == 3:
-            "Закончив переодеваться, я снова залезаю в рюкзак и нахожу блистер."
-            "Две таблетки летят в рот без лишних раздумий."
-            "Я чувствую, как мозг и тело почти мгновенно отзываются привычным, обманчивым расслаблением, получая долгожданную отраву."
-        else:
-            "Закончив переодеваться, я выпиваю стакан воды и кладу в рот пару ягод винограда с тарелки."
-            "Он сладкий, без косточек. Я не ожидала, что будет так вкусно, и от удивления тихо мурлычу себе под нос."
+            scene kameron_house_day with fade
+
+            "Я возвращаюсь на улицу. Кэмерон стоит чуть вдали от дома и смотрит вдаль."
             show loran_7 at size, left with dissolve1
-            l "Ммм..."
+            l "”О, Господи, может, он еще руки раскинет и скажет, что пришел спасти человечество?”"
+            hide loran_7
+            show loran_2 at size, left
+            l "”Ладно, надо хоть подойти попрощаться, а то мало ли...”"
+            hide loran_2 with dissolve1
+
+            play sound "cough_loran2.mp3"
+            "Я подхожу и прокашливаюсь."
+
+            show loran_1 at size, left
+            l "Привет?"
+            hide loran_1 with dissolve1
+
+            show k_2 at size, right with dissolve1
+            k "Привет."
+            hide k_2 with dissolve1
+
+            "Он поднимает руку, смотря на свои часы."
+            show k_2 at size, right with dissolve1
+            k "Ты долго спала."
+            hide k_2 with dissolve1
+
+            "Мои брови ползут вверх. Почти сутки?"
+            show loran_1 at size, left with dissolve1
+            l "Сколько времени?"
+            hide loran_1 with dissolve1
+            
+            show k_2 at size, right with dissolve1
+            k "Семь после полудня."
+            hide k_2 with dissolve1
+
+            show loran_1 at size, left with dissolve1
+            l "Ого."
+            hide loran_1 with dissolve1
+
+            "Я отвожу взгляд и начинаю ковырять свой палец."
+            show loran_1 at size, left with dissolve1
+            l "А ты... на работу ездил?"
+            hide loran_1 with dissolve1
+            show k_2 at size, right with dissolve1
+            k "Угу."
+            hide k_2 with dissolve1
+
+            show loran_10 at size, left with dissolve1
+            l "”Надо как-то завуалированно узнать, было ли что-то между нами.”"
+            hide loran_10 with dissolve1
+            show loran_1 at size, left with dissolve1
+            l "Что делал ночью?"
+            hide loran_1
+            show loran_10 at size, left
+            l "”Ну охуеть завуалировала.”"
+            hide loran_10 with dissolve1
+            "Кэмерон прокашливается."
+            show k_6 at size, right with dissolve1
+            k "Ну... Спал."
+            hide k_6 with dissolve1
+
+            "Я прищуриваюсь, ловя это странное выражение."
+
+            show loran_2 at size, left with dissolve1
+            l "Просто спал?"
+            hide loran_2 with dissolve1
+            show k_1 at size, right with dissolve1
+            k "Да."
+            hide k_1 with dissolve1
+
+            "Кэмерон пожимает плечами и двигается дальше по участку."
+            show loran_3 at size, left with dissolve1
+            l "Что-то ты как-то неуверенно!"
+            hide loran_3 with dissolve1
+            "Я двигаюсь за ним."
+            show loran_2 at size, left with dissolve1
+            l "Слушай, ну, было и было, мне тоже все равно на {i}это{/i}."
+            l "Если что, ты вообще не моем вкусе."
+            hide loran_2
+            show loran_3 at size, left
+            l "Кэмерон!"
+            hide loran_3 with dissolve1
+
+            "Он не реагирует и идет дальше."
+            show loran_3 at size, left with dissolve1
+            l "”Это какой-то прикол?”"
+            hide loran_3 with dissolve1
+            "Кэмерон останавливается, но не оборачивается, так же смотря вдаль."
+            "Я выглядываю из-за его спины."
+            scene viewpoint with fade
+            "Отсюда, с возвышенности, открывается вид на весь город."
+            "И дальше — холмы. Высокие, покрытые лесом."
+            "Они напоминают мне родные места. Такие же живописные."
+            "Жаль только, что у меня редко была возможность просто стоять и смотреть на них."
+            "На меня накатывает странное чувство дежавю, будто я была здесь."
+
+            show loran_1 at size, left with dissolve1
+            l "Красиво."
+            hide loran_1 with dissolve1
+
+            show k_2 at size, right with dissolve1
+            k "Я проверил все еще раз, как ты и просила."
+            hide k_2 with dissolve1
+
+            "Он оборачивается."
+
+            show loran_1 at size, left with dissolve1
+            l "Что проверил?"
+            hide loran_1 with dissolve1
+            show loran_3 at size, left with dissolve1
+            l "”К чему это?”"
+            hide loran_3 with dissolve1
+            show k_2 at size, right with dissolve1
+            k "Ты еще употребляешь клоназепам?"
+            hide k_2 with dissolve1
+            
+            show loran_7 at size, left with dissolve1
+            pause
             hide loran_7 with dissolve1
-            "Я беру целую горсть, смакую каждую ягоду, ощущая непривычную сладость на языке."
 
-        scene kameron_house_day with fade
+            show loran_6 at size, left with dissolve1
+            l "Это что, допрос?"
+            hide loran_6 with dissolve1
 
-        "Я возвращаюсь на улицу. Кэмерон стоит чуть вдали от дома и смотрит вдаль."
-        show loran_7 at size, left with dissolve1
-        l "”О, Господи, может, он еще руки раскинет и скажет, что пришел спасти человечество?”"
-        hide loran_7
-        show loran_2 at size, left
-        l "”Ладно, надо хоть подойти, а то мало ли...”"
-        hide loran_2 with dissolve1
-
-        play sound "cough_loran2.mp3"
-        "Я подхожу и прокашливаюсь."
-
-        show loran_1 at size, left
-        l "Привет?"
-        hide loran_1 with dissolve1
-
-        show k_2 at size, right with dissolve1
-        k "Привет."
-        hide k_2 with dissolve1
-
-        "Он поднимает руку, смотря на свои часы."
-        show k_2 at size, right with dissolve1
-        k "Ты долго спала."
-        hide k_2 with dissolve1
-
-        "Мои брови ползут вверх. Почти сутки?"
-        show loran_1 at size, left with dissolve1
-        l "Сколько времени?"
-        hide loran_1 with dissolve1
+            "Мой голос срывается."
+            show k_2 at size, right with dissolve1
+            k "Это попытка понять, настолько твоим показаниям можно верить."
+            hide k_2 with dissolve1
+            show loran_5 at size, left with dissolve1
+            l "А... Ясно."
+            hide loran_5 with dissolve1
+            "Я киваю, делая вид, что все поняла."
         
-        show k_2 at size, right with dissolve1
-        k "Семь после полудня."
-        hide k_2 with dissolve1
+            show k_1 at size, right with dissolve1
+            k "Только не стоит обижаться, Лоран."
+            k "Ты сама просила меня проверить, и я проверил."
+            k "Миссис Хэмсон травили твоими таблетками."
+            k "Как ты это объяснишь?"
+            hide k_1 with dissolve1
 
-        show loran_1 at size, left with dissolve1
-        l "Ого."
-        hide loran_1 with dissolve1
-
-        "Я отвожу взгляд и начинаю ковырять свой палец."
-        show loran_1 at size, left with dissolve1
-        l "А ты... на работу ездил?"
-        hide loran_1 with dissolve1
-        show k_2 at size, right with dissolve1
-        k "Угу."
-        hide k_2 with dissolve1
-
-        show loran_10 at size, left with dissolve1
-        l "”Надо как-то завуалированно узнать, почему я была... в его футболке.”"
-        hide loran_10 with dissolve1
-        show loran_1 at size, left with dissolve1
-        l "Что делал, когда я уснула?"
-        hide loran_1 with dissolve1
-        show loran_10 at size, left with dissolve1
-        l "”Ну ахуеть завуалировала.”"
-        hide loran_10 with dissolve1
-        "Кэмерон прокашливается."
-        show k_6 at size, right with dissolve1
-        k "Ну... Уснул."
-        hide k_6 with dissolve1
-
-        "Я прищуриваюсь, ловя это странное выражение."
-
-        show loran_2 at size, left with dissolve1
-        l "Просто уснул?"
-        hide loran_2 with dissolve1
-        show k_1 at size, right with dissolve1
-        k "Да."
-        hide k_1 with dissolve1
-
-        "Кэмерон пожимает плечами и двигается дальше по участку."
-        show loran_3 at size, left with dissolve1
-        l "Что-то ты как-то неуверенно!"
-        hide loran_3 with dissolve1
-        "Я двигаюсь за ним."
-        show loran_2 at size, left with dissolve1
-        l "”Неужели мы действительно переспали?..”"
-        l "”Воспользовался мной по пьяне?”"
-        hide loran_2 with dissolve1
-        show loran_3 at size, left with dissolve1
-        l "Кэмерон!"
-        hide loran_3 with dissolve1
-
-        "Он не реагирует и идет дальше."
-        show loran_3 at size, left with dissolve1
-        l "”Это какой-то прикол?”"
-        hide loran_3 with dissolve1
-        "Кэмерон останавливается, но не оборачивается, так же смотря вдаль."
-        "Я выглядываю из-за его спины."
-        scene viewpoint with fade
-        "Отсюда, с возвышенности, открывается вид на весь город."
-        "И дальше — горы. Высокие, покрытые лесом."
-        "Они напоминают мне родные места. Такие же живописные."
-        "Жаль только, что у меня редко была возможность просто стоять и смотреть на них."
-        "На меня накатывает странное чувство дежавю. Будто я была здесь."
-
-        show loran_1 at size, left with dissolve1
-        l "Красиво."
-        hide loran_1 with dissolve1
-
-        show k_2 at size, right with dissolve1
-        k "Я проверил, как ты и просила все еще раз."
-        hide k_2 with dissolve1
-
-        "Он оборачивается."
-
-        show loran_1 at size, left with dissolve1
-        l "Что проверил?"
-        hide loran_1 with dissolve1
-        show loran_3 at size, left with dissolve1
-        l "”К чему это?”"
-        hide loran_3 with dissolve1
-        show k_2 at size, right with dissolve1
-        k "Ты еще употребляешь клоназепам?"
-        hide k_2 with dissolve1
+            show loran_6 at size, left with dissolve1
+            l "Меня подставили."
+            hide loran_6 with dissolve1
+    
+            show k_1 at size, right with dissolve1
+            k "А если я скажу, что я не верю тебе?"
+            hide k_1 with dissolve1
         
-        "Он нашел документы."
-        "Или просто вычислил. Неважно."
-        "Важно, что он снова — детектив, а я — подозреваемая."
+            show loran_1 at size, left with dissolve1
+            l "А я не верю тебе."
+            l "Почему на мне была твоя футболка?"
+            hide loran_1 with dissolve1
+            show k_1 at size, right with dissolve1
+            pause
+            hide k_1 with dissolve1
+            show loran_1 at size, left with dissolve1
+            pause
+            hide loran_1 with dissolve1
+            "Кэмерон смотрит на меня молча."
 
-        show loran_6 at size, left with dissolve1
-        l "Это что, допрос, мистер Рид?"
-        hide loran_6 with dissolve1
+            menu: 
+                "Давить.":
+                    "Я перехожу в открытое нападение. Это попытка силой выбить из него правду."
+                    show loran_1 at size, left with dissolve1
+                    l "Ну?"
+                    hide loran_1 
+                    show loran_6 at size, left 
+                    l "Что было, Кэмерон?"
+                    hide loran_6 with dissolve1
+                    "Делаю шаг вперед."
+                    show loran_1 at size, left with dissolve1
+                    l "Под предлогом обработать ушиб мы приехали сюда, но какого-то хрена я оказалась у тебя на кровати."
+                    l "Пьяная."
+                    l "И что ты делал потом?"
+                    hide loran_1 with dissolve1
+                    "Голос срывается."
+                    show loran_6 at size, left with dissolve1
+                    l "Удобно. Трахнуть беззащитную девчонку, у которой тут никого нет."
+                    l "И даже если пожалуюсь полиции, можно просто замять это, а меня сослать в камеру?"
+                    hide loran_6 with dissolve1
+                "Давить.":
+                    "Я перехожу в открытое нападение. Это попытка силой выбить из него правду."
+                    show loran_1 at size, left with dissolve1
+                    l "Ну?"
+                    hide loran_1 
+                    show loran_6 at size, left 
+                    l "Что было, Кэмерон?"
+                    hide loran_6 with dissolve1
+                    "Делаю шаг вперед."
+                    show loran_1 at size, left with dissolve1
+                    l "Под предлогом обработать ушиб мы приехали сюда, но какого-то хрена я оказалась у тебя на кровати."
+                    l "Пьяная."
+                    l "И что ты делал потом?"
+                    hide loran_1 with dissolve1
+                    "Голос срывается."
+                    show loran_6 at size, left with dissolve1
+                    l "Удобно. Трахнуть беззащитную девчонку, у которой тут никого нет."
+                    l "И даже если пожалуюсь полиции, можно просто замять это, а меня сослать в камеру?"
+                    hide loran_6 with dissolve1
+                "Давить.":
+                    "Я перехожу в открытое нападение. Это попытка силой выбить из него правду."
+                    show loran_1 at size, left with dissolve1
+                    l "Ну?"
+                    hide loran_1 
+                    show loran_6 at size, left 
+                    l "Что было, Кэмерон?"
+                    hide loran_6 with dissolve1
+                    "Делаю шаг вперед."
+                    show loran_1 at size, left with dissolve1
+                    l "Под предлогом обработать ушиб мы приехали сюда, но какого-то хрена я оказалась у тебя на кровати."
+                    l "Пьяная."
+                    l "И что ты делал потом?"
+                    hide loran_1 with dissolve1
+                    "Голос срывается."
+                    show loran_6 at size, left with dissolve1
+                    l "Удобно. Трахнуть беззащитную девчонку, у которой тут никого нет."
+                    l "И даже если пожалуюсь полиции, можно просто замять это, а меня сослать в камеру?"
+                    hide loran_6 with dissolve1
 
-        "Мой голос срывается, выдавая всю боль."
-        show k_2 at size, right with dissolve1
-        k "Это попытка понять, настолько твоим показаниям можно верить."
-        hide k_2 with dissolve1
-        show loran_5 at size, left with dissolve1
-        l "А... Ясно."
-        hide loran_5 with dissolve1
-        "Я киваю, делая вид, что все поняла."
-       
-        show k_1 at size, right with dissolve1
-        k "Только не стоит обижаться, Лоран."
-        k "Ты сама просила меня проверить, и я проверил."
-        k "Миссис Хэмсон травили вашими таблетками."
-        k "Как ты это объяснишь?"
-        hide k_1 with dissolve1
+            "Слова повисают между нами, и я вижу, как в глазах Кэмерона что-то ломается."
+            "От ответа его спасает вибрация в кармане."
+            "Кэмерон замирает, все еще смотря на меня, но потом его рука тянется к телефону."
+            show k_1 at size, right with dissolve1
+            k "Рид."
+            hide k_1 with dissolve1
+            pause 0.5
+            show k_1 at size, right with dissolve1
+            k "Понял. Буду через пятнадцать минут."
+            hide k_1 with dissolve1
+            "Он кладет телефон в карман."
+            show k_1 at size, right with dissolve1
+            k "Мне нужно ехать."
+            hide k_1 with dissolve1
+            "Он поворачивается спиной и шагает вперед, но на полпути оборачивается."
+            show k_1 at size, right with dissolve1
+            k "Мы продолжим этот диалог."
+            hide k_1 with dissolve1
+            "Он уходит, подзывая пса, который все время наблюдал за нами с крыльца."
+            "Я остаюсь одна с комом ярости в горле."
+            show loran_5 at size, left with dissolve1
+            l "”Ох, Кэмерон. Обязательно продолжим.”"
+            l "”Только теперь {i}я{/i} воспользуюсь тобой.”"
+            l "”Не на ту нарвался.”"
+            hide loran_5 with dissolve1
 
-        show loran_6 at size, left with dissolve1
-        l "Меня подставили."
-        hide loran_6 with dissolve1
-  
-        show k_1 at size, right with dissolve1
-        k "А если я скажу, что я не верю тебе?"
-        hide k_1 with dissolve1
-     
-        show loran_1 at size, left with dissolve1
-        l "А я не верю тебе."
-        l "Почему на мне была твоя футболка?"
-        hide loran_1 with dissolve1
-        show k_1 at size, right with dissolve1
-        pause
-        hide k_1 with dissolve1
-        show loran_1 at size, left with dissolve1
-        pause
-        hide loran_1 with dissolve1
-        "Кэмерон смотрит на меня молча."
-
-        menu: 
-            "Давить.":
-                "Я перехожу в открытое нападение. Это попытка силой выбить из него правду."
-                show loran_1 at size, left with dissolve1
-                l "Ну?"
-                hide loran_1 
-                show loran_6 at size, left 
-                l "Что было, Кэмерон?"
-                hide loran_6 with dissolve1
-                "Делаю шаг вперед."
-                show loran_1 at size, left with dissolve1
-                l "Под предлогом обработать ушиб мы приехали сюда, но какого-то хрена я оказалась у тебя на кровати."
-                l "Пьяная."
-                l "И что ты делал потом?"
-                hide loran_1 with dissolve1
-                "Голос срывается."
-                show loran_6 at size, left with dissolve1
-                l "Удобно. Трахнуть беззащитную девчонку у которой тут никого нет."
-                l "И даже если пожалуюсь полиции, можно просто замять это, а меня сослать в камеру?"
-                hide loran_6 with dissolve1
-
-            "Анализировать.":
-                "Я стараюсь спокойно сопоставить то немногое, что осталось у меня в памяти."
-                show loran_1 at size, left with dissolve1
-                l "Ну?"
-                hide loran_1
-                show loran_3 at size, left 
-                l "Что было вчера, Кэмерон?"
-                hide loran_3 with dissolve1
-                "Делаю шаг вперед."
-                show loran_1 at size, left with dissolve1
-                l "Мы приехали сюда из-за моего ушиба. Потом я оказалась в твоей спальне."
-                l "Я была пьяна."
-                l "Помню, что мы целовались."
-                hide loran_1 with dissolve1
-                "Я ненадолго замолкаю, пытаясь понять, не упускаю ли чего-то очевидного."
-                show loran_6 at size, left with dissolve1
-                l "А дальше?"
-                l "Мы... переспали?"
-                hide loran_6 with dissolve1
-                "Я отвожу глаза. Спрашивать это вслух оказывается куда сложнее, чем я думала."
-                show loran_1 at size, left with dissolve1
-                l "Я не пытаюсь тебя в чем-то обвинить."
-                l "Просто хочу знать, что произошло."
-                hide loran_1 with dissolve1
-
-        "Слова повисают между нами. И я вижу, как в глазах Кэмерона что-то ломается."
-        "От ответа его спасает вибрация в кармане."
-        "Кэмерон замирает, все еще смотря на меня.И только потом его рука тянется к телефону."
-        show k_1 at size, right with dissolve1
-        k "Рид."
-        hide k_1 with dissolve1
-        pause 0.5
-        show k_1 at size, right with dissolve1
-        k "Понял. Буду через пятнадцать минут."
-        hide k_1 with dissolve1
-        "Он кладет телефон в карман."
-        show k_1 at size, right with dissolve1
-        k "Мне нужно ехать."
-        hide k_1 with dissolve1
-        "Он поворачивается спиной и шагает вперед, но на полпути оборачивается."
-        show k_1 at size, right with dissolve1
-        k "Мы продолжим этот диалог."
-        hide k_1 with dissolve1
-        "Это звучит не как просьба, а как условие."
-        "И он уходит, подзывая пса, который все время наблюдал за нами с крыльца."
-        "Я остаюсь одна."
-        "С комом ярости в горле."
-        show loran_5 at size, left with dissolve1
-        l "Ох, Кэмерон. Обязательно продолжим."
-        l "Только теперь {i}я{/i} воспользуюсь тобой."
-        hide loran_5 with dissolve1
-
-        scene kam_living_room with fade
-        "Я захожу в дом, и первым делом мои глаза ищут не уют, не покой, а щели."
-        "Те самые, в которых прячут грязь, ложь и кости чужих секретов."
-        "Сначала я думала, это временное гнездо. Служебный жилой дом для ссыльных сыщиков."
-        "Но здесь слишком много личных деталей: рисованые линии от ростовых пометок, невыцветшие участки на стенах, календарь конца 80-х. Здесь живут уже не один десяток."
-        "Он не снимал этот дом. Он его унаследовал."
-        "Но в гостиной слишком чисто. Как в музее или на фото из глянца. Ни пылинки, ни намека на жизнь."
-        "Эта комната — витрина. Фальшивка."
-        "Я ничего не найду здесь."
-        scene cabinet_cam with fade
-        "Здесь пахнет им."
-        "Мой взгляд падает на низкий столик у окна. На нем лежит стопка бумаг и бутылка дорогого бурбона."
-        play sound "bottle_open.mp3"
-        "Я отодвигаю крышку и делаю глоток прямо из горлышка. Острая, цветочная горечь обжигает горло."
-        "В нижнем ящике его рабочего стола, под папками с текущими делами, лежит досье на меня."
-        "Я листаю его. Сухие факты, которые можно было накопать за день. Но зачем ему держать это здесь, а не в участке?"
-        $ ms_add_evidence("cameron_dossier", notify=False)
-        show loran_black2 at halfsize, left with dissolve1
-        l "”Он не доверяет своим? Или просто хочет держать меня ближе, чем позволяет протокол?”"
-        hide loran_black2 with dissolve1
-        "Под досье я нахожу письма. Конверты с гербом Сиэтла."
-        "«Кэми, как ты там? Когда вернешься, приезжай. Мне одиноко тут без вас.»"
-        "Нахожу второе письмо, тем же почерком."
-        "«Ты уехал только пару недель назад, а я на месте не сижу. Позвони, прошу тебя. В этой тюрьме для стариков не выдают телефоны. Или напиши.»"
-        "Подпись — Элеонора Рид."
-        $ ms_add_evidence("eleanor_letters", notify=False)
-        "Рядом валяются ключи с брелоком-небоскребом Спейс-Нидл."
-        scene bath_cam with fade
-        "Стерильный блеск хрома режет глаза. Я открываю шкафчик с аптечкой. Идеальный порядок."
-        "Витамины, пластыри, а рядом — препарат «Ситалопрам». Сильный, по рецепту."
-        "Мы толкали такой обсессивно-компульсивным придуркам за тридорого."
-        "Под упаковкой лежит справка от частного психиатра из Сиэтла с рекомендацией «избегать триггерных сред»."
-        $ ms_add_evidence("cameron_psychiatrist_note", notify=False)
-        show loran_black2 at halfsize, left with dissolve1
-        l "”Значит этот перфекционизм и брезгливость не просто так. Это диагноз.”"
-        hide loran_black2 with dissolve1
-        scene cam_room with fade
-        "В гардеробной стоит кожаный чемодан. Все, что он привез с собой."
-        "На самой верхней полке, в слое пыли, лежит картонная коробка."
-        "Я нахожу в ней фотографии. Семейный портрет."
-        $ ms_set_inventory_blocked(True)
-        #КАТ 
-        "Строгий мужчина, женщина с идеальной улыбкой, трое детей. Маленькая девочка с куклой, мальчик с бабочкой на шее. Но Кэмерона я узнаю сразу."
-        "Кэмерон, лет двенадцати. Его поза уже тогда выглядела вымученно-идеальной, а во взгляде читается преждевременная усталость."
-        "Я переворачиваю фотографию и вижу дату. 20.07.1978 год."
-        $ ms_add_evidence("cameron_family_photo", notify=False)
-        #КАТ
-        "Нахожу еще одно фото. Футбольная команда средней школы, подростки в одинаковой форме, и пара симаптичных чирлидерш."
-        "На стене, за их спинами, кричащая растяжка: «Школа Мемори Стоун»."
-        $ ms_add_evidence("cameron_school_photo", notify=False)
-        $ ms_set_inventory_blocked(False)
-        show loran_black7 at halfsize, left with dissolve1
-        l "”Он вырос здесь...”"
-        hide loran_black7 with dissolve1
-        "В самом нижнем, запертом ящике шкафа, который я вскрываю скрепкой, лежит папка. В ней архитектурные планы этого дома. Но это не оригиналы. Это его собственные чертежи, исчерченные красной пастой, как раны."
-        "«Снести стену, перегородку, крыльцо», «Избавиться», «Сжечь»."
-        $ ms_add_evidence("cameron_house_plans", notify=False)
-        "Он мысленно разрушал эту тюрьму. Но так и не смог."
-        "Мой взгляд падает на другую коробку в глубине ящика."
-        "Я достаю ее и внутри вижу кучу хлама."
-        "Старая бейсболка с вышивкой «Полицейская академия Сиэтла. Лучший в потоке». Ткань истерта до дыр. Рядом — пожелтевший листок. Приказ о назначении старшим детективом."
-        "Под ним — как пощечина, распечатка новости о его провале. И приказ о временном переводе в Мемори Стоун. Они сломали его карьеру и сослали в самое ненавистное место на земле."
-        $ ms_add_evidence("cameron_career_documents", notify=False)
-        "Я отхожу от ящика, по спине бегут мурашки."
-        "Этот дом, этот город — не просто место его ссылки. Это его личный ад, в который его загнали собственные принципы и проклятие прошлого."
-        "Я делаю еще один глоток бурбона. Горечь уже не обжигает, а лишь плывет тяжелым, теплым пятном где-то под ребрами."
-        "Я смотрю на разбросанные по полу улики его сломанной жизни и понимаю, что мы с ним оба росли в клетке."
-        "Только его решетки были позолочены."
-        "Я опускаюсь на пол, снова отпивая из бутылки."
-        "И тогда вижу на нижней полке шкафа, почти у самого пола, аккуратную коробку от VHS-плеера. Рядом с ней — стопка видеокассет в самодельных коробках."
-        "Мои пальцы скользят по корешкам, и один из них приковывает внимание."
-        "На нем самодельная наклейка, чьим-то размашистым почерком выведено: «МЫ. 1990»."
-        $ ms_add_evidence("cameron_vhs_tape")
-        "Я пытаюсь встать, и мир наклоняется на пару градусов."
-        scene kam_living_room with fade
-        "В гостиной, под телевизором с огромным кинескопом, стоит тот самый плеер. Я вставляю кассету. Экран вспыхивает синим, затем мигает, и..."
-        "Комната оживает. Я вижу кухню, солнечный свет, хаос на столе."
-        $ ms_set_inventory_blocked(True)
-        scene loran_tv with fade
-        "Я узнаю это помещение."
-        "Поворачиваю голову и вижу изо дверного проема кухонный стол. Тот же, что на пленке, но давно заброшенный."
-        "В кадре появляется Кэмерон, шесть лет назад. Стоит в простой футболке, волосы чуть длиннее, и на лице — улыбка, которую я никогда не видела."
-        "Широкая, беззаботная."
-        "   Девушка" "...а ты говорил, что не умеешь готовить!"
-        k "Это была стратегическая необходимость, чтобы ты всегда чувствовала себя нужной." 
-        "   Девушка" "Ты такой врун! Кэм, аккуратнее!"
-        "Я закатываю глаза и передразниваю девушку на видео."
-        l "Кэм."
-        play sound "bitch.MP3"
-        "Камера резко дергается, и я вижу, как миксер выскальзывает у него из рук, разбрызгивая крем по всей кухне, по его футболке, по лицу."
-        "Его смех — громкий, настоящий, идущий из самой глубины. Я никогда не видела его таким... живым."
-        "Я прикрываю глаза и давлюсь алкоголем. Он плывет во мне греющей волной, но не может заглушить колючее чувство, что подкатило к горлу..."
-        "Ревность."
-        "Острая, ядовитая. Ревность к той тени на пленке, к той версии его, которая умела смеяться и доверять."
-        "К той женщине, которая слышала его смех и назвала его Кэмом. Я ненавижу ее за то, что она была частью того мира, того «настоящего дома» с ключом-небоскребом, куда мне нет хода."
-        "Я представляю его здесь, в этой самой комнате, в тишине, перематывающим пленку и слушающим эти голоса."
-        "Это не акт тоски. Это ежедневная пытка. Напоминание о том, почему стены должны оставаться высокими, а доверие — мертвым."
-        "Я выключаю телевизор. Тишина возвращается, но теперь она другая."
-        "Отставляю бутылку. Горечь во рту теперь не от бурбона."
-        "Все, что я нашла в этом доме — диагноз, приказ о переводе, письма матери и эту чертову кассету — это коллекция его ран."
-        "И самое ужасное, что теперь, глотая эту горькую жалость, смешанную с ревностью, я понимаю — я еще один экспонат в этом музее его падений."
-        scene kam_living_room with fade
-        $ ms_set_inventory_blocked(False)
-        $ ms_add_journal("cameron_files")
-        "Я медленно поднимаюсь. Мои движения заторможены, но полны мрачной решимости."
-        "Алкоголь и ярость слились в единый сплав, и теперь он требует выхода."
-        play sound "falling_bools.mp3"
-        "Подхожу к стеллажу и смахиваю на пол стопку книг. Они летят в разные стороны."
-        play sound "broken_c.mp3"
-        "Я разворачиваюсь, замахиваюсь и швыряю кассету в стену. Хруст ломающегося пластика режет тишину."
-        "Я не кричу. Действую с методичностью палача."
-        play sound "tv_broke.mp3"
-        "Подхожу к телевизору и кассетному плееру, смотрю на них секунду, а затем с силой толкаю. Техника с грохотом падает на пол."
-
-        scene broken_tv with fade
-        "Я останавливаюсь посреди комнаты, тяжело дыша. Смотрю на сломанные кости его прошлой жизни."
-        show loran_black7 at halfsize, left with dissolve1
-        l "”Вот начало твоей планировки.”"
-        hide loran_black7 with dissolve1
-        "Я делаю последний глоток из бутылки и оставляю ее стоять посреди хаоса. Я не скрою следы. Пусть придет. Пусть увидит."
-        scene black with fade
-        pause
-        scene broken_tv with fade
-
-        "Через пару часов за окном слышу, как глушится двигатель его машины. Шаги по гравию. Ключ вставляется в замок и... щелчок."
-        play sound "door.mp3"
-        "Дверь открывается."
-        "Сначала он ничего не замечает. Его взгляд скользит по привычной стерильности прихожей."
-        "И тогда он видит всю картину и замирает."
-        "Его плечи напрягаются. Пальцы сжимаются в кулаки и он медленно поворачивает голову ко мне."
-        "Я сижу в кресле, нога на ногу, и смотрю на него."
-        "И он молчит. Не бросается с вопросами. Лишь делает шаг в гостиную и его взгляд скользит по каждому разрушенному дюйму."
-        "Кэмерон подходит к осколкам кассеты. Я вижу лишь его спину."
-        "Его плечи вздрагивают, и я слышу сдавленный, хриплый звук, похожий на... смешок?"
-        "Он медленно поворачивается, и я вижу его лицо."
-        "На нем нет ярости, его глаза горят холодным, почти безумным огнем, а на губах играет та самая, опасная ухмылка."
-        show k7 at halfsize, right with dissolve1
-        k "Нашла то, что искала, полагаю?"
-        hide k7 with dissolve1
-        "Я встаю со своего места и обхожу его, подходя к бутылке, которая осталась на кухонном столе."
-        play sound "water_pouring3.mp3"
-        "Беру бокал, которые я оставила заранее и разливаю остатки бурбона."
-        "Я театрально протягиваю ему напиток."
-        show loran_black5 at halfsize, left with dissolve1
-        l "Выпьете со мной, мистер Рид? За наше общее сумасшествие?"
-        hide loran_black5 with dissolve1
-        "Он смотрит на меня молча, будто анализируя, многое ли я нашла."
-        show loran_black5 at halfsize, left with dissolve1
-        l "Будете дальше скрываться?"
-        hide loran_black5 with dissolve1
-        show k3 at halfsize, right with dissolve1
-        pause
-        hide k3 with dissolve1
-        "Медленно, на ватных ногах, я подхожу к нему."
-        show loran_black1 at halfsize, left with dissolve1
-        l "Или наконец признаете то, что чувствуете ко мне?"
-        l "Признаете, что ваша крепость пала... и вам интересно, что будет дальше?"
-        hide loran_black1 with dissolve1
-        "Я останавливаюсь на расстоянии вытянутой руки и смотрю прямо в его глаза."
-        show loran_black3 at halfsize, left with dissolve1
-        l "”Не смей отталкивать меня.”"
-        hide loran_black3 with dissolve1
-        "Он смотрит на протянутый алкоголь, затем поднимает взгляд на меня."
-        "Медленно, с преувеличенной вежливостью, принимает бокал. Его пальцы касаются моей кожи."
-        show k1 at halfsize, right with dissolve1
-        k "Ты ошиблась в тактике. Разрушение — это язык отчаяния, а я ценю холодный расчет."
-        k "Хотела, чтоб я вышел из себя?"
-        hide k1 with dissolve1
-        "Он делает небольшой глоток, не сводя с меня глаз."
-        show k1 at halfsize, right with dissolve1
-        k "Ты добилась обратного. Теперь я абсолютно спокоен, потому что понял, на что ты готова, чтобы добиться моего внимания."
-        k "Это... лестно."
-        hide k1 with dissolve1
-        "Я делаю шаг назад, играя в его игру."
-        show loran_black5 at halfsize, left with dissolve1
-        l "Лесть? Выглядит так, будто тебе нравится, когда твою святыню оскверняют."
-        hide loran_black5 with dissolve1
-        "Он парирует, делая шаг вперед. Расстояние между нами снова сокращается."
-        show k1 at halfsize, right with dissolve1
-        k "Мою святыню?"
-        k "Нет. Ты просто разбила зеркало, в котором мне не нравилось мое отражение." 
-        k "Благодарить не стану, но и наказывать не вижу смысла. Ты лишь подтвердила мою теорию."
-        hide k1 with dissolve1
-        "Еще шаг."
-        "Чувствую твердый стол своим бедром."
-        show loran_black1 at halfsize, left with dissolve1
-        l "Какую же? Что я — достойный соперник, а не просто подозреваемая?"
-        l "Или очередная кассета в пыльной коробке?"
-        hide loran_black1 with dissolve1
-        "Он оказывается в дюйме от меня. Его тепло не касается меня, но я чувствую исходящее от него напряжение."
-        play sound "glass.mp3"
-        "Кэмерон ставит бокал на стол с таким точным, тихим щелчком, что он звучит громче, чем падение телевизора."
-        show k1 at halfsize, right with dissolve1
-        k "Что ты создана, чтобы все разрушать." 
-        hide k1 with dissolve1
-        "Я чувствую, как теряю контроль над ситуацией. Он разъедает мою ярость."
-        "Но я решаю нанести последний, отчаянный удар."
-        "Я касаюсь его галстука и слегка тяну на себя."
-        show loran_black5 at halfsize, left with dissolve1
-        l "Знаешь, что я еще доказала? Что ты боишься меня. Не как детектив. А как мужчина."
-        hide loran_black5 with dissolve1
-        "Я протягиваю руку, чтобы взять его бокал со стола."
-        show loran_black5 at halfsize, left with dissolve1
-        l "И сейчас ты боишься, что я выпью из твоего бокала. Потому что это будет интимнее, чем все, что было до этого."
-        hide loran_black5 with dissolve1
-        "Мои пальцы почти касаются хрусталя."
-        "И в этот миг его контроль ломается."
-        "Его рука со скоростью молнии замахивается и сметает стакан со стола."
-        play sound "glass_broke.mp3"
-        "Стекло бьется о поверхность ослепительным ливнем осколков."
-        "В следующее мгновение его руки, хватают меня под бедра."
-        "Он поднимает меня и сажает на край. Все, что было на столе, летит на пол."
-        "Теперь между нами нет никаких преград."
-        "Кэмерон вжимает меня в поверхность, обездвиживая."
-        "Его дыхание, наконец, срывается."
-        "И в его глазах только пламя."
-        show k1 at halfsize, right with dissolve1
-        k "А насколько это интимно?"
-        hide k1 with dissolve1
-        "И прежде, чем я успеваю что-то ответить, его губы прижимаются к моим в поцелуе, который не имеет ничего общего с нежностью."
-        "Это взаимное уничтожение последних преград."
-        "Мои губы отвечают ему с той же яростной жаждой."
-        if persistent.ms_content_show_sexual:
-            "Пальцы впиваются в его волосы, притягивают к себе, сливают это безумие воедино."
-            "Его рука сжимает мое бедро, а вторая притягивает за талию еще ближе, насколько это возможно."
-            "Мои пальцы впиваются в ткань его рубашки, и я резко дергаю ее на себя. С тихим, почти невесомым щелчком, пуговицы срываются, веером рассыпавшись по полу."
-            "Его рука молниеносно касается галстука, и одним точным движением он срывает шелковый узел."
-            "Мое прикосновение скользит к его поясу, пальцы находят пряжку, расстегивают, но он оказывается быстрее."
-            "Кэмерон перекидывает галстук у меня за затылком и, туго натянув шелк, рывком притягивает меня к себе."
-            "Лишь сантиметр разделяет наши лица. Мое дыхание касается его губ."
-            "Его голос звучит низко и властно."
-            show k_toe at size, right with dissolve1
-            k "Не торопись, змея."
-            hide k_toe with dissolve1
-            "Я лишь прыснула."
-            play sound "prisnula.mp3"
-            show loran_black6 at halfsize, left with dissolve1
-            l "Пф..."
-            hide loran_black6 with dissolve1
+            scene kam_living_room with fade
+            "Я почти вбегаю в дом, и первым делом мои глаза ищут грязные секреты, спрятанные в углах."
+            "Но в гостиной пусто. Он не привел бы меня сюда, если бы что-то скрывал."
+            scene cabinet_cam with fade
+            "Здесь пахнет им."
+            "Мой взгляд падает на низкий столик, на котором лежит стопка бумаг и бутылка дорогого джина."
+            play sound "bottle_open.mp3"
+            "Я отодвигаю крышку и делаю глоток прямо из горлышка."
+            "В нижнем ящике его рабочего стола, под папками с текущими делами, лежит досье на меня."
+            show loran_1 at size, left with dissolve1
+            l "”Лоран Бахман, двацдать семь лет... Ага... Рост сто семьдесят сантиметров, вес...”"
+            hide loran_1
+            show loran_7 at size, left
+            l "”Сколько?!”"
+            hide loran_7 with dissolve1
+            show loran_3 at size, left
+            l "”Вообще-то меньше.”"
+            hide loran_3 with dissolve1
+            "Я листаю его дальше. Сухие факты, которые можно было накопать за день. Но зачем ему держать это здесь, а не в участке?"
+            $ ms_add_evidence("cameron_dossier", notify=False)
+            show loran_black2 at halfsize, left with dissolve1
+            l "”Что же ты замышляешь?”"
+            hide loran_black2 with dissolve1
+            "Под досье я нахожу конверты с гербом Сиэтла."
+            "«Кэми, как ты там? Когда вернешься, приезжай. Мне одиноко тут без вас.»"
+            "Нахожу второе письмо, тем же почерком."
+            scene brief with fade
+            "«Ты уехал только пару недель назад, а я на месте не сижу. Позвони, прошу тебя. В этой тюрьме для стариков не выдают телефоны. Или напиши.»"
+            "Подпись — Элеонора Рид."
+            $ ms_add_evidence("eleanor_letters", notify=False)
+            "Рядом валяются ключи с брелоком-небоскребом Спейс-Нидл."
+            scene bath_cam with fade
+            "Я открываю шкафчик с аптечкой. Идеальный порядок."
+            "Витамины, пластыри, а рядом — рецептурный флакон «Ситалопрам»."
+            "Мы толкали такой обсессивно-компульсивным придуркам за тридорого."
+            "Под флаконом лежит справка от частного психиатра из Сиэтла с рекомендацией «избегать триггерных сред»."
+            $ ms_add_evidence("cameron_psychiatrist_note", notify=False)
+            show loran_black2 at halfsize, left with dissolve1
+            l "”Ясно, не у одной меня здесь диагноз.”"
+            hide loran_black2 with dissolve1
+            if took_pills == 3:
+                "Закинув пару таблеток, ставлю баночку на место."
+            else:
+                "Я ставлю баночку на место."
+            scene cam_room with fade
+            "В гардеробной стоит кожаный чемодан со всем, что он привез с собой."
+            "На самой верхней полке, в слое пыли, лежит картонная коробка."
+            "Я нахожу в ней фотографии. Семейный портрет."
             $ ms_set_inventory_blocked(True)
-            scene kam_kiss_sex with fade
-            "Но он не дает сказать и слова."
-            "Наши губы наконец сталкиваются с отчаянной силой."
-            "Мой язык немедленно прорывается в его рот, встретив такой же яростный, такой же требовательный."
-            "Мало. Слишком."
-            "Дышать нечем, но это сейчас и не нужно."
-            "Его губы касаются моей шеи, не с лаской, а с голодным требованием. Зубы впиваются в чувствительную кожу у ключицы, заставляя меня выгнуться и вскрикнуть."
-            "Он берет меня под бедра, поднимает на руки и несет, не разрывая яростного поцелуя."
-            scene cam_room_night with fade
-            "Кэмерон прижимает меня к стене у шкафа. Открывает дверцу, и я слышу шелест упаковки. Приземлившись на ноги, повисаю у него на шее."
-            "Мне приходится стоять на носочках, в то время, как Кэмерон сильнее сжимает мою спину."
-
-
-            "Я падаю на кровать. Он рывком стягивает с меня джинсы, сковывающие движения."
-            "Я остаюсь в одном нижнем белье, кожа горячая и покрытая мурашками. Привстав на локтях, я снова притягиваю его к себе, впиваясь ногтями в обнаженную кожу спины."
-            "Это не любовь. Это завоевание."
-            "Он сбрасывает с нас последние остатки одежды. Надевает презерватив."
-            "Теперь между нами нет ничего, кроме голой кожи, запаха бурбона и густого воздуха, наполненного ожиданием."
-            show k_toe at size, right with dissolve1
-            k "Ты уверена?"
-            hide k_toe with dissolve1
-            "В этом вопросе нет заботы. Это отчаянная попытка удержать контроль."
-
-            show loran__6__ at size, left with dissolve1
-            l "Заткнись."
-            hide loran__6__ with dissolve1
-            "Этого ответа ему достаточно."
-            "Он входит в меня резко. Я вскрикиваю — коротко, глухо. И в ответ Кэмерон издает сдавленный стон."
-            scene sex_kam1 with fade
-            "Каждое движение выверено ударом и парированием. Его бедра врезаются в мои с методичной, почти жестокой точностью."
-            "Мои ноги, обвившие его спину, притягивают его глубже, требуя большего."
-            "Он отвечает тем же. Его губы и зубы обжигают мою шею, плечи, ключицы, оставляя на них обещание синяков."
-            "И я хочу этого. Хочу доказательств того, что это было наяву."
-            "Его губы снова находят мои, но теперь поцелуй другой — не менее жадный, но признающий."
-            "Глубокий. Влажный. С тем самым отчаянием, что пожирает и меня."
-            l "Кэмерон..."
-            "Его имя срывается с моих губ, как мольба."
-            "Я прикусываю язык, стараясь сдержать себя от других словесных нападков, которые пытаются вырваться, благодаря моей эйфории."
-            "Но даже этой близости, этого проникновения мало. Я хочу стереть все расстояние между нами."
-            "Раствориться в нем."
-            scene cam_room_night with fade
-            "Я вцепилась в его плечи сильнее, пытаясь перевернуть нас."
-            "Кэмерон не поддается. В его глазах вспыхивает огонь азарта."
-            "Даже сейчас. Даже в этот момент мы играем друг с другом, не желая уступать."
-            "Но затем он, с глухим стоном, быстрым движением меняет нас местами."
-            scene sex_kam2 with fade
-            "Теперь ритм становится глубже, болезненнее, настойчивее. Я опускаюсь на него с отчаянным, громким дыханием, пытаясь заполнить ту пустоту, что разъедает меня изнутри."
-            "Он с нежностью гладит мои бедра, но я слышу нетерпеливый скрежет его зубов."
-            "Я наклоняюсь, мои влажные от пота волосы прилипают к его груди и лицу."
-            "Кэмерон хватает меня за затылок и с жадностью впивается в мои губы."
-            "Я кусаю его, пока не чувствую на языке солоноватый вкус. Его кровь."
-            "Я отрываюсь на дюйм, чтобы посмотреть ему в глаза, и медленно провожу пальцами по его распухшей губе. Наклоняюсь ближе, и с нежностью целую рану."
-            "Его ритм сбивается, движение становится глубже. Пальцы впиваются в мои бедра, направляя меня, помогая найти мне тот темп, который сведет нас обоих с ума."
-            "Я улыбаюсь, начиная то ускоряться, то замедляться, не давая ему кончить."
-            "Он открывает глаза со злостью смотря на меня."
-            "Кэмерон хватает меня за волосы, оттягивая их, давая понять, что ему не нравятся мои издевки."
-            play sound "hm_loran.mp3"
-            "Я тихо хмыкаю, чувствуя удовлетворение от моей шалости."
-            "Внезапно его тело напрягается. Глубокий, сдавленный стон. Я чувствую, как по его телу бежит судорога, и мое тело отвечает ему полным расслаблением."
-            "Это не оргазм. Это ощущение падения с огромной высоты."
-            scene cam_room_night with fade
-            "Он переворачивается на бок, увлекая меня за собой."
-            "Голова Кэмерона лежит на моей груди, рука все еще покоится на моей талии. Мое сердце колотится, эхом отвечая на его." 
-            "Я запускаю руку в его черные волосы, зарываюсь в них лицом, вдыхая аромат его шампуня."
-            "Мы молчим. И в этой тишине становится ясно одно — мы окончательно, безвозвратно связаны."
-        else:
-            scene black with fade
-            "Поцелуй не прерывается. Остальное остается за кадром."
-            scene cam_room_night with fade
-            "Позже мы лежим рядом в тишине. Ни один из нас не спешит говорить."
-            "Я чувствую его присутствие рядом и постепенно проваливаюсь в сон."
-        if persistent.ms_content_show_sexual:
-            scene cam_room with fade
+            scene photo_cam with fade
+            "Кэмерона я узнаю сразу."
+            "Его поза уже лет в двенадцать выглядела вымученно-идеальной, а во взгляде читается усталость."
+            "Я переворачиваю фотографию и вижу дату. 20.07.1978."
+            $ ms_add_evidence("cameron_family_photo", notify=False)
+            scene photo_cam2 with fade
+            "Нахожу еще одно фото. Футбольная команда и пара симпатичных чирлидерш."
+            "На стене, за их спинами, кричащая растяжка: «Старшая школа Мемори Стоун»."
+            $ ms_add_evidence("cameron_school_photo", notify=False)
             $ ms_set_inventory_blocked(False)
-            "Меня ослепляет назойливый дневной свет, пробивающийся сквозь шторы. Я тянусь рукой к краю пледа, чтобы натянуть его на лицо, закрыться от нового дня."
-            "Но ткань не поддается."
-            "Я приоткрываю глаза, и в туманном зрении проступают очертания."
-            "Кэмерон. Он спит."
-            "Его рука лежит на моем животе, тяжелая и теплая, и именно она удерживает плед."
-            "Это был не сон..."
-            "Я аккуратно приподнимаю его руку, чтоб не разбудить." 
-            "Медленно освобождаюсь и встаю с кровати."
-            "На полу нахожу свое нижнее белье, джинсы и натягиваю их. Кофты нигде нет."
-            "На цыпочках я выхожу в гостиную."
+            show loran_black7 at halfsize, left with dissolve1
+            l "”Точно, Джулия же училась с ними.”"
+            hide loran_black7 with dissolve1
+            "В самом нижнем, запертом ящике шкафа, который я вскрываю скрепкой, лежит папка."
+            "В ней архитектурные планы дома, перечерченные красной ручкой и проткнутые в нескольких местах."
+            "«Снести стену, перегородку, крыльцо», «Выкинуть», «Сжечь»."
+            $ ms_add_evidence("cameron_house_plans", notify=False)
+            "Мой взгляд падает на другую коробку в глубине ящика."
+            "Я достаю ее и внутри вижу кучу хлама."
+            "Старая бейсболка с вышивкой «Полицейская академия Сиэтла. Лучший в потоке». Ткань как новая. Рядом — пожелтевший листок."
+            "Приказ о назначении старшим детективом."
+            $ ms_add_evidence("cameron_career_documents", notify=False)
+            "Я делаю еще один глоток джина."
+            "Кидаю взгляд на разбросанные по полу улики его сломанной жизни и понимаю, что мы с ним оба росли в клетке."
+            "Только его решетки были позолочены."
+            "Я опускаюсь на пол, снова отпивая из бутылки."
+            "Теперь вижу на нижней полке шкафа, почти у самого пола, аккуратную коробку от VHS-плеера. Рядом с ней — стопка видеокассет в самодельных коробках."
+            "Мои пальцы скользят по корешкам, и один из них приковывает внимание."
+            "«МЫ. 1990»."
+            $ ms_add_evidence("cameron_vhs_tape")
+            "Я пытаюсь встать, и мир наклоняется на пару градусов."
             scene kam_living_room with fade
-            "Нахожу ее у ножки стола и надеваю, ощущая на коже холод шелка."
-            "Подхожу к вешалке у двери и снимаю кожаную куртку."
-            show k_naked at size, right with dissolve1
-            k "Уже сбегаешь."
-            hide k_naked with dissolve1
-            "Его голос, хриплый от сна, заставляет меня замереть на месте. Я оборачиваюсь."
-            "Он стоит в дверном проеме в спальню, в брюках, с обнаженным торсом. Утренний свет подчеркивает рельеф его мышц, а на коже у ключицы проступают легкие, едва заметные синяки."
-            show loran_black1 at halfsize, left with dissolve1
-            l "Я хотела покурить."
-            hide loran_black1 with dissolve1
-            "Его взгляд на мгновение скользит к моему рюкзаку, валявшемуся в углу."
-            "Он проводит рукой по волосам и двигается вглубь гостиной."
-            show k_naked at size, right with dissolve1
-            k "Будешь кофе?"
-            hide k_naked with dissolve1
-            "Вопрос повисает в воздухе. Такой простой и бытовой, и от этого сбивающий с толку."
-            show loran_black1 at halfsize, left with dissolve1
-            l "Да. Без сахара."
-            hide loran_black1 with dissolve1
-            "Я все еще стою у двери, наблюдая за ним. Он оборачивается, и уголок его губ дрогает."
-            show k_naked at size, right with dissolve1
-            k "Я понял. Иди кури."
-            hide k_naked with dissolve1
-            "В его тоне нет раздражения, это... неловко. И непривычно."
-        else:
-            scene cam_room with fade
-            "Меня ослепляет назойливый дневной свет, пробивающийся сквозь шторы."
-            "Кэмерон спит рядом. Его рука лежит поверх одеяла, почти касаясь моей."
-            "Это был не сон..."
-            "Я осторожно выбираюсь из кровати, стараясь не разбудить его."
-            "Мои вещи лежат у кресла. Я собираю их и одеваюсь."
+            "В гостиной, под телевизором с огромным кинескопом, стоит плеер. Я вставляю кассету."
+            "Экран вспыхивает синим, затем мигает, и..."
+            "Я вижу кухню, солнечный свет, хаос на столе."
+            $ ms_set_inventory_blocked(True)
+            scene loran_tv with fade
+            "Я узнаю это помещение."
+            "Поворачиваю голову и вижу изо дверного проема тот же кухонный стол, что и на видео."
+            "В кадре появляется молодой Кэмерон. Он стоит в большой футболке, волосы короткие, а на лице — улыбка, которую я видела только тогда, когда он был пьян."
+            "   Девушка" "...а раньше ты говорил, что готовить — это не мужское дело!"
+            k "Это была стратегическая необходимость, чтобы ты всегда чувствовала себя нужной." 
+            "   Девушка" "Кэм, аккуратнее!"
+            "Я закатываю глаза и передразниваю девушку на видео."
+            l "Кэ-э-э-эм, акюратнеэ..."
+            play sound "bitch.MP3"
+            "Камера резко дергается, и я вижу, как миксер выскальзывает у него из рук, разбрызгивая крем по всей кухне, а также по его футболке и лицу."
+            "Я вижу, как женский палец стирает крем с его губ, и тут же выключаю плеер."
+            "Снова прикрываю глаза и давлюсь алкоголем. Он плывет во мне волной, но не может заглушить колючее чувство, что подкатило к горлу..."
             scene kam_living_room with fade
-            "Нахожу кофту у ножки стола и быстро надеваю ее."
-            "Подхожу к вешалке у двери и снимаю кожаную куртку."
-            show k_2 at size, right with dissolve1
-            k "Уже сбегаешь."
-            hide k_2 with dissolve1
-            "Его голос, хриплый от сна, заставляет меня замереть на месте. Я оборачиваюсь."
-            "Он стоит в дверном проеме уже одетый, поправляя рукав рубашки."
+            $ ms_set_inventory_blocked(False)
+            $ ms_add_journal("cameron_files")
+            "Я медленно поднимаюсь с кассетой в руке."
+            play sound "broken_c.mp3"
+            "И швыряю ее в стену."
+            play sound "falling_bools.mp3"
+            "Подхожу к стеллажу и смахиваю на пол стопку книг. Они летят в разные стороны."
+            "Возвращаюсь к телевизору и плееру, смотрю на них секунду, а затем с силой толкаю."
+            play sound "tv_broke.mp3"
+            "Техника с грохотом падает на пол."
+
+            scene broken_tv with fade
+            show loran_black7 at halfsize, left with dissolve1
+            l "”Вот начало твоей планировки.”"
+            hide loran_black7 with dissolve1
+            "Я делаю последний глоток из бутылки и оставляю ее стоять посреди хаоса. Пусть придет. Пусть увидит."
+            scene black with fade
+            pause
+            scene broken_tv with fade
+
+            "Через пару часов за окном слышу, как глушится двигатель его машины. Шаги по гравию. Ключ вставляется в замок и... щелчок."
+            play sound "door.mp3"
+            "Дверь открывается."
+            "Кэмерон проходит в гостиную и замирает."
+            "Его плечи напрягаются. Пальцы сжимаются в кулаки, и он медленно поворачивает голову ко мне."
+            "Я сижу в кресле, нога на ногу, и смотрю на него."
+            "Он молчит."
+            "Кэмерон подходит к осколкам кассеты."
+            "Его плечи вздрагивают, и я слышу сдавленный, хриплый звук, похожий на... смешок?"
+            "Он медленно поворачивается."
+            show k5 at halfsize, right with dissolve1
+            k "Нашла то, что искала, полагаю?"
+            hide k5 with dissolve1
+            "Я встаю со своего места и обхожу его, подходя к бутылке, которая осталась на столе."
+            play sound "water_pouring3.mp3"
+            "Беру бокал, который оставила заранее и разливаю остатки джина."
+            "Я театрально протягиваю ему напиток."
+            show loran_black5 at halfsize, left with dissolve1
+            l "Выпьешь со мной, Кэми?"
+            hide loran_black5 with dissolve1
+            show k3 at halfsize, right with dissolve1
+            pause 1.0
+            hide k3 with dissolve1
+            show loran_black5 at halfsize, left with dissolve1
+            l "Правда или выпивка."
+            l "Что ты ко мне чувствуешь?"
+            hide loran_black5 with dissolve1
+            show k3 at halfsize, right with dissolve1
+            pause
+            hide k3 with dissolve1
+            "Медленно, на ватных ногах, я подхожу к нему."
+            "Останавливаюсь на расстоянии вытянутой руки и смотрю прямо в его глаза."
+            show loran_black3 at halfsize, left with dissolve1
+            l "”Не смей отталкивать меня.”"
+            hide loran_black3 with dissolve1
+            "Он смотрит на протянутый алкоголь, затем поднимает взгляд на меня."
+            "Медленно, с преувеличенной вежливостью, принимает бокал. Его пальцы касаются моей кожи."
+            show k1 at halfsize, right with dissolve1
+            k "Правда."
+            hide k1 with dissolve1
+            "Он делает небольшой глоток, не сводя с меня глаз."
+            show k1 at halfsize, right with dissolve1
+            k "Я чувствую эйфорию от того, что ты готова на все, лишь бы добиться моего внимания."
+            k "Это лестно."
+            hide k1 with dissolve1
+            "Я делаю шаг назад, играя в его игру."
+            show loran_black5 at halfsize, left with dissolve1
+            l "Твоего внимания?"
+            hide loran_black5 with dissolve1
+            "Он парирует, делая шаг вперед. Расстояние между нами снова сокращается."
+            show k1 at halfsize, right with dissolve1
+            k "Ты хотела вывести меня из себя..."
+            if persistent.ms_content_show_sexual:
+                k "или чтобы я приехал, сорвал с тебя блузку, и трахнул на этом столе?"
+            else:
+                k "или чтобы я приехал, "
+            hide k1 with dissolve1
+            "Еще шаг."
+            "Чувствую твердый стол своим бедром."
             show loran_black1 at halfsize, left with dissolve1
-            l "Я хотела покурить."
+            l "Я выбираю выпивку."
             hide loran_black1 with dissolve1
-            "Его взгляд на мгновение скользит к моему рюкзаку, валявшемуся в углу."
-            "Он проводит рукой по волосам и двигается вглубь гостиной."
-            show k_2 at size, right with dissolve1
-            k "Будешь кофе?"
-            hide k_2 with dissolve1
-            "Вопрос повисает в воздухе. Такой простой и бытовой, и от этого сбивающий с толку."
-            show loran_black1 at halfsize, left with dissolve1
-            l "Да. Без сахара."
-            hide loran_black1 with dissolve1
-            "Я все еще стою у двери, наблюдая за ним. Он оборачивается, и уголок его губ дрогнул."
-            show k_2 at size, right with dissolve1
-            k "Я понял. Иди кури."
-            hide k_2 with dissolve1
-            "В его тоне нет раздражения, лишь легкая, уставшая снисходительность. Это... неловко. И непривычно."
-        scene kameron_house_night with fade
-        "Я дергаю ручку двери и выхожу на крыльцо, вдыхая воздух, пахнущий хвоей и влажной землей. Сажусь на прохладные ступеньки, достаю сигарету."
-        "И мысли, до этого метавшиеся, наконец застывают на одном, тяжелом и неотвратимом."
-        show loran_2 at size, left with dissolve1
-        l "”Что теперь?..”"
-        hide loran_2 with dissolve1
-        "Это так странно. Быть в его доме, пить с ним кофе за завтраком. А ведь я все еще невыездная, все еще подозреваемая. Но что будет? Дело закроют, я смогу уехать."
-        "В Сиэтл. Как и мечтала."
-        
-        show loran_2 at size, left with dissolve1
-        l "”Но... с ним?”"
-        l "”Кто мы друг другу?”"
-        hide loran_2 with dissolve1
-        "Я представляю банальные картинки: прогулки с Роем, просмотр глупых фильмов на диване, встречи с его семьей. Но они кажутся такими странным, вырезанными из чужого сна."
-        
-        show loran_2 at size, left with dissolve1
-        l "”Хочу ли я этого?”"
-        hide loran_2 with dissolve1
-        "И... хочет ли он?"
-        "В голове слишком много вопросов. Слишком много произошло за эти недели."
-        "Мои мысли прерывает хлопок двери. Я оборачиваюсь и вижу Кэмерона с двумя дымящимися кружками в руках."
-        "Он протягивает одну мне. Наши пальцы ненадолго соприкасаются. Я делаю глоток — горький, обжигающий."
-        "Мы застываем в немом ритуале: я на ступеньках, он позади, опершись на косяк."
-        "Хочу заговорить с ним, но не знаю о чем."
-        
-        show loran_2 at size, left with dissolve1
-        l "”Заговори со мной первый.”"
-        l "”Обними или оттолкни.”"
-        l "”Сделай уже что угодно, чтоб я не была в этом подвешенном состоянии.”"
-        l "”В этом жалком неведении.”"
-        hide loran_2 with dissolve1
-        show k__1 at size, right with dissolve1
-        k "Прогуляемся?"
-        hide k__1 with dissolve1
-        "Его голос прорезает тишину, и я вздрагиваю, будто от толчка."
-        "Я резко поднимаюсь на ноги, будто только и ждала этой команды."
-        show loran_1 at size, left with dissolve1
-        l "Идем. Куда?"
-        hide loran_1 with dissolve1
-        "Кэмерон отпивает из кружки и ставит ее на перила."
-        show k__1 at size, right with dissolve1
-        k "Покажу кое-что."
-        hide k__1 with dissolve1
-        "Он спускается с лестницы, и я, оставив кружку рядом с его, следую за ним."
-        scene road_forest_day with fade
-        "Мы идем по тропе, углубляющейся в лес, в полном молчании, нарушаемом лишь хрустом веток под ногами и пением птиц."
-        "Он лишь изредка, на особенно крутых спусках, подает мне руку"
-        show loran_1 at size, left with dissolve1
-        l "Далеко еще?"
-        hide loran_1 with dissolve1
-        show k__1 at size, right with dissolve1
-        k "Уже."
-        hide k__1 with dissolve1
-        "И, наконец, он останавливается."
-        "Я обхожу его широкую спину и застываю рядом."
-        scene forest_kacheli with fade
-        $ ms_add_journal("forest_clearing")
-        "Перед нами расстилается небольшая, залитая туманом поляна, подступающая к темной глади лесного озера."
-        "Но главный в этом пейзаже не вид. Над самой водой склоняется древнее, могучее дерево, его ветви простираются над озером."
-        "И на одной из них раскачивается деревянная доска — простые, самодельные качели, почерневшие от времени и непогоды."
-        "Они кажутся частью самого леса, тихим, забытым чудом."
-        "Вид этих качелей, будто сошедших со страниц детской сказки, вызывает у меня тихую, теплую улыбку. И, конечно же, непреодолимое желание подойти поближе, прикоснуться, почувствовать себя хоть на мгновение частью этого простого мира."
-        "Я медленно поворачиваюсь к Кэмерону, который в этот момент, кажется, полностью поглощен местом. В его позе читается редкое, почти непривычное спокойствие."
-        "В голове проносятся обрывки мыслей: «Зачем он привел меня сюда? Это его место? Чего он хочет?»"
-        "Но я интуитивно понимаю — слова сейчас ничего не стоят. Они только помешают."
-        "Мы спускаемся к воде. Кэмерон жестом приглашает меня на качели. Мы садимся рядом и он отталкивается ногами от земли."
-        scene kacheli_kam with fade
-        "Качели плавно взмывают вверх. Легкий ветер треплет мои волосы, а на губы снова пробивается улыбка — отзвук какого-то далекого воспоминания."
-        "Бабушка, дедушка... качели в их дворе?"
-        "Или их не было?"
-        l "”Опять провалы.”"
-        "Иногда мне кажется, что в один момент я проснусь, и не вспомню собственного имени."
-        "Мы летим вниз, и в самой нижней точке, когда земля уходит из-под ног, Кэмерон произносит:"
-        k "Тот мужчина у мотеля несколько дней назад. Это он тебя ударил?"
-        "Он будто впервые опускает защиту. Решает озвучить то, что витало в воздухе все это время."
-        l "Да."
-        "Я вижу, как его рука на веревке качелей сжимается."
-        k "Это он, да? Тот, кто заменил тебе отца?"
-        "Я опускаю голову, стараясь не думать о проницательности Кэмерона, о том, сколько у него накопилось вопросов ко мне."
-        "Но я решаюсь. Решаюсь на продолжение того разговора в Колесе. Он это заслужил. Заслужил узнать меня."
-        l "Да. Он... Я работала на него."
-        k "Что ты делала?"
-        "Он прекрасно знает ответ на этот вопрос. Кэмерон лишь хочет, чтоб я сама озвучила это, доверилась ему полностью."
-        l "Я делала ужасные вещи, Кэмерон. Торговала наркотиками, ломала чужие жизни. Ломала свою жизнь."
-        k "Почему ты сбежала от него?"
-        "Я не смотрю на него. Не могу."
-        l "Я хотела что-то изменить. Хотела жить для себя, найти дом."
-        k "Почему именно Сиэтл?"
-        "Я пожимаю плечами."
-        l "Не знаю. Думала, чем дальше, тем лучше."
-        "Перевожу взгляд на него. Он слушает меня внимательно."
-        l "Это глупо?"
-        "Этот вопрос кажется мне моим поражением. Смотри, вот она я, показываю тебе свою наивность и глупость."
-        k "Нет."
-        "Как же хочется сейчас прочитать твои мысли. Узнать, что ты на самом деле думаешь. Ты осуждаешь меня? Понимаешь?"
-        k "У тебя не было выбора."
-        "Я смеюсь и качаю головой."
-        play sound "laugh_loran.mp3"
-        l "У меня был выбор. Я лишь трусиха, которая ждала." #тупо ждун
-        k "Главное, что ты сделала его. Ты не осталась."
-        "Мы смотрим друг на друга. Я вижу, как на его лице мелькают тени от воды."
-        l "А ты?"
-        k "Что я?"
-        l "Почему ты здесь? Приезжаешь в этот дом, хранишь все эти вещи?"
-        k "Здесь все просто. Есть грязь, есть закон."
-        "Я смотрю на него, и его слова заставляют меня вспомнить мой кошмар пару ночей назад."
-        l "А та кассета? Это ведь не про закон."
-        "Кэмерон отводит взгляд и кладет руку на мою, из-за чего меня пробивает током."
-        k "Это напоминание о том, чем доверие может обернуться."
-        "Я перевожу взгляд на наши ладони."
-        l "Я не она."
-        k "Да, ты не она..."
-        "Он убирает руку, оставляя после себя холод."
-        "Я чувствую себя отверженной и стремлюсь сменить тему."
-        scene forest_kacheli with fade
-        $ ms_add_journal("forest_clearing")
-        show loran_2 at size, left with dissolve1
-        l "Кэмерон, это... то, что ты нашел, я..."
-        hide loran_2 with dissolve1
-        "Слова даются с трудом."
-        show loran_2 at size, left with dissolve1
-        l "Это правда не я. Я бы не..."
-        hide loran_2 with dissolve1
-        show k__1 at size, right with dissolve1
-        k "Лоран."
-        hide k__1 with dissolve1
-        "Я замолкаю, глядя на него."
-        show k__1 at size, right with dissolve1
-        k "Я тебе верю."
-        hide k__1 with dissolve1
-        "Я выдыхаю. Тяжелым облегчением камень на душе раскалывается."
-        show loran_2 at size, left with dissolve1
-        l "Почему? После всего, что я рассказала..."
-        hide loran_2 with dissolve1
-        show k__1 at size, right with dissolve1
-        k "Я не знаю, Лоран. Но я хочу верить."
-        k "Ты не представляешь, сколько дерьма я повидал на самом дне этой ямы. И там было много жестоких людей."
-        k "Но ты... не жестока. И больше не в ней. И я сделаю все, чтобы ты туда не вернулась."
-        hide k__1 with dissolve1
-        "В его голосе нет детектива Кэмерона Рида. Это голос Кэма. И это пугает больше всего."
-        "Я молчу, переваривая его слова. Внутри все бурлит, но это уже не хаос, а очищающая буря."
-        "Смотрю на него, и мой голос становится тихим и четким, без следов иронии или защиты."
-        show loran_2 at size, left with dissolve1
-        l "И что дальше?"
-        hide loran_2 with dissolve1
-        "Его взгляд смягчается. Он смотрит на озеро, а потом возвращается на меня."
-        show k__1 at size, right with dissolve1
-        k "Не знаю. Но я хочу выяснить это."
-        hide k__1 with dissolve1
-        "В этот момент с неба падает первая, тяжелая капля дождя. Она ударяет по щеке, как слеза."
-        "Еще одна."
-        "Я слышу резкий раскат грома."
-        play sound "rain_thunder.MP3"
-        "Сначала маленький, легкий дождик, но вслед за ним еще одна волна грома и ливень."
-        scene forest_kacheli_night with fade
-        "Мы срываемся с места, и Кэмерон хватает меня за руку."
-        play sound "laugh_loran2.mp3"
-        "Я сжимаю его в ответ, и теперь мы бежим вместе, как подростки. Мое лицо обрамляет веселая улыбка и я сама не замечаю, как начинаю смеяться."
-        scene road_forest_night with fade
-        "Мы останавливаемся под низким деревом, который немного скрывает нас от дождя."
-        "Кэмерон смотрит на меня, стирая со своего лица капли. И тут я вижу его улыбку. Не ухмылку, не злобный оскал, а улыбку. Искреннюю. Живую."
-        "И я сама подхожу к нему, обхватываю его лицо ладонями, встаю на носочки и целую его."
-        scene kam_kiss_rain with fade
-        "Его руки касаются моего лица и отвечают на поцелуй."
-        "И в этот момент я отвечаю себе на вопрос."
-        "Я хочу."
-        "Я хочу уехать отсюда с ним. Хочу начать новую жизнь."
-        "Мне плевать, как это будет. Плевать, если мы застрелим друг друга в порыве злости. Плевать, если он не хочет того же."
-        "Сейчас, промокшая до нитки, чувствуя его запах, касаясь его, чувствуя его губы, язык, я понимаю, что я хочу быть с ним."
-        "Я отрываюсь от его губ, подставляя лицо под дождь."
-        "Момент истины. Надежды."
-        scene road_forest_night with fade
-        show loran_1 at size, left with dissolve1
-        l "Кэмерон, когда все это закончится... мы могли бы..."
-        hide loran_1 with dissolve1
-        "Я не договариваю."
-        "В этот самый момент вижу вспышку."
+            "Он оказывается в дюйме от меня. Его тепло не касается меня, но я чувствую исходящее от него напряжение."
+            play sound "glass.mp3"
+            "Кэмерон ставит бокал на стол."
+            show k1 at halfsize, right with dissolve1
+            k "Пей." 
+            hide k1 with dissolve1
+            "Я касаюсь его галстука и слегка тяну на себя."
+            show loran_black5 at halfsize, left with dissolve1
+            l "Берешь на слабо?"
+            hide loran_black5 with dissolve1
+            "Я протягиваю руку, чтобы взять его бокал со стола."
+            show loran_black5 at halfsize, left with dissolve1
+            l "На трезвую не боишься, что я выпью из твоего бокала?"
+            l "Но это же будет интимнее, чем все, что было до этого."
+            hide loran_black5 with dissolve1
+            "Мои пальцы почти касаются хрусталя."
+            "Но его рука со скоростью молнии замахивается и сметает стакан со стола."
+            play sound "glass_broke.mp3"
+            "В следующее мгновение его руки хватают меня под бедра."
+            "Он поднимает меня и сажает на край. Все, что было на столе, летит вслед за бокалом."
+            "Кэмерон вжимает меня в поверхность, обездвиживая."
+            show k1 at halfsize, right with dissolve1
+            k "А насколько это интимно?"
+            hide k1 with dissolve1
+            "И прежде, чем я успеваю что-то ответить, его губы прижимаются к моим в поцелуе, который не имеет ничего общего с прежними."
+            "Мои губы отвечают ему с той же яростной жаждой."
+            if persistent.ms_content_show_sexual:
+                "Пальцы впиваются в его волосы, притягивают к себе, сливают это безумие воедино."
+                "Его рука сжимает мое бедро, а вторая притягивает за талию еще ближе, насколько это возможно."
+                "Мои пальцы впиваются в ткань его рубашки, и я резко дергаю ее на себя. Пуговицы срываются, веером рассыпавшись по полу."
+                "Его рука молниеносно касается галстука, и одним движением он срывает шелковый узел."
+                "Мое прикосновение скользит к его поясу, пальцы находят пряжку, расстегивают, но он оказывается быстрее."
+                "Лишь сантиметр разделяет наши лица."
+                $ ms_set_inventory_blocked(True)
+                "Наши губы сталкиваются с отчаянной силой."
+                "Мой язык немедленно прорывается в его рот, встретив такой же яростный, такой же требовательный."
+                "Мало. Слишком."
+                "Дышать нечем, но это сейчас и не нужно."
+                "Его губы касаются моей шеи. Зубы впиваются в чувствительную кожу у ключицы, заставляя меня выгнуться и вскрикнуть."
+                "Он берет меня под бедра, поднимает на руки и несет, не разрывая яростного поцелуя."
+                scene cam_room_night with fade
+                "Кэмерон прижимает меня к стене у шкафа. Открывает дверцу, и я слышу шелест упаковки. Приземлившись на ноги, повисаю у него на шее."
+                "Мне приходится стоять на носочках, в то время, как Кэмерон сильнее сжимает мою спину."
 
-        scene road_forest_night with flashbulb
-        play music "white_noice.MP3"
-        "Не свет. Звук. Оглушительный, рвущий барабанные перепонки."
-        "Я чувствую запах гари и бензина. Горячий пепел на языке."
-        show k__4 at size, right with dissolve1
-        k "Лоран?!"
-        hide k__4 with dissolve1
-        "Я хватаюсь за голову, падаю на колени. Грязь леденит кожу сквозь джинсы."
-        "Кэмерон хватает меня за руки, чтоб я не упала на землю."
-        show loran_4 at size, left with dissolve1
-        l "ХВАТИТ! ПРЕКРАТИ!"
-        hide loran_4 with dissolve1
-        "Шум. Слишком много шума. Крики, двигатель, голоса людей, мой собственный крик."
-        show loran_4 at size, left with dissolve1
-        l "Я НЕ ПОНИМАЮ!"
-        hide loran_4 with dissolve1
-        "Я чувствую, как Кэмерон хватает меня на руки, бежит. Но его прикосновение обжигает, оно — из другого мира. Мира, в котором мне нет места."
-        "Боль в голове заставляет меня вырывать себе волосы."
-        "Вспышка."
 
-        $ ms_set_inventory_blocked(True)
-        scene memory32 with flashbulb
+                "Я падаю на кровать. Он рывком стягивает с меня джинсы, сковывающие движения."
+                "Я остаюсь в одном нижнем белье, кожа горячая и покрытая мурашками. Привстав на локтях, я снова притягиваю его к себе, впиваясь ногтями в обнаженную кожу спины."
+                "Это не любовь. Это завоевание."
+                "Он сбрасывает с нас последние остатки одежды. Надевает презерватив."
+                "Теперь между нами нет ничего, кроме голой кожи, запаха бурбона и густого воздуха, наполненного ожиданием."
+                show k_toe at size, right with dissolve1
+                k "Ты уверена?"
+                hide k_toe with dissolve1
+                "В этом вопросе нет заботы. Это отчаянная попытка удержать контроль."
 
-        "Я вижу свои руки в крови."
-        "Вижу, как двигаю камень, копаю влажную грязь."
-        l "Что это? ЧТО ЭТО ТАКОЕ?"
-        "Вспышка."
+                show loran__6__ at size, left with dissolve1
+                l "Заткнись."
+                hide loran__6__ with dissolve1
+                "Этого ответа ему достаточно."
+                "Он входит в меня резко. Я вскрикиваю — коротко, глухо. И в ответ Кэмерон издает сдавленный стон."
+                scene sex_kam1 with fade
+                "Каждое движение выверено ударом и парированием. Его бедра врезаются в мои с методичной, почти жестокой точностью."
+                "Мои ноги, обвившие его спину, притягивают его глубже, требуя большего."
+                "Он отвечает тем же. Его губы и зубы обжигают мою шею, плечи, ключицы, оставляя на них обещание синяков."
+                "И я хочу этого. Хочу доказательств того, что это было наяву."
+                "Его губы снова находят мои, но теперь поцелуй другой — не менее жадный, но признающий."
+                "Глубокий. Влажный. С тем самым отчаянием, что пожирает и меня."
+                l "Кэмерон..."
+                "Его имя срывается с моих губ, как мольба."
+                "Я прикусываю язык, стараясь сдержать себя от других словесных нападков, которые пытаются вырваться, благодаря моей эйфории."
+                "Но даже этой близости, этого проникновения мало. Я хочу стереть все расстояние между нами."
+                "Раствориться в нем."
+                scene cam_room_night with fade
+                "Я вцепилась в его плечи сильнее, пытаясь перевернуть нас."
+                "Кэмерон не поддается. В его глазах вспыхивает огонь азарта."
+                "Даже сейчас. Даже в этот момент мы играем друг с другом, не желая уступать."
+                "Но затем он, с глухим стоном, быстрым движением меняет нас местами."
+                scene sex_kam2 with fade
+                "Теперь ритм становится глубже, болезненнее, настойчивее. Я опускаюсь на него с отчаянным, громким дыханием, пытаясь заполнить ту пустоту, что разъедает меня изнутри."
+                "Он с нежностью гладит мои бедра, но я слышу нетерпеливый скрежет его зубов."
+                "Я наклоняюсь, мои влажные от пота волосы прилипают к его груди и лицу."
+                "Кэмерон хватает меня за затылок и с жадностью впивается в мои губы."
+                "Я кусаю его, пока не чувствую на языке солоноватый вкус. Его кровь."
+                "Я отрываюсь на дюйм, чтобы посмотреть ему в глаза, и медленно провожу пальцами по его распухшей губе. Наклоняюсь ближе, и с нежностью целую рану."
+                "Его ритм сбивается, движение становится глубже. Пальцы впиваются в мои бедра, направляя меня, помогая найти мне тот темп, который сведет нас обоих с ума."
+                "Я улыбаюсь, начиная то ускоряться, то замедляться, не давая ему кончить."
+                "Он открывает глаза со злостью смотря на меня."
+                "Кэмерон хватает меня за волосы, оттягивая их, давая понять, что ему не нравятся мои издевки."
+                play sound "hm_loran.mp3"
+                "Я тихо хмыкаю, чувствуя удовлетворение от моей шалости."
+                "Внезапно его тело напрягается. Глубокий, сдавленный стон. Я чувствую, как по его телу бежит судорога, и мое тело отвечает ему полным расслаблением."
+                "Это не оргазм. Это ощущение падения с огромной высоты."
+                scene cam_room_night with fade
+                "Он переворачивается на бок, увлекая меня за собой."
+                "Голова Кэмерона лежит на моей груди, рука все еще покоится на моей талии. Мое сердце колотится, эхом отвечая на его." 
+                "Я запускаю руку в его черные волосы, зарываюсь в них лицом, вдыхая аромат его шампуня."
+                "Мы молчим. И в этой тишине становится ясно одно — мы окончательно, безвозвратно связаны."
+            else:
+                scene black with fade
+                "Поцелуй не прерывается. Остальное остается за кадром."
+                scene cam_room_night with fade
+                "Позже мы лежим рядом в тишине. Ни один из нас не спешит говорить."
+                "Я чувствую его присутствие рядом и постепенно проваливаюсь в сон."
+            if persistent.ms_content_show_sexual:
+                scene cam_room with fade
+                $ ms_set_inventory_blocked(False)
+                "Меня ослепляет назойливый дневной свет, пробивающийся сквозь шторы. Я тянусь рукой к краю пледа, чтобы натянуть его на лицо, закрыться от нового дня."
+                "Но ткань не поддается."
+                "Я приоткрываю глаза, и в туманном зрении проступают очертания."
+                "Кэмерон. Он спит."
+                "Его рука лежит на моем животе, тяжелая и теплая, и именно она удерживает плед."
+                "Это был не сон..."
+                "Я аккуратно приподнимаю его руку, чтоб не разбудить." 
+                "Медленно освобождаюсь и встаю с кровати."
+                "На полу нахожу свое нижнее белье, джинсы и натягиваю их. Кофты нигде нет."
+                "На цыпочках я выхожу в гостиную."
+                scene kam_living_room with fade
+                "Нахожу ее у ножки стола и надеваю, ощущая на коже холод шелка."
+                "Подхожу к вешалке у двери и снимаю кожаную куртку."
+                show k_naked at size, right with dissolve1
+                k "Уже сбегаешь."
+                hide k_naked with dissolve1
+                "Его голос, хриплый от сна, заставляет меня замереть на месте. Я оборачиваюсь."
+                "Он стоит в дверном проеме в спальню, в брюках, с обнаженным торсом. Утренний свет подчеркивает рельеф его мышц, а на коже у ключицы проступают легкие, едва заметные синяки."
+                show loran_black1 at halfsize, left with dissolve1
+                l "Я хотела покурить."
+                hide loran_black1 with dissolve1
+                "Его взгляд на мгновение скользит к моему рюкзаку, валявшемуся в углу."
+                "Он проводит рукой по волосам и двигается вглубь гостиной."
+                show k_naked at size, right with dissolve1
+                k "Будешь кофе?"
+                hide k_naked with dissolve1
+                "Вопрос повисает в воздухе. Такой простой и бытовой, и от этого сбивающий с толку."
+                show loran_black1 at halfsize, left with dissolve1
+                l "Да. Без сахара."
+                hide loran_black1 with dissolve1
+                "Я все еще стою у двери, наблюдая за ним. Он оборачивается, и уголок его губ дрогает."
+                show k_naked at size, right with dissolve1
+                k "Я понял. Иди кури."
+                hide k_naked with dissolve1
+                "В его тоне нет раздражения, это... неловко. И непривычно."
+            else:
+                scene cam_room with fade
+                "Меня ослепляет назойливый дневной свет, пробивающийся сквозь шторы."
+                "Кэмерон спит рядом. Его рука лежит поверх одеяла, почти касаясь моей."
+                "Это был не сон..."
+                "Я осторожно выбираюсь из кровати, стараясь не разбудить его."
+                "Мои вещи лежат у кресла. Я собираю их и одеваюсь."
+                scene kam_living_room with fade
+                "Нахожу кофту у ножки стола и быстро надеваю ее."
+                "Подхожу к вешалке у двери и снимаю кожаную куртку."
+                show k_2 at size, right with dissolve1
+                k "Уже сбегаешь."
+                hide k_2 with dissolve1
+                "Его голос, хриплый от сна, заставляет меня замереть на месте. Я оборачиваюсь."
+                "Он стоит в дверном проеме уже одетый, поправляя рукав рубашки."
+                show loran_black1 at halfsize, left with dissolve1
+                l "Я хотела покурить."
+                hide loran_black1 with dissolve1
+                "Его взгляд на мгновение скользит к моему рюкзаку, валявшемуся в углу."
+                "Он проводит рукой по волосам и двигается вглубь гостиной."
+                show k_2 at size, right with dissolve1
+                k "Будешь кофе?"
+                hide k_2 with dissolve1
+                "Вопрос повисает в воздухе. Такой простой и бытовой, и от этого сбивающий с толку."
+                show loran_black1 at halfsize, left with dissolve1
+                l "Да. Без сахара."
+                hide loran_black1 with dissolve1
+                "Я все еще стою у двери, наблюдая за ним. Он оборачивается, и уголок его губ дрогнул."
+                show k_2 at size, right with dissolve1
+                k "Я понял. Иди кури."
+                hide k_2 with dissolve1
+                "В его тоне нет раздражения, лишь легкая, уставшая снисходительность. Это... неловко. И непривычно."
+            scene kameron_house_night with fade
+            "Я дергаю ручку двери и выхожу на крыльцо, вдыхая воздух, пахнущий хвоей и влажной землей. Сажусь на прохладные ступеньки, достаю сигарету."
+            "И мысли, до этого метавшиеся, наконец застывают на одном, тяжелом и неотвратимом."
+            show loran_2 at size, left with dissolve1
+            l "”Что теперь?..”"
+            hide loran_2 with dissolve1
+            "Это так странно. Быть в его доме, пить с ним кофе за завтраком. А ведь я все еще невыездная, все еще подозреваемая. Но что будет? Дело закроют, я смогу уехать."
+            "В Сиэтл. Как и мечтала."
+            
+            show loran_2 at size, left with dissolve1
+            l "”Но... с ним?”"
+            l "”Кто мы друг другу?”"
+            hide loran_2 with dissolve1
+            "Я представляю банальные картинки: прогулки с Роем, просмотр глупых фильмов на диване, встречи с его семьей. Но они кажутся такими странным, вырезанными из чужого сна."
+            
+            show loran_2 at size, left with dissolve1
+            l "”Хочу ли я этого?”"
+            hide loran_2 with dissolve1
+            "И... хочет ли он?"
+            "В голове слишком много вопросов. Слишком много произошло за эти недели."
+            "Мои мысли прерывает хлопок двери. Я оборачиваюсь и вижу Кэмерона с двумя дымящимися кружками в руках."
+            "Он протягивает одну мне. Наши пальцы ненадолго соприкасаются. Я делаю глоток — горький, обжигающий."
+            "Мы застываем в немом ритуале: я на ступеньках, он позади, опершись на косяк."
+            "Хочу заговорить с ним, но не знаю о чем."
+            
+            show loran_2 at size, left with dissolve1
+            l "”Заговори со мной первый.”"
+            l "”Обними или оттолкни.”"
+            l "”Сделай уже что угодно, чтоб я не была в этом подвешенном состоянии.”"
+            l "”В этом жалком неведении.”"
+            hide loran_2 with dissolve1
+            show k__1 at size, right with dissolve1
+            k "Прогуляемся?"
+            hide k__1 with dissolve1
+            "Его голос прорезает тишину, и я вздрагиваю, будто от толчка."
+            "Я резко поднимаюсь на ноги, будто только и ждала этой команды."
+            show loran_1 at size, left with dissolve1
+            l "Идем. Куда?"
+            hide loran_1 with dissolve1
+            "Кэмерон отпивает из кружки и ставит ее на перила."
+            show k__1 at size, right with dissolve1
+            k "Покажу кое-что."
+            hide k__1 with dissolve1
+            "Он спускается с лестницы, и я, оставив кружку рядом с его, следую за ним."
+            scene road_forest_day with fade
+            "Мы идем по тропе, углубляющейся в лес, в полном молчании, нарушаемом лишь хрустом веток под ногами и пением птиц."
+            "Он лишь изредка, на особенно крутых спусках, подает мне руку"
+            show loran_1 at size, left with dissolve1
+            l "Далеко еще?"
+            hide loran_1 with dissolve1
+            show k__1 at size, right with dissolve1
+            k "Уже."
+            hide k__1 with dissolve1
+            "И, наконец, он останавливается."
+            "Я обхожу его широкую спину и застываю рядом."
+            scene forest_kacheli with fade
+            $ ms_add_journal("forest_clearing")
+            "Перед нами расстилается небольшая, залитая туманом поляна, подступающая к темной глади лесного озера."
+            "Но главный в этом пейзаже не вид. Над самой водой склоняется древнее, могучее дерево, его ветви простираются над озером."
+            "И на одной из них раскачивается деревянная доска — простые, самодельные качели, почерневшие от времени и непогоды."
+            "Они кажутся частью самого леса, тихим, забытым чудом."
+            "Вид этих качелей, будто сошедших со страниц детской сказки, вызывает у меня тихую, теплую улыбку. И, конечно же, непреодолимое желание подойти поближе, прикоснуться, почувствовать себя хоть на мгновение частью этого простого мира."
+            "Я медленно поворачиваюсь к Кэмерону, который в этот момент, кажется, полностью поглощен местом. В его позе читается редкое, почти непривычное спокойствие."
+            "В голове проносятся обрывки мыслей: «Зачем он привел меня сюда? Это его место? Чего он хочет?»"
+            "Но я интуитивно понимаю — слова сейчас ничего не стоят. Они только помешают."
+            "Мы спускаемся к воде. Кэмерон жестом приглашает меня на качели. Мы садимся рядом и он отталкивается ногами от земли."
+            scene kacheli_kam with fade
+            "Качели плавно взмывают вверх. Легкий ветер треплет мои волосы, а на губы снова пробивается улыбка — отзвук какого-то далекого воспоминания."
+            "Бабушка, дедушка... качели в их дворе?"
+            "Или их не было?"
+            l "”Опять провалы.”"
+            "Иногда мне кажется, что в один момент я проснусь, и не вспомню собственного имени."
+            "Мы летим вниз, и в самой нижней точке, когда земля уходит из-под ног, Кэмерон произносит:"
+            k "Тот мужчина у мотеля несколько дней назад. Это он тебя ударил?"
+            "Он будто впервые опускает защиту. Решает озвучить то, что витало в воздухе все это время."
+            l "Да."
+            "Я вижу, как его рука на веревке качелей сжимается."
+            k "Это он, да? Тот, кто заменил тебе отца?"
+            "Я опускаю голову, стараясь не думать о проницательности Кэмерона, о том, сколько у него накопилось вопросов ко мне."
+            "Но я решаюсь. Решаюсь на продолжение того разговора в Колесе. Он это заслужил. Заслужил узнать меня."
+            l "Да. Он... Я работала на него."
+            k "Что ты делала?"
+            "Он прекрасно знает ответ на этот вопрос. Кэмерон лишь хочет, чтоб я сама озвучила это, доверилась ему полностью."
+            l "Я делала ужасные вещи, Кэмерон. Торговала наркотиками, ломала чужие жизни. Ломала свою жизнь."
+            k "Почему ты сбежала от него?"
+            "Я не смотрю на него. Не могу."
+            l "Я хотела что-то изменить. Хотела жить для себя, найти дом."
+            k "Почему именно Сиэтл?"
+            "Я пожимаю плечами."
+            l "Не знаю. Думала, чем дальше, тем лучше."
+            "Перевожу взгляд на него. Он слушает меня внимательно."
+            l "Это глупо?"
+            "Этот вопрос кажется мне моим поражением. Смотри, вот она я, показываю тебе свою наивность и глупость."
+            k "Нет."
+            "Как же хочется сейчас прочитать твои мысли. Узнать, что ты на самом деле думаешь. Ты осуждаешь меня? Понимаешь?"
+            k "У тебя не было выбора."
+            "Я смеюсь и качаю головой."
+            play sound "laugh_loran.mp3"
+            l "У меня был выбор. Я лишь трусиха, которая ждала." #тупо ждун
+            k "Главное, что ты сделала его. Ты не осталась."
+            "Мы смотрим друг на друга. Я вижу, как на его лице мелькают тени от воды."
+            l "А ты?"
+            k "Что я?"
+            l "Почему ты здесь? Приезжаешь в этот дом, хранишь все эти вещи?"
+            k "Здесь все просто. Есть грязь, есть закон."
+            "Я смотрю на него, и его слова заставляют меня вспомнить мой кошмар пару ночей назад."
+            l "А та кассета? Это ведь не про закон."
+            "Кэмерон отводит взгляд и кладет руку на мою, из-за чего меня пробивает током."
+            k "Это напоминание о том, чем доверие может обернуться."
+            "Я перевожу взгляд на наши ладони."
+            l "Я не она."
+            k "Да, ты не она..."
+            "Он убирает руку, оставляя после себя холод."
+            "Я чувствую себя отверженной и стремлюсь сменить тему."
+            scene forest_kacheli with fade
+            $ ms_add_journal("forest_clearing")
+            show loran_2 at size, left with dissolve1
+            l "Кэмерон, это... то, что ты нашел, я..."
+            hide loran_2 with dissolve1
+            "Слова даются с трудом."
+            show loran_2 at size, left with dissolve1
+            l "Это правда не я. Я бы не..."
+            hide loran_2 with dissolve1
+            show k__1 at size, right with dissolve1
+            k "Лоран."
+            hide k__1 with dissolve1
+            "Я замолкаю, глядя на него."
+            show k__1 at size, right with dissolve1
+            k "Я тебе верю."
+            hide k__1 with dissolve1
+            "Я выдыхаю. Тяжелым облегчением камень на душе раскалывается."
+            show loran_2 at size, left with dissolve1
+            l "Почему? После всего, что я рассказала..."
+            hide loran_2 with dissolve1
+            show k__1 at size, right with dissolve1
+            k "Я не знаю, Лоран. Но я хочу верить."
+            k "Ты не представляешь, сколько дерьма я повидал на самом дне этой ямы. И там было много жестоких людей."
+            k "Но ты... не жестока. И больше не в ней. И я сделаю все, чтобы ты туда не вернулась."
+            hide k__1 with dissolve1
+            "В его голосе нет детектива Кэмерона Рида. Это голос Кэма. И это пугает больше всего."
+            "Я молчу, переваривая его слова. Внутри все бурлит, но это уже не хаос, а очищающая буря."
+            "Смотрю на него, и мой голос становится тихим и четким, без следов иронии или защиты."
+            show loran_2 at size, left with dissolve1
+            l "И что дальше?"
+            hide loran_2 with dissolve1
+            "Его взгляд смягчается. Он смотрит на озеро, а потом возвращается на меня."
+            show k__1 at size, right with dissolve1
+            k "Не знаю. Но я хочу выяснить это."
+            hide k__1 with dissolve1
+            "В этот момент с неба падает первая, тяжелая капля дождя. Она ударяет по щеке, как слеза."
+            "Еще одна."
+            "Я слышу резкий раскат грома."
+            play sound "rain_thunder.MP3"
+            "Сначала маленький, легкий дождик, но вслед за ним еще одна волна грома и ливень."
+            scene forest_kacheli_night with fade
+            "Мы срываемся с места, и Кэмерон хватает меня за руку."
+            play sound "laugh_loran2.mp3"
+            "Я сжимаю его в ответ, и теперь мы бежим вместе, как подростки. Мое лицо обрамляет веселая улыбка и я сама не замечаю, как начинаю смеяться."
+            scene road_forest_night with fade
+            "Мы останавливаемся под низким деревом, который немного скрывает нас от дождя."
+            "Кэмерон смотрит на меня, стирая со своего лица капли. И тут я вижу его улыбку. Не ухмылку, не злобный оскал, а улыбку. Искреннюю. Живую."
+            "И я сама подхожу к нему, обхватываю его лицо ладонями, встаю на носочки и целую его."
+            scene kam_kiss_rain with fade
+            "Его руки касаются моего лица и отвечают на поцелуй."
+            "И в этот момент я отвечаю себе на вопрос."
+            "Я хочу."
+            "Я хочу уехать отсюда с ним. Хочу начать новую жизнь."
+            "Мне плевать, как это будет. Плевать, если мы застрелим друг друга в порыве злости. Плевать, если он не хочет того же."
+            "Сейчас, промокшая до нитки, чувствуя его запах, касаясь его, чувствуя его губы, язык, я понимаю, что я хочу быть с ним."
+            "Я отрываюсь от его губ, подставляя лицо под дождь."
+            "Момент истины. Надежды."
+            scene road_forest_night with fade
+            show loran_1 at size, left with dissolve1
+            l "Кэмерон, когда все это закончится... мы могли бы..."
+            hide loran_1 with dissolve1
+            "Я не договариваю."
+            "В этот самый момент вижу вспышку."
 
-        scene memory27 with flashbulb
+            scene road_forest_night with flashbulb
+            play music "white_noice.MP3"
+            "Не свет. Звук. Оглушительный, рвущий барабанные перепонки."
+            "Я чувствую запах гари и бензина. Горячий пепел на языке."
+            show k__4 at size, right with dissolve1
+            k "Лоран?!"
+            hide k__4 with dissolve1
+            "Я хватаюсь за голову, падаю на колени. Грязь леденит кожу сквозь джинсы."
+            "Кэмерон хватает меня за руки, чтоб я не упала на землю."
+            show loran_4 at size, left with dissolve1
+            l "ХВАТИТ! ПРЕКРАТИ!"
+            hide loran_4 with dissolve1
+            "Шум. Слишком много шума. Крики, двигатель, голоса людей, мой собственный крик."
+            show loran_4 at size, left with dissolve1
+            l "Я НЕ ПОНИМАЮ!"
+            hide loran_4 with dissolve1
+            "Я чувствую, как Кэмерон хватает меня на руки, бежит. Но его прикосновение обжигает, оно — из другого мира. Мира, в котором мне нет места."
+            "Боль в голове заставляет меня вырывать себе волосы."
+            "Вспышка."
 
-        "Кабинет Грейва."
-        l "..и ты просто сдашь его им? А если бы на его месте была я?"
-        gr "Каждый сам за себя, малышка. В этом мире ты либо хищник, либо дичь."
-        "Ярость."
+            $ ms_set_inventory_blocked(True)
+            scene memory32 with flashbulb
 
-        scene memory28 with flashbulb
+            "Я вижу свои руки в крови."
+            "Вижу, как двигаю камень, копаю влажную грязь."
+            l "Что это? ЧТО ЭТО ТАКОЕ?"
+            "Вспышка."
 
-        "Я вижу, как моя рука хватает пачки денег из сейфа."
-        "И бегу. Бегу из его мира."
+            scene memory27 with flashbulb
 
-        scene memory29 with flashbulb
+            "Кабинет Грейва."
+            l "..и ты просто сдашь его им? А если бы на его месте была я?"
+            gr "Каждый сам за себя, малышка. В этом мире ты либо хищник, либо дичь."
+            "Ярость."
 
-        "Мои руки на руле машины."
-        "Удары по панели."
+            scene memory28 with flashbulb
 
-        scene memory30 with flashbulb
+            "Я вижу, как моя рука хватает пачки денег из сейфа."
+            "И бегу. Бегу из его мира."
 
-        "Сбитый заяц. Я помню это. Но что было потом?"
+            scene memory29 with flashbulb
 
-        scene memory31 with flashbulb
+            "Мои руки на руле машины."
+            "Удары по панели."
 
-        "Бегу. Лес."
-        "Новая пульсация в голове заставляет меня закричать."
-        k "Пожалуйста, подожди!"
-        "Его голос. Нужно держаться за него."
-        l "Я ХОЧУ, ЧТОБ ЭТО ЗАКОНЧИЛОСЬ!"
+            scene memory30 with flashbulb
 
-        scene memory33 with flashbulb
+            "Сбитый заяц. Я помню это. Но что было потом?"
 
-        "Я падаю, и в следующую секунду вижу знакомое лицо."
-        t "Он всего лишь хочет, чтоб ты вернулась! ТЫ ВЕРНЕШЬ ДЕНЬГИ И ПОЕДЕШЬ СО МНОЙ!"
-        "Таэнада..."
+            scene memory31 with flashbulb
 
-        scene memory38 with flashbulb
+            "Бегу. Лес."
+            "Новая пульсация в голове заставляет меня закричать."
+            k "Пожалуйста, подожди!"
+            "Его голос. Нужно держаться за него."
+            l "Я ХОЧУ, ЧТОБ ЭТО ЗАКОНЧИЛОСЬ!"
 
-        "Я в камере. Я говорю. С кем я говорю? Где Таэнада?"
-        "Я... одна?"
+            scene memory33 with flashbulb
 
-        scene memory39 with flashbulb
+            "Я падаю, и в следующую секунду вижу знакомое лицо."
+            t "Он всего лишь хочет, чтоб ты вернулась! ТЫ ВЕРНЕШЬ ДЕНЬГИ И ПОЕДЕШЬ СО МНОЙ!"
+            "Таэнада..."
 
-        "Бар. Мое отражение в грязном зеркале за полками. Оно искажено, дробится. Меняется."
-        "Черты становятся чужими. Узкий разрез глаз. Напряженные скулы. Ухмылка, которую я никогда бы себе не позволила. Это лицо Таэнада."
+            scene memory38 with flashbulb
 
-        scene memory40 with flashbulb
+            "Я в камере. Я говорю. С кем я говорю? Где Таэнада?"
+            "Я... одна?"
 
-        "Запах попкорна и сладкой ваты. Я на ярмарке. Вокруг проносятся лица людей."
-        "«Просто не говори обо мне никому»."
+            scene memory39 with flashbulb
 
-        scene memory35 with flashbulb
+            "Бар. Мое отражение в грязном зеркале за полками. Оно искажено, дробится. Меняется."
+            "Черты становятся чужими. Узкий разрез глаз. Напряженные скулы. Ухмылка, которую я никогда бы себе не позволила. Это лицо Таэнада."
 
-        "Новая вспышка ослепляет меня."
-        "Я чувствую вес ножа в своей ладони."
-        l "Я НЕ ВЕРНУСЬ ТУДА!"
-        "Это мой голос... Это..."
-        "И тогда пазл сходится."
-        "Микки Питтерсон. Тот, кого послал Грейв..."
-        "Его рот открывается в беззвучном крике, я лишь слышу скрежет стали о кость."
-        "Это была я. Я не просто украла деньги у Грейва."
-        "Я была тем монстром, которого искала."
-        "Вспышка."
+            scene memory40 with flashbulb
 
-        scene memory34 with flashbulb
+            "Запах попкорна и сладкой ваты. Я на ярмарке. Вокруг проносятся лица людей."
+            "«Просто не говори обо мне никому»."
 
-        "Холодная, тяжелая волна накатывает изнутри, выжимая воздух."
-        "Руки в крови. Я рою землю, закапывая туда нож и те самые, кровавые деньги Грейва."
-        "Я раскрываю глаза."
+            scene memory35 with flashbulb
 
-        scene cam_room_night with flashbulb
+            "Новая вспышка ослепляет меня."
+            "Я чувствую вес ножа в своей ладони."
+            l "Я НЕ ВЕРНУСЬ ТУДА!"
+            "Это мой голос... Это..."
+            "И тогда пазл сходится."
+            "Микки Питтерсон. Тот, кого послал Грейв..."
+            "Его рот открывается в беззвучном крике, я лишь слышу скрежет стали о кость."
+            "Это была я. Я не просто украла деньги у Грейва."
+            "Я была тем монстром, которого искала."
+            "Вспышка."
 
-        "Комната Кэмерона. Он около меня, испуганный, безжизненный, держит меня за голову."
-        show k__4 at size, right with dissolve1
-        k "Лоран, ты здесь? Что случилось?"
-        hide k__4 with dissolve1
-        "Я срываюсь с кровати. Каждый вздох давит на легкие."
-        show loran_black4 at halfsize, left with dissolve1
-        l "Мне... мне нужно уйти."
-        hide loran_black4 with dissolve1
-        "Мой голос звучит чужим эхом в собственной голове. Плоским. Мертвым."
-        show k__4 at size, right with dissolve1
-        k "Лоран, что происходит?"
-        hide k__4 with dissolve1
-        "Кэмерон приближается. Я вижу лишь тень от лезвия, падающую на его черты."
-        "Собственную тень."
-        show loran_black4 at halfsize, left with dissolve1
-        l "Нет! Кэмерон, отойди!"
-        hide loran_black4 with dissolve1
-        "Я отшатываюсь, выставляя руки, как щит. Не для своей защиты. Для его. Чтобы он не почувствовал ту дрожь невыносимой правды, что выжигает меня изнутри."
-        "Он замирает, медленно поднимая ладони в жесте капитуляции."
-        show k__1 at size, right with dissolve1
-        k "Я не причиню тебе вреда, Лоран."
-        hide k__1 with dissolve1
-        "Эти слова обжигают. Потому что он не знает."
-        "Он не знает меня."
-        "Я срываюсь с места. Выскальзываю за дверь, поворачиваю ключ."
-        "Щелчок замка звучит, как выстрел. Я запираю его там. В безопасности. От себя."
+            scene memory34 with flashbulb
 
-        scene road_forest_night with fade
+            "Холодная, тяжелая волна накатывает изнутри, выжимая воздух."
+            "Руки в крови. Я рою землю, закапывая туда нож и те самые, кровавые деньги Грейва."
+            "Я раскрываю глаза."
 
-        "Лес поглощает меня. Ветви хлещут по лицу, цепляются за кожу, как упреки. Я бегу, не чувствуя ног. Ноги — не мои. Руки — не мои. Это конечности автомата, ведомого проклятой памятью."
-        
-        show loran_blackr4 at size, left with dissolve1
-        l "”Здесь.”"
-        hide loran_blackr4 with dissolve1
-        "Старая сосна. Его корни, будто скрюченные пальцы, вцепились в склон."
-        "Под одним из них — камень."
-        "Я бросаюсь на колени. Земля ледяная, но я не чувствую холода. Лишь зуд под кожей."
-        "Впиваюсь ногтями в грунт, сдирая кожу."
-        "Я с рыком отодвигаю камень и вижу."
-        "Пачки денег. Размокшие, расползающиеся в руках. Они пахнут плесенью, гнилью и... медью. Кровью. Его кровью."
-        "Я сгребаю их в сторону."
-        "Пальцы натыкаются на что-то твердое. Холодное. Знакомое."
-        "Я замираю."
-        "И медленно, будто под водой, извлекаю его."
-        "Нож."
-        "Лезвие покрыто бурыми разводами. В пазухе рукояти — черная, засохшая грязь. Или не грязь."
-        scene memory36 with flashbulb
+            scene cam_room_night with flashbulb
 
-        "Толчок. Глухой звук, как удар по мокрому мясу. Широко раскрытые глаза Микки. Не боль. Шок."
+            "Комната Кэмерона. Он около меня, испуганный, безжизненный, держит меня за голову."
+            show k__4 at size, right with dissolve1
+            k "Лоран, ты здесь? Что случилось?"
+            hide k__4 with dissolve1
+            "Я срываюсь с кровати. Каждый вздох давит на легкие."
+            show loran_black4 at halfsize, left with dissolve1
+            l "Мне... мне нужно уйти."
+            hide loran_black4 with dissolve1
+            "Мой голос звучит чужим эхом в собственной голове. Плоским. Мертвым."
+            show k__4 at size, right with dissolve1
+            k "Лоран, что происходит?"
+            hide k__4 with dissolve1
+            "Кэмерон приближается. Я вижу лишь тень от лезвия, падающую на его черты."
+            "Собственную тень."
+            show loran_black4 at halfsize, left with dissolve1
+            l "Нет! Кэмерон, отойди!"
+            hide loran_black4 with dissolve1
+            "Я отшатываюсь, выставляя руки, как щит. Не для своей защиты. Для его. Чтобы он не почувствовал ту дрожь невыносимой правды, что выжигает меня изнутри."
+            "Он замирает, медленно поднимая ладони в жесте капитуляции."
+            show k__1 at size, right with dissolve1
+            k "Я не причиню тебе вреда, Лоран."
+            hide k__1 with dissolve1
+            "Эти слова обжигают. Потому что он не знает."
+            "Он не знает меня."
+            "Я срываюсь с места. Выскальзываю за дверь, поворачиваю ключ."
+            "Щелчок замка звучит, как выстрел. Я запираю его там. В безопасности. От себя."
 
-        scene memory37 with flashbulb
+            scene road_forest_night with fade
 
-        "Хриплый, захлебывающийся крик старухи. Плевок крови на мою руку. Горячий. Липкий."
-        "Ее пальцы, царапающие мое запястье. Слабые. Беспомощные."
-        "Я не просто вспоминаю. Я чувствую. Запах ее страха. Вес его тела, уходящего в небытие на моих руках."
+            "Лес поглощает меня. Ветви хлещут по лицу, цепляются за кожу, как упреки. Я бегу, не чувствуя ног. Ноги — не мои. Руки — не мои. Это конечности автомата, ведомого проклятой памятью."
+            
+            show loran_blackr4 at size, left with dissolve1
+            l "”Здесь.”"
+            hide loran_blackr4 with dissolve1
+            "Старая сосна. Его корни, будто скрюченные пальцы, вцепились в склон."
+            "Под одним из них — камень."
+            "Я бросаюсь на колени. Земля ледяная, но я не чувствую холода. Лишь зуд под кожей."
+            "Впиваюсь ногтями в грунт, сдирая кожу."
+            "Я с рыком отодвигаю камень и вижу."
+            "Пачки денег. Размокшие, расползающиеся в руках. Они пахнут плесенью, гнилью и... медью. Кровью. Его кровью."
+            "Я сгребаю их в сторону."
+            "Пальцы натыкаются на что-то твердое. Холодное. Знакомое."
+            "Я замираю."
+            "И медленно, будто под водой, извлекаю его."
+            "Нож."
+            "Лезвие покрыто бурыми разводами. В пазухе рукояти — черная, засохшая грязь. Или не грязь."
+            scene memory36 with flashbulb
 
-        scene road_forest_night with flashbulb
+            "Толчок. Глухой звук, как удар по мокрому мясу. Широко раскрытые глаза Микки. Не боль. Шок."
 
-        "И тогда, держа в руках орудие своих преступлений, я наконец слышу ту самую, окончательную правду, что все это время шептало мое подсознание:"
-        
-        show loran_blackr4 at size, left with dissolve1
-        l "”Я не жертва. Я — монстр.”"
-        hide loran_blackr4 with dissolve1
-        "Сзади раздается хруст ветки. Тяжелые, размеренные шаги."
-        "Я не оборачиваюсь. Я не могу позволить ему увидеть мое лицо сейчас."
-        "Я просто сижу на коленях в грязи, сжимая в окровавленных пальцах нож."
-        "По моим щекам катятся слезы. Они горячие, как расплавленное олово, и оставляют на коже ощущение ожога. Каждая — это капля распадающейся души."
-        "Я слышу, как он отходит назад. И только тогда поворачиваю голову к нему."
-        
-        show loran_blackr4 at size, left with dissolve1
-        l "Это была я..."
-        hide loran_blackr4 with dissolve1
-        "Мой голос — хриплый шепот, едва слышный над шелестом листьев."
-        show loran_blackr4 at size, left with dissolve1
-        l "Я... я убила его."
-        hide loran_blackr4 with dissolve1
-        "Лицо Кэмерона — это маска, из которой ушла жизнь. Ни гнева, ни отвращения. Лишь абсолютный, леденящий ужас и такое глубокое непонимание, будто перед ним разверзлась сама бездна."
-        "Он медленно опускается на поваленное бревно неподалеку."
-        "Его руки, эти сильные, уверенные руки детектива, поднимаются и впиваются в волосы, сжимая, будто он пытается вырвать из черепа только что услышанное."
-        "Я поднимаюсь, плетусь, как призрак, и опускаюсь перед ним на колени, в грязь."
-        "Мои ледяные, дрожащие пальцы находят его холодные, неподвижные руки."
-        scene brevno with fade
-        l "Я... я не помнила этого, Кэмерон!"
-        "Голос срывается в истеричном полушепоте."
-        l "Это не могла быть я! Это... я... я сплю."
-        l "Я сплю все это время!"
-        "Я вцепляюсь в его руки, трясу их, пытаясь достучаться, вернуть того человека, что целовал меня под дождем."
-        l "Кэмерон... посмотри на меня! Прошу тебя, посмотри на меня!"
-        "Но он не смотрит. Он не отстраняется. Не отталкивает. Он просто... молчит."
-        "И в этом молчании — громче любого крика — звучит хруст ломающихся крыльев той хрупкой, нелепой надежды, что мы успели поселить друг в друге."
-        l "Умоляю, Кэми!"
-        "Это имя вырывается у меня, как последняя капля надежды."
-        l "Посмотри на меня! Прошу тебя!"
-        l "ПОГОВОРИ СО МНОЙ!"
-        "Я уже не сдерживаю слезы. Они бегут ручьем, я вся дрожу от холода, от того, что промокла до нитки."
-        "Зубы стучат."
-        l "Пожалуйста..."
-        "Моя голова в изнеможении падает ему на колени. Чувствую жесткую ткань его брюк, холодок кожи сквозь нее. Я прижимаюсь к ним лбом."
-        l "Скажи хоть что-нибудь..."
-        scene road_forest_night with fade
-        "Шепот почти неслышен."
-        "И в этой тишине, в этой ледяной пустоте, приходит странное, мертвенное спокойствие."
-        "Принятие."
-        show k__1 at size, right with dissolve1
-        k "Теперь."
-        hide k__1 with dissolve1
-        "Его голос сухой и безжизненный, лишенный всякой интонации."
-        "Я резко поднимаю голову, задираю к нему мокрое лицо."
-        show k__1 at size, right with dissolve1
-        k "Я даю тебе выбор."
-        hide k__1 with dissolve1
-        "В его глазах пустота."
-        "Та самая, что манила меня с самого начала, когда наши взгляды впервые скрестились в немом поединке."
-        "То самое шипение под маской вежливости, яд, замерший на кончиках языков, готовый вырваться в любой момент."
-        show k__1 at size, right with dissolve1
-        k "Ты уезжаешь. Забираешь мою машину и исчезаешь, чтоб я больше никогда о тебе не слышал."
-        k "Я закрою это дело."
-        hide k__1 with dissolve1
-        "Он протягивает ключи."
-        "Жертва, разрывающая его на части. Мужчину, который позволяет на миг забыть о правилах."
-        show k__1 at size, right with dissolve1
-        k "Либо... ты сдаешься добровольно."
-        hide k__1 with dissolve1
-        "Я смотрю на ключи в его руке, потом на нож в своей."
-        "Два оружия в нашем смертельном танце."
-        show loran_blackr4 at size, left with dissolve1
-        l "Я не могу."
-        hide loran_blackr4 with dissolve1
-        "Я выдыхаю это, закрывая его руку с ключами своей холодной ладонью."
-        show loran_blackr4 at size, left with dissolve1
-        l "Я не смогу жить с этим. Во мне... во мне что-то сломалось."
-        hide loran_blackr4 with dissolve1
-        "Ищу в его пустых глазах отсвет той игры, что вела нас все это время. Но остается лишь тишина после последнего удара."
-        show loran_blackr4 at size, left with dissolve1
-        l "Ты не заслужил это."
-        hide loran_blackr4 with dissolve1
-        "Шепчу, отпуская его руку."
-        "Я не могу позволить ему сгореть в моем огне."
-        "Не могу быть той, кто окончательно убьет в нем того, кто рискнул подпустить змею к своему сердцу."
-        "Не позволю разрушить свою карьеру."
-        "Кэмерон медленно кивает. Один раз. И в этом кивке нет ни прощения, ни ненависти."
-        "Лишь ход, ставящий шах и мат в нашей общей игре."
-        scene black with fade
-        pause
-        scene kam_psycho with fade
-        "Я сижу за столом в психбольнице."
-        "Стол прикручен к полу. Как и я."
-        "Время здесь потеряло линейность. Оно сгустилось в комки между уколами. Растягивается в липкую паутину между приемами пищи."
-        "Но снег за окном — настоящий."
-        "Он падает ровным саваном, застилая решетку, и это напоминает, что с тех пор прошло достаточно. Достаточно для того, чтобы внешний мир успел переродиться, пока мой внутренний сгнил заживо."
-        "Последнее, что я помню — суд. Свет был слишком ярким, а голоса — приглушенными, будто доносились из-под толстого слоя воды."
-        scene judge with fade
-        "Я стояла и говорила слова, которые должны были означать «вина». Но для меня они значили лишь одно: конец."
-        "Адвокат, нанятый Кэмероном — последний подарок, последний гвоздь в крышку нашего общего гроба — сумел убедить их, что я невменяема."
-        "Что во мне сидит чужеродное существо, которое нужно изолировать и изучать. Они не поняли, что чудовище — это и есть я. Единственная, настоящая я."
-        scene kam_psycho with fade
-        "Ирония в том — что я добралась до Сиэтла. Как и хотела. Но океан... я не вижу."
-        "Сроки нахождения здесь мне не говорят."
-        "Но мне и не нужно это."
-        "Это мой личный ад. И я этого заслуживаю."
-        "Моя память давно начала милосердную работу палача."
-        "Она стирает лица, и это хуже всего."
-        "Поэтому я веду свою войну."
-        "По ночам, уткнувшись лицом в потолок, я шепчу их имена."
-        "«Микки Питтерсон... Глэдис Хэмсон...» — как заклинание, не дающее мне спать."
-        "Я сжимаю веки, впиваясь ногтями в ладони, заставляя память выдать хоть что-то."
-        "Собираю их образы по крупицам, словно выцветшие фотографии в альбоме моей вины. Я должна помнить каждую черту. Каждую морщинку. Каждую деталь, что делает их людьми, а не просто двумя записями в уголовном деле."
-        "Потому что если я забуду их лица — я забуду, что сделала. Забуду, чью жизнь оборвала."
-        "И тогда мое существование здесь потеряет последний смысл. Я буду держаться за боль, пока не истеку кровью из-под век. Пока мое горло не разорвется от шепота их имен."
-        "Краем глаза я замечаю движение. Фигура опускается за стол, напротив меня."
-        "Я поднимаю глаза и вижу Кэмерона."
-        show k_1 at size, right with dissolve1
-        pause
-        hide k_1 with dissolve1
-        "На секунду мое сердце замирает. Старая вина, острая и колющая, впивается в горло."
-        "Что-то ледяное внутри начинает таять. Тревога отступает. На миг."
-        show loranc_5 at size, left with dissolve1
-        l "Если ты будешь приходить так часто, это будет не заточением."
-        hide loranc_5 with dissolve1
-        "Моя тюрьма была не в стенах, а в моем одиночестве и самоистязании. Его визиты и поддержка ломают эти внутренние стены. Лечение становится не наказанием, а путем к себе."
-        show k_1 at size, right with dissolve1
-        k "Это не заточение. Это твое лечение, Лоран."
-        hide k_1 with dissolve1
-        "И тогда его рука касается моей. Успокаивающе и нежно."
-        scene cam_end3 with fade
-        "Я смотрю на наши руки."
-        "Он не ждет мгновенного исцеления. Он просто сидит здесь, и своим молчаливым присутствием говорит то, чего не выразить словами: «Я видел твое падение. И я все еще здесь»."
-        "За окном медленно падает снег, даря иллюзию чистоты."
-        "Возможно, когда-нибудь он сможет укрыть и раны в моей душе."
-        "Я закрываю глаза и переплетаю наши пальцы, чувствуя новый покой, рожденный не из забвения, а из принятия."
-        "И понимаю: это наша необходимость очиститься от боли и вины, чтобы продолжать жить."
-        "Ведь все змеи когда-нибудь сбрасывают кожу. Даже гремучие."
+            scene memory37 with flashbulb
+
+            "Хриплый, захлебывающийся крик старухи. Плевок крови на мою руку. Горячий. Липкий."
+            "Ее пальцы, царапающие мое запястье. Слабые. Беспомощные."
+            "Я не просто вспоминаю. Я чувствую. Запах ее страха. Вес его тела, уходящего в небытие на моих руках."
+
+            scene road_forest_night with flashbulb
+
+            "И тогда, держа в руках орудие своих преступлений, я наконец слышу ту самую, окончательную правду, что все это время шептало мое подсознание:"
+            
+            show loran_blackr4 at size, left with dissolve1
+            l "”Я не жертва. Я — монстр.”"
+            hide loran_blackr4 with dissolve1
+            "Сзади раздается хруст ветки. Тяжелые, размеренные шаги."
+            "Я не оборачиваюсь. Я не могу позволить ему увидеть мое лицо сейчас."
+            "Я просто сижу на коленях в грязи, сжимая в окровавленных пальцах нож."
+            "По моим щекам катятся слезы. Они горячие, как расплавленное олово, и оставляют на коже ощущение ожога. Каждая — это капля распадающейся души."
+            "Я слышу, как он отходит назад. И только тогда поворачиваю голову к нему."
+            
+            show loran_blackr4 at size, left with dissolve1
+            l "Это была я..."
+            hide loran_blackr4 with dissolve1
+            "Мой голос — хриплый шепот, едва слышный над шелестом листьев."
+            show loran_blackr4 at size, left with dissolve1
+            l "Я... я убила его."
+            hide loran_blackr4 with dissolve1
+            "Лицо Кэмерона — это маска, из которой ушла жизнь. Ни гнева, ни отвращения. Лишь абсолютный, леденящий ужас и такое глубокое непонимание, будто перед ним разверзлась сама бездна."
+            "Он медленно опускается на поваленное бревно неподалеку."
+            "Его руки, эти сильные, уверенные руки детектива, поднимаются и впиваются в волосы, сжимая, будто он пытается вырвать из черепа только что услышанное."
+            "Я поднимаюсь, плетусь, как призрак, и опускаюсь перед ним на колени, в грязь."
+            "Мои ледяные, дрожащие пальцы находят его холодные, неподвижные руки."
+            scene brevno with fade
+            l "Я... я не помнила этого, Кэмерон!"
+            "Голос срывается в истеричном полушепоте."
+            l "Это не могла быть я! Это... я... я сплю."
+            l "Я сплю все это время!"
+            "Я вцепляюсь в его руки, трясу их, пытаясь достучаться, вернуть того человека, что целовал меня под дождем."
+            l "Кэмерон... посмотри на меня! Прошу тебя, посмотри на меня!"
+            "Но он не смотрит. Он не отстраняется. Не отталкивает. Он просто... молчит."
+            "И в этом молчании — громче любого крика — звучит хруст ломающихся крыльев той хрупкой, нелепой надежды, что мы успели поселить друг в друге."
+            l "Умоляю, Кэми!"
+            "Это имя вырывается у меня, как последняя капля надежды."
+            l "Посмотри на меня! Прошу тебя!"
+            l "ПОГОВОРИ СО МНОЙ!"
+            "Я уже не сдерживаю слезы. Они бегут ручьем, я вся дрожу от холода, от того, что промокла до нитки."
+            "Зубы стучат."
+            l "Пожалуйста..."
+            "Моя голова в изнеможении падает ему на колени. Чувствую жесткую ткань его брюк, холодок кожи сквозь нее. Я прижимаюсь к ним лбом."
+            l "Скажи хоть что-нибудь..."
+            scene road_forest_night with fade
+            "Шепот почти неслышен."
+            "И в этой тишине, в этой ледяной пустоте, приходит странное, мертвенное спокойствие."
+            "Принятие."
+            show k__1 at size, right with dissolve1
+            k "Теперь."
+            hide k__1 with dissolve1
+            "Его голос сухой и безжизненный, лишенный всякой интонации."
+            "Я резко поднимаю голову, задираю к нему мокрое лицо."
+            show k__1 at size, right with dissolve1
+            k "Я даю тебе выбор."
+            hide k__1 with dissolve1
+            "В его глазах пустота."
+            "Та самая, что манила меня с самого начала, когда наши взгляды впервые скрестились в немом поединке."
+            "То самое шипение под маской вежливости, яд, замерший на кончиках языков, готовый вырваться в любой момент."
+            show k__1 at size, right with dissolve1
+            k "Ты уезжаешь. Забираешь мою машину и исчезаешь, чтоб я больше никогда о тебе не слышал."
+            k "Я закрою это дело."
+            hide k__1 with dissolve1
+            "Он протягивает ключи."
+            "Жертва, разрывающая его на части. Мужчину, который позволяет на миг забыть о правилах."
+            show k__1 at size, right with dissolve1
+            k "Либо... ты сдаешься добровольно."
+            hide k__1 with dissolve1
+            "Я смотрю на ключи в его руке, потом на нож в своей."
+            "Два оружия в нашем смертельном танце."
+            show loran_blackr4 at size, left with dissolve1
+            l "Я не могу."
+            hide loran_blackr4 with dissolve1
+            "Я выдыхаю это, закрывая его руку с ключами своей холодной ладонью."
+            show loran_blackr4 at size, left with dissolve1
+            l "Я не смогу жить с этим. Во мне... во мне что-то сломалось."
+            hide loran_blackr4 with dissolve1
+            "Ищу в его пустых глазах отсвет той игры, что вела нас все это время. Но остается лишь тишина после последнего удара."
+            show loran_blackr4 at size, left with dissolve1
+            l "Ты не заслужил это."
+            hide loran_blackr4 with dissolve1
+            "Шепчу, отпуская его руку."
+            "Я не могу позволить ему сгореть в моем огне."
+            "Не могу быть той, кто окончательно убьет в нем того, кто рискнул подпустить змею к своему сердцу."
+            "Не позволю разрушить свою карьеру."
+            "Кэмерон медленно кивает. Один раз. И в этом кивке нет ни прощения, ни ненависти."
+            "Лишь ход, ставящий шах и мат в нашей общей игре."
+            scene black with fade
+            pause
+            scene kam_psycho with fade
+            "Я сижу за столом в психбольнице."
+            "Стол прикручен к полу. Как и я."
+            "Время здесь потеряло линейность. Оно сгустилось в комки между уколами. Растягивается в липкую паутину между приемами пищи."
+            "Но снег за окном — настоящий."
+            "Он падает ровным саваном, застилая решетку, и это напоминает, что с тех пор прошло достаточно. Достаточно для того, чтобы внешний мир успел переродиться, пока мой внутренний сгнил заживо."
+            "Последнее, что я помню — суд. Свет был слишком ярким, а голоса — приглушенными, будто доносились из-под толстого слоя воды."
+            scene judge with fade
+            "Я стояла и говорила слова, которые должны были означать «вина». Но для меня они значили лишь одно: конец."
+            "Адвокат, нанятый Кэмероном — последний подарок, последний гвоздь в крышку нашего общего гроба — сумел убедить их, что я невменяема."
+            "Что во мне сидит чужеродное существо, которое нужно изолировать и изучать. Они не поняли, что чудовище — это и есть я. Единственная, настоящая я."
+            scene kam_psycho with fade
+            "Ирония в том — что я добралась до Сиэтла. Как и хотела. Но океан... я не вижу."
+            "Сроки нахождения здесь мне не говорят."
+            "Но мне и не нужно это."
+            "Это мой личный ад. И я этого заслуживаю."
+            "Моя память давно начала милосердную работу палача."
+            "Она стирает лица, и это хуже всего."
+            "Поэтому я веду свою войну."
+            "По ночам, уткнувшись лицом в потолок, я шепчу их имена."
+            "«Микки Питтерсон... Глэдис Хэмсон...» — как заклинание, не дающее мне спать."
+            "Я сжимаю веки, впиваясь ногтями в ладони, заставляя память выдать хоть что-то."
+            "Собираю их образы по крупицам, словно выцветшие фотографии в альбоме моей вины. Я должна помнить каждую черту. Каждую морщинку. Каждую деталь, что делает их людьми, а не просто двумя записями в уголовном деле."
+            "Потому что если я забуду их лица — я забуду, что сделала. Забуду, чью жизнь оборвала."
+            "И тогда мое существование здесь потеряет последний смысл. Я буду держаться за боль, пока не истеку кровью из-под век. Пока мое горло не разорвется от шепота их имен."
+            "Краем глаза я замечаю движение. Фигура опускается за стол, напротив меня."
+            "Я поднимаю глаза и вижу Кэмерона."
+            show k_1 at size, right with dissolve1
+            pause
+            hide k_1 with dissolve1
+            "На секунду мое сердце замирает. Старая вина, острая и колющая, впивается в горло."
+            "Что-то ледяное внутри начинает таять. Тревога отступает. На миг."
+            show loranc_5 at size, left with dissolve1
+            l "Если ты будешь приходить так часто, это будет не заточением."
+            hide loranc_5 with dissolve1
+            "Моя тюрьма была не в стенах, а в моем одиночестве и самоистязании. Его визиты и поддержка ломают эти внутренние стены. Лечение становится не наказанием, а путем к себе."
+            show k_1 at size, right with dissolve1
+            k "Это не заточение. Это твое лечение, Лоран."
+            hide k_1 with dissolve1
+            "И тогда его рука касается моей. Успокаивающе и нежно."
+            scene cam_end3 with fade
+            "Я смотрю на наши руки."
+            "Он не ждет мгновенного исцеления. Он просто сидит здесь, и своим молчаливым присутствием говорит то, чего не выразить словами: «Я видел твое падение. И я все еще здесь»."
+            "За окном медленно падает снег, даря иллюзию чистоты."
+            "Возможно, когда-нибудь он сможет укрыть и раны в моей душе."
+            "Я закрываю глаза и переплетаю наши пальцы, чувствуя новый покой, рожденный не из забвения, а из принятия."
+            "И понимаю: это наша необходимость очиститься от боли и вины, чтобы продолжать жить."
+            "Ведь все змеи когда-нибудь сбрасывают кожу. Даже гремучие."
 
 
     elif all_known == 1 and kamer == 7 and evil > 0 and end_kamer == 1:
@@ -23292,7 +23300,7 @@ label halloween_people_menu:
                     hide l_dracula1 with dissolve1
 
                     show l_dracula1 at size, left with dissolve1
-                    l "”Ахуеть. Этот идиот вообще понимает, что делает?”"
+                    l "”Охуеть. Этот идиот вообще понимает, что делает?”"
                     hide l_dracula1 with dissolve1
 
                     show l_dracula1 at size, left with dissolve1
