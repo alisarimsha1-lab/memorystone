@@ -15296,14 +15296,84 @@ label start:
 
         "Я прикуриваю, на несколько секунд задерживая огонек у лица."
 
+        scene kitchen_lo with dissolve1
+
+        "Я сидела на стуле, болтая ногами. Каблуки время от времени задевали ножку стола."
+
+        "Бабушка с дедушкой стояли напротив родителей. Они приехали забрать меня. Но, похоже, все снова шло не по плану."
+
+        show ll1__1 at size, left with dissolve1
+        pause
+        hide ll1__1 with dissolve1
+
+        show batya_lo2 at size, right with dissolve1
+        dad "Никуда она не поедет! Вы вообще охренели?!"
+        hide batya_lo2 with dissolve1
+
+        show mom_lo2 at size, right with dissolve1
+        mom "Да забирайте уже свои вещи и проваливайте! Это моя дочь!"
+        hide mom_lo2 with dissolve1
+
+        "Бабушка что-то ответила, но отец перебил её."
+
+        show batya_lo2 at size, right with dissolve1
+        dad "Я сказал, нет! Вы мне тут еще указывать будете? В собственном доме?!"
+        hide batya_lo2 with dissolve1
+
+        show mom_lo2 at size, right with dissolve1
+        mom "Вы че совсем? Сначала ребенка у меня отнять, а потом что? Совсем меня за человека не считать?"
+        hide mom_lo2 with dissolve1
+
+        "Мама говорила громко и сбивчиво. От нее тянуло спиртным. Отец нервно ходил по комнате, то и дело повышая голос."
+        show gramo at size, right with dissolve1
+        "   Бабуля" "Лоран должна жить в нормальных условиях! Мы не оставим ее здесь!"
+        hide gramo with dissolve1
+        show grafa at size, right with dissolve1
+        "   Дедуля" "Во что она превратится рядом с такими как вы?!"
+        hide grafa with dissolve1
+
+        "Дедушка не отступал. Бабушка стояла рядом с ним, стараясь не сорваться на крик."
+
+        show ll1__2 at size, left with dissolve1
+        pause
+        hide ll1__2 with dissolve1
+
+        "Я продолжала качать ногами, будто меня здесь вообще не было."
+
+        if evil > 0
+            "Мне хотелось, чтобы дедушка ударил отца. Хотя бы раз. Чтобы тот наконец заткнулся."
+
+            "Я знала, что так думать нельзя. Бабушка учила меня милосердию, прощению, говорила, что нельзя желать зла даже тем, кто причинил его тебе."
+
+            "Но я не хотела быть милосердной. Не к ним."
+
+            "Пусть хоть кто-нибудь сделает им так же больно, как они делали мне."
+        else:
+            "Бабушка всегда говорила, что Бог не оставляет людей, даже когда они сами сбиваются с пути."
+
+            "Я смотрела на маму и папу и пыталась вспомнить, какими они были раньше. Были ли они когда-нибудь другими? Могли ли они перестать пить, кричать и ругаться?"
+
+            "Мне не хотелось, чтобы Бог их наказал. Я просто хотела, чтобы Он помог им стать нормальными. Но ещё больше я хотела уехать с бабушкой и дедушкой."
+
+            "Наверное, это не противоречило милосердию. Ведь я не желала им зла. Я просто больше не хотела жить с ними."
+        
+        show batya_lo2 at size, right with dissolve1
+        dad "Да вы знаете кого я могу на вас натравить?!"
+        hide batya_lo2 with dissolve1
+        show grafa at size, right with dissolve1
+        "   Дедуля" "Натрави! Посмотрим чем закончится!"
+        hide grafa with dissolve1
+        show mom_lo2 at size, right with dissolve1
+        mom "Ушли нахрен с моего дома! ЛОРА, ЖИВО В КОМНАТУ!"
+        hide mom_lo2 with dissolve1
+
+        "Я перестала болтать ногами."
+
+        "Кажется, сейчас опять ничего не получится."
+
         scene besedka4 with dissolve1
 
-        l "Родители были против. Говорили, что у нас все нормально."
-        l "В основном мать."
-
-        "Я делаю затяжку."
-
-        l "Она ведь не всегда была такой. До того, как встретила моего отца, все было иначе. Потом она почему-то решила, что сможет его изменить. Убеждала бабушку с дедушкой, что он ради нее бросит все это."
+        l "Мать ведь не всегда была такой. До того, как встретила моего отца, все было иначе. Потом она почему-то решила, что сможет его изменить. Убеждала бабушку с дедушкой, что он ради нее бросит все это."
 
         l "А в итоге получилось наоборот. Он сам втянул ее в свои дела."
 
@@ -15417,6 +15487,8 @@ label start:
         l "Это единственное, что у меня осталось."
         hide l_dracula4 with dissolve1
 
+        scene besedka5 with dissolve1
+
         "Рука Кэмерона по-прежнему лежит поверх моей. Некоторое время он молчит."
 
         "Я смотрю на наши руки. Его большой палец едва заметно движется по моей ладони."
@@ -15457,17 +15529,94 @@ label start:
 
         kparty "Однажды мы с Робертом дежурили возле одного из таких участков. Получили информацию об автомобиле, который видели неподалеку."
 
-        kparty "Когда он появился снова, я решил, что нельзя упускать возможность. Роберт предложил дождаться подкрепления. У нас не было достаточных оснований останавливать водителя."
+        scene parking1987 with fade
+        "Дождь барабанит по асфальту. Мы с Робертом стоим возле полицейской машины, курим и наблюдаем за дорогой."
 
-        "Кэмерон опускает взгляд."
+        show k_young at size, left with dissolve1
+        kparty "Кеппел и Рейхерт уже вернулись из Флориды?"
+        hide k_young with dissolve1
 
-        kparty "Я настоял на своем."
+        show robert at size, right with dissolve1
+        robert "Да. Ездили разговаривать с Тедом Банди."
+        hide robert with dissolve1
 
-        pause 0.5
+        show k_young at size, left with dissolve1
+        kparty "Приятная компания."
+        hide k_young with dissolve1
 
-        kparty "Сел за руль и поехал за ним. Роберт, разумеется, не собирался оставлять меня одного."
+        show robert at size, right with dissolve1
+        robert "Говорят, он поделился кое-какими соображениями."
+        hide robert with dissolve1
 
-        "Я замечаю, как немного меняется его лицо."
+        show k_young at size, left with dissolve1
+        kparty "Например?"
+        hide k_young with dissolve1
+
+        show robert at size, right with dissolve1
+        robert "Считает, что убийца может возвращаться туда, где оставлял тела. Возможно, следит за этими местами."
+        hide robert with dissolve1
+
+        show k_young at size, left with dissolve1
+        kparty "Когда меня впервые включили в группу, я думал, что это невероятное везение. Десятки детективов, огромное расследование. И я среди них."
+        hide k_young with dissolve1
+
+        show robert at size, right with dissolve1
+        robert "Уже жалеешь, Рид?"
+        hide robert with dissolve1
+
+        show k_young at size, left with dissolve1
+        kparty "Ничуть."
+        hide k_young with dissolve1
+
+        "Я собираюсь затянуться снова, когда замечаю фары на дороге."
+
+        show k_young at size, left with dissolve1
+        kparty "Подожди."
+        hide k_young with dissolve1
+
+        "Я приглядываюсь к приближающейся машине. Темный кузов, знакомый силуэт."
+
+        show k_young at size, left with dissolve1
+        kparty "Кажется, это он."
+        hide k_young with dissolve1
+
+        show robert at size, right with dissolve1
+        robert "Не торопись. Мы не уверены."
+        hide robert with dissolve1
+
+        "Машина проезжает мимо, и я уже тянусь за ключами."
+
+        show robert at size, right with dissolve1
+        robert "Рид, даже не думай."
+        hide robert with dissolve1
+
+        show k_young at size, left with dissolve1
+        kparty "Мы можем хотя бы посмотреть, куда он направится."
+        hide k_young with dissolve1
+
+        show robert at size, right with dissolve1
+        robert "Нет. Ждем подкрепление. У нас недостаточно оснований останавливать водителя."
+        hide robert with dissolve1
+
+        "Я бросаю окурок под ноги и открываю водительскую дверь."
+
+        show k_young at size, left with dissolve1
+        kparty "Пока они приедут, мы его потеряем."
+        hide k_young with dissolve1
+
+        show robert at size, right with dissolve1
+        robert "Ты невозможен, Рид."
+        hide robert with dissolve1
+
+        "Я завожу двигатель. Роберт смотрит на меня несколько секунд, затем выругивается и обходит машину."
+
+        "Он все-таки садится на пассажирское место."
+
+        "Я включаю фары. Впереди автомобиль уже скрывается за поворотом."
+
+        "Вдавливаю педаль газа, и мы выезжаем с парковки следом за ним."
+
+        scene besedka5 with dissolve1
 
         kparty "Дорога была мокрой. Я торопился. Слишком сильно."
 
@@ -15569,11 +15718,11 @@ label start:
 
         kparty "Не всегда это идет на пользу."
 
-        "Он опускает глаза на наши руки."
-
-        l "Рада познакомиться, Кэмерон."
-
         scene besedka with dissolve1
+
+        show l_dracula5 at size, left with dissolve1
+        l "Рада познакомиться, Кэмерон."
+        hide l_dracula5 with dissolve1
 
         show k_hell5 at size, right with dissolve1
         kparty "Взаимно, Лоран."
