@@ -19,7 +19,12 @@ define fortune = Character('   Гадалка', color="#ffffff")
 define viki = Character('   Вики', color="#ffffff")
 define john = Character('   Джон', color="#ffffff")
 define kparty = Character('   Кэмерон', color="#ffffff")
+truth_or_drink1
 
+
+image truth_or_drink1 = Transform("truth_or_drink1.jpg", size=(config.screen_width, config.screen_height))
+image truth_or_drink2 = Transform("truth_or_drink2.jpg", size=(config.screen_width, config.screen_height))
+image truth_or_drink3 = Transform("truth_or_drink3.jpg", size=(config.screen_width, config.screen_height))
 image hell_food = Transform("hell_food.jpg", size=(config.screen_width, config.screen_height))
 image bathroom_grave = Transform("bathroom_grave.png", size=(config.screen_width, config.screen_height))
 image broken_arm = Transform("broken_arm.png", size=(config.screen_width, config.screen_height))
@@ -23198,7 +23203,7 @@ label halloween_people_menu:
 
 label hell_truth_or_drink:
 
-    scene hell_house_living2 with dissolve
+    scene hell_house_living2 with fade
 
     show ulia_hell5 at size, right with dissolve1
     "    Джулия" "Кажется, началось."
@@ -23230,7 +23235,6 @@ label hell_truth_or_drink:
     "Между собой и Кэмероном."
     "Я замечаю, что места вокруг хватает, задерживаюсь, но все-таки сажусь."
     "Наши с Кэмероном руки оказываются на диване почти рядом. Я делаю вид, что не замечаю."
-
     show ulia_hell at size, right with dissolve1
     "    Джулия" "Итак, играем в «Правду или выпивку». Задаешь вопрос — человек либо отвечает, либо пьет. Не хочешь отвечать — никто не пристает."
     "    Джулия" "Играть с полицией мне всегда страшно."
@@ -23290,31 +23294,19 @@ label hell_truth_or_drink:
     hide m1_hell5 with dissolve1
 
     "Джон усмехается. Несколько человек за столом тоже смеются."
+    scene truth_or_drink1 with fade
 
-    show m1_hell5 at size, right with dissolve1
     viki "Теперь моя очередь. Мэллон."
-    hide m1_hell5 with dissolve1
 
-    show m21_hell5 at size, right with dissolve1
     m2 "О черт. Как будто мы в участке мало общаемся."
-    hide m21_hell5 with dissolve1
 
-    show m1_hell5 at size, right with dissolve1
     viki "Что за женщина на фотографии у тебя в шкафчике?"
-    hide m1_hell5 with dissolve1
-
     "Мэллон смотрит на Вики, потом поднимает стакан и выпивает."
 
-    show l_dracula7 at size, left with dissolve1
     l "”Ого. Даже не попытался отшутиться.”"
-    hide l_dracula7 with dissolve1
-
-    show m21_hell at size, right with dissolve1
     m2 "Моя очередь. Рид, чего ты боишься?"
-    hide m21_hell with dissolve1
-
+    scene hell_house_living2 with fade
     "Кэмерон крутит стакан в пальцах. Некоторое время смотрит на него, прежде чем ответить."
-
     show k_hell4 at size, right with dissolve1
     kparty "Что однажды стану таким, как люди, которых всю жизнь презирал. И не замечу, когда это случится."
     kparty "И что однажды проснусь в сорок лет, а позвонить будет некому."
@@ -23661,9 +23653,9 @@ label hell_truth_or_drink:
     show l_dracula5 at size, left with dissolve1
     l "Возможно. Но это все равно лучше, чем гадать."
     hide l_dracula5 with dissolve1
-
+    scene truth_or_drink2 with fade
     "Кэмерон чуть сдвигает руку по дивану."
-    scene mizinchiki with dissolve1
+    scene truth_or_drink3 with fade
     "Его мизинец легко касается моего."
     "Я замираю."
     "Он едва заметно наклоняется к моему уху."
@@ -23681,7 +23673,7 @@ label hell_truth_or_drink:
     l "”Он просто пьян...”"
     
     "    Джулия" "Хорошо. А теперь вопрос на засыпку."
-    scene hell_house_living2 with dissolve
+    scene hell_house_living2 with fade
     "Я резко одергиваю руку."
     show ulia_hell at size, right with dissolve1
     "    Джулия" "Кто-нибудь из присутствующих вообще подходит под ваш тип?"
