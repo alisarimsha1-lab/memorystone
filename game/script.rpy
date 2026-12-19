@@ -934,8 +934,6 @@ label start:
     play music "backgroundstart.mp3" volume 0.4 fadein 3.0 fadeout 3.0
     scene 2
     pause
-    scene 3
-    pause
     scene 1 with fade
     pause
     scene 4
@@ -14985,7 +14983,7 @@ label start:
         call hell_truth_or_drink from _call_hell_truth_or_drink
 
 
-        scene hell_house_yard with fade
+        scene hell_house_night with fade
         "Я направляюсь к беседке, стоящей чуть поодаль от крыльца."
 
         "Здесь потише. Музыка и голоса доносятся приглушенно, и никто не пытается втянуть меня в разговор."
@@ -15030,14 +15028,8 @@ label start:
         "Даже на таком расстоянии я узнаю его."
 
         show tae_scrim1 at size, right with dissolve1
-        pause
+        pause 0.5
         hide tae_scrim1 with dissolve1
-
-        "Таэнада?"
-
-        "Он стоит неподвижно, слегка наклонив голову. На его шее зияет глубокая рана, а темная кровь пропитала майку."
-
-        "Он смотрит прямо на меня."
 
         show l_dracula7 at size, left with dissolve1
         l "”Что за...”"
@@ -15307,9 +15299,9 @@ label start:
 
         "Бабушка с дедушкой стояли напротив родителей. Они приехали забрать меня. Но, похоже, все снова шло не по плану."
 
-        show ll1__1 at size, left with dissolve1
+        show ll1__1_ at size, left with dissolve1
         pause
-        hide ll1__1 with dissolve1
+        hide ll1__1_ with dissolve1
 
         show batya_lo2 at size, right with dissolve1
         dad "Никуда она не поедет! Вы вообще охренели?!"
@@ -15330,10 +15322,10 @@ label start:
         hide mom_lo2 with dissolve1
 
         "Мама говорила громко и сбивчиво. От нее тянуло спиртным. Отец нервно ходил по комнате, то и дело повышая голос."
-        show gramo at size, right with dissolve1
+        show gramo at size, left with dissolve1
         "   Бабуля" "Лоран должна жить в нормальных условиях! Мы не оставим ее здесь!"
         hide gramo with dissolve1
-        show grafa at size, right with dissolve1
+        show grafa at size, left with dissolve1
         "   Дедуля" "Во что она превратится рядом с такими как вы?!"
         hide grafa with dissolve1
 
@@ -15497,6 +15489,7 @@ label start:
         "Рука Кэмерона по-прежнему лежит поверх моей. Некоторое время он молчит."
 
         "Я смотрю на наши руки. Его большой палец едва заметно движется по моей ладони."
+        scene besedka4 with dissolve1
 
         kparty "Мне было двадцать четыре."
 
@@ -15535,7 +15528,7 @@ label start:
         kparty "Однажды мы с Робертом дежурили возле одного из таких участков. Получили информацию об автомобиле, который видели неподалеку."
 
         scene parking1987 with fade
-        "Дождь барабанит по асфальту. Мы с Робертом стоим возле полицейской машины, курим и наблюдаем за дорогой."
+        "Дождь барабанил по асфальту. Мы с Робертом стояли возле полицейской машины, курили и наблюдали за дорогой."
 
         show k_young at size, left with dissolve1
         kparty "Кеппел и Рейхерт уже вернулись из Флориды?"
@@ -15546,7 +15539,7 @@ label start:
         hide robert with dissolve1
 
         show k_young at size, left with dissolve1
-        kparty "Приятная компания."
+        kparty "Есть продвижения?"
         hide k_young with dissolve1
 
         show robert at size, right with dissolve1
@@ -15562,7 +15555,7 @@ label start:
         hide robert with dissolve1
 
         show k_young at size, left with dissolve1
-        kparty "Когда меня впервые включили в группу, я думал, что это невероятное везение. Десятки детективов, огромное расследование. И я среди них."
+        kparty "Я ожидал сотрудничество с маньяками, когда был только направлен сюда."
         hide k_young with dissolve1
 
         show robert at size, right with dissolve1
@@ -15610,7 +15603,7 @@ label start:
         hide k_young with dissolve1
 
         show robert at size, right with dissolve1
-        robert "Ты невозможен, Рид."
+        robert "... Черт."
         hide robert with dissolve1
 
         "Я завожу двигатель. Роберт смотрит на меня несколько секунд, затем выругивается и обходит машину."
@@ -15621,9 +15614,9 @@ label start:
 
         "Вдавливаю педаль газа, и мы выезжаем с парковки следом за ним."
 
-        scene besedka5 with dissolve1
+        scene besedka4 with dissolve1
 
-        kparty "Дорога была мокрой. Я торопился. Слишком сильно."
+        kparty "Дорога была мокрой. Я торопился."
 
         pause 0.5
 
@@ -15746,7 +15739,7 @@ label start:
         hide l_dracula1 with dissolve1
 
         "Кэмерон тихо смеется. Я поворачиваюсь к нему."
-
+        scene besedka6 with dissolve1
         l "Спасибо."
 
         kparty "За что?"
@@ -15792,7 +15785,7 @@ label start:
         kparty "Ты не замерзла?"
 
         l "Немного."
-
+        scene besedka7 with dissolve1
         "Кэмерон снимает с себя пальто и накидывает на мои плечи."
 
         l "Эй, тебе будет холодно."
@@ -15829,7 +15822,7 @@ label start:
         "Кэмерон убирает выбившуюся прядку моих волос, но задерживает палец на щеке."
         "От этого касания я чувствую, что бабочки внутри живота стреляют пулеметной очередью."
         "Я немного сокращаю расстояние между нами."
-
+        scene besedka8 with dissolve1
         "Кэмерон замечает движение."
         "Его взгляд ненадолго опускается к моим губам, а затем возвращается к глазам."
 
