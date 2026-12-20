@@ -19,8 +19,6 @@ define fortune = Character('   Гадалка', color="#ffffff")
 define viki = Character('   Вики', color="#ffffff")
 define john = Character('   Джон', color="#ffffff")
 define kparty = Character('   Кэмерон', color="#ffffff")
-truth_or_drink1
-
 
 image truth_or_drink1 = Transform("truth_or_drink1.jpg", size=(config.screen_width, config.screen_height))
 image truth_or_drink2 = Transform("truth_or_drink2.jpg", size=(config.screen_width, config.screen_height))
@@ -670,6 +668,32 @@ image cut_dracula_mirror = Transform("cut_dracula_mirror.png", size=(config.scre
 image hell_house_night = Transform("hell_house_night.jpg", size=(config.screen_width, config.screen_height))
 image hell_house_yard = Transform("hell_house_yard.jpg", size=(config.screen_width, config.screen_height))
 image ulia_house = Transform("ulia_house.png", size=(config.screen_width, config.screen_height))
+image park_halloween_base = Transform("park_halloween_base.png", size=(config.screen_width, config.screen_height))
+image kamlor_ypali = Transform("kamlor_ypali.png", size=(config.screen_width, config.screen_height))
+image kamlor_ypali2 = Transform("kamlor_ypali2.png", size=(config.screen_width, config.screen_height))
+image besedka = Transform("besedka.png", size=(config.screen_width, config.screen_height))
+image besedka2 = Transform("besedka2.png", size=(config.screen_width, config.screen_height))
+image besedka3 = Transform("besedka3.png", size=(config.screen_width, config.screen_height))
+image kitchen_lo = Transform("kitchen_lo.png", size=(config.screen_width, config.screen_height))
+image besedka4 = Transform("besedka4.png", size=(config.screen_width, config.screen_height))
+image besedka5 = Transform("besedka5.png", size=(config.screen_width, config.screen_height))
+image parking1987 = Transform("parking1987.png", size=(config.screen_width, config.screen_height))
+image besedka6 = Transform("besedka6.png", size=(config.screen_width, config.screen_height))
+image besedka7 = Transform("besedka7.png", size=(config.screen_width, config.screen_height))
+image besedka8 = Transform("besedka8.png", size=(config.screen_width, config.screen_height))
+image cam_road = Transform("cam_road.png", size=(config.screen_width, config.screen_height))
+image kam_kitchen = Transform("kam_kitchen.png", size=(config.screen_width, config.screen_height))
+image kamlor_dance = Transform("kamlor_dance.png", size=(config.screen_width, config.screen_height))
+image kamlor_dance2 = Transform("kamlor_dance2.png", size=(config.screen_width, config.screen_height))
+image kamlor_dance3 = Transform("kamlor_dance3.png", size=(config.screen_width, config.screen_height))
+image kamlor_dance4 = Transform("kamlor_dance4.png", size=(config.screen_width, config.screen_height))
+image kamlor_dance5 = Transform("kamlor_dance5.png", size=(config.screen_width, config.screen_height))
+image seattle = Transform("seattle.png", size=(config.screen_width, config.screen_height))
+image kam_room = Transform("kam_room.png", size=(config.screen_width, config.screen_height))
+image brief = Transform("brief.png", size=(config.screen_width, config.screen_height))
+image photo_cam = Transform("photo_cam.png", size=(config.screen_width, config.screen_height))
+image photo_cam2 = Transform("photo_cam2.png", size=(config.screen_width, config.screen_height))
+image ocean_final from below = Transform("ocean_final from below.png", size=(config.screen_width, config.screen_height))
 
 define dissolve1 = Dissolve(0.2)
 
@@ -15337,7 +15361,7 @@ label start:
 
         "Я продолжала качать ногами, будто меня здесь вообще не было."
 
-        if evil > 0
+        if evil > 0:
             "Мне хотелось, чтобы дедушка ударил отца. Хотя бы раз. Чтобы тот наконец заткнулся."
 
             "Я знала, что так думать нельзя. Бабушка учила меня милосердию, прощению, говорила, что нельзя желать зла даже тем, кто причинил его тебе."
@@ -17001,19 +17025,19 @@ label start:
             scene seattle with fade
             #звук океана чаек детей
             "Теплый ветер внезапно подхватывает подол моего платья. Я придерживаю юбку обеими руками."
-            show l_seattle1 with size, left with dissolve1
+            show l_seattle1 at size, left with dissolve1
             l "Стоило посмотреть прогноз погоды, прежде чем надевать такое платье."
             hide l_seattle1 with dissolve1
             show k_seattle2 at size, right with dissolve1
             kparty "Давай я хотя бы сзади пойду."
             hide k_seattle2 with dissolve1
-            show l_seattle7 with size, left with dissolve1
+            show l_seattle7 at size, left with dissolve1
             l "Зачем?"
             hide l_seattle7 with dissolve1
             show k_seattle5 at size, right with dissolve1
             pause
             hide k_seattle5 with dissolve1
-            show l_seattle5 with size, left with dissolve1
+            show l_seattle5 at size, left with dissolve1
             l "Иди ты."
             hide l_seattle5 with dissolve1
 
@@ -17024,7 +17048,7 @@ label start:
             show k_seattle2 at size, right with dissolve1
             kparty "Сегодня удивительно жарко."
             hide k_seattle2 with dissolve1
-            show l_seattle5 with size, left with dissolve1
+            show l_seattle5 at size, left with dissolve1
             l "А я говорила, что стоило взять плавки."
             hide l_seattle5 with dissolve1
 
@@ -17046,38 +17070,38 @@ label start:
 
             "Он убирает телефон обратно в карман."
 
-            show l_seattle1 with size, left with dissolve1
+            show l_seattle1 at size, left with dissolve1
             l "Кто там?"
             hide l_seattle1 with dissolve1
             show k_seattle2 at size, right with dissolve1
             kparty "Есть одна плохая и одна хорошая новость. С какой начнем?"
             hide k_seattle2 with dissolve1
-            show l_seattle1 with size, left with dissolve1
+            show l_seattle1 at size, left with dissolve1
             l "Давай с плохой."
             hide l_seattle1 with dissolve1
             show k_seattle1 at size, right with dissolve1
             kparty "Мы с тобой будем меньше видеться."
             hide k_seattle1 with dissolve1
-            show l_seattle1 with size, left with dissolve1
+            show l_seattle1 at size, left with dissolve1
             l "Обнадеживает. А хорошая?"
             hide l_seattle1 with dissolve1
 
             show k_seattle5 at size, right with dissolve1
             kparty "Тебя приняли к нам в отдел. Будешь заниматься регистрацией дел, рапортами, архивом и всей той бумажной работой, которую никто из нас терпеть не может."
             hide k_seattle5 with dissolve1
-            show l_seattle7 with size, left with dissolve1
+            show l_seattle7 at size, left with dissolve1
             l "Ты шутишь?"
             hide l_seattle7 with dissolve1
             show k_seattle5 at size, right with dissolve1
             kparty "Нет."
             hide k_seattle5 with dissolve1
-            show l_seattle7 with size, left with dissolve1
+            show l_seattle7 at size, left with dissolve1
             l "Да?.."
             hide l_seattle7 with dissolve1
             show k_seattle5 at size, right with dissolve1
             kparty "Да."
             hide k_seattle5 with dissolve1
-            show l_seattle5 with size, left with dissolve1
+            show l_seattle5 at size, left with dissolve1
             l "ДА-А-А!"
             hide l_seattle5 with dissolve1
 
@@ -17085,10 +17109,10 @@ label start:
             show k_seattle5 at size, right with dissolve1
             kparty "Осторожно!" 
             hide k_seattle5 with dissolve1
-            show l_seattle7 with size, left with dissolve1
+            show l_seattle7 at size, left with dissolve1
             l "Боже, Кэми! Спасибо! Спасибо-спасибо!"
             hide l_seattle7 
-            show l_seattle5 with size, left
+            show l_seattle5 at size, left
             l "Я буду самой лучшей сотрудницей вашего отдела!"
             hide l_seattle5 with dissolve1
             show k_seattle5 at size, right with dissolve1
@@ -17101,13 +17125,13 @@ label start:
             kparty "Начнешь с регистрации входящих материалов, постепенно освоишься с системой."
             kparty "Там есть несколько человек, которые могут показать тебе, что к чему."
             hide k_seattle5 with dissolve1
-            show l_seattle7 with size, left with dissolve1
+            show l_seattle7 at size, left with dissolve1
             l "А ты?"
             hide l_seattle7 with dissolve1
             show k_seattle5 at size, right with dissolve1
             kparty "А я, к сожалению, не смогу сидеть рядышком и держать тебя за руку."
             hide k_seattle5 with dissolve1
-            show l_seattle7 with size, left with dissolve1
+            show l_seattle7 at size, left with dissolve1
             l "Жаль, я уже расчитывала на особые условия."
             hide l_seattle7 with dissolve1
             show k_seattle5 at size, right with dissolve1
@@ -17118,7 +17142,7 @@ label start:
             kparty "Серьезно, Лоран. Это хорошая возможность. Ты сможешь увидеть, как все устроено изнутри. Разобраться в материалах, научиться работать с документами."
             kparty "А если проявишь себя, со временем сможешь претендовать на что-нибудь посерьезнее."
             hide k_seattle5 with dissolve1
-            show l_seattle7 with size, left with dissolve1
+            show l_seattle7 at size, left with dissolve1
             l "Думаешь, у меня получится?"
             hide l_seattle7 with dissolve1
             show k_seattle5 at size, right with dissolve1
@@ -17129,13 +17153,13 @@ label start:
 
             "Я киваю, но постепенно перестаю вслушиваться."
 
-            show l_seattle1 with size, left with dissolve1
+            show l_seattle1 at size, left with dissolve1
             l "Кэмерон?"
             hide l_seattle1 with dissolve1
 
             "Он не обращает внимания. Продолжает говорить, улыбаясь мне так, будто все это совершенно нормально."
 
-            show l_seattle11 with size, left with dissolve1
+            show l_seattle11 at size, left with dissolve1
             l "Кэмерон?.."
             hide l_seattle11 with dissolve1
 
@@ -17143,7 +17167,7 @@ label start:
 
             "Еще недавно солнце заливало всю набережную. Теперь его почти не видно. Над водой собираются тяжелые тучи, заслоняя свет."
 
-            show l_seattle11 with size, left with dissolve1
+            show l_seattle11 at size, left with dissolve1
             l "Что-то не так..."
             hide l_seattle11 with dissolve1
 
@@ -17151,14 +17175,14 @@ label start:
 
             "Я смотрю на океан."
 
-            show l_seattle11 with size, left with dissolve1
+            show l_seattle11 at size, left with dissolve1
             l "Это не по настоящему..."
             hide l_seattle11 with dissolve1
             show k_seattle1 at size, right with dissolve1
             pause
             hide k_seattle1 with dissolve1
 
-            show l_seattle1 with size, left with dissolve1
+            show l_seattle1 at size, left with dissolve1
             l "Я ухожу."
             hide l_seattle1 with dissolve1
 
