@@ -12042,9 +12042,9 @@ label start:
         menu:
             "Поддеть его за смешок.":
                 $ evil += 1
-                show loran_5 at size, left with dissolve1
+                show loran_black5 at size, left with dissolve1
                 l "Если уж смеетесь, детектив, делайте это хотя бы убедительнее."
-                hide loran_5 with dissolve1
+                hide loran_black5 with dissolve1
                 "За спиной снова раздается короткий смешок."
             "Не отвлекаться от окна.":
                 $ evil -= 1
@@ -12571,7 +12571,7 @@ label start:
         hide loran_6 with dissolve1
     
         show ulia_1 at size, right with dissolve1
-        "    Джулия" "А чего тогда сидишь тут?"
+        "    Джулия" "А чего тогда тут?"
         hide ulia_1 with dissolve1
     
         "Я опускаю взгляд на сигарету, которую все еще держу между пальцами."
@@ -14856,31 +14856,218 @@ label start:
 
         else:
             scene hell_stage with fade
+            show ulia_hell_ at size, right with dissolve1
+            "    Джулия" "Вот ты где!"
+            hide ulia_hell_
+
+            show ulia_hell_5 at size, right 
+            "    Джулия" "Я как раз тебя ищу."
+            hide ulia_hell_5 with dissolve1
+
+            "Джулия хватает меня за руку."
+
+            show l_dracula7 at size, left with dissolve1
+            l "Куда?"
+            hide l_dracula7 with dissolve1
+
+            show ulia_hell_ at size, right with dissolve1
+            "    Джулия" "Выступать!"
+            hide ulia_hell_ with dissolve1
+
+            show l_dracula7 at size, left with dissolve1
+            l "Нет, Джулия! Я не хочу!"
+            hide l_dracula7 with dissolve1
+
+            show ulia_hell_ at size, right with dissolve1
+            "    Джулия" "Лоран, пожалуйста, это нужно, чтоб заметили мою работу!"
+            "    Джулия" "Тут же Мэр!"
+            hide ulia_hell_ with dissolve1
+            "Я ненадолго задумываюсь, но вздыхаю."
+            show l_dracula5 at size, left with dissolve1
+            l "Побежали. Надеюсь, это зачтется на собеседовании."
+            hide l_dracula5 with dissolve1
+
+            show ulia_hell_5 at size, right with dissolve1
+            "    Джулия" "Да я жопу порву, чтобы тебя взяли к нам!"
+            hide ulia_hell_5 with dissolve1
+            show l_dracula5 at size, left with dissolve1
+            l "Ух ты, пошли грязные разговорчики."
+            hide l_dracula5 with dissolve1
+
+            "Я открываю рот, но Джулия уже разворачивается и буквально утаскивает меня обратно к толпе."
+            "Хэллоуин определенно начинает мне докучать."
+            scene hell_stage with fade 
+            "Джулия протискивается сквозь толпу, не выпуская мою руку."
+
+            "У края сцены уже собралась небольшая очередь участников. Рядом стоит столик с какими-то карточками и коробкой для голосования."
+
+            show ulia_hell_ at size, right with dissolve1
+            "    Джулия" "Так, стой здесь. Сейчас тебя зарегистрируют."
+            hide ulia_hell_ with dissolve1
+
+            "Джулия подталкивает меня к девушке за столиком. Та записывает мое имя и прикалывает к плащу маленькую карточку с номером."
+
+            show l_dracula5 at size, left with dissolve1
+            l "”Эх, жаль не 420.”"
+            hide l_dracula5 with dissolve1
+
+            "Ведущий просит всех участников выстроиться перед площадкой. Судя по количеству людей, желающих показать свои костюмы, вечер обещает затянуться."
+            scene hell_contest_bride with fade 
+            # КАТ-СЦЕНА: — участники по очереди выходят к сцене, ведущий объявляет их номера, зрители аплодируют. Можно использовать короткий монтаж или несколько отдельных кадров.
+
+            "Сначала на площадку выходит девушка в старом свадебном платье. Белая фата закрывает половину ее лица, под глазами размазана черная тушь, а подол платья испачкан темной краской."
+            scene hell_contest_frank with fade
+            "Следом появляется высокий парень с зеленым лицом, болтами на шее и тяжелой походкой. В роли монстра Франкенштейна он выглядит довольно убедительно."
+            scene hell_contest_other with fade
+            "Еще несколько участников показывают свои костюмы: ведьма с огромной шляпой, скелет в ковбойской одежде и мужчина в черном плаще с искусственными клыками."
+            scene hell_contest_sabine with fade
+            "Последние двое явно готовились заранее. Парень в ярко-желтом костюме с зеленым гримом и его спутница в красном атласном платье выглядят так, будто случайно сбежали с кинопленки."
+
+            "Она эффектно кружится перед ним, а он делает преувеличенно галантный поклон. Толпа встречает их особенно громкими аплодисментами."
+
+            "Я невольно улыбаюсь."
+            scene hell_stage with fade 
+
+            show l_dracula5 at size, left with dissolve1
+            l "”Вот это люди заморочились.”"
+            hide l_dracula5 with dissolve1
+
+            "После первого круга ведущий просит участников подождать, пока жюри определит финалистов."
+
+            "Я стою рядом с Джулией и наблюдаю, как несколько человек из организации что-то обсуждают с мэром. Тот периодически поглядывает в нашу сторону."
+
+            show ulia_hell_5 at size, right with dissolve1
+            "    Джулия" "Спасибо, что согласилась участвовать. Новые люди редко появляются в городе."
+            "    Джулия" "Может, даже победишь."
+            hide ulia_hell_5 with dissolve1
+
+            show l_dracula5 at size, left with dissolve1
+            l "А за это приз полагается какой-то?"
+            hide l_dracula5 with dissolve1
+
+            show ulia_hell_ at size, right with dissolve1
+            "    Джулия" "А вот увидишь."
+            hide ulia_hell_ with dissolve1
+
+            "Ведущий снова подходит к микрофону."
+
+            show npc2 at size, right with dissolve1
+            "   Ведущий" "Что ж, друзья, у нас получилось немало достойных работ. Но, к сожалению, мест на сцене не хватит для всех."
+            "   Ведущий" "Мы выбрали пятерых финалистов. Давайте поприветствуем их!"
+            hide npc2 with dissolve1
+
+            "Ведущий начинает объявлять номера."
+            "Я уже успеваю подумать, что пронесло, когда слышу свой."
+
+            show l_dracula6 at size, left with dissolve1
+            l "”Да вы издеваетесь.”"
+            hide l_dracula6 with dissolve1
+
+            "Джулия довольно толкает меня локтем."
+
+            show ulia_hell_5 at size, right with dissolve1
+            "    Джулия" "Я же говорила!"
+            hide ulia_hell_5 with dissolve1
+
+            show l_dracula5 at size, left with dissolve1
+            l "У меня слов нет."
+            hide l_dracula5 with dissolve1
+            "Я еле переставляю ноги, надеясь поскорее пропустить этот этап сегодняшего дня."
+            show l_dracula6 at size, left with dissolve1
+            l "”Давайте, смотрите все на меня, я недостаточно опозорилась за последние недели.”"
+            hide l_dracula6 with dissolve1
+            "Все пятеро финалистов поднимаются на сцену."
+
+            scene hell_contest2 with fade 
+            "На сцене довольно тесно. Я стараюсь не задеть никого своим плащом и занимаю место ближе к краю, стараясь не смотреть на лица толпы."
+
+            show vamp_hell at size, right with dissolve1
+            "    Вампир" "Похоже, сегодня здесь собрались все любители ночной жизни."
+            hide vamp_hell with dissolve1
+
+            show l_dracula1 at size, left with dissolve1
+            l "”О, Боже. Только не это.”"
+            hide l_dracula1 with dissolve1
+
+            show vamp_hell at size, right with dissolve1
+            "    Вампир" "Тебе очень идет этот образ."
+            hide vamp_hell with dissolve1
+
+            show l_dracula6 at size, left with dissolve1
+            l "Спасибо. Тебе тоже."
+            hide l_dracula6 with dissolve1
+
+            show vamp_hell at size, right with dissolve1
+            "    Вампир" "Может, после конкурса сбежим отсюда? Думаю, двум вампирам будет о чем поговорить."
+            hide vamp_hell with dissolve1
+
+            show l_dracula1 at size, left with dissolve1
+            l "”Это пиздец.”"
+            hide l_dracula1
+            show l_dracula1 at size, left 
+            l "Я подумаю."
+            hide l_dracula1 with dissolve1
+
+            "Он улыбается, явно принимая это за положительный ответ."
             "Я оглядываю сцену, потом толпу перед ней."
             "Кэмерона нигде нет. Ни возле сцены, ни среди зрителей."
-            "Джулия замечает мой взгляд, но ничего не говорит. Только ободряюще поднимает большой палец."
-            "Ведущий объявляет, что финалистам нужно продемонстрировать свои костюмы каким-нибудь талантом."
-            scene hell_contest3 with fade
+            "Ведущий объявляет, что финалистам нужно продемонстрировать свои костюмы каким-то талантом: исполнение песни, танец и подобное, как и было указано в правилах участия."
+            show l_dracula1 at size, left with dissolve1
+            l "”Я больше никогда не выйду из своего номера.”"
+            hide l_dracula1 with dissolve1
+
+            "Я выискиваю Джулию в толпе и прожигаю ее взглядом."
+            "За это лишь получаю воздушный поцелуй."
+            show ulia_hell_5 at size, right with dissolve1
+            pause
+            hide ulia_hell_5 with dissolve1
+
+            scene hell_contest3 with fade 
+            # КАТ-СЦЕНА: подружка алисы и ее парень? пара в костюмах маски и тины? 
+
             "Первыми выходят пара в желтом костюме и красном платье."
-            "Диджей ставит что-то быстрое, с яркими духовыми и упругим ритмом. Парень двигается так, словно всю жизнь только этим и занимался."
-            "Его спутница ловко подхватывает движения. Они кружатся, меняются местами, и зрители награждают их аплодисментами."
-            scene hell_contest4 with fade
+
+            "Диджей ставит что-то быстрое, с яркими духовыми и упругим ритмом. Парень тут же начинает двигаться так, словно всю жизнь только этим и занимался."
+
+            "Его спутница ловко подхватывает движения. Они кружатся, меняются местами, он эффектно подхватывает ее за руку и заставляет сделать несколько оборотов."
+
+            "В какой-то момент парень почти падает на одно колено, но девушка успевает поймать его за руку и вытягивает обратно. Зрители смеются и аплодируют."
+
+            "Выглядит действительно здорово. Даже немного обидно, что они так хорошо подготовились."
+
+            scene hell_contest4 with fade 
+
             "Следующим выходит Франкенштейн."
-            "Парень берет микрофон и просит диджея поставить музыку. Вместо шутки он начинает петь — и довольно быстро становится ясно, что голос у него действительно хороший."
-            "Когда песня заканчивается, зрители аплодируют ему куда громче, чем я ожидала."
-            scene hell_contest2 with fade
+
+            "Я ожидаю очередного шуточного представления, но парень вместо этого берет микрофон и просит диджея поставить музыку."
+
+            "Он начинает петь с таким серьезным выражением лица, будто выступает не перед толпой людей в костюмах, а на большой сцене."
+
+            "Первые несколько секунд публика смеется, но довольно быстро становится понятно, что голос у него действительно хороший."
+
+            "Он даже закрывает глаза на одном из высоких нотных переходов."
+            scene hell_contest2 with fade 
+            show l_dracula1 at size, left with dissolve1
+            l "”Ну же, местный убийца, быстрее нападай на меня.”"
+            hide l_dracula1 with dissolve1
+            
             "Ведущий снова берет микрофон и объявляет последнюю участницу."
             show npc2 at size, right with dissolve1
             "   Ведущий" "А теперь поприветствуем леди Дракулу!"
             hide npc2 with dissolve1
             "Я поднимаюсь на сцену одна и беру микрофон."
-            "Кэмерон так и не появляется. Я стараюсь не смотреть в ту сторону, где ждала его увидеть."
             "На секунду в голове становится совершенно пусто. Петь я не умею, танцевать тоже. Похоже, у меня просто нет таланта, который можно показать публике."
+            show l_dracula2 at size, left with dissolve1
             l "Я приготовила для вас небольшую подборку анекдотов. Правда, они рассчитаны на людей, которые знают, как звучит модем."
+            hide l_dracula2 with dissolve1
             "Несколько человек в первых рядах переглядываются."
+            show l_dracula5 at size, left with dissolve1
             l "Знаете, почему модем никогда не опаздывает? Потому что он начинает кричать еще за десять минут до подключения."
+            hide l_dracula5 with dissolve1
             "Кто-то неуверенно хихикает."
+            show l_dracula1 at size, left with dissolve1
             l "А почему Windows 95 не любит вечеринки? Потому что после каждого танца просит перезагрузку."
+            hide l_dracula1 with dissolve1
             "На этот раз в зале повисает тишина. Кто-то вежливо хлопает, и к нему присоединяются еще несколько человек."
             "Я возвращаю микрофон ведущему, стараясь сохранить остатки достоинства."
             show npc2 at size, right with dissolve1
@@ -15266,6 +15453,7 @@ label start:
             "Я направляюсь к беседке, стоящей чуть поодаль от крыльца."
 
             "Здесь потише. Музыка и голоса доносятся приглушенно, и никто не пытается втянуть меня в разговор."
+            scene besedka with fade
 
             "Я опускаюсь на край скамейки, достаю пачку сигарет и прикуриваю, прикрывая огонек ладонью от ветра."
 
@@ -15297,6 +15485,7 @@ label start:
             "Я делаю еще одну затяжку, стараясь больше об этом не думать."
 
             "Но тут замечаю какое-то движение у соседнего дома."
+            scene hell_house_night with fade
 
             "Возле забора стоит человек."
 
@@ -16147,19 +16336,94 @@ label start:
         else:
             scene hell_house_night with fade
             "Я направляюсь к беседке, стоящей чуть поодаль от крыльца."
+
             "Здесь потише. Музыка и голоса доносятся приглушенно, и никто не пытается втянуть меня в разговор."
-            "Я опускаюсь на край скамейки и прикуриваю, прикрывая огонек ладонью от ветра."
+            scene besedka with fade
+
+            "Я опускаюсь на край скамейки, достаю пачку сигарет и прикуриваю, прикрывая огонек ладонью от ветра."
+
             show l_dracula4 at size, left with dissolve1
             l "”Ну и вечер.”"
             hide l_dracula4 with dissolve1
-            "Я смотрю на огни дома и пытаюсь не думать о том, как глупо выглядела на сцене."
-            "Через некоторое время слышу шаги."
+
+            "Делаю затяжку и выпускаю дым, глядя на темные окна соседнего дома."
+
+            "Слова Мэллона все еще крутятся в голове. Отчасти потому, что он говорил их так уверенно, будто я должна была немедленно признать собственную глупость."
+
+            show l_dracula5 at size, left with dissolve1
+            l "”Бабушка бы точно нашла, что ему сказать.”"
+            hide l_dracula5
+            show l_dracula4 at size, left
+            pause
+            hide l_dracula4 with dissolve1
+
+            "Бабушка и дедушка никогда не сомневались в Боге. Они говорили о нем так же естественно, как о погоде или о том, что завтра нужно купить хлеба."
+
+            show l_dracula2 at size, left with dissolve1
+            l "”Если Бог есть, значит, однажды я их увижу.”"
+            hide l_dracula2 with dissolve1
+
+            "Мне не нужно, чтобы кто-то это доказывал. Я просто хочу, чтобы у меня оставалась такая возможность."
+
+            "Потому что иначе выходит, что я потеряла их окончательно."
+
+            "Я делаю еще одну затяжку, стараясь больше об этом не думать."
+
+            "Но тут замечаю какое-то движение у соседнего дома."
+            scene hell_house_night with fade
+
+            "Возле забора стоит человек."
+
+            "Я сначала не придаю этому значения."
+
+            "Однако спустя секунду замираю."
+
+            "Даже на таком расстоянии я узнаю его."
+
+            show tae_scrim1 at size, right
+            pause 0.2
+            hide tae_scrim1
+
+            show l_dracula7 at size, left with dissolve1
+            l "”Что за...”"
+            hide l_dracula7 with dissolve1
+
+            "Сигарета падает из моих рук."
+
+            "Я моргаю."
+
+            show tae_scrim1 at size, right
+            pause 0.2
+            hide tae_scrim1
+
+            "Я поднимаюсь с места и делаю несколько шагов в его сторону."
+
+            "Не знаю, зачем иду. Может, хочу убедиться, что не ошиблась. Может, мне просто необходимо понять, что я вижу."
+
+            "Делаю еще один шаг."
+
+            "И вдруг чья-то рука резко хватает меня за запястье и тянет назад."
+            #звук 
+            #мб спрайт скример машины
+            "В ту же секунду мимо проносится машина. Свет фар на мгновение заливает улицу, а шум двигателя быстро растворяется за поворотом."
+
             show m1_hell4 at size, right with dissolve1
-            viki "Лоран? Ты здесь одна?"
+            viki "Лоран? Ты что творишь!"
             hide m1_hell4 with dissolve1
-            show l_dracula1 at size, left with dissolve1
-            l "Как видишь. Некоторые люди предпочитают компанию собственного унижения."
-            hide l_dracula1 with dissolve1
+            "Я оглядываюсь назад."
+            "У дома никого."
+            "Поворачиваюсь обратно на Уокер."
+            show l_dracula7 at size, left with dissolve1
+            l "Господи. Ты... спасла меня, кажется."
+            hide l_dracula7 with dissolve1
+            show m1_hell4 at size, right with dissolve1
+            viki "Надеюсь, ты не из-за Мэллона решила покончить с собой?"
+            hide m1_hell4 with dissolve1
+            show l_dracula2 at size, left with dissolve1
+            l "Нет... Я просто..."
+            l "Ничего."
+            hide l_dracula2 with dissolve1
+            
             show m1_hell at size, right with dissolve1
             viki "Не обращай внимания на чужие слова. Если ты веришь, значит, так надо. Никто не должен решать за тебя, во что тебе верить."
             hide m1_hell with dissolve1
@@ -16167,23 +16431,19 @@ label start:
                 "Поблагодарить Уокер.":
                     $ evil -= 1
                     show l_dracula5 at size, left with dissolve1
-                    l "Спасибо. Наверное, мне нужно было это услышать."
+                    l "Спасибо."
                     hide l_dracula5 with dissolve1
                 "Спрятать смущение за шуткой.":
                     $ evil += 1
                     show l_dracula3 at size, left with dissolve1
-                    l "В следующий раз просто не подпускай меня к микрофону."
+                    l "В следующий раз надо просто сразу слать."
                     hide l_dracula3 with dissolve1
-            "Уокер садится рядом, но мы не успеваем сказать друг другу больше пары слов."
-            "Из дома выбегает Мэллон."
+            "Уокер ободряюще касается моего плеча."
+            "Вдруг из дома выбегает Мэллон."
             show m21_hell at size, right with dissolve1
-            m2 "Уокер! Лоран! Джулии плохо. Ее мутит, она еле стоит!"
+            m2 "Уокер! Бахман! Джулии плохо. Ее мутит, она еле стоит!"
             hide m21_hell with dissolve1
-            "Уокер сразу поднимается."
-            show m1_hell4 at size, right with dissolve1
-            viki "Пойдемте. Нужно проверить, как она."
-            hide m1_hell4 with dissolve1
-            "Я тушу сигарету и направляюсь следом."
+            "Уокер сразу же бежит к дому, и я быстрым шагом направляюсь следом."
 
         scene hell_house_living2 with fade
 
@@ -16312,18 +16572,18 @@ label start:
             hide ulia_hell5 with dissolve1
             pause 0.5
             show ulia_hell5 at size, right with dissolve1
-            "    Джулия" "Ты всегда такая серьезная?"
+            "    Джулия" "Ты будешь мое-е-ей подружкой?"
             hide ulia_hell5 with dissolve1
             "Я замираю."
             show l_dracula10 at size, left with dissolve1
-            l "Сейчас не лучшее время для допроса."
+            l "Сейчас не лучшее время для этого вопроса."
             hide l_dracula10 with dissolve1
             show ulia_hell5 at size, right with dissolve1
-            "    Джулия" "Я просто пытаюсь поддержать беседу..."
+            "    Джулия" "Ну, я о-о-очень хочу."
             hide ulia_hell5 with dissolve1
-            show l_dracula3 at size, left with dissolve1
+            show l_dracula5 at size, left with dissolve1
             l "Тогда поговорим, когда ты будешь в состоянии открыть оба глаза."
-            hide l_dracula3 with dissolve1
+            hide l_dracula5 with dissolve1
 
         "Я осторожно поправляю Джулие волосы, убирая их с лица."
         show l_dracula1 at size, left with dissolve1
@@ -16347,11 +16607,14 @@ label start:
         hide l_dracula5 with dissolve1
 
         "Кэмерон недовольно смотрит на меня."
-
-        show k_hell3 at size, right with dissolve1
-        kparty "Ты уверена, что можешь вести?"
-        hide k_hell3 with dissolve1
-
+        if kamer == 7:
+            show k_hell3 at size, right with dissolve1
+            kparty "Ты уверена, что можешь вести?"
+            hide k_hell3 with dissolve1
+        else: 
+            show k_hell3 at size, right with dissolve1
+            kparty "Вы уверены, что можете вести?"
+            hide k_hell3 with dissolve1
         show l_dracula1 at size, left with dissolve1
         l "Абсолютно."
         hide l_dracula1 with dissolve1
@@ -16403,14 +16666,14 @@ label start:
         if kamer == 7:
             "    Джулия" "Кэмерона..."
         else:
-            "    Джулия" "Написать мне завтра."
+            "    Джулия" "Дать мне свой номер телефона."
         hide ulia_hell_5 with dissolve1
 
         "Я прикрываю глаза."
 
-        show l_dracula1 at size, left with dissolve1
+        show l_dracula10 at size, left with dissolve1
         l "Спи, Джулия."
-        hide l_dracula1 with dissolve1
+        hide l_dracula10 with dissolve1
 
         "Кэмерон закрывает за ней дверь и поворачивается ко мне."
 
@@ -16422,12 +16685,11 @@ label start:
         if kamer == 7:
             kparty "Только постарайся не до первого столба."
         else:
-            kparty "Пожалуйста, верни машину целой."
+            kparty "Пожалуйста, ведите аккуратно."
         hide k_hell5 with dissolve1
 
         show l_dracula5 at size, left with dissolve1
         l "Постараюсь."
-        hide l_dracula5 with dissolve1
 
         "Я кручу ключи на пальце и направляюсь к водительской двери."
 
@@ -16439,8 +16701,16 @@ label start:
             "Кэмерон качает головой, пряча улыбку."
         else:
             "Кэмерон молча ждет, пока я сяду за руль."
-
-        "Я открываю машину."
+            show l_dracula7 at size, left with dissolve1
+            l "Ой, секунду, я заберу свои вещи из машину Джулии."
+            hide l_dracula7 with dissolve1
+            "Я открываю машину задней двери, нахожу в кармане девушки ключ и забираю его."
+            show ulia_hell_ at size, right with dissolve1
+            "    Джулия" "Эй! А ну прочь, у меня дружбан ДЕТЕКТИВ!"
+            hide ulia_hell_ with dissolve1
+            "Я лишь хмыкаю и убегаю к ее машине."
+            "Быстро забираю свои вещи и вернувшись, сую ключи обратно в ее карман."
+            "Джулия уже похрапывает."
 
         scene ulia_house_hell with fade
 
@@ -16559,10 +16829,9 @@ label start:
         show l_dracula7 at size, left with dissolve1
         pause
         hide l_dracula7 with dissolve1
-        if kamer == 7:
-            show k_hell7 at size, right with dissolve1
-            pause
-            hide k_hell7 with dissolve1
+        show k_hell7 at size, right with dissolve1
+        pause
+        hide k_hell7 with dissolve1
 
         show ulia_hell_5 at size, right with dissolve1
         "    Джулия" "Все! Пока-пока, солнышки!"
@@ -17358,21 +17627,22 @@ label start:
 
         else:
             "Я провожаю Джулию взглядом, пока она не скрывается за дверью."
-            "Кэмерон закрывает заднюю дверь машины и поворачивается ко мне."
+            "Детектив закрывает заднюю дверь машины и поворачивается ко мне."
             show k_hell1 at size, right with dissolve1
-            kparty "Могу отвезти тебя до мотеля. Уже поздно."
+            kparty "Могу отвезти вас до мотеля. Мои люди уже все проверили. Там безопасно."
             hide k_hell1 with dissolve1
             menu:
                 "Согласиться сухо.":
                     $ evil += 1
                     show l_dracula1 at size, left with dissolve1
-                    l "Хорошо. Просто довези меня, и на этом закончим."
+                    l "Хорошо."
                     hide l_dracula1 with dissolve1
                 "Поблагодарить его.":
                     $ evil -= 1
                     show l_dracula5 at size, left with dissolve1
-                    l "Спасибо. Не хочется сейчас идти одной."
+                    l "Спасибо."
                     hide l_dracula5 with dissolve1
+
             show k_hell2 at size, right with dissolve1
             kparty "Хорошо. Поехали."
             hide k_hell2 with dissolve1
@@ -17385,21 +17655,23 @@ label start:
             kparty "Вот и приехали."
             hide k_hell1 with dissolve1
             show l_dracula1 at size, left with dissolve1
-            l "Спасибо, детектив."
+            l "Спасибо, мистер Рид."
             hide l_dracula1 with dissolve1
             show k_hell5 at size, right with dissolve1
-            kparty "Доброй ночи, мисс Бахман."
+            kparty "Я свяжусь с вами позже. Доброй ночи, мисс Бахман."
             hide k_hell5 with dissolve1
             show l_dracula5 at size, left with dissolve1
-            l "И тебе."
+            l "И вам."
             hide l_dracula5 with dissolve1
             "Я выхожу из машины и направляюсь к своему номеру, не оглядываясь."
             scene bg motelroom with fade
             "В номере тихо. Я снимаю пальто, оставляю туфли у кровати и наконец позволяю себе выдохнуть."
             "День оказался слишком длинным."
             "Я ложусь, не включая свет, и почти сразу закрываю глаза."
+            #здесь дальше он ее вызовет к себе так как у них микки общий знакомый был и там ахуеет с доков что таэ не таэ
 
         scene black with fade
+
         #звонок фон "глава 5 гремучие змеи"
 
         if kamer == 7 and all_known == 1:
