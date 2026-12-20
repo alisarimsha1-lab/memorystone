@@ -1,6 +1,6 @@
 define l = Character('   Лоран', color="#ffffff")
 define g = Character('   Старуха', color="#ffffff")
-define m1 = Character('   Полицейский', color="#ffffff")
+define m1 = Character('   Уокер', color="#ffffff")
 define m2 = Character('   Мэллон', color="#ffffff")
 define k = Character('   Мистер Рид', color="#ffffff")
 define kal = Character('   Чужак', color="#ffffff")
@@ -20,9 +20,9 @@ define viki = Character('   Вики', color="#ffffff")
 define john = Character('   Джон', color="#ffffff")
 define kparty = Character('   Кэмерон', color="#ffffff")
 
-image truth_or_drink1 = Transform("truth_or_drink1.jpg", size=(config.screen_width, config.screen_height))
-image truth_or_drink2 = Transform("truth_or_drink2.jpg", size=(config.screen_width, config.screen_height))
-image truth_or_drink3 = Transform("truth_or_drink3.jpg", size=(config.screen_width, config.screen_height))
+image truth_or_drink1 = Transform("truth_or_drink1.png", size=(config.screen_width, config.screen_height))
+image truth_or_drink2 = Transform("truth_or_drink2.png", size=(config.screen_width, config.screen_height))
+image truth_or_drink3 = Transform("truth_or_drink3.png", size=(config.screen_width, config.screen_height))
 image hell_food = Transform("hell_food.jpg", size=(config.screen_width, config.screen_height))
 image bathroom_grave = Transform("bathroom_grave.png", size=(config.screen_width, config.screen_height))
 image broken_arm = Transform("broken_arm.png", size=(config.screen_width, config.screen_height))
@@ -661,6 +661,8 @@ image ulia_room = Transform("ulia_room.png", size=(config.screen_width, config.s
 image loran_gr_flashback = Transform("loran_gr_flashback.png", size=(config.screen_width, config.screen_height))
 image toilet_fair2 = Transform("toilet_fair2.png", size=(config.screen_width, config.screen_height))
 image ulia_houseday = Transform("ulia_houseday.png", size=(config.screen_width, config.screen_height))
+
+image ulia_house_hell = Transform("ulia_house_hell.png", size=(config.screen_width, config.screen_height))
 image gr_bag = Transform("gr_bag.png", size=(config.screen_width, config.screen_height))
 image citynight_hell = Transform("citynight_hell.jpg", size=(config.screen_width, config.screen_height))
 image cut_dracula_makeup = Transform("cut_dracula_makeup.png", size=(config.screen_width, config.screen_height))
@@ -1533,13 +1535,16 @@ label start:
 
     scene police5 with flashbulb
     pause
-    m1 "Доброе утро. Куда направляемся, мисс? Что делали в этих местах?"
+    "   Офицер" "Доброе утро. Куда направляемся, мисс? Что делали в этих местах?"
     menu:
         "Быть учтивой.":
             $ evil -= 1
             scene police5 with fade
             "Раздражение подкатывает к горлу, но я подавляю его, растянув губы в абсолютно не искренней улыбке."
             l "Доброго дня, офицер. Путешествую. Останавливалась в мотеле передохнуть."
+            scene police3 with fade
+            "Офицер, улыбаясь, достает удостоверение и протягивает передо мной."
+            m1 "Офицер Уокер, полицейское управление Мемори Стоун."
 
         "Увильнуть от ответа.":
             $ evil += 1
@@ -6249,15 +6254,11 @@ label start:
     scene black with fade
     stop ambience fadeout 4.0
     if evil > 0:
-        scene 14 with fade
-        pause
         scene 9 with fade
         pause
         scene 10
         pause
     else:
-        scene 13 with fade
-        pause
         scene 11 with fade
         pause
         scene 12 
@@ -11788,7 +11789,16 @@ label start:
 
 
     if end_kamer == 1:
-
+        if evil > 0:
+            scene 9 with fade
+            pause
+            scene 10
+            pause
+        else:
+            scene 11 with fade
+            pause
+            scene 12 
+            pause
         $ ms_set_inventory_blocked(True)
         scene memory26 with fade
         "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
@@ -12070,9 +12080,9 @@ label start:
     
         "Моя ладонь случайно ложится на лежащую передо мной папку."
         if kamer == 7:
-            show k3 at halfsize, right with dissolve1
+            show kam_work6 at halfsize, right with dissolve1
             k "Лоран."
-            hide k3 with dissolve1
+            hide kam_work6 with dissolve1
         else:
             show k3 at halfsize, right with dissolve1
             k "Мисс Бахман."
@@ -12131,11 +12141,11 @@ label start:
         l "Когда?"
         hide loran_black6 with dissolve1
         if kamer == 7:
-            show kam_work1 at halfsize, right with dissolve1
+            show kam_work1 at halfsize, right
             k "Как только получу результаты осмотра и поговорю с сотрудниками."
             hide kam_work1
         else:
-            show kam_work1 at halfsize, right with dissolve1
+            show kam_work1 at halfsize, right
             k "Как только осмотрят мотель и поговорят с сотрудниками."
             hide kam_work1
 
@@ -12371,9 +12381,9 @@ label start:
         show loran_2 at size, left with dissolve1
         l "”Чего? Она что, запомнила мою юбку?”"
         l "”Забавно.”"
-        hide loran_2 with dissolve1
+        hide loran_2
     
-        show loran_5 at size, left with dissolve1
+        show loran_5 at size, left
         l "Приятно знать, что мой наряд произвел такое впечатление."
         hide loran_5 with dissolve1
     
@@ -12506,12 +12516,12 @@ label start:
         show ulia_1 at size, right with dissolve1
         "    Джулия" "Ну хоть имя узнала, а то Кэм называл тебя мисс Бахман."
         hide ulia_1 with dissolve1
-        
+        show loran_1 at size, left with dissolve1
         if kamer == 7:
-            show loran_6 at size, left with dissolve1
+            show loran_6 at size, left
             l "”Ну конечно. Снова Кэм.”"
             hide loran_6
-        show loran_1 at size, left with dissolve1
+            show loran_1 at size, left
         l "Вы с ним давно знакомы?"
         hide loran_1 with dissolve1
     
@@ -12605,15 +12615,15 @@ label start:
         show ulia_5 at size, right with dissolve1
         "    Джулия" "Ну так что? Поехали?"
         "    Джулия" "Обещаю, никаких странных мест. И постараюсь не убивать тебя скучными рассказами о муниципальном благоустройстве."
-        hide uliulia_5a with dissolve1
+        hide ulia_5 with dissolve1
     
         "Я смотрю на нее, затем на полицейский участок через дорогу."
     
         show loran_2 at size, left with dissolve1
         l "”А почему бы и нет?”"
-        hide loran_2 with dissolve1
+        hide loran_2
     
-        show loran_5 at size, left with dissolve1
+        show loran_5 at size, left
         l "Только если ты не собираешься заставлять меня развешивать эти украшения."
         hide loran_5 with dissolve1
     
@@ -12879,9 +12889,9 @@ label start:
         "    Джулия" "О боже. Нет."
         hide ulia_5 with dissolve1
     
-        show loran_black9 at size, left with dissolve1
+        show loran_black8 at size, left with dissolve1
         l "Это ты!"
-        hide loran_black9 with dissolve1
+        hide loran_black8 with dissolve1
     
         show ulia_2 at size, right with dissolve1
         "    Джулия" "Я была ботаничкой."
@@ -13765,7 +13775,168 @@ label start:
         
         call halloween_event_menu from _call_halloween_event_menu
 
-        
+        "Меня прерывает чужой голос сзади."
+        if kamer == 7:
+            show doc1_hell at size, right with dissolve1
+            doc "Мисс Бахман, добрый вечер."
+            doc "А я уж думал, вы хотя бы попрощаетесь перед выпиской из больницы."
+            hide doc1_hell with dissolve1
+            show l_dracula1 at size, left with dissolve1
+            l "”Блять.”"
+            hide l_dracula1
+            show l_dracula1 at size, left
+            l "”У меня не было страховки. Я сбежала. Еще и морг подожгла.”"
+            l "”Еще и, дура, подошла поболтать с ним.”"
+            l "”Меня точно посадят.”"
+            hide l_dracula1
+            show l_dracula1 at size, left
+            l "”Хотя... постойте.”"
+            hide l_dracula1
+            show l_dracula1 at size, left
+            l "Попрощаетесь?"
+            hide l_dracula1 with dissolve1
+            show doc1_hell at size, right with dissolve1
+            doc "Да я не настаиваю. Просто мы с вами как-то быстро расстались."
+            doc "Кстати, любопытно вышло с оплатой. Страховку за вас покрыл мистер Рид."
+            hide doc1_hell with dissolve1
+            show l_dracula1 at size, left with dissolve1
+            l "Чего?"
+            hide l_dracula1
+            show l_dracula1 at size, left
+            l "”Охуеть. Этот идиот вообще понимает, что делает?”"
+            hide l_dracula1
+            show l_dracula1 at size, left
+            l "Правда?"
+            hide l_dracula1 with dissolve1
+            show doc1_hell at size, right with dissolve1
+            doc "Да. Насколько я понял, он взял это на себя."
+            hide doc1_hell with dissolve1
+            show l_dracula1 at size, left with dissolve1
+            l "”Прекрасно. Теперь я еще и должна ему.”"
+            hide l_dracula1
+            show l_dracula1 at size, left
+            l "Не знала."
+            hide l_dracula1 with dissolve1
+            show doc1_hell at size, right with dissolve1
+            doc "Полагаю, он не счел нужным вас об этом предупреждать."
+            hide doc1_hell with dissolve1
+            show l_dracula1 at size, left with dissolve1
+            l "Вот уж действительно."
+            hide l_dracula1 with dissolve1
+            show doc1_hell at size, right with dissolve1
+            doc "В любом случае, рад видеть, что вы поправились. Надеюсь, сейчас вы чувствуете себя лучше."
+            hide doc1_hell with dissolve1
+            show l_dracula1 at size, left with dissolve1
+            l "Намного. Спасибо."
+            hide l_dracula1 with dissolve1
+            show doc1_hell at size, right with dissolve1
+            doc "Познакомьтесь, кстати. Это моя жена, Элизабет."
+            hide doc1_hell with dissolve1
+            show docwife_hell at size, right with dissolve1
+            "Элизабет протягивает мне руку."
+            hide docwife_hell with dissolve1
+            show l_dracula1 at size, left with dissolve1
+            l "Приятно познакомиться."
+            hide l_dracula1 with dissolve1
+            show docwife_hell at size, right with dissolve1
+            "   Элизабет" "Дик говорил, что вы перенесли непростой период. Надеюсь, сейчас все действительно хорошо."
+            hide docwife_hell with dissolve1
+            show l_dracula1 at size, left with dissolve1
+            l "Все нормально. Спасибо."
+            hide l_dracula1 with dissolve1
+            show docwife_hell at size, right with dissolve1
+            "   Элизабет" "Хорошо. Сегодня хотя бы можно немного отвлечься."
+            hide docwife_hell with dissolve1
+            show doc1_hell at size, right with dissolve1
+            doc "И не забывайте беречь себя. Я серьезно."
+            hide doc1_hell with dissolve1
+            show l_dracula1 at size, left with dissolve1
+            l "Постараюсь."
+            hide l_dracula1 with dissolve1
+            show doc1_hell at size, right with dissolve1
+            doc "Тогда не буду вас задерживать. Хорошего вечера, Лоран."
+            hide doc1_hell with dissolve1
+            show l_dracula1 at size, left with dissolve1
+            l "И вам."
+            hide l_dracula1 with dissolve1
+
+        else:
+            show doc1_hell at size, right with dissolve1
+            doc "Мисс Бахман, добрый вечер."
+            doc "А я уж думал, вы хотя бы попрощаетесь перед выпиской из больницы."
+            hide doc1_hell with dissolve1
+            show l_dracula1 at size, left with dissolve1
+            l "”Блять.”"
+            hide l_dracula1
+            show l_dracula1 at size, left
+            l "”У меня не было страховки. Я сбежала. Еще и морг подожгла.”"
+            l "”Еще и, дура, подошла поболтать с ним.”"
+            l "”Меня точно посадят.”"
+            hide l_dracula1
+            show l_dracula1 at size, left
+            l "Попрощаетесь?"
+            hide l_dracula1 with dissolve1
+            show doc1_hell at size, right with dissolve1
+            doc "Ну, насколько я помню, вы покинули больницу без разрешения врача."
+            doc "И, насколько мне известно, до сих пор не оплатили свое пребывание."
+            hide doc1_hell with dissolve1
+            show l_dracula1 at size, left with dissolve1
+            l "”Вот теперь точно посадят.”"
+            hide l_dracula1
+            show l_dracula1 at size, left
+            l "Я собиралась разобраться с этим."
+            hide l_dracula1 with dissolve1
+            show doc1_hell at size, right with dissolve1
+            doc "Не сомневаюсь. Но я уже обратился куда следует. Думаю, с вами свяжутся."
+            doc "А пока не будем портить вам вечер. Все-таки Хэллоуин."
+            hide doc1_hell with dissolve1
+            show l_dracula1 at size, left with dissolve1
+            l "”Прекрасно. Значит, теперь у меня еще и официальные неприятности.”"
+            hide l_dracula1
+            show l_dracula1 at size, left
+            l "Понимаю."
+            hide l_dracula1 with dissolve1
+            show doc1_hell at size, right with dissolve1
+            doc "И все же рад, что вы поправились. Надеюсь, вы чувствуете себя лучше."
+            hide doc1_hell with dissolve1
+            show l_dracula1 at size, left with dissolve1
+            l "Намного. Спасибо."
+            hide l_dracula1 with dissolve1
+            show doc1_hell at size, right with dissolve1
+            doc "Познакомьтесь, кстати. Это моя жена, Элизабет."
+            hide doc1_hell with dissolve1
+            show docwife_hell at size, right with dissolve1
+            "Элизабет протягивает мне руку."
+            hide docwife_hell with dissolve1
+            show l_dracula1 at size, left with dissolve1
+            l "Приятно познакомиться."
+            hide l_dracula1 with dissolve1
+            show docwife_hell at size, right with dissolve1
+            "   Элизабет" "Дик говорил, что вы перенесли непростой период. Надеюсь, сейчас все действительно хорошо."
+            hide docwife_hell with dissolve1
+            show l_dracula1 at size, left with dissolve1
+            l "Все нормально. Спасибо."
+            hide l_dracula1 with dissolve1
+            show docwife_hell at size, right with dissolve1
+            "   Элизабет" "Хорошо. Сегодня хотя бы можно немного отвлечься."
+            hide docwife_hell with dissolve1
+            show doc1_hell at size, right with dissolve1
+            doc "И не забывайте беречь себя. Я серьезно."
+            hide doc1_hell with dissolve1
+            show l_dracula1 at size, left with dissolve1
+            l "Постараюсь."
+            hide l_dracula1 with dissolve1
+            show doc1_hell at size, right with dissolve1
+            doc "Тогда не буду вас задерживать. Хорошего вечера, Лоран."
+            hide doc1_hell with dissolve1
+            show l_dracula1 at size, left with dissolve1
+            l "И вам."
+            hide l_dracula1 with dissolve1
+
+        "Я смотрю им вслед, пока они не растворяются в толпе."
+        "Веселиться."
+        "Как будто у меня теперь есть для этого настроение."
+
         if kamer == 7:
             "Я оглядываю двор и снова замечаю Кэмерона."
 
@@ -13855,7 +14026,7 @@ label start:
                 "Все вокруг заливаются притворным смехом."
 
                 show npc1 at size, right with dissolve1
-                "   Фредди Крюгер" "Ну вы скажете тоже, мэр!"
+                "   Крюгер" "Ну вы скажете тоже, мэр!"
                 hide npc1 with dissolve1
                 show l_dracula7 at size, left with dissolve1
                 l "”Мэр?!”"
@@ -13970,7 +14141,7 @@ label start:
 
             show l_dracula1 at size, left with dissolve1
             l "Кэмерон."
-            l "Мне 27 лет."
+            l "Мне двадцать семь лет."
             l "Всю свою жизнь я была сама по себе."
             l "Я умею, во-первых, решать свои проблемы самостоятельно, а во-вторых — определись, чего ты от меня хочешь."
             hide l_dracula1 with dissolve1
@@ -14816,7 +14987,7 @@ label start:
 
         "    Джулия" "А самое странное обнаружили уже после пожара."
 
-        scene jullor_hell3 with fade
+        scene jullor_hell with fade
 
         l "Что именно?"
         "    Джулия" "Камень."
@@ -14843,7 +15014,7 @@ label start:
 
         "    Джулия" "Тогда они перестали пытаться. Просто оставляли у основания по камню за каждого пропавшего."
 
-        scene jullor_hell3 with fade
+        scene jullor_hell with fade
 
         l "Погоди. А что стало с теми, кто выжил?"
      
@@ -14880,7 +15051,7 @@ label start:
         "    Джулия" "Поэтому старики и говорят, что мы живем на костях и пепле."
 
 
-        scene jullor_hell3 with fade
+        scene jullor_hell with fade
 
         l "А камень до сих пор там?"
         "    Джулия" "Да. За церквью в центре."
@@ -14920,7 +15091,7 @@ label start:
 
         "    Джулия" "Потому что мертвые пытаются перекличкой собрать тех, кого не успели забрать в ту ночь."
 
-        scene jullor_hell3 with fade
+        scene jullor_hell with fade
 
         l "Звучит как отличная причина переехать."
    
@@ -14931,7 +15102,7 @@ label start:
         "Она отводит взгляд к окну. На стекле отражаются огни гостиной."
         scene hell_house_living with fade
         menu:
-            "Тебе не страшно жить здесь после такой истории?":
+            "Тебе не страшно жить здесь?":
                 $ julia_legend_choice = "afraid"
 
                 show ulia_hell at size, right with dissolve1
@@ -14939,7 +15110,7 @@ label start:
                 "    Джулия" "Но я не могу всю жизнь бояться места, где выросла."
                 hide ulia_hell with dissolve1
 
-            "Похоже на местную страшилку, чтобы туристом меньше приезжало.":
+            "Похоже на страшилку для туристов.":
                 $ julia_legend_choice = "skeptical"
 
                 show ulia_hell at size, right with dissolve1
@@ -15051,9 +15222,9 @@ label start:
 
         "Даже на таком расстоянии я узнаю его."
 
-        show tae_scrim1 at size, right with dissolve1
-        pause 0.5
-        hide tae_scrim1 with dissolve1
+        show tae_scrim1 at size, right
+        pause 0.2
+        hide tae_scrim1
 
         show l_dracula7 at size, left with dissolve1
         l "”Что за...”"
@@ -15355,9 +15526,9 @@ label start:
 
         "Дедушка не отступал. Бабушка стояла рядом с ним, стараясь не сорваться на крик."
 
-        show ll1__2 at size, left with dissolve1
+        show ll1__1_ at size, left with dissolve1
         pause
-        hide ll1__2 with dissolve1
+        hide ll1__1_ with dissolve1
 
         "Я продолжала качать ногами, будто меня здесь вообще не было."
 
@@ -15381,7 +15552,7 @@ label start:
         show batya_lo2 at size, right with dissolve1
         dad "Да вы знаете кого я могу на вас натравить?!"
         hide batya_lo2 with dissolve1
-        show grafa at size, right with dissolve1
+        show grafa at size, left with dissolve1
         "   Дедуля" "Натрави! Посмотрим чем закончится!"
         hide grafa with dissolve1
         show mom_lo2 at size, right with dissolve1
@@ -15559,7 +15730,7 @@ label start:
         hide k_young with dissolve1
 
         show robert at size, right with dissolve1
-        robert "Да. Ездили разговаривать с Тедом Банди."
+        "   Роберт" "Да. Ездили разговаривать с Тедом Банди."
         hide robert with dissolve1
 
         show k_young at size, left with dissolve1
@@ -15567,7 +15738,7 @@ label start:
         hide k_young with dissolve1
 
         show robert at size, right with dissolve1
-        robert "Говорят, он поделился кое-какими соображениями."
+        "   Роберт" "Говорят, он поделился кое-какими соображениями."
         hide robert with dissolve1
 
         show k_young at size, left with dissolve1
@@ -15575,7 +15746,7 @@ label start:
         hide k_young with dissolve1
 
         show robert at size, right with dissolve1
-        robert "Считает, что убийца может возвращаться туда, где оставлял тела. Возможно, следит за этими местами."
+        "   Роберт" "Считает, что убийца может возвращаться туда, где оставлял тела. Возможно, следит за этими местами."
         hide robert with dissolve1
 
         show k_young at size, left with dissolve1
@@ -15583,7 +15754,7 @@ label start:
         hide k_young with dissolve1
 
         show robert at size, right with dissolve1
-        robert "Уже жалеешь, Рид?"
+        "   Роберт" "Уже жалеешь, Рид?"
         hide robert with dissolve1
 
         show k_young at size, left with dissolve1
@@ -15603,13 +15774,13 @@ label start:
         hide k_young with dissolve1
 
         show robert at size, right with dissolve1
-        robert "Не торопись. Мы не уверены."
+        "   Роберт" "Не торопись. Мы не уверены."
         hide robert with dissolve1
 
         "Машина проезжает мимо, и я уже тянусь за ключами."
 
         show robert at size, right with dissolve1
-        robert "Рид, даже не думай."
+        "   Роберт" "Рид, даже не думай."
         hide robert with dissolve1
 
         show k_young at size, left with dissolve1
@@ -15617,7 +15788,7 @@ label start:
         hide k_young with dissolve1
 
         show robert at size, right with dissolve1
-        robert "Нет. Ждем подкрепление. У нас недостаточно оснований останавливать водителя."
+        "   Роберт" "Нет. Ждем подкрепление. У нас недостаточно оснований останавливать водителя."
         hide robert with dissolve1
 
         "Я бросаю окурок под ноги и открываю водительскую дверь."
@@ -15627,7 +15798,7 @@ label start:
         hide k_young with dissolve1
 
         show robert at size, right with dissolve1
-        robert "... Черт."
+        "   Роберт" "... Черт."
         hide robert with dissolve1
 
         "Я завожу двигатель. Роберт смотрит на меня несколько секунд, затем выругивается и обходит машину."
@@ -16059,7 +16230,7 @@ label start:
 
         "Я следую за ними, стараясь не отставать."
 
-        scene hell_house_yard with fade
+        scene hell_house_night with fade
 
         "На улице заметно прохладнее. Джулия немного приходит в себя, но все равно почти висит на Кэмероне."
 
@@ -16113,7 +16284,7 @@ label start:
 
         "Я открываю машину."
 
-        scene hell_house_night with fade
+        scene ulia_house_hell with fade
 
         "Когда мы подъезжаем к дому Джулии, она уже немного приходит в себя."
 
@@ -22010,6 +22181,7 @@ label halloween_event_menu:
                 "Он выглядит вполне прилично. А после всего сегодняшнего я не собираюсь привередничать."
 
                 "Откусываю немного, оглядывая двор."
+                
 
             "Взять что-нибудь выпить":
                 scene hell_food with fade
@@ -22028,6 +22200,7 @@ label halloween_event_menu:
                 "Отсюда музыка слышна немного тише. Я наблюдаю, как люди проходят по освещенной улице, а дети бегают от одного крыльца к другому."
 
             "Пообщаться с кем-нибудь":
+                scene hell_house_yard with fade
                 show m1_hell at size, right with dissolve1
                 pause
                 hide m1_hell with dissolve1
@@ -22098,18 +22271,14 @@ label halloween_people_menu:
             hide m1_hell with dissolve1
 
             show l_dracula1 at size, left with dissolve1
-            l "Та, где вы не угрожаете кому-нибудь наручниками."
+            l "Светлая."
             hide l_dracula1 with dissolve1
 
-            show m1_hell at size, right with dissolve1
-            m1 "Я могу сделать это и с крыльями."
-            hide m1_hell with dissolve1
+            show m1_hell5 at size, right with dissolve1
+            m1 "Надеюсь, фигурально."
+            hide m1_hell5
 
-            show l_dracula1 at size, left with dissolve1
-            l "Верю. У вас даже нимб выглядит как предупреждение."
-            hide l_dracula1 with dissolve1
-
-            show m1_hell at size, right with dissolve1
+            show m1_hell at size, right
             m1 "А вы, я смотрю, выбрали Дракулу."
             hide m1_hell with dissolve1
 
@@ -22125,14 +22294,15 @@ label halloween_people_menu:
             l "Почему? Боитесь, что я испорчу вашу ангельскую репутацию?"
             hide l_dracula1 with dissolve1
 
-            show m1_hell at size, right with dissolve1
-            m1 "Скорее, что вы испортите мне вечер."
+            show m1_hell5 at size, right with dissolve1
+            m1 "Скорее, что вы что-то натворите, и мне придется выйти на работу в выходной."
             m1 "Но я рада, что вы отвлеклись от нашего расследования. Надеюсь, сегодня у вас все будет спокойно."
-            hide m1_hell with dissolve1
+            hide m1_hell5 with dissolve1
 
             show l_dracula1 at size, left with dissolve1
             l "Я тоже. Мне уже хватило приключений на ближайшие пару недель."
             hide l_dracula1 with dissolve1
+            return
 
 
         "Мэллон — Джеймс Бонд":
@@ -22153,10 +22323,10 @@ label halloween_people_menu:
             l "Пугало."
             hide l_dracula1 with dissolve1
 
-            show m21_hell at size, right with dissolve1
+            show m21_hell3 at size, right with dissolve1
             m2 "Очень смешно."
             m2 "А вы, я смотрю, решили стать вампиром."
-            hide m21_hell with dissolve1
+            hide m21_hell3 with dissolve1
 
             show l_dracula1 at size, left with dissolve1
             l "Да. Надо меньше привлекать к себе внимание."
@@ -22179,220 +22349,10 @@ label halloween_people_menu:
             l "Почем знать."
             hide l_dracula1 with dissolve1
 
-            show m21_hell at size, right with dissolve1
+            show m21_hell5 at size, right with dissolve1
             m2 "Ладно, Мисс Бахман, хорошего вечера."
-            hide m21_hell with dissolve1
-
-
-        "Доктор и его жена — пираты":
-
-                if kamer == 7:
-                    show doc1_hell at size, right with dissolve1
-                    doc "Мисс Бахман, добрый вечер."
-                    doc "А я уж думал, вы хотя бы попрощаетесь перед выпиской из больницы."
-                    hide doc1_hell with dissolve1
-
-                    show l_dracula1 at size, left with dissolve1
-                    l "”Блять.”"
-                    hide l_dracula1 with dissolve1
-
-                    show l_dracula1 at size, left with dissolve1
-                    l "”У меня не было страховки. Я сбежала. Еще и морг подожгла.”"
-                    l "”Еще и, дура, подошла поболтать с ним.”"
-                    l "”Меня точно посадят.”"
-                    hide l_dracula1 with dissolve1
-
-                    show l_dracula1 at size, left with dissolve1
-                    l "”Хотя... постойте.”"
-                    hide l_dracula1 with dissolve1
-
-                    show l_dracula1 at size, left with dissolve1
-                    l "Попрощаетесь?"
-                    hide l_dracula1 with dissolve1
-
-                    show doc1_hell at size, right with dissolve1
-                    doc "Да я не настаиваю. Просто мы с вами как-то быстро расстались."
-                    doc "Кстати, любопытно вышло с оплатой. Страховку за вас покрыл мистер Рид."
-                    hide doc1_hell with dissolve1
-
-                    show l_dracula1 at size, left with dissolve1
-                    l "Чего?"
-                    hide l_dracula1 with dissolve1
-
-                    show l_dracula1 at size, left with dissolve1
-                    l "”Охуеть. Этот идиот вообще понимает, что делает?”"
-                    hide l_dracula1 with dissolve1
-
-                    show l_dracula1 at size, left with dissolve1
-                    l "Правда?"
-                    hide l_dracula1 with dissolve1
-
-                    show doc1_hell at size, right with dissolve1
-                    doc "Да. Насколько я понял, он взял это на себя."
-                    hide doc1_hell with dissolve1
-
-                    show l_dracula1 at size, left with dissolve1
-                    l "”Прекрасно. Теперь я еще и должна ему.”"
-                    hide l_dracula1 with dissolve1
-
-                    show l_dracula1 at size, left with dissolve1
-                    l "Не знала."
-                    hide l_dracula1 with dissolve1
-
-                    show doc1_hell at size, right with dissolve1
-                    doc "Полагаю, он не счел нужным вас об этом предупреждать."
-                    hide doc1_hell with dissolve1
-
-                    show l_dracula1 at size, left with dissolve1
-                    l "Вот уж действительно."
-                    hide l_dracula1 with dissolve1
-
-                    show doc1_hell at size, right with dissolve1
-                    doc "В любом случае, рад видеть, что вы поправились. Надеюсь, сейчас вы чувствуете себя лучше."
-                    hide doc1_hell with dissolve1
-
-                    show l_dracula1 at size, left with dissolve1
-                    l "Намного. Спасибо."
-                    hide l_dracula1 with dissolve1
-
-                    show doc1_hell at size, right with dissolve1
-                    doc "Познакомьтесь, кстати. Это моя жена, Элизабет."
-                    hide doc1_hell with dissolve1
-
-                    show docwife_hell at size, right with dissolve1
-                    "Элизабет протягивает мне руку."
-                    hide docwife_hell with dissolve1
-
-                    show l_dracula1 at size, left with dissolve1
-                    l "Приятно познакомиться."
-                    hide l_dracula1 with dissolve1
-
-                    show docwife_hell at size, right with dissolve1
-                    "   Элизабет" "Дик говорил, что вы перенесли непростой период. Надеюсь, сейчас все действительно хорошо."
-                    hide docwife_hell with dissolve1
-
-                    show l_dracula1 at size, left with dissolve1
-                    l "Все нормально. Спасибо."
-                    hide l_dracula1 with dissolve1
-
-                    show docwife_hell at size, right with dissolve1
-                    "   Элизабет" "Хорошо. Сегодня хотя бы можно немного отвлечься."
-                    hide docwife_hell with dissolve1
-
-                    show doc1_hell at size, right with dissolve1
-                    doc "И не забывайте беречь себя. Я серьезно."
-                    hide doc1_hell with dissolve1
-
-                    show l_dracula1 at size, left with dissolve1
-                    l "Постараюсь."
-                    hide l_dracula1 with dissolve1
-
-                    show doc1_hell at size, right with dissolve1
-                    doc "Тогда не буду вас задерживать. Хорошего вечера, Лоран."
-                    hide doc1_hell with dissolve1
-
-                    show l_dracula1 at size, left with dissolve1
-                    l "И вам."
-                    hide l_dracula1 with dissolve1
-
-                else:
-                    show doc1_hell at size, right with dissolve1
-                    doc "Мисс Бахман, добрый вечер."
-                    doc "А я уж думал, вы хотя бы попрощаетесь перед выпиской из больницы."
-                    hide doc1_hell with dissolve1
-
-                    show l_dracula1 at size, left with dissolve1
-                    l "”Блять.”"
-                    hide l_dracula1 with dissolve1
-
-                    show l_dracula1 at size, left with dissolve1
-                    l "”У меня не было страховки. Я сбежала. Еще и морг подожгла.”"
-                    l "”Еще и, дура, подошла поболтать с ним.”"
-                    l "”Меня точно посадят.”"
-                    hide l_dracula1 with dissolve1
-
-                    show l_dracula1 at size, left with dissolve1
-                    l "Попрощаетесь?"
-                    hide l_dracula1 with dissolve1
-
-                    show doc1_hell at size, right with dissolve1
-                    doc "Ну, насколько я помню, вы покинули больницу без разрешения врача."
-                    doc "И, насколько мне известно, до сих пор не оплатили свое пребывание."
-                    hide doc1_hell with dissolve1
-
-                    show l_dracula1 at size, left with dissolve1
-                    l "”Вот теперь точно посадят.”"
-                    hide l_dracula1 with dissolve1
-
-                    show l_dracula1 at size, left with dissolve1
-                    l "Я собиралась разобраться с этим."
-                    hide l_dracula1 with dissolve1
-
-                    show doc1_hell at size, right with dissolve1
-                    doc "Не сомневаюсь. Но я уже обратился куда следует. Думаю, с вами свяжутся."
-                    doc "А пока не будем портить вам вечер. Все-таки Хэллоуин."
-                    hide doc1_hell with dissolve1
-
-                    show l_dracula1 at size, left with dissolve1
-                    l "”Прекрасно. Значит, теперь у меня еще и официальные неприятности.”"
-                    hide l_dracula1 with dissolve1
-
-                    show l_dracula1 at size, left with dissolve1
-                    l "Понимаю."
-                    hide l_dracula1 with dissolve1
-
-                    show doc1_hell at size, right with dissolve1
-                    doc "И все же рад, что вы поправились. Надеюсь, вы чувствуете себя лучше."
-                    hide doc1_hell with dissolve1
-
-                    show l_dracula1 at size, left with dissolve1
-                    l "Намного. Спасибо."
-                    hide l_dracula1 with dissolve1
-                    show doc1_hell at size, right with dissolve1
-                    doc "Познакомьтесь, кстати. Это моя жена, Элизабет."
-                    hide doc1_hell with dissolve1
-
-                    show docwife_hell at size, right with dissolve1
-                    "Элизабет протягивает мне руку."
-                    hide docwife_hell with dissolve1
-
-                    show l_dracula1 at size, left with dissolve1
-                    l "Приятно познакомиться."
-                    hide l_dracula1 with dissolve1
-
-                    show docwife_hell at size, right with dissolve1
-                    "   Элизабет" "Дик говорил, что вы перенесли непростой период. Надеюсь, сейчас все действительно хорошо."
-                    hide docwife_hell with dissolve1
-
-                    show l_dracula1 at size, left with dissolve1
-                    l "Все нормально. Спасибо."
-                    hide l_dracula1 with dissolve1
-
-                    show docwife_hell at size, right with dissolve1
-                    "   Элизабет" "Хорошо. Сегодня хотя бы можно немного отвлечься."
-                    hide docwife_hell with dissolve1
-
-                    show doc1_hell at size, right with dissolve1
-                    doc "И не забывайте беречь себя. Я серьезно."
-                    hide doc1_hell with dissolve1
-
-                    show l_dracula1 at size, left with dissolve1
-                    l "Постараюсь."
-                    hide l_dracula1 with dissolve1
-
-                    show doc1_hell at size, right with dissolve1
-                    doc "Тогда не буду вас задерживать. Хорошего вечера, Лоран."
-                    hide doc1_hell with dissolve1
-
-                    show l_dracula1 at size, left with dissolve1
-                    l "И вам."
-                    hide l_dracula1 with dissolve1
-
-                    show l_dracula1 at size, left with dissolve1
-                    "Я смотрю им вслед, пока они не растворяются в толпе."
-                    "Веселиться."
-                    "Как будто у меня теперь есть для этого настроение."
-                    hide l_dracula1 with dissolve1
+            hide m21_hell5 with dissolve1
+            return
 
         "Вернуться к остальным":
             return
@@ -22486,7 +22446,7 @@ label hell_truth_or_drink:
     viki "Тогда к черным относились отвратительно. Так что меня не особо кто-то слушал."
     hide m1_hell
 
-    show m1_hell5 at size, righ
+    show m1_hell5 at size, right
     viki "Зато теперь у меня есть значок и пистолет. До полиции, конечно, дошла не сразу, но, видимо, с тех пор ничего не изменилось."
     hide m1_hell5 with dissolve1
 
