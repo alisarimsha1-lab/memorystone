@@ -700,6 +700,8 @@ image kamlor_dance3 = Transform("kamlor_dance3.png", size=(config.screen_width, 
 image kamlor_dance4 = Transform("kamlor_dance4.png", size=(config.screen_width, config.screen_height))
 image kamlor_dance5 = Transform("kamlor_dance5.png", size=(config.screen_width, config.screen_height))
 image seattle = Transform("seattle.png", size=(config.screen_width, config.screen_height))
+
+image seattle2 = Transform("seattle2.png", size=(config.screen_width, config.screen_height))
 image kam_room = Transform("kam_room.png", size=(config.screen_width, config.screen_height))
 image brief = Transform("brief.png", size=(config.screen_width, config.screen_height))
 image photo_cam = Transform("photo_cam.png", size=(config.screen_width, config.screen_height))
@@ -17938,6 +17940,7 @@ label start:
             scene kam_room with fade
 
             "Голова гудит."
+            play music "PRAY THE GOD.mp3" volume 0.4 fadein 2.5
             "Я с трудом открываю глаза, но тут же щурюсь от дневного света."
             "Я лежу на огромной кровати, укрытая до подбородка тяжелым, мягким одеялом."
             "Сон висит в воздухе комом."
@@ -18225,10 +18228,11 @@ label start:
             l "”Это какой-то прикол?”"
             hide loran_3 with dissolve1
             "Кэмерон останавливается, но не оборачивается, так же смотря вдаль."
+            stop music fadeout 2.0
             "Я выглядываю из-за его спины."
             scene viewpoint with fade
             play ambience "cameron_forest_ambience.wav" volume 0.22 fadein 2.0 loop
-            play music "THE THINGS WE DONT SAY.mp3" volume 0.28 fadein 2.5
+            play music "THE THINGS WE DONT SAY.mp3" volume 0.4 fadein 2.5
             "Отсюда, с возвышенности, открывается вид на весь город."
             "И дальше — холмы. Высокие, покрытые лесом."
             "Они напоминают мне родные места. Такие же живописные."
@@ -18379,7 +18383,6 @@ label start:
             hide k_1 with dissolve1
             "Он уходит, подзывая пса, который все время наблюдал за нами с крыльца."
             play sound "doodle.mp3"
-            queue sound "steps.mp3"
             "Я остаюсь одна с комом ярости в горле."
             show loran_5 at size, left with dissolve1
             l "”Ох, Кэмерон. Обязательно продолжим.”"
@@ -18389,7 +18392,6 @@ label start:
 
             scene kam_living_room_night with fade
             "Я почти вбегаю в дом, и первым делом мои глаза ищут грязные секреты, спрятанные в углах."
-            play sound "steps.mp3"
             "Но в гостиной пусто. Он не привел бы меня сюда, если бы что-то скрывал."
             scene cabinet_cam with fade
             "Здесь пахнет им."
@@ -18445,6 +18447,7 @@ label start:
             scene photo_cam2 with fade
             "Нахожу еще одно фото. Футбольная команда и пара симпатичных чирлидерш."
             "На стене, за их спинами, кричащая растяжка: «Старшая школа Мемори Стоун»."
+            scene cam_room with fade
             $ ms_add_evidence("cameron_school_photo", notify=False)
             $ ms_set_inventory_blocked(False)
             show loran_black7 at halfsize, left with dissolve1
@@ -18511,7 +18514,6 @@ label start:
 
             "Через пару часов за окном слышу, как глушится двигатель его машины. Шаги по гравию. Ключ вставляется в замок и... щелчок."
             play sound "kameron_engine.mp3"
-            queue sound "steps.mp3"
             queue sound "door.mp3"
             "Дверь открывается."
             "Кэмерон проходит в гостиную и замирает."
@@ -18564,9 +18566,9 @@ label start:
             show k1 at halfsize, right with dissolve1
             k "Ты хотела вывести меня из себя..."
             if persistent.ms_content_show_sexual:
-                k "или чтобы я приехал, сорвал с тебя блузку, и трахнул на этом столе?"
+                k "...или чтобы я приехал, сорвал с тебя блузку, и трахнул на этом столе?"
             else:
-                k "или чтобы я приехал, "
+                k "...чтобы я сделал что?"
             hide k1 with dissolve1
             "Еще шаг."
             "Чувствую твердый стол своим бедром."
@@ -18614,9 +18616,9 @@ label start:
                
                 "Я падаю на кровать."
                 "Кэмерон сбрасывает с нас последние остатки одежды и надевает презерватив."
-                show k_toe at size, right with dissolve1
+                show k_naked at size, right with dissolve1
                 k "Ты уверена?"
-                hide k_toe with dissolve1
+                hide k_naked with dissolve1
                 show loran__6__ at size, left with dissolve1
                 l "Заткнись."
                 hide loran__6__ with dissolve1
@@ -18700,7 +18702,6 @@ label start:
             scene kameron_house_night with fade
             "Я дергаю ручку двери и выхожу на крыльцо, сажусь на прохладные ступеньки, достаю сигарету."
             play sound "door_open.mp3"
-            queue sound "steps.mp3"
             queue sound "cameron_lighter.wav"
             show loran_2 at size, left with dissolve1
             l "”Что теперь?..”"
@@ -18760,7 +18761,6 @@ label start:
             "Перед нами расстилается небольшая, залитая туманом поляна, подступающая к темной глади лесного озера."
             "Я медленно поворачиваюсь к Кэмерону, который в этот момент, кажется, полностью поглощен местом."
             "Мы спускаемся к воде. Кэмерон жестом приглашает меня на качели. Мы садимся рядом и он отталкивается ногами от земли."
-            play sound "steps.mp3"
             scene kacheli_kam with fade
             "Качели плавно взмывают вверх. Легкий ветер треплет мои волосы, а на губы снова пробивается улыбка."
             queue sound "cameron_swing_creak.wav"
@@ -18840,6 +18840,8 @@ label start:
             k "Не знаю, но я бы хотел выяснить это."
             hide k__1 with dissolve1
             stop ambience fadeout 2.0
+            
+            scene forest_kacheli_rain with fade
             play ambience "cameron_rain_ambience.wav" volume 0.3 fadein 2.0 loop
             "В этот момент с неба падает первая, тяжелая капля дождя."
             "Еще одна."
@@ -19122,12 +19124,12 @@ label start:
                 "Не могу быть той, кто окончательно убьет в нем того, кто рискнул подпустить змею к своему сердцу."
                 "Не позволю разрушить свою карьеру."
                 "Кэмерон медленно кивает один раз."
+                stop music fadeout 2.0
                 "И в этом кивке нет ни прощения, ни ненависти."
 
                 scene black with fade
                 pause
                 stop ambience fadeout 1.5
-                stop music fadeout 2.0
                 scene kam_psycho with fade
                 play music "THE THINGS WE DONT SAY.mp3" volume 0.24 fadein 3.0
                 "Я сижу за столом в психбольнице."
