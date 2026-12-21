@@ -11298,6 +11298,7 @@ label start:
             "Во время просмотра я слышу редкие смешки Грейва и улыбаюсь сама."
             "Но чем дольше идет фильм, тем меньше мне удается фокусироваться на происходящем, а кадры постепенно растворяются в темноту."
             "Первый раз за последние сутки мне удается просто расслабиться и хорошенько отоспаться."
+            $ ms_add_journal("grave_room")
             scene black with fade
             
         "Уйти в свой номер.":
@@ -12150,10 +12151,12 @@ label start:
             show kam_work2 at halfsize, right with dissolve1
             k "Я разберусь с этим. Обещаю."
             hide kam_work2 with dissolve1
+            $ ms_add_journal("kam_police_lov")
         else:
             show kam_work2 at halfsize, right with dissolve1
             k "Полиция разберется с этим."
             hide kam_work2 with dissolve1
+            $ ms_add_journal("kam_police_nolov")
     
         show loran_black6 at size, left with dissolve1
         l "Когда?"
@@ -12293,6 +12296,7 @@ label start:
             show loran_3 at size, left with dissolve1
             l "Хорошего дня, {i}мистер Рид{/i}."
             hide loran_3 with dissolve1
+            $ ms_add_journal("kam_police_lov2")
 
         else:
             show loran_black6 at size, left with dissolve1
@@ -13609,7 +13613,7 @@ label start:
         hide l_dracula1 with dissolve1
     
         scene ulia_house with fade
-        $ ms_add_journal("julia_house")
+        $ ms_add_journal("julia_house") 
     
         show ulia_hell_ at size, right with dissolve1
         "    Джулия" "Готова?"
@@ -13628,7 +13632,6 @@ label start:
     
         play music "PUMPKINS CUTTING.mp3" volume 0.4 fadein 2.0
         scene citynight_hell with fade
-        $ ms_add_journal("halloween_night")
 
         "Мемори Стоун медленно проплывает за окном, украшенный к празднику, которого я едва не лишилась сегодня вечером."
 
@@ -14357,6 +14360,7 @@ label start:
             "Я оборачиваюсь через плечо и бросаю на Кэмерона недовольный взгляд."
             "Он встречается со мной глазами."
             "Хэллоуин определенно начинает мне нравиться."
+            $ ms_add_journal("halloween_night")
             play ambience "people.mp3" volume 0.12 loop
             scene hell_stage with fade 
         # ФОН: — небольшая деревянная сцена во дворе, микрофон на стойке, гирлянды, тыквы по краям, несколько рядов зрителей перед ней. На заднем плане виден украшенный дом.
@@ -14873,6 +14877,7 @@ label start:
             show l_dracula10 at size, left with dissolve1
             l "И мой..."
             hide l_dracula10 with dissolve1
+            $ ms_add_journal("halloween_night_kam")
 
         else:
             scene hell_stage with fade
@@ -18382,7 +18387,7 @@ label start:
             l "”Не на ту нарвался.”"
             hide loran_5 with dissolve1
 
-            scene kam_living_room with fade
+            scene kam_living_room_night with fade
             "Я почти вбегаю в дом, и первым делом мои глаза ищут грязные секреты, спрятанные в углах."
             play sound "steps.mp3"
             "Но в гостиной пусто. Он не привел бы меня сюда, если бы что-то скрывал."
@@ -18890,7 +18895,6 @@ label start:
             scene memory32 with flashbulb
 
             "Я вижу свои руки в крови."
-            "Вижу, как двигаю камень, копаю влажную грязь."
             "   Тихий" "ВСПОМНИ!"
             l "Что это? ЧТО ЭТО ТАКОЕ?"
             "Вспышка."
@@ -18915,6 +18919,9 @@ label start:
             "Сбитый заяц. Я помню это."
             "   Тихий" "ВСПОМНИ!"
             l "Я ПОМНЮ ЭТО!"
+            scene memory30_1 with flashbulb
+            pause 0.2
+            scene memory30 with flashbulb
 
             scene memory31 with flashbulb
 
@@ -18973,7 +18980,7 @@ label start:
             "Комната Кэмерона. Он около меня, испуганный, безжизненный, держит меня за голову."
             show k__r4 at size, right with dissolve1
             k "Лоран, ты здесь? Что случилось?"
-            hide k__4r with dissolve1
+            hide k__r4 with dissolve1
             "Я срываюсь с кровати."
             show loran_blackr4 at halfsize, left with dissolve1
             l "Мне... мне нужно уйти."
@@ -19165,9 +19172,9 @@ label start:
 
                 "Я невольно улыбаюсь. Совсем немного."
 
-                show loranc_2 at size, left with dissolve1
+                show loranc_11 at size, left with dissolve1
                 l "Если ты будешь приходить так часто, это будет не заточением."
-                hide loranc_2 with dissolve1
+                hide loranc_11 with dissolve1
 
                 show k_end1 at size, right with dissolve1
                 k "Это не заточение."
@@ -19267,11 +19274,11 @@ label start:
                 l "Я."
                 hide loranc_1 with dissolve1
 
-                show k_end1 at size, right with dissolve1
+                show k_end11 at size, right with dissolve1
                 k "Лоран, пожалуйста, послушай меня."
                 k "Собери себя по кускам."
                 k "Я люблю тебя. Вернись ко мне."
-                hide k_end1 with dissolve1
+                hide k_end11 with dissolve1
 
                 show loranc_1 at size, left with dissolve1
                 l "И я... люблю... тебя?"
@@ -19365,12 +19372,12 @@ label start:
                 l "Из-за меня?"
                 hide loranc_11 with dissolve1
 
-                show k_end1 at size, right with dissolve1
+                show k_end11 at size, right with dissolve1
                 k "Я сам принял это решение."
                 k "Твое дело — последнее, над которым я работаю."
                 k "Наконец-то у всех моих накоплений появилось применение."
                 k "Не хочу, чтобы ты думала, будто я не понимаю, чем рискую."
-                hide k_end1 with dissolve1
+                hide k_end11 with dissolve1
 
                 show loranc_1 at size, left with dissolve1
                 l "Твоя мама знает?"
@@ -19383,9 +19390,9 @@ label start:
 
                 "Я нервно усмехаюсь."
 
-                show loranc_1 at size, left with dissolve1
+                show loranc_11 at size, left with dissolve1
                 l "Ты сошел с ума."
-                hide loranc_1 with dissolve1
+                hide loranc_11 with dissolve1
 
                 show k_end1 at size, right with dissolve1
                 k "Возможно."
@@ -19410,10 +19417,10 @@ label start:
                 l "Помню?"
                 hide loranc_11 with dissolve1
 
-                show k_end1 at size, right with dissolve1
+                show k_end11 at size, right with dissolve1
                 k "Тогда ты решила за меня."
                 k "Теперь я решил сам."
-                hide k_end1 with dissolve1
+                hide k_end11 with dissolve1
 
                 "Я отвожу взгляд."
 
@@ -19433,12 +19440,12 @@ label start:
 
                 "Он ненадолго замолкает."
 
-                show k_end1 at size, right with dissolve1
+                show k_end2 at size, right with dissolve1
                 k "Я не прошу тебя забыть Микки и Глэдис."
                 k "Не прошу считать себя невиновной."
                 k "И уж точно не прошу простить Грейва."
                 k "Я просто не хочу, чтобы единственным будущим, которое ты себе оставила, была эта комната."
-                hide k_end1 with dissolve1
+                hide k_end2 with dissolve1
 
                 "Я чувствую, как к горлу подступает ком."
 
@@ -19469,10 +19476,10 @@ label start:
                 l "Я пока не знаю, что ответить."
                 hide loranc_1 with dissolve1
 
-                show k_end1 at size, right with dissolve1
+                show k_end5 at size, right with dissolve1
                 k "Тебе и не надо."
                 k "Просто кивни, и я все сделаю."
-                hide k_end1 with dissolve1
+                hide k_end5 with dissolve1
 
                 "Я осторожно переворачиваю ладонь и переплетаю наши пальцы."
 
@@ -19666,9 +19673,9 @@ label start:
                 stop music fadeout 2.0
                 scene cam_end2 with fade
                 "Последнее, что я чувствую — стук его сердца у моей спины."
+                "В конце концов, каждый Стрелок встречает своего Темного человека. Просто не каждомв удается от него уйти."
                 "И когда тьма окончательно накроет меня, я буду знать — мы оба останемся здесь. Навеки. Вместе."
-                "Ведь все змеи когда-нибудь сбрасывают кожу. Даже гремучие."
-                l "Прощай, Кэмерон..."
+
 
 
     
