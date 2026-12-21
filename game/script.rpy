@@ -20,6 +20,7 @@ define viki = Character('   Вики', color="#ffffff")
 define john = Character('   Джон', color="#ffffff")
 define kparty = Character('   Кэмерон', color="#ffffff")
 
+image kam_living_room_night = Transform("kam_living_room_night.png", size=(config.screen_width, config.screen_height))
 image lj_kiss = Transform("lj_kiss.png", size=(config.screen_width, config.screen_height))
 image kamlor_room3 = Transform("kamlor_room3.png", size=(config.screen_width, config.screen_height))
 image kamlor_room = Transform("kamlor_room.png", size=(config.screen_width, config.screen_height))
@@ -576,6 +577,11 @@ image road_forest_day = Transform("road_forest_day.png", size=(config.screen_wid
 image forest_kacheli = Transform("forest_kacheli.png", size=(config.screen_width, config.screen_height))
 image kacheli_kam = Transform("kacheli_kam.png", size=(config.screen_width, config.screen_height))
 image forest_kacheli_night = Transform("forest_kacheli_night.png", size=(config.screen_width, config.screen_height))
+
+image forest_kacheli_rain = Transform("forest_kacheli_rain.png", size=(config.screen_width, config.screen_height))
+image rain_run = Transform("rain_run.png", size=(config.screen_width, config.screen_height))
+image rain_scream = Transform("rain_scream.png", size=(config.screen_width, config.screen_height))
+image rain_scream2 = Transform("rain_scream2.png", size=(config.screen_width, config.screen_height))
 image road_forest_night = Transform("road_forest_night.png", size=(config.screen_width, config.screen_height))
 image kam_kiss_rain = Transform("kam_kiss_rain.png", size=(config.screen_width, config.screen_height))
 image memory32 = Transform("memory32.png", size=(config.screen_width, config.screen_height))
@@ -583,6 +589,7 @@ image memory27 = Transform("memory27.png", size=(config.screen_width, config.scr
 image memory28 = Transform("memory28.png", size=(config.screen_width, config.screen_height))
 image memory29 = Transform("memory29.png", size=(config.screen_width, config.screen_height))
 image memory30 = Transform("memory30.png", size=(config.screen_width, config.screen_height))
+image memory30_1 = Transform("memory30_1.png", size=(config.screen_width, config.screen_height))
 image memory31 = Transform("memory31.png", size=(config.screen_width, config.screen_height))
 image memory33 = Transform("memory33.png", size=(config.screen_width, config.screen_height))
 image memory38 = Transform("memory38.png", size=(config.screen_width, config.screen_height))
@@ -591,7 +598,8 @@ image memory35 = Transform("memory35.png", size=(config.screen_width, config.scr
 image memory34 = Transform("memory34.png", size=(config.screen_width, config.screen_height))
 image memory36 = Transform("memory36.png", size=(config.screen_width, config.screen_height))
 image memory37 = Transform("memory37.png", size=(config.screen_width, config.screen_height))
-image brevno = Transform("brevno.jpg", size=(config.screen_width, config.screen_height))
+image brevno = Transform("brevno.png", size=(config.screen_width, config.screen_height))
+image brevno2 = Transform("brevno2.png", size=(config.screen_width, config.screen_height))
 image kam_psycho = Transform("kam_psycho.png", size=(config.screen_width, config.screen_height))
 image cam_end3 = Transform("cam_end3.png", size=(config.screen_width, config.screen_height))
 image kam_loran_rain = Transform("kam_loran_rain.png", size=(config.screen_width, config.screen_height))
@@ -10647,7 +10655,6 @@ label start:
     "Его рука вновь обхватывает мой локоть, направляя к двери."
     
     scene gr_room1 with fade
-    $ ms_add_journal("grave_room")
     "Я снова оказываюсь в его потрепанном номере, но в этот раз разруха кажется больше притягательной, нежели отталкивающей."
     "Мой взгляд утыкается в ковролин."
     show l__4 at size, left with dissolve1
@@ -18007,7 +18014,7 @@ label start:
             l "”Еще не пришел?”"
             hide l_police2 with dissolve1
 
-            scene kam_living_room with fade 
+            scene kam_living_room_night with fade 
 
             "Замечаю на столике пустую бутылку джина, стаканы."
             "От запаха алкоголя начинает мутить."
@@ -18387,7 +18394,10 @@ label start:
             show loran_5 at size, left with dissolve1
             l "”Ох, Кэмерон. Обязательно продолжим.”"
             l "”Только теперь {i}я{/i} воспользуюсь тобой.”"
+            stop music fadeout 2.0
+            stop ambience fadeout 2.0
             l "”Не на ту нарвался.”"
+            play music "THE DETECTIVE REED.mp3" volume 0.4 fadein 2.0
             hide loran_5 with dissolve1
 
             scene kam_living_room_night with fade
@@ -18399,15 +18409,15 @@ label start:
             play sound "bottle_open.mp3"
             "Я отодвигаю крышку и делаю глоток прямо из горлышка."
             "В нижнем ящике его рабочего стола, под папками с текущими делами, лежит досье на меня."
-            show loran_1 at size, left with dissolve1
+            show loran_black1 at size, left with dissolve1
             l "”Лоран Бахман, двацдать семь лет... Ага... Рост сто семьдесят сантиметров, вес...”"
-            hide loran_1
-            show loran_7 at size, left
+            hide loran_black1
+            show loran_black7 at size, left
             l "”Сколько?!”"
-            hide loran_7 with dissolve1
-            show loran_3 at size, left
+            hide loran_black7 with dissolve1
+            show loran_black3 at size, left
             l "”Вообще-то меньше.”"
-            hide loran_3 with dissolve1
+            hide loran_black3 with dissolve1
             "Я листаю его дальше. Сухие факты, которые можно было накопать за день. Но зачем ему держать это здесь, а не в участке?"
             $ ms_add_evidence("cameron_dossier", notify=False)
             show loran_black2 at halfsize, left with dissolve1
@@ -18471,7 +18481,7 @@ label start:
             "«МЫ. 1990»."
             $ ms_add_evidence("cameron_vhs_tape")
             "Я пытаюсь встать, и мир наклоняется на пару градусов."
-            scene kam_living_room with fade
+            scene kam_living_room_night with fade
             "В гостиной, под телевизором с огромным кинескопом, стоит плеер. Я вставляю кассету."
             stop ambience fadeout 1.0
             play sound "cameron_cassette.wav"
@@ -18491,7 +18501,7 @@ label start:
             "Камера резко дергается, и я вижу, как миксер выскальзывает у него из рук, разбрызгивая крем по всей кухне, а также по его футболке и лицу."
             "Я вижу, как женский палец стирает крем с его губ, и тут же выключаю плеер."
             "Снова прикрываю глаза и давлюсь алкоголем. Он плывет во мне волной, но не может заглушить колючее чувство, что подкатило к горлу..."
-            scene kam_living_room with fade
+            scene kam_living_room_night with fade
             $ ms_set_inventory_blocked(False)
             $ ms_add_journal("cameron_files")
             "Я медленно поднимаюсь с кассетой в руке."
@@ -18504,17 +18514,16 @@ label start:
             "Техника с грохотом падает на пол."
 
             scene broken_tv with fade
-            show loran_black7 at halfsize, left with dissolve1
+            show loran_black5 at halfsize, left with dissolve1
             l "”Вот начало твоей планировки.”"
-            hide loran_black7 with dissolve1
+            hide loran_black5 with dissolve1
             "Я делаю последний глоток из бутылки и оставляю ее стоять посреди хаоса. Пусть придет. Пусть увидит."
             scene black with fade
             pause
             scene broken_tv with fade
 
             "Через пару часов за окном слышу, как глушится двигатель его машины. Шаги по гравию. Ключ вставляется в замок и... щелчок."
-            play sound "kameron_engine.mp3"
-            queue sound "door.mp3"
+            play sound "door.mp3"
             "Дверь открывается."
             "Кэмерон проходит в гостиную и замирает."
             "Его плечи напрягаются. Пальцы сжимаются в кулаки, и он медленно поворачивает голову ко мне."
@@ -18530,9 +18539,12 @@ label start:
             play sound "water_pouring3.mp3"
             "Беру бокал, который оставила заранее и разливаю остатки джина."
             "Я театрально протягиваю ему напиток."
+            
+            stop music fadeout 2.0
             show loran_black5 at halfsize, left with dissolve1
             l "Выпьешь со мной, Кэми?"
             hide loran_black5 with dissolve1
+            play music "kameron.mp3" volume 0.4 fadein 2.0
             show k3 at halfsize, right with dissolve1
             pause 1.0
             hide k3 with dissolve1
@@ -18591,8 +18603,8 @@ label start:
             l "Но это же будет интимнее, чем все, что было до этого."
             hide loran_black5 with dissolve1
             "Мои пальцы почти касаются хрусталя."
-            "Но его рука со скоростью молнии замахивается и сметает стакан со стола."
             play sound "glass_broke.mp3"
+            "Но его рука со скоростью молнии замахивается и сметает стакан со стола."
             "В следующее мгновение его руки хватают меня под бедра."
             "Он поднимает меня и сажает на край. Все, что было на столе, летит вслед за бокалом."
             "Кэмерон вжимает меня в поверхность, обездвиживая."
@@ -18668,10 +18680,11 @@ label start:
                 "Я запускаю руку в его черные волосы, зарываясь в них лицом."
                 "В этой тишине мне становится ясно одно."
                 "Мы окончательно связаны."
-            
+            stop music fadeout 2.0
             scene cam_room with fade
             $ ms_set_inventory_blocked(False)
             "Меня ослепляет назойливый дневной свет, пробивающийся сквозь шторы."
+            play music "THE THINGS WE DONT SAY.mp3" volume 0.4 fadein 2.0
             "Я тянусь рукой к краю пледа, чтобы натянуть его на лицо."
             "Но ткань не поддается."
             "Я приоткрываю глаза и вижу Кэмерона."
@@ -18680,7 +18693,7 @@ label start:
             "Я аккуратно приподнимаю ее, медленно освобождаюсь и встаю с кровати."
             "На полу нахожу свое нижнее белье, джинсы и натягиваю их. Кофты нигде нет."
         
-            scene kam_living_room with fade
+            scene kam_living_room_night with fade
             "Нахожу ее у ножки стола и надеваю."
             "Подхожу к вешалке у двери и снимаю кожаную куртку."
             show k_naked at size, right with dissolve1
@@ -18699,7 +18712,7 @@ label start:
             l "Да. Без сахара."
             hide loran_black1 with dissolve1
             
-            scene kameron_house_night with fade
+            scene kameron_house_day with fade
             "Я дергаю ручку двери и выхожу на крыльцо, сажусь на прохладные ступеньки, достаю сигарету."
             play sound "door_open.mp3"
             queue sound "cameron_lighter.wav"
@@ -18763,7 +18776,6 @@ label start:
             "Мы спускаемся к воде. Кэмерон жестом приглашает меня на качели. Мы садимся рядом и он отталкивается ногами от земли."
             scene kacheli_kam with fade
             "Качели плавно взмывают вверх. Легкий ветер треплет мои волосы, а на губы снова пробивается улыбка."
-            queue sound "cameron_swing_creak.wav"
             "Бабушка, дедушка... качели в их дворе?"
             "Или их не было?"
             "Иногда мне кажется, что в один момент я проснусь, и не вспомню собственного имени."
@@ -18842,7 +18854,7 @@ label start:
             stop ambience fadeout 2.0
             
             scene forest_kacheli_rain with fade
-            play ambience "cameron_rain_ambience.wav" volume 0.3 fadein 2.0 loop
+            play ambience "cameron_rain_ambience.wav" volume 0.1 fadein 2.0 loop
             "В этот момент с неба падает первая, тяжелая капля дождя."
             "Еще одна."
             "Я слышу резкий раскат грома."
@@ -18854,10 +18866,10 @@ label start:
             queue sound "laugh_loran2.mp3"
             "Я сжимаю его в ответ, и теперь мы бежим вместе, как подростки. Мое лицо обрамляет веселая улыбка и я сама не замечаю, как начинаю смеяться."
             scene road_forest_night with fade
+            stop sound fadeout 1.0
             "Мы останавливаемся под низким деревом, которое немного скрывает нас от дождя."
             "Кэмерон смотрит на меня, стирая со своего лица капли."
             "И я сама подхожу к нему, обхватываю его лицо ладонями и целую его."
-            play sound "chmok.mp3"
             scene kam_kiss_rain with fade
             "Его руки касаются моего лица и отвечают на поцелуй."
             "И в этот момент я отвечаю себе на вопрос."
@@ -18868,12 +18880,14 @@ label start:
             "Я отрываюсь от его губ, подставляя лицо под дождь."
             l "Кэмерон, когда все это закончится... мы могли бы..."
             scene road_forest_night with fade
-    
+            
+            stop music fadeout 2.0
             "Я не договариваю."
+            
+            play music "LIBERA ME.mp3" volume 0.4 fadein 2.0
             "В этот самый момент вижу вспышку."
 
             scene road_forest_night with flashbulb
-            play music "white_noice.MP3"
             "Я чувствую запах гари и бензина. Горячий пепел на языке."
             show k__r4 at size, right with dissolve1
             k "Лоран?!"
@@ -18886,7 +18900,7 @@ label start:
             "   Тихий" "Нарол ьшижеб... ыТ огеч то ьшеанз еж ыТ..."
             l "ХВАТИТ! ПРЕКРАТИ!"
             "Шум. Слишком много шума. Крики, двигатель, голоса."
-            "   Тихий" "ЛЖВТЛОДЫЖЫ?:№%?*( ЪЪЪ_ЖЛВТЫЙЦА_??//%#@! ЫЛЫЛЫЛЫЛЫЛЫ К0РРУПЦИЯ_000 ХЗЪЖЛВТЛОЖЫ??? 010ЖЛВТЫ??!%#%# ТЫЫЫЫЫЫЫЫЫЫЫЫ ЛЖВТЛОДЫЖЫ:№%?* ХЕСВ ХЕСВ ХЕСВ АЛИБУ ЫТ 000ЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖ"
+            "   Тихий" "ЛЖВТЛОДЫЖЫ?:№%%?*( ЪЪЪ_ЖЛВТЫЙЦА_??//%%#@! ЫЛЫЛЫЛЫЛЫЛЫ К0РРУПЦИЯ_000 ХЗЪЖЛВТЛОЖЫ??? 010ЖЛВТЫ??!%%#%%# ТЫЫЫЫЫЫЫЫЫЫЫЫ ЛЖВТЛОДЫЖЫ:№%%?* ХЕСВ ХЕСВ ХЕСВ АЛИБУ ЫТ 000ЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖ\nЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖ\nЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖ"
             l "Я НЕ ПОНИМАЮ!"
             "Я чувствую, как Кэмерон хватает меня на руки и бежит."
             scene rain_scream2 with flashbulb
@@ -18944,7 +18958,7 @@ label start:
             scene memory38 with flashbulb
 
             "Я в камере."
-            "   Тихий" "С КЕЕЕМ ТЫ ГОВОРИИИИИИИbbbbbbbbbbbbbbbbbИИИИШЬЬЬЬЬЬЬ???%$%&*&()%#ЖЖЖЖЖ"
+            "   Тихий" "С КЕЕЕМ ТЫ ГОВОРИИИИИИИbbbbbbbbbbbbbbbbbИИИИШЬЬЬЬЬЬЬ???%%$%%&amp;*&amp;()%%#ЖЖЖЖЖ"
             "Я... одна?"
 
             scene memory39 with flashbulb
@@ -19062,11 +19076,11 @@ label start:
             
             if evil <= 0: 
                 stop music fadeout 1.5
-                play music "MISERERE.mp3" volume 0.32 fadein 2.0
                 show loran_blackr4 at size, left with dissolve1
                 l "Это была я..."
-                hide loran_blackr4 with dissolve1
-                show loran_blackr11 at size, left with dissolve1
+                hide loran_blackr4
+                play music "MISERERE.mp3" volume 0.4 fadein 2.0
+                show loran_blackr11 at size, left
                 l "Я... я убила их."
                 hide loran_blackr11 with dissolve1
                 "Он медленно опускается на поваленное бревно неподалеку."
@@ -19131,7 +19145,7 @@ label start:
                 pause
                 stop ambience fadeout 1.5
                 scene kam_psycho with fade
-                play music "THE THINGS WE DONT SAY.mp3" volume 0.24 fadein 3.0
+                play music "AMEN.mp3" volume 0.24 fadein 3.0
                 "Я сижу за столом в психбольнице."
                 "Стол прикручен к полу. Как и я."
                 "Время снова потеряло линейность. Все ощущается фальшивым."
@@ -19485,9 +19499,7 @@ label start:
 
                 "Я осторожно переворачиваю ладонь и переплетаю наши пальцы."
 
-                stop music fadeout 2.0
                 scene cam_end3 with fade
-                play music "THE ONE WITH SMILE.mp3" volume 0.3 fadein 3.0
 
                 "Прошлое никуда не исчезнет. Оно останется со мной, сколько бы миль ни отделяло меня от этого места."
                 "Но, возможно, начать заново — не значит стать кем-то другим. Не значит избавиться от всего, что было."
@@ -19497,8 +19509,6 @@ label start:
             else:
 
                 "Во мне пустота. Звенящая пустота."
-                stop music fadeout 1.0
-                play music "anxiety.mp3" volume 0.42 fadein 1.5
                 play ambience "cameron_rain_ambience.wav" volume 0.28 fadein 1.5 loop
                 "Я буду гнить в камере. Кэмерон запрет меня."
 
@@ -19618,9 +19628,10 @@ label start:
                 "Мы стоим напротив друг друга покрытые кровью, грязью и дождем."
                 "И я понимаю: мы убили друг друга задолго до этого момента, просто не хотели опознавать трупы."
                 "Гниль проходит через разум, и сквозь нее прорывается черный, вязкий восторг."
-                "Я медленно поднимаю руку. Складываю пальцы в подобие пистолета и навожу в его сторону."
+                
                 stop music fadeout 1.5
-                play music "NO WAY BACK.mp3" volume 0.4 fadein 2.0
+                "Я медленно поднимаю руку. Складываю пальцы в подобие пистолета и навожу в его сторону."
+                play music "REQUIEM AETERNAM.mp3" volume 0.4 fadein 2.0
                 scene kam_loran_rain with fade
                 "Мой смех режет уши, как битое стекло."
                 l "Я первая убила тебя."
