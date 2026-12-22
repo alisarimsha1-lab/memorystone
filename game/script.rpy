@@ -20,6 +20,14 @@ define viki = Character('   Вики', color="#ffffff")
 define john = Character('   Джон', color="#ffffff")
 define kparty = Character('   Кэмерон', color="#ffffff")
 
+image cafe_korean = Transform("cafe_korean.png", size=(config.screen_width, config.screen_height))
+image cafe_korean2 = Transform("cafe_korean2.png", size=(config.screen_width, config.screen_height))
+image cafe_jullor = Transform("cafe_jullor.png", size=(config.screen_width, config.screen_height))
+image cafe_jullor2 = Transform("cafe_jullor2.png", size=(config.screen_width, config.screen_height))
+image cafe_jullor3 = Transform("cafe_jullor3.png", size=(config.screen_width, config.screen_height))
+image cafe_jullor4 = Transform("cafe_jullor4.png", size=(config.screen_width, config.screen_height))
+image dirt_knee = Transform("dirt_knee.png", size=(config.screen_width, config.screen_height))
+image tae_photo = Transform("tae_photo.png", size=(config.screen_width, config.screen_height))
 image kam_living_room_night = Transform("kam_living_room_night.png", size=(config.screen_width, config.screen_height))
 image lj_kiss = Transform("lj_kiss.png", size=(config.screen_width, config.screen_height))
 image kamlor_room3 = Transform("kamlor_room3.png", size=(config.screen_width, config.screen_height))
@@ -11821,11 +11829,11 @@ label start:
             "Я сижу на кровати, поджав колени к подбородку, и жду, когда это закончится."
             play sound "evil_door.mp3"
             "Внезапно дверь со скрипом приоткрывается. На пороге — отец."
-            "От него пахнет потом, перегаром и мускатом. Он шатаетя."
+            "От него пахнет потом, перегаром и мускатом. Он шатается."
 
             show batya_lo1 at size, right with dissolve1
             dad "Ты чего тут сидишь, как мышь?"
-            hide batya_lo1 with dissove1
+            hide batya_lo1 with dissolve1
 
             "Он делает шаг внутрь, тяжело опускается на корточки передо мной."
             "Я вжимаю голову в плечи, ожидая удр."
@@ -11834,7 +11842,7 @@ label start:
             dad "Слушай сюда, Ло. Вся эта дрянь — продажи... Я бросаю. Слышишь?"
             dad "Слышишь? Бросаю. Из-за тебя!"
             dad "Чтобы у тебя все... все по-другому было."
-            hide batya_lo1 with dissove1
+            hide batya_lo1 with dissolve1
 
             "Отец протягивает руку, чтобы коснуться моих волос. Его пальцы дрожат."
             "Я замираю."
@@ -11846,7 +11854,7 @@ label start:
             show ll1__1 at size, left with dissolve1
             l "”Обещания... Он постоянно мне что-то обещает.”"
             l "”Господи, пожалуйста, пусть все будет хорошо.”"
-            hide ll1__1 with dissove1
+            hide ll1__1 with dissolve1
 
         else:
             "Комната маленькая, обои в цветочках, но углы почернели от плесени. За стеной — привычный ад."
@@ -11861,7 +11869,7 @@ label start:
 
             show batya_lo2 at size, right with dissolve1
             dad "Что уставилась?!"
-            hide batya_lo2 with dissove1
+            hide batya_lo2 with dissolve1
 
             "Он шатается ко мне и опускается на корточки."
             "Я не отвожу взгляд, сжимая челюсти. Пусть видит — я не боюсь, хоть внутри все сжимается в ледяной комк."
@@ -11869,14 +11877,14 @@ label start:
             show batya_lo2 at size, right with dissolve1
             dad "Слушай сюда, Ло. Вся эта муть... барыжничество... Бросаю. Ясно? Бросаю!"
             dad "Из-за тебя, дрянь! Чтобы ты не выросла такой же шлюхой, как твоя мамаша!"
-            hide batya_lo2 with dissove1
+            hide batya_lo2 with dissolve1
 
             "Он резко тянется, чтобы схватить меня за волосы."
             "Я инстинктивно отшатываюсь, и его пальцы лишь скользят по воздуху. Он теряет равновесие и чуть не падат."
 
             show batya_lo2 at size, right with dissolve1
             dad "Чтоб вас обеих..."
-            hide batya_lo2 with dissove1
+            hide batya_lo2 with dissolve1
 
             "Он разворачивается и, ругаясь, вываливается обратно в коридор. Дверь снова хлопает."
             "Я сижу, дыша через силу, и чувствую, как та крохотная, глупая надежда, что на секунду шевельнулась внутри, превращается в пепел."
@@ -19743,15 +19751,13 @@ label start:
             show k_1 at size, right with dissolve1
             k "Мисс Бахман, проходите."
             hide k_1 with dissolve1
-            "Кабинет оказывается вовсе не той серой, удушающей коробкой, которую рисовало воображение."
+            "Кабинет оказывается именно той серой, удушающей коробкой, которую рисовало воображение."
             "Когда Рид пропускает меня вперед, я чувствую, как его дорогой парфюм пытается перепить слабый запах перегара."
-            "Кэмерон подходит к снимку, приколотому к доске, и что-то помечает на полях маркером."
             "Я замираю на пороге."
             show loran_1 at size, left with dissolve1
             l "Доброе утро?"
             hide loran_1 with dissolve1
-            "Он оборачивается не сразу. Почему-то нехотя откладывает маркер на полку и медленно поворачивается ко мне."
-            "Выглядит уставшим."
+            "Он оборачивается не сразу."
             show k_1 at size, right with dissolve1
             k "Доброе. Могу предложить вам кофе?"
             hide k_1 with dissolve1
@@ -19833,7 +19839,7 @@ label start:
             "Любопытство и нарастающая паника окутывают меня."
             "В прошлый раз одно только имя убийцы дало узнать много, какие еще секреты скрываются в этих файлах?"
             "Я делаю рывок и сгребаю папку на свои колени."
-            # КАТ: документы Питтерсона и копии удостоверений; лицо Таэнады на нескольких фотографиях.
+            scene tae_photo with fade
             "Внутри — фотографии: место преступления, застывшее в неестественных ракурсах, копии паспортов и водительских удостоверений."
             stop music fadeout 0.3
             play music "white_noice.MP3" volume 0.22 fadein 0.5
@@ -19842,15 +19848,13 @@ label start:
             "Но везде одно и то же лицо."
             show loran_7 at size, left with dissolve1
             l "Да вы издеваетесь..."
-            hide loran_7 with dissolve1
             $ ms_add_evidence("taenada_identity_documents")
             $ ms_add_journal("taenada_identity")
             "Я резко захлопываю папку."
             play sound "folder.mp3"
+            scene police_cam with fade
             "В горле пересыхает. Хочется немедленно выйти на улицу, вдохнуть воздух и сделать вид, что я ничего не видела."
             stop music fadeout 0.8
-
-            scene police_cam with fade
             play music "THE DETECTIVE REED.mp3" volume 0.25 fadein 1.0
             "Дверь открывается. Я не успеваю убрать папку обратно на стол."
             "Кэмерон входит, бросает короткий взгляд на документы, затем на меня."
@@ -19937,14 +19941,14 @@ label start:
             hide ulia_5 with dissolve1
             "Она произносит это так просто, что мне нечего возразить."
             play sound "water_pouring3.mp3"
-            "Официантка подливает нам воды, и, сделав пару глотков, Джулия начинает допрос."
-            #кат мб?
+            "Официантка подливает нам кофе, и, сделав пару глотков, Джулия начинает допрос."
+            scene cafe_jullor with fade
             "    Джулия" "Ладно. Давай с самого начала. Почему ты была в участке?"
             l "Это долгая история."
             "    Джулия" "В двух словах."
             l "Я говорила, что родом из Детройта?"
-            "    Джулия" "Нет."
-            "    Джулия" "Ты почти ничего не рассказывала о себе. Я знаю какие-то отдельные вещи, но не знаю, как ты вообще жила до того, как приехала сюда."
+            "    Джулия" "Было что-то такое."
+            "    Джулия" "Но ты почти ничего не рассказывала о себе. Я знаю какие-то отдельные вещи, но не знаю, как ты вообще жила до того, как приехала сюда."
             "Я смотрю на темную поверхность кофе."
             l "Я ехала в Сиэтл, чтобы начать новую жизнь."
             l "Если кратко, то я была в абьюзивных отношениях и натворила много глупостей при побеге."
@@ -19962,67 +19966,47 @@ label start:
             "    Джулия" "Получается, за тобой теперь слежка?"
             "Я делаю глоток кофе. Папка с фотографиями снова всплывает перед глазами."
             stop music fadeout 1.0
-            play music "THE TOWN THAT FORGOT.mp3" volume 0.25 fadein 1.5
-            show loran_2 at size, left with dissolve1
             l "Да."
+            play music "THE TOWN THAT FORGOT.mp3" volume 0.25 fadein 1.5
             l "Но я не уверена, кто за мной следит."
-            hide loran_2 with dissolve1
+            scene cafe_jullor2 with dissolve
             "    Джулия" "Что?"
-            show loran_2 at size, left with dissolve1
             l "Ты рассказывала мне про легенды Мемори Стоун. Про камень, про людей, которые будто исчезали, и про все эти странные истории."
-            hide loran_2 with dissolve1
             "    Джулия" "Да. И?"
-            show loran_2 at size, left with dissolve1
             l "Мне кажется, здесь действительно происходит что-то странное."
-            hide loran_2 with dissolve1
             "Джулия откидывается на спинку диванчика. Теперь она слушает внимательнее."
             "    Джулия" "Ты сейчас серьезно?"
-            show loran_1 at size, left with dissolve1
             l "Я общалась с человеком, которого убили."
-            hide loran_1 with dissolve1
             "    Джулия" "Погоди. В смысле — общалась?"
-            show loran_2 at size, left with dissolve1
             l "Разговаривала. Видела его. Он отвечал мне, шутил, называл свое имя. Я клянусь тебе, Джулия, он был жив."
-            hide loran_2 with dissolve1
             "    Джулия" "Того самого, в чьем убийстве тебя обвиняют?"
-            show loran_1 at size, left with dissolve1
             l "Да. Я видела его имя и лицо в документах. Он числится погибшим."
-            l "Клянусь, это он."
-            hide loran_1 with dissolve1
             "    Джулия" "Лоран... Может, ты что-то перепутала?"
-            show loran_2 at size, left with dissolve1
             l "Нет. До тебя я только с ним и общалась."
-            hide loran_2 with dissolve1
             "Я нервно кручу чашку за ручку."
             l "Есть два варианта. Либо он на самом деле не умер, либо у него есть брат-близнец."
             "    Джулия" "А третий?"
-            show loran_5 at size, left with dissolve1
             l "А третий — это при-и-израк."
-            hide loran_5 with dissolve1
             "Я пытаюсь улыбнуться, но Джулия не смеется."
             "    Джулия" "Это очень жутко. Он называл имя?"
-            show loran_2 at size, left with dissolve1
             l "Чоэсо Таэнада."
-            hide loran_2 with dissolve1
             "Джулия повторяет имя про себя, осторожно разделяя его на слоги."
             "    Джулия" "Чоэсо... Таэнада. Слушай, я такого не слышала. Но это ведь корейское имя?"
-            show loran_1 at size, left with dissolve1
             l "Понятия не имею."
-            hide loran_1 with dissolve1
             "Джулия достает из сумки маленький блокнот, записывает имя и смотрит на часы."
             "    Джулия" "У меня есть знакомый, который может знать. Он крутится рядом с университетом и местным культурным центром. Давай спрошу."
             play sound "phone.mp3"
+            scene cafe_jullor3 with dissolve
             "Джулия набирает номер, прикрыв свободное ухо ладонью."
             "    Джулия" "Марк, привет. Это Джулия. Слушай, ты когда-нибудь слышал имя Чоэсо Таэнада?"
             "    Джулия" "Чоэсо Таэнада."
             "    Джулия" "Я как раз пытаюсь выяснить."
             "    Джулия" "Она сейчас там?"
             "    Джулия" "Спасибо. Я тебе должна."
-            "Джулия кладет трубку и возвращается за стол."
+            "Джулия кладет трубку."
+            scene cafe_jullor4 with dissolve
             "    Джулия" "Похоже, у нас появился план."
-            show loran_1 at size, left with dissolve1
             l "Тебе же скоро обратно."
-            hide loran_1 with dissolve1
             "    Джулия" "Мне еще двадцать минут. Это рядом. Успеем."
             "Я смотрю на нее, не понимая, почему она продолжает помогать мне, хотя могла бы просто довезти до мотеля и вернуться на работу."
             "    Джулия" "Пошли, сходим к культурологу. Только давай быстро."
@@ -20032,14 +20016,14 @@ label start:
             play ambience "people.mp3" volume 0.22 fadein 0.8 loop
             play sound "steps.mp3"
             "Мы идем по Элм-стрит. Ветер гонит по тротуару сухие листья, а над витринами покачиваются выцветшие вывески."
+            scene cafe_korean with fade
             "Джулия дважды сверяется с адресом, который ей продиктовали по телефону."
             "    Джулия" "Вот. Кажется, сюда."
             stop ambience fadeout 0.5
-            # Временно используется существующий фон cafe; для финального арта сюда подойдет интерьер корейской лавки при культурном центре.
-            scene cafe with fade
             play ambience "cafe.mp3" volume 0.28 fadein 0.8 loop
             play music "THE WALLS ARE LISTENING.mp3" volume 0.22 fadein 1.5
             "Мы подходим к небольшому магазинчику при культурном центре. Внутри пахнет чаем, у стены стоят стеллажи с книгами и старые афиши."
+            scene cafe_korean2 with fade
             "За столиком у окна сидит молодая женщина с раскрытой тетрадью. Джулия подходит первой."
             "    Джулия" "Добрый день. Вы Со Джин Юн?"
             "    Со Джин" "Да. Чем могу помочь?"
