@@ -721,14 +721,9 @@ define dissolve1 = Dissolve(0.2)
 transform size:
     zoom 0.60
 
-transform halfsize:
+transform size:
     zoom 0.62
 
-transform size1:
-    zoom 0.27
-
-transform ssssss:
-    zoom 0.50
 
 style choice_button_text:
     properties gui.text_properties("choice_button")
@@ -1147,7 +1142,7 @@ label start:
     "Я подхожу к двери. Слабые пальцы хватаются за ручку."
     "Дверь не поддается."
     
-    show loran3 at halfsize, left with dissolve1
+    show loran3 at size, left with dissolve1
     l "Черт!"
     hide loran3 with dissolve1
 
@@ -1179,16 +1174,16 @@ label start:
             $ evil += 1
             play sound "bell.mp3"
             pause 0.5
-            show loran1 at halfsize, left with dissolve1
+            show loran1 at size, left with dissolve1
             l "Ау-у!"
             hide loran1 with dissolve1
             play sound "bell.mp3"
             pause 0.5
-            show loran3 at halfsize, left with dissolve1
+            show loran3 at size, left with dissolve1
             l "Просыпаемся!"
             hide loran3 with dissolve1
             play sound "bell.mp3"
-            show loran3 at halfsize, left with dissolve1
+            show loran3 at size, left with dissolve1
             l "Я тоже хочу спать!"
             hide loran3 with dissolve1
             "Из-за двери позади стойки тут же раздается сердитый голос."
@@ -1197,7 +1192,7 @@ label start:
 
     "Старуха за стойкой смотрит на мои пальцы так, будто я только что вывалила дерьмо на изъеденную временем деревяшку."
     
-    show loran1 at halfsize, left with dissolve1
+    show loran1 at size, left with dissolve1
     l "Номер с одной кроватью."
     hide loran1 with dissolve1
     
@@ -1210,11 +1205,11 @@ label start:
     g "Тридцать пять долларов."
     hide g with dissolve1
     
-    show loran3 at halfsize, left with dissolve1
+    show loran3 at size, left with dissolve1
     l "”Да она издевается. Койка в этом захолустье не стоит больше двадцати баксов!”"
     hide loran3
 
-    show loran1 at halfsize, left
+    show loran1 at size, left
     l "Вы не расслышали: я хочу одиночный номер, а не президентский люкс."
     hide loran1 with dissolve1
     show g at size, right with dissolve1
@@ -1223,7 +1218,7 @@ label start:
     show g at size, right
     g "Тебе по двойной стоимости."
     hide g with dissolve1
-    show loran1 at halfsize, left
+    show loran1 at size, left
     l "И в чем мое отличие от остальных?"
     hide loran1 with dissolve1
     play sound "chmok.mp3"
@@ -1231,7 +1226,7 @@ label start:
     g "Сорок пять. И документы. Лучше ты ничего не найдешь."
     hide g with dissolve1
     
-    show loran3 at halfsize, left with dissolve1
+    show loran3 at size, left with dissolve1
     l "Да вы... Ай, черт."
     hide loran3 with dissolve1
     
@@ -1258,10 +1253,10 @@ label start:
     "Дверь захлопывается, но чувство безопасности не приходит."
     "Сердце бешено колотится, отдаваясь в висках глухими ударами. Кажется, стены этой старой комнаты медленно сходятся, сжимая меня в тиски."
 
-    show loran1 at halfsize, left with dissolve1
+    show loran1 at size, left with dissolve1
     l "”Это точно не президентский люкс...”"
     hide loran1
-    show loran2 at halfsize, left
+    show loran2 at size, left
     l "Зато тут ты меня не найдешь."
     hide loran2 with dissolve1
 
@@ -1283,7 +1278,7 @@ label start:
     "Руки сами находят рюкзак, верного спутника моего бегства. Я ныряю внутрь и достаю шуршащую упаковку."
     "Синие таблетки быстро выскальзывают в ладонь. Слишком много, но разве есть сейчас мера?"
 
-    show loran4 at halfsize, left with dissolve1
+    show loran4 at size, left with dissolve1
     l "”Заканчиваются.”"
     hide loran4 with dissolve1
 
@@ -1414,7 +1409,7 @@ label start:
     $ ms_add_journal("first_night")
     "Сознание возвращается медленно, как будто прибирается сквозь густой сироп. Каждая клетка тела кричит о протесте."
 
-    show loran4 at halfsize, left with dissolve1
+    show loran4 at size, left with dissolve1
     l "”Черт... Сколько я проспала?”"
     hide loran4 with dissolve1
 
@@ -1452,7 +1447,7 @@ label start:
     scene bathroom with fade
     play sound "door.mp3"
     "В воздухе висит пыль и запах затхлости, вперемешку с ароматом дешевого освежителя."
-    show loran2 at halfsize, left with dissolve1
+    show loran2 at size, left with dissolve1
     l "”Лишь бы здесь была горячая вода.”"
     play sound "shower.mp3" loop volume 0.4 fadein 1.5
     hide loran2 with dissolve1
@@ -1629,12 +1624,12 @@ label start:
     play sound "caugh.mp3"
     "Мужчина прокашливается, привлекая мое внимание."
     "Я перевожу взгляд с папки на его лицо. Мужские холодные глаза изучают меня."
-    show k2 at halfsize, right with dissolve1
+    show k2 at size, right with dissolve1
     k "Для начала..."
     hide k2 with dissolve1
     "Он открывает папку и оглядывает мои документы, почти незаметно сверяя данные."
     "Его пальцы скользят по страницам паспорта."
-    show k1 at halfsize, right with dissolve1
+    show k1 at size, right with dissolve1
     k "Мисс Бахман, расскажите мне обстоятельства, при которых на номерных знаках вашего автомобиля появилась кровь."
     k "Изложите все в деталях, начиная с момента вашего прибытия в мотель."
     hide k1 with dissolve1
@@ -1644,57 +1639,57 @@ label start:
     l "Вы можете отправить кровь на экспертизу. Я говорю правду."
     hide loran_6 with dissolve1
     "Детектив даже не моргает, его лицо остается таким же каменным." 
-    show k2 at halfsize, right with dissolve1
+    show k2 at size, right with dissolve1
     k "Уточните, во сколько вы прибыли в город?"
     hide k2 with dissolve1
     "Я смотрю в потолок, стараясь вспомнить точное время приезда в мотель."
     show loran_2 at size, left with dissolve1
     l "День назад... Около часа ночи."
     hide loran_2 with dissolve1
-    show k2 at halfsize, right with dissolve1
+    show k2 at size, right with dissolve1
     k "Чек о заселении действительно совпадает. Однако до выяснения всех обстоятельств, вы будете помещены в камеру временного содержания."
     hide k2 with dissolve1
     show loran_7 at size, left with dissolve1
     l "В изолятор? На каких основаниях? Обстоятельства чего?"
     hide loran_7 with dissolve1
-    show k3 at halfsize, right with dissolve1
+    show k3 at size, right with dissolve1
     k "На основаниях того, что вы появились в городе без видимых целей, с минимальным багажом, с кровью на автомобиле."
     hide k3 with dissolve1
     show loran_3 at size, left with dissolve1
     l "”Это полный бред!”"
     l "Очень гостеприимно. Вы всех туристов так встречаете?"
     hide loran_3 with dissolve1
-    show k3 at halfsize, right with dissolve1
+    show k3 at size, right with dissolve1
     k "Только самых {i}подозрительных{/i}."
     hide k3 with dissolve
     show loran_6 at size, left with dissolve1
     l "И в чем я {i}подозреваюсь{/i}?"
     hide loran_6 with dissolve1
-    show k3 at halfsize, right with dissolve1
+    show k3 at size, right with dissolve1
     k "В убийстве."
     hide k3 with dissolve
     show loran_7 at size, left with dissolve1
     l "{b}Убийстве{/b}?! В каком?"
     hide loran_7 with dissolve1
-    show k3 at halfsize, right with dissolve1
+    show k3 at size, right with dissolve1
     k "Умышленном, совершенном неподалеку от вашего мотеля. На текущий момент вы являетесь главной подозреваемой, мисс Бахман."
     hide k3 with dissolve1
     show loran_7 at size, left with dissolve1
     l "Я?! Почему я? А как же презумпция невиновности или как там ее?"
     hide loran_7 with dissolve1
-    show k1 at halfsize, right with dissolve1
+    show k1 at size, right with dissolve1
     k "Презумпция невиновности не мешает нам проводить расследование, и не освобождает вас от необходимости отвечать на вопросы."
     hide k1 with dissolve1
     show loran_3 at size, left with dissolve1
     l "То есть я уже виновна, пока вы не доказали обратное?!"
     hide loran_3 with dissolve1
-    show k2 at halfsize, right with dissolve1
+    show k2 at size, right with dissolve1
     k "Я сказал, что вы главная подозреваемая. Не путайте мои слова."
     hide k2 with dissolve1
     show loran_6 at size, left with dissolve1
     l "Какая разница, если вы уже решили отправить меня за решетку?"
     hide loran_6 with dissolve1
-    show k6 at halfsize, right with dissolve1
+    show k6 at size, right with dissolve1
     k "Решение о вашем задержании принято не из-за моей личной неприязни к вам."
     k "У нас есть основания полагать, что вы причастны к убийству."
     hide k6 with dissolve1
@@ -1704,92 +1699,92 @@ label start:
     show loran_6 at size, left
     l "Может, объясните нормально, на чем основаны ваши обвинения?"
     hide loran_6 with dissolve1
-    show k1 at halfsize, right with dissolve1
+    show k1 at size, right with dissolve1
     k "Ваш автомобиль заметили неподалеку от места преступления."
     hide k1 
-    show k2 at halfsize, right
+    show k2 at size, right
     k "Кроме того, на номерных знаках обнаружены следы крови."
     hide k2 with dissolve1
     show loran_1 at size, left with dissolve1
     l "И это все? Говорю же, я сбила зайца!"
     hide loran_1 with dissolve1
-    show k3 at halfsize, right with dissolve1
+    show k3 at size, right with dissolve1
     k "Вы {i}утверждаете{/i}, что сбили животное. Но пока мы не установим, кому принадлежит кровь, ваши слова остаются лишь версией."
     hide k3 with dissolve1
     show loran_3 at size, left with dissolve1
     l "То есть вы даже не знаете, чья это кровь, но уже решили, что я убийца?"
     hide loran_3 with dissolve1
-    show k1 at halfsize, right with dissolve1
+    show k1 at size, right with dissolve1
     k "Я не называл вас убийцей, мисс Бахман. Я сказал, что вы подозреваетесь в убийстве."
     hide k1
-    show k2 at halfsize, right
+    show k2 at size, right
     k "Вы прибыли в мотель около часа ночи. Откуда вы ехали?"
     hide k2 with dissolve1
     show loran_6 at size, left with dissolve1
     play sound "ehh.mp3"
     l "Из Детройта. Направлялась в С-и-э-т-л."
     hide loran_6 with dissolve1
-    show k1 at halfsize, right with dissolve1
+    show k1 at size, right with dissolve1
     k "Кто-нибудь может это подтвердить?"
     hide k1 with dissolve1
     show loran_1 at size, left with dissolve1
     l "Боюсь, нет."
     hide loran_1 with dissolve1
-    show k2 at halfsize, right with dissolve1
+    show k2 at size, right with dissolve1
     k "Семья?"
     hide k2 with dissolve1
     show loran_1 at size, left with dissolve1
     l "Нет."
     hide loran_1 with dissolve1
-    show k2 at halfsize, right with dissolve1
+    show k2 at size, right with dissolve1
     k "Друзья?"
     hide k2 with dissolve1
     show loran_1 at size, left with dissolve1
     l "Мимо."
     hide loran_1 with dissolve1
-    show k1 at halfsize, right with dissolve1
+    show k1 at size, right with dissolve1
     k "Может быть, молодой человек?"
     hide k1 with dissolve1
     show loran_5 at size, left with dissolve1
     l "Вы флиртуете со мной, детектив?"
     hide loran_5 with dissolve1
-    show k6 at halfsize, right with dissolve1
+    show k6 at size, right with dissolve1
     pause
     hide k6 with dissolve1
     show loran_1 at size, left with dissolve1
     l "Нет. Никто не сможет подтвердить мой маршрут."
     hide loran_1 with dissolve1
-    show k2 at halfsize, right with dissolve1
+    show k2 at size, right with dissolve1
     k "Левша?"
     hide k2 with dissolve1
     show loran_7 at size, left with dissolve1
     l "Эм... Да?"
     hide loran_7 with dissolve1
-    show k2 at halfsize, right with dissolve1
+    show k2 at size, right with dissolve1
     k "Вы приехали в город, остановились в мотеле и собирались провести здесь ночь. Какова была цель поездки?"
     hide k2 with dissolve1
     show loran_6 at size, left with dissolve1
     l "Мне обязательно иметь уважительную причину, чтобы снять номер в мотеле?"
     hide loran_6 with dissolve1
-    show k1 at halfsize, right with dissolve1
+    show k1 at size, right with dissolve1
     k "Мне достаточно услышать правдивый ответ."
     hide k1 with dissolve1
     show loran_2 at size, left with dissolve1
     l "Я проезжала мимо. Устала за рулем и решила остановиться."
     hide loran_2 with dissolve1
-    show k1 at halfsize, right with dissolve1
+    show k1 at size, right with dissolve1
     k "Именно поэтому вы выбрали мотель в Мемори Стоун?"
     hide k1 with dissolve1
     show loran_3 at size, left with dissolve1
     l "А у вас есть список мест, где мне разрешено останавливаться?"
     hide loran_3 with dissolve1 
-    show k3 at halfsize, right with dissolve1
+    show k3 at size, right with dissolve1
     k "Мисс Бахман, я советую вам отнестись к этому разговору серьезнее. Человек мертв."
     hide k3 with dissolve1
     show loran_1 at size, left with dissolve1
     l "Я уже сказала вам, что ничего об этом не знаю."
     hide loran_1 with dissolve1
-    show k2 at halfsize, right with dissolve1
+    show k2 at size, right with dissolve1
     k "Тогда мы узнаем сами."
     hide k2 with dissolve1
     "Мои глаза расширяются от чистого, немого шока. В этот миг дверь открывается, и входит офицер."
@@ -1899,7 +1894,7 @@ label start:
             "Я застываю, наблюдая, как Кэмерон Рид неспешно передает папку другому офицеру и движется обратно."
             "Он останавливается перед нами, его взгляд скользит с моего встревоженного лица на руку конвоира, все еще сжимающую меня."
 
-            show k2 at halfsize, right with dissolve1
+            show k2 at size, right with dissolve1
             k "Можете отпустить. В чем дело?"
             hide k2 with dissolve1
 
@@ -1966,7 +1961,7 @@ label start:
 
             "Детектив изучает меня еще несколько секунд, затем, не поворачиваясь, бросает через плечо офицеру:"
 
-            show k2 at halfsize, right with dissolve1
+            show k2 at size, right with dissolve1
             k "Мэллон, вы слышали. Черная косметичка."
             k "Отведите мисс Бахман в изолятор, а после проверьте личные вещи и принесите {i}один{/i} блистер."
             hide k2 with dissolve1
@@ -1984,11 +1979,11 @@ label start:
 
             "Офицер закатывает глаза, а детектив на этот раз не прячет легкую ухмылку."
 
-            show k2 at halfsize, right with dissolve1
+            show k2 at size, right with dissolve1
             k "И стакан воды."
             hide k2
             play sound "hm_kameron.mp3"
-            show k5 at halfsize, right
+            show k5 at size, right
             k "Из кулера."
             hide k5 with dissolve1
 
@@ -1998,13 +1993,13 @@ label start:
             "Его голова поворачивается ровно настолько, чтобы я увидела профиль, точенный, как портреты в горе Рашмор."
             "Он не смотрит на меня прямо, лишь наблюдает боковым зрением."
 
-            show k1 at halfsize, right with dissolve1
+            show k1 at size, right with dissolve1
             k "Если вы решите устроить перфоманс и таблетки случайно «потеряются» в камере, имейте в виду, что они все равно будут учтены в заключении врача, который предварительно обсудит это со мной."
             hide k1 with dissolve1
 
             "Он делает паузу, давая словам обрести вес."
 
-            show k1 at halfsize, right with dissolve1
+            show k1 at size, right with dissolve1
             k "Я не люблю, когда меня пытаются обмануть."
             hide k1 with dissolve1
 
@@ -2013,7 +2008,7 @@ label start:
             l "”Наслаждается этим. Змей.”"
             hide loran_6 with dissolve1
 
-            show k1 at halfsize, right with dissolve1
+            show k1 at size, right with dissolve1
             k "Мы поняли друг друга, мисс Бахман?"
             hide k1 with dissolve1
 
@@ -11903,7 +11898,7 @@ label start:
     
         "Кэмерон поднимает глаза от бумаг."
     
-        show kam_work2 at halfsize, right with dissolve1
+        show kam_work2 at size, right with dissolve1
         k "Проснулись."
         hide kam_work2 with dissolve1
     
@@ -11911,7 +11906,7 @@ label start:
         l "Наблюдательный."
         hide loran_black1 with dissolve1
     
-        show kam_work1 at halfsize, right with dissolve1
+        show kam_work1 at size, right with dissolve1
         k "Я рад, что вам удалось хоть немного поспать."
         hide kam_work1 with dissolve1
     
@@ -11925,7 +11920,7 @@ label start:
             play sound "glass.mp3"
             "Передо мной появляется стаканчик кофе."
         
-            show kam_work1 at halfsize, right with dissolve1
+            show kam_work1 at size, right with dissolve1
             k "Осторожнее. Горячий."
             hide kam_work1 with dissolve1
         
@@ -11939,7 +11934,7 @@ label start:
             l "Вы всегда так гостеприимны к свидетелям?"
             hide loran_black5 with dissolve1
         
-            show kam_work6 at halfsize, right with dissolve1
+            show kam_work6 at size, right with dissolve1
             k "Не припомню, чтобы у меня были свидетели, которые задают столько вопросов."
             hide kam_work6 with dissolve1
         
@@ -11947,14 +11942,14 @@ label start:
             l "Могу попробовать помолчать."
             hide loran_black5 with dissolve1
         
-            show kam_work6 at halfsize, right with dissolve1
+            show kam_work6 at size, right with dissolve1
             k "Это было бы полезно."
             hide kam_work6 with dissolve1
         
             show loran_black3 at size, left with dissolve1
             pause
             hide loran_black3 with dissolve1
-            show kam_work5 at halfsize, right with dissolve1
+            show kam_work5 at size, right with dissolve1
             pause
             hide kam_work5 with dissolve1
         
@@ -11978,14 +11973,14 @@ label start:
             show loran_black10 at size, left 
             l "”Но... красивый.”"
             hide loran_black10 with dissolve1
-            show kam_work2 at halfsize, right with dissolve1
+            show kam_work2 at size, right with dissolve1
             k "Так и будете пялиться?"
             hide kam_work2 with dissolve1
             show loran_black5 at size, left 
             l "А нельзя?"
             hide loran_black5 with dissolve1
             play sound "hm_kameron.mp3"
-            show kam_work5 at halfsize, right with dissolve1
+            show kam_work5 at size, right with dissolve1
             pause
             hide kam_work5 with dissolve1
             "Я отвожу глаза от его профиля и делаю еще один глоток."
@@ -11997,7 +11992,7 @@ label start:
         l "Забавный способ организации пространства."
         hide loran_black2 with dissolve1
     
-        show kam_work1 at halfsize, right with dissolve1
+        show kam_work1 at size, right with dissolve1
         k "Какой способ?"
         hide kam_work1 with dissolve1
     
@@ -12007,7 +12002,7 @@ label start:
     
         "Он бросает короткий взгляд на стопку документов."
     
-        show kam_work6 at halfsize, right with dissolve1
+        show kam_work6 at size, right with dissolve1
         k "Мне так легче найти нужный файл."
         hide kam_work6 with dissolve1
     
@@ -12029,7 +12024,7 @@ label start:
         l "А здесь, оказывается, умеют праздновать."
         hide loran_black1 with dissolve1
     
-        show kam_work1 at halfsize, right with dissolve1
+        show kam_work1 at size, right with dissolve1
         k "Что?"
         hide kam_work1 with dissolve1
     
@@ -12037,7 +12032,7 @@ label start:
         l "Хэллоуин. Весь город украшают."
         hide loran_black2 with dissolve1
     
-        show kam_work5 at halfsize, right with dissolve1
+        show kam_work5 at size, right with dissolve1
         k "Да. В этом году администрация особенно стараются."
         hide kam_work5 with dissolve1
     
@@ -12045,7 +12040,7 @@ label start:
         l "Даже тыквы у полицейского участка. Неожиданно."
         hide loran_black5 with dissolve1
     
-        show kam_work6 at halfsize, right with dissolve1
+        show kam_work6 at size, right with dissolve1
         k "Полицейские тоже умеют развлекаться."
         hide kam_work6 with dissolve1
     
@@ -12082,7 +12077,7 @@ label start:
     
         "Детектив продолжает заниматься бумагами, но, похоже, замечает мое движение."
     
-        show kam_work1 at halfsize, right with dissolve1
+        show kam_work1 at size, right with dissolve1
         k "Не трогайте."
         hide kam_work1 with dissolve1
     
@@ -12090,7 +12085,7 @@ label start:
         l "Я только смотрю."
         hide loran_black6 with dissolve1
     
-        show kam_work2 at halfsize, right with dissolve1
+        show kam_work2 at size, right with dissolve1
         k "Тогда смотрите, не снимая ничего с доски."
         hide kam_work2 with dissolve1
     
@@ -12098,7 +12093,7 @@ label start:
         l "Вы во всем видите злой умысел?"
         hide loran_black1 with dissolve1
     
-        show kam_work6 at halfsize, right with dissolve1
+        show kam_work6 at size, right with dissolve1
         k "Профессиональная деформация."
         hide kam_work6 with dissolve1
         play sound "hm_loran.mp3"
@@ -12108,11 +12103,11 @@ label start:
     
         "Моя ладонь случайно ложится на лежащую передо мной папку."
         if kamer == 7:
-            show kam_work6 at halfsize, right with dissolve1
+            show kam_work6 at size, right with dissolve1
             k "Лоран."
             hide kam_work6 with dissolve1
         else:
-            show k3 at halfsize, right with dissolve1
+            show k3 at size, right with dissolve1
             k "Мисс Бахман."
             hide k3 with dissolve1
     
@@ -12120,7 +12115,7 @@ label start:
         l "Что?"
         hide loran_black7 with dissolve1
     
-        show kam_work2 at halfsize, right with dissolve1
+        show kam_work2 at size, right with dissolve1
         k "Документы."
         hide kam_work2 with dissolve1
     
@@ -12130,7 +12125,7 @@ label start:
         l "А. Простите. Не заметила."
         hide loran_black6 with dissolve1
     
-        show kam_work2 at halfsize, right with dissolve1
+        show kam_work2 at size, right with dissolve1
         k "Руку."
         hide kam_work2 with dissolve1
     
@@ -12147,7 +12142,7 @@ label start:
         "Кэмерон перестает писать."
 
     
-        show kam_work1 at halfsize, right with dissolve1
+        show kam_work1 at size, right with dissolve1
         k "Я знаю."
         hide kam_work1 with dissolve1
     
@@ -12157,12 +12152,12 @@ label start:
     
         "Детектив медленно откладывает ручку."
         if kamer == 7:
-            show kam_work2 at halfsize, right with dissolve1
+            show kam_work2 at size, right with dissolve1
             k "Я разберусь с этим. Обещаю."
             hide kam_work2 with dissolve1
             $ ms_add_journal("kam_police_lov")
         else:
-            show kam_work2 at halfsize, right with dissolve1
+            show kam_work2 at size, right with dissolve1
             k "Полиция разберется с этим."
             hide kam_work2 with dissolve1
             $ ms_add_journal("kam_police_nolov")
@@ -12171,15 +12166,15 @@ label start:
         l "Когда?"
         hide loran_black6 with dissolve1
         if kamer == 7:
-            show kam_work1 at halfsize, right
+            show kam_work1 at size, right
             k "Как только получу результаты осмотра и поговорю с сотрудниками."
             hide kam_work1
         else:
-            show kam_work1 at halfsize, right
+            show kam_work1 at size, right
             k "Как только осмотрят мотель и поговорят с сотрудниками."
             hide kam_work1
 
-        show kam_work2 at halfsize, right with dissolve1
+        show kam_work2 at size, right with dissolve1
         k "А сейчас мне нужно закончить другое дело, мисс Бахман."
         hide kam_work2 with dissolve1
         if kamer == 7:
@@ -12190,7 +12185,7 @@ label start:
             l "Опять?"
             hide loran_black3 with dissolve1
         
-            show kam_work1 at halfsize, right with dissolve1
+            show kam_work1 at size, right with dissolve1
             k "Что?"
             hide kam_work1 with dissolve1
         
@@ -12205,7 +12200,7 @@ label start:
             l "Ты говорил, что все будет хорошо. А теперь опять это."
             hide loran_black6 with dissolve1
         
-            show kam_work2 at halfsize, right with dissolve1
+            show kam_work2 at size, right with dissolve1
             k "Лоран..."
             hide kam_work2 with dissolve1
         
@@ -12216,7 +12211,7 @@ label start:
             play sound "kam_vzdoh.mp3"
             "Кэмерон медленно выдыхает, проводит ладонью по лицу и снова опускает взгляд."
         
-            show kam_work6 at halfsize, right with dissolve1
+            show kam_work6 at size, right with dissolve1
             k "Я на работе."
             hide kam_work6 with dissolve1
         
@@ -12224,7 +12219,7 @@ label start:
             l "Я заметила."
             hide loran_black3 with dissolve1
         
-            show kam_work2 at halfsize, right with dissolve1
+            show kam_work2 at size, right with dissolve1
             k "И стараюсь придерживаться работы. У меня есть несколько вещей, которые нужно проверить, прежде чем я смогу дать вам какие-либо ответы."
             hide kam_work2 with dissolve1
         
@@ -12232,7 +12227,7 @@ label start:
             l "Мне не нужны ответы на все вопросы."
             hide loran_black6 with dissolve1
         
-            show kam_work2 at halfsize, right with dissolve1
+            show kam_work2 at size, right with dissolve1
             k "Тогда что вам нужно?"
             hide kam_work2 with dissolve1
         
@@ -12243,7 +12238,7 @@ label start:
             l "Может, хотя бы перестать разговаривать со мной так, будто мы едва знакомы?"
             hide loran_black3 with dissolve1
         
-            show kam_work2 at halfsize, right with dissolve1
+            show kam_work2 at size, right with dissolve1
             k "Я не разговариваю с вами как с незнакомкой."
             hide kam_work2 with dissolve1
         
@@ -12253,7 +12248,7 @@ label start:
         
             "Его челюсть заметно напрягается."
         
-            show kam_work6 at halfsize, right with dissolve1
+            show kam_work6 at size, right with dissolve1
             k "Лоран, я не могу просто отложить все дела и заниматься тем, что вы сейчас чувствуете."
             hide kam_work6 with dissolve1
         
@@ -12267,7 +12262,7 @@ label start:
             l "Понятно."
             hide loran_black1 with dissolve1
         
-            show kam_work2 at halfsize, right with dissolve1
+            show kam_work2 at size, right with dissolve1
             k "Я не это имел в виду."
             hide kam_work2 with dissolve1
         
@@ -12277,14 +12272,14 @@ label start:
         
             "Я отступаю от стола."
         
-            show kam_work2 at halfsize, right with dissolve1
+            show kam_work2 at size, right with dissolve1
             k "Зачем вы это делаете?"
             hide kam_work2 with dissolve1
             show loran_black3 at size, left with dissolve1
             l "?"
             hide loran_black3 with dissolve1
         
-            show kam_work6 at halfsize, right with dissolve1
+            show kam_work6 at size, right with dissolve1
             k "Придумываете за людей ответ, а потом злитесь на него?"
             hide kam_work6 with dissolve1
         
@@ -16577,8 +16572,9 @@ label start:
         show ulia_hell5 at size, right with dissolve1
         "    Джулия" "Следующий вопрос..."
         hide ulia_hell5 with dissolve1
-
+        show l_dracula6 at size, left with dissolve1
         l "Никакого следующего вопроса."
+        hide l_dracula6 with dissolve1
         show ulia_hell at size, right with dissolve1
         "    Джулия" "Лоран?"
         hide ulia_hell with dissolve1
@@ -18420,7 +18416,7 @@ label start:
             hide loran_black3 with dissolve1
             "Я листаю его дальше. Сухие факты, которые можно было накопать за день. Но зачем ему держать это здесь, а не в участке?"
             $ ms_add_evidence("cameron_dossier", notify=False)
-            show loran_black2 at halfsize, left with dissolve1
+            show loran_black2 at size, left with dissolve1
             l "”Что же ты замышляешь?”"
             hide loran_black2 with dissolve1
             "Под досье я нахожу конверты с гербом Сиэтла."
@@ -18437,7 +18433,7 @@ label start:
             "Мы толкали такой обсессивно-компульсивным придуркам за тридорого."
             "Под флаконом лежит справка от частного психиатра из Сиэтла с рекомендацией «избегать триггерных сред»."
             $ ms_add_evidence("cameron_psychiatrist_note", notify=False)
-            show loran_black2 at halfsize, left with dissolve1
+            show loran_black2 at size, left with dissolve1
             l "”Ясно, не у одной меня здесь диагноз.”"
             hide loran_black2 with dissolve1
             if took_pills == 3:
@@ -18460,7 +18456,7 @@ label start:
             scene cam_room with fade
             $ ms_add_evidence("cameron_school_photo", notify=False)
             $ ms_set_inventory_blocked(False)
-            show loran_black7 at halfsize, left with dissolve1
+            show loran_black7 at size, left with dissolve1
             l "”Точно, Джулия же училась с ними.”"
             hide loran_black7 with dissolve1
             "В самом нижнем, запертом ящике шкафа, который я вскрываю скрепкой, лежит папка."
@@ -18514,7 +18510,7 @@ label start:
             "Техника с грохотом падает на пол."
 
             scene broken_tv with fade
-            show loran_black5 at halfsize, left with dissolve1
+            show loran_black5 at size, left with dissolve1
             l "”Вот начало твоей планировки.”"
             hide loran_black5 with dissolve1
             "Я делаю последний глоток из бутылки и оставляю ее стоять посреди хаоса. Пусть придет. Пусть увидит."
@@ -18532,7 +18528,7 @@ label start:
             "Кэмерон подходит к осколкам кассеты."
             "Его плечи вздрагивают, и я слышу сдавленный, хриплый звук, похожий на... смешок?"
             "Он медленно поворачивается."
-            show k5 at halfsize, right with dissolve1
+            show k5 at size, right with dissolve1
             k "Нашла то, что искала, полагаю?"
             hide k5 with dissolve1
             "Я встаю со своего места и обхожу его, подходя к бутылке, которая осталась на столе."
@@ -18541,41 +18537,41 @@ label start:
             "Я театрально протягиваю ему напиток."
             
             stop music fadeout 2.0
-            show loran_black5 at halfsize, left with dissolve1
+            show loran_black5 at size, left with dissolve1
             l "Выпьешь со мной, Кэми?"
             hide loran_black5 with dissolve1
             play music "kameron.mp3" volume 0.4 fadein 2.0
-            show k3 at halfsize, right with dissolve1
+            show k3 at size, right with dissolve1
             pause 1.0
             hide k3 with dissolve1
-            show loran_black5 at halfsize, left with dissolve1
+            show loran_black5 at size, left with dissolve1
             l "Правда или выпивка."
             l "Что ты ко мне чувствуешь?"
             hide loran_black5 with dissolve1
-            show k3 at halfsize, right with dissolve1
+            show k3 at size, right with dissolve1
             pause
             hide k3 with dissolve1
             "Медленно, на ватных ногах, я подхожу к нему."
             "Останавливаюсь на расстоянии вытянутой руки и смотрю прямо в его глаза."
-            show loran_black3 at halfsize, left with dissolve1
+            show loran_black3 at size, left with dissolve1
             l "”Не смей отталкивать меня.”"
             hide loran_black3 with dissolve1
             "Он смотрит на протянутый алкоголь, затем поднимает взгляд на меня."
             "Медленно, с преувеличенной вежливостью, принимает бокал. Его пальцы касаются моей кожи."
-            show k1 at halfsize, right with dissolve1
+            show k1 at size, right with dissolve1
             k "Правда."
             hide k1 with dissolve1
             "Он делает небольшой глоток, не сводя с меня глаз."
-            show k1 at halfsize, right with dissolve1
+            show k1 at size, right with dissolve1
             k "Я чувствую эйфорию от того, что ты готова на все, лишь бы добиться моего внимания."
             k "Это лестно."
             hide k1 with dissolve1
             "Я делаю шаг назад, играя в его игру."
-            show loran_black5 at halfsize, left with dissolve1
+            show loran_black5 at size, left with dissolve1
             l "Твоего внимания?"
             hide loran_black5 with dissolve1
             "Он парирует, делая шаг вперед. Расстояние между нами снова сокращается."
-            show k1 at halfsize, right with dissolve1
+            show k1 at size, right with dissolve1
             k "Ты хотела вывести меня из себя..."
             if persistent.ms_content_show_sexual:
                 k "...или чтобы я приехал, сорвал с тебя блузку, и трахнул на этом столе?"
@@ -18584,21 +18580,21 @@ label start:
             hide k1 with dissolve1
             "Еще шаг."
             "Чувствую твердый стол своим бедром."
-            show loran_black1 at halfsize, left with dissolve1
+            show loran_black1 at size, left with dissolve1
             l "Я выбираю выпивку."
             hide loran_black1 with dissolve1
             "Он оказывается в дюйме от меня. Его тепло не касается меня, но я чувствую исходящее от него напряжение."
             queue sound "glass.mp3"
             "Кэмерон ставит бокал на стол."
-            show k1 at halfsize, right with dissolve1
+            show k1 at size, right with dissolve1
             k "Пей." 
             hide k1 with dissolve1
             "Я касаюсь его галстука и слегка тяну на себя."
-            show loran_black5 at halfsize, left with dissolve1
+            show loran_black5 at size, left with dissolve1
             l "Берешь на слабо?"
             hide loran_black5 with dissolve1
             "Я протягиваю руку, чтобы взять его бокал со стола."
-            show loran_black5 at halfsize, left with dissolve1
+            show loran_black5 at size, left with dissolve1
             l "На трезвую не боишься, что я выпью из твоего бокала?"
             l "Но это же будет интимнее, чем все, что было до этого."
             hide loran_black5 with dissolve1
@@ -18608,7 +18604,7 @@ label start:
             "В следующее мгновение его руки хватают меня под бедра."
             "Он поднимает меня и сажает на край. Все, что было на столе, летит вслед за бокалом."
             "Кэмерон вжимает меня в поверхность, обездвиживая."
-            show k1 at halfsize, right with dissolve1
+            show k1 at size, right with dissolve1
             k "А насколько это интимно?"
             hide k1 with dissolve1
             "И прежде, чем я успеваю что-то ответить, его губы прижимаются к моим в поцелуе, который не имеет ничего общего с прежними."
@@ -18700,7 +18696,7 @@ label start:
             k "Уже сбегаешь."
             hide k_naked with dissolve1
             "Он стоит в дверном проеме. Утренний свет подчеркивает рельеф его мышц, а на коже у ключицы проступают легкие, едва заметные синяки."
-            show loran_black1 at halfsize, left with dissolve1
+            show loran_black1 at size, left with dissolve1
             l "Я хотела покурить."
             hide loran_black1 with dissolve1
             "Его взгляд на мгновение скользит к моему рюкзаку, валявшемуся в углу."
@@ -18708,7 +18704,7 @@ label start:
             show k_naked at size, right with dissolve1
             k "Будешь кофе?"
             hide k_naked with dissolve1                
-            show loran_black1 at halfsize, left with dissolve1
+            show loran_black1 at size, left with dissolve1
             l "Да. Без сахара."
             hide loran_black1 with dissolve1
             
@@ -18991,38 +18987,34 @@ label start:
 
             stop ambience fadeout 1.0
             stop music fadeout 1.0
-            scene cam_room_night with flashbulb
+            scene road_forest_night with flashbulb
 
-            "Комната Кэмерона. Он около меня, испуганный, безжизненный, держит меня за голову."
+            "Кэмерон возле меня, испуганный, держит меня за голову."
             show k__r4 at size, right with dissolve1
             k "Лоран, ты здесь? Что случилось?"
             hide k__r4 with dissolve1
-            "Я срываюсь с кровати."
-            show loran_blackr4 at halfsize, left with dissolve1
+            "Я поднимаюсь с его рук."
+            show loran_blackr4 at size, left with dissolve1
             l "Мне... мне нужно уйти."
             hide loran_blackr4 with dissolve1
             show k__r4 at size, right with dissolve1
-            k "Лоран, что происходит?"
+            k "Лоран, пожалуйста, успокойся."
+            k "Я вызвал скорую, скоро тебе станет лучше."
             hide k__r4 with dissolve1
-            "Кэмерон приближается. Я вижу лишь тень от лезвия."
-            "Которое держит моя собственная рука."
-            show loran_blackr4 at halfsize, left with dissolve1
+            "Кэмерон приближается."
+            "Я вижу на его теле тень от ножа в моей руке."
+            show loran_blackr4 at size, left with dissolve1
             l "Нет! Кэмерон, отойди!"
             hide loran_blackr4 with dissolve1
             "Я отшатываюсь, выставляя руки."
-            "Не для своей защиты. Для его."
+            "Я должна защитить его."
             "Он замирает, медленно поднимая ладони в жесте капитуляции."
             show k__r1 at size, right with dissolve1
             k "Я не причиню тебе вреда, Лоран."
             hide k__r1 with dissolve1
             "Он не знает меня."
-            "Я срываюсь с места. Выскальзываю за дверь, поворачиваю ключ."
+            "Я срываюсь с места. Ноги буксуют в луже, но, движимаемая адреналином, я несусь вглубь леса."
             play sound "run.mp3"
-            queue sound "door_hlop1.mp3"
-            "Щелчок замка звучит, как выстрел. Я запираю Кэмерона внутри."
-            queue sound "key.mp3"
-
-            scene road_forest_night with fade
 
             "Ветви хлещут по лицу, цепляются за кожу."
             "Я бегу, не чувствуя ног."
@@ -19038,7 +19030,7 @@ label start:
             "Впиваюсь ногтями в камень."
             "Руки скользят, сдираю кожу."
             "Я с рыком отодвигаю камень и вижу."
-            "Пачки денег. Размокшие, расползающиеся в руках. Они пахнут плесенью, гнилью и... медью."
+            "Пачки денег. Размокшие, расползающиеся в руках."
             "Я сгребаю их в сторону."
             "Пальцы натыкаются на что-то твердое."
             "Я замираю."
@@ -19060,9 +19052,9 @@ label start:
             show tihi at size, right with dissolve1
             "   Тихий" "Ну наконец-то..."
             hide tihi with dissolve1
-            show t5 at size, right with dissolve1
+            show t5scr at size, right with dissolve1
             t "...вспомнила."
-            hide t5 with dissolve1
+            hide t5scr with dissolve1
             "Сзади раздается хруст ветки."
             "Я оборачиваюсь."
             show k__r4 at size, right with dissolve1
@@ -19076,9 +19068,9 @@ label start:
             
             if evil <= 0: 
                 stop music fadeout 1.5
-                show loran_blackr4 at size, left with dissolve1
+                show loran_blackr11 at size, left with dissolve1
                 l "Это была я..."
-                hide loran_blackr4
+                hide loran_blackr11
                 play music "MISERERE.mp3" volume 0.4 fadein 2.0
                 show loran_blackr11 at size, left
                 l "Я... я убила их."
@@ -19109,7 +19101,6 @@ label start:
                 show k__r1 at size, right with dissolve1
                 k "Теперь."
                 hide k__r1 with dissolve1
-                "Его голос сухой и безжизненный, лишенный всякой интонации."
                 "Я резко поднимаю голову, задираю к нему мокрое лицо."
                 show k__r1 at size, right with dissolve1
                 k "Я даю тебе выбор."
@@ -19139,14 +19130,13 @@ label start:
                 "Не позволю разрушить свою карьеру."
                 "Кэмерон медленно кивает один раз."
                 stop music fadeout 2.0
-                "И в этом кивке нет ни прощения, ни ненависти."
+                "Я закрываю глаза."
 
                 scene black with fade
                 pause
                 stop ambience fadeout 1.5
                 scene kam_psycho with fade
                 play music "AMEN.mp3" volume 0.24 fadein 3.0
-                "Я сижу за столом в психбольнице."
                 "Стол прикручен к полу. Как и я."
                 "Время снова потеряло линейность. Все ощущается фальшивым."
                 "Но снег за окном кажется настоящим."
@@ -19157,12 +19147,13 @@ label start:
                 "Я стояла и говорила слова, которые должны были означать «вина»."
                 "Но для меня они значили лишь одно: конец."
                 "Адвокат, нанятый Кэмероном сумел убедить их, что я невменяема."
-                "Что во мне сидит чужеродное существо, которое нужно изолировать и изучать. Они не поняли, что чудовище — это и есть я. Единственная, настоящая я."
+                "Что во мне сидит чужеродное существо, которое нужно изолировать и изучать. Они так и не поняли, что чудовище — это и есть я. Единственная, настоящая я."
                 scene kam_psycho with fade
-                "Ирония в том — что я добралась до Сиэтла. Как и хотела. Но океан... я не вижу."
+                "Ирония в том, что я добралась до Сиэтла, как и хотела."
+                "Но океан... я не вижу."
                 "Сроки нахождения здесь мне не говорят."
                 "Но мне и не нужно это."
-                "Это мой личный ад. И я этого заслуживаю."
+                "Это мой личный ад. И я его заслуживаю."
                 "Моя память давно начала милосердную работу палача."
                 "Она стирает лица, это хуже всего."
                 "Поэтому я веду свою войну."
@@ -19512,11 +19503,11 @@ label start:
                 play ambience "cameron_rain_ambience.wav" volume 0.28 fadein 1.5 loop
                 "Я буду гнить в камере. Кэмерон запрет меня."
 
-                show loran_blackr11 at ssssss, left with dissolve1
+                show loran_blackr11 at size, left with dissolve1
                 l "”Он возненавидит меня.”"
                 hide loran_blackr11 with dissolve1
                 "Но в голове что-то щелкает."
-                show loran_blackr11 at ssssss, left with dissolve1
+                show loran_blackr11 at size, left with dissolve1
                 l "”Я не она.”"
                 hide loran_blackr11 with dissolve1
                 "Я резко разворачиваюсь. Нож в руке начинает гореть."
@@ -19524,7 +19515,7 @@ label start:
                 "Я делаю выпад, целясь рукоятью в висок."
                 "Не хочу убивать. Лишь оглушить."
                 "У меня секунда."
-                "Но его тело срабатывает быстрее. Автомат, выдрессированный годами."
+                "Но его тело срабатывает быстрее. Лезвие проносится в сантиметре от мужского лица."
                 "Его руки смыкаются на моем запястье."
                 "Рывок."
                 "Выкрут."
@@ -19549,26 +19540,25 @@ label start:
                 k "Заткнись."
                 k "С чего ты вообще взяла, что стала для меня кем-то важным?"
                 hide k__3r with dissolve1
-                "Этот удар — больнее ножа. Больнее его пальцев на моей шее."
-                show loran_blackr1 at ssssss, left with dissolve1
+                show loran_blackr1 at size, left with dissolve1
                 l "Не ври себе."
                 l "То, что было между нами... значило для тебя многое."
                 hide loran_blackr1 with dissolve1
-                show loran_blackr11 at ssssss, left with dissolve1
+                show loran_blackr11 at size, left with dissolve1
                 l "”...как и для меня.”"
                 hide loran_blackr11 with dissolve1
                 "Я слышу болезненный смех Кэмерона, от чего внутри все сжимается."
                 show k__3r at size, right with dissolve1
                 k "Даже если что-то и было — оно сдохло в ту секунду, когда ты попыталась меня убить."
                 hide k__3r with dissolve1
-                show loran_blackr2 at ssssss, left with dissolve1
+                show loran_blackr2 at size, left with dissolve1
                 l "Я не хотела тебя убивать!"
                 l "Ты слишком много на себя берешь. Ты мне даже другом не стал."
                 hide loran_blackr
-                show loran_blackr11 at ssssss, left
+                show loran_blackr11 at size, left
                 l "”Ты стал для меня большим.”" 
                 hide loran_blackr11
-                show loran_blackr3 at ssssss, left
+                show loran_blackr3 at size, left
                 l "Дай мне уйти!"
                 hide loran_blackr3 with dissolve1
                 show k__3r at size, right with dissolve1
@@ -19596,7 +19586,7 @@ label start:
                 play sound "cameron_memory_impact.wav"
                 "Крика нет, но вырывается его мычание, полное боли, что заставляет его отшатнуться."
                 "От этого звука мне становится физически плохо."
-                show loran_blackr11 at ssssss, left with dissolve1
+                show loran_blackr11 at size, left with dissolve1
                 l "”Перестань. Я не хочу делать тебе больно.”" 
                 hide loran_blackr11 with dissolve1
                 "Использую этот момент, чтоб перевернуться и ударить его коленом в пах."
@@ -19605,23 +19595,23 @@ label start:
                 k "Я бы помог тебе!"
                 hide k__3r with dissolve1
                 "Из его носа льется кровь, смешивается с дождем. Мое сердце сжимается до размера пули."
-                show loran_blackr3 at ssssss, left with dissolve1
+                show loran_blackr3 at size, left with dissolve1
                 l "Я не сломанная игрушка, которую надо чинить!"
                 hide loran_blackr3 with dissolve1
                 "Мы оба встаем с земли. Дождь смывает кровь с его лица, но не может смыть боль, которая въелась в морщины, в складки губ, в глаза."
-                show k__1r at size, right with dissolve1
+                show k__rb1 at size, right with dissolve1
                 k "Хватит, Лоран."
                 k "Это конец."
-                hide k__1r with dissolve1
+                hide k__rb1 with dissolve1
                 "Он медленно тянется к кобуре на бедре."
                 play sound "gun.mp3"
                 "Щелчок предохранителя режет звуки дождя."
                 "Кэмерон наставляет на меня дуло пистолета."
-                show loran_blackr8 at ssssss, left with dissolve1  
+                show loran_blackr8 at size, left with dissolve1  
                 l "Собираешься застрелить меня, Кэми?"
                 hide loran_blackr8 with dissolve1
                 "Мой голос звучит странно спокойно. Во всем теле — приятная, густая вата, будто я сейчас упаду в обморок."
-                show loran_blackr11 at ssssss, left with dissolve1
+                show loran_blackr11 at size, left with dissolve1
                 l "После всего?"
                 hide loran_blackr11 with dissolve1
                 "Он не отвечает. Его руки дрожат."
@@ -19633,7 +19623,6 @@ label start:
                 "Я медленно поднимаю руку. Складываю пальцы в подобие пистолета и навожу в его сторону."
                 play music "REQUIEM AETERNAM.mp3" volume 0.4 fadein 2.0
                 scene kam_loran_rain with fade
-                "Мой смех режет уши, как битое стекло."
                 l "Я первая убила тебя."
                 "Я не перестаю смеяться, чувствуя, как дождь застилает мои глаза."
                 "Или это слезы? Теперь уже не важно."
@@ -19665,10 +19654,10 @@ label start:
                 play sound "gun.mp3"
                 "Но пуля не попадает в меня, оружие падает на землю."
                 scene end_cam0 with fade
-                "Рука Кэмерона обвивается вокруг моей талии — сильно, до хруста. Другая — вокруг горла."
+                "Одна рука Кэмерона обвивается вокруг моей талии, другая — на горле."
                 "Мы падаем в грязь. Я чувствую его торс у своей спины. Его ноги, сковывающие мои."
                 "Я смеюсь хрипло и с надрывом. Этот смех вибрирует внутри меня, кажется, будто разрывает связки."
-                "Царапаю его руки, но не для освобождения, а чтобы оставить кровавые напоминания о себе."
+                "Царапаю его руки, помечая тело."
                 l "”Ты будешь помнить. До конца своих дней.”"
                 "Воздух заканчивается. Темнеет в глазах."
                 stop ambience fadeout 2.0
@@ -19686,8 +19675,11 @@ label start:
                 stop music fadeout 2.0
                 scene cam_end2 with fade
                 "Последнее, что я чувствую — стук его сердца у моей спины."
-                "В конце концов, каждый Стрелок встречает своего Темного человека. Просто не каждомв удается от него уйти."
+                "В конце концов, каждый Стрелок встречает своего Темного человека. Просто не каждому удается от него уйти."
                 "И когда тьма окончательно накроет меня, я буду знать — мы оба останемся здесь. Навеки. Вместе."
+                play sound "shot.mp3" volume 2.0
+                scene black with fade
+                pause 
 
 
 
@@ -19703,7 +19695,7 @@ label start:
         "Комната маленькая, обои в цветочках, но углы потемнели от сырости. За тонкой стеной — ссора."
         play sound "arguing.MP3"
         "Громкие, пьяные крики отца, приглушенные всхлипы матери. Я сижу на кровати, вцепившись пальцами в колени."
-        show ll1__2 at ssssss, left with dissolve
+        show ll1__2 at size, left with dissolve
         pause
         hide ll1__2 with dissolve1
         "Я сижу на кровати, поджав колени к подбородку. Я не плачу. Просто жду, когда это закончится."
@@ -19711,14 +19703,14 @@ label start:
         "Внезапно дверь со скрипом приоткрывается. На пороге — отец."
         "От него пахнет потом, перегаром и мускатом. Он шатается. В его глазах — не любовь, не злость, а слабая, беспомощная пустота."
 
-        show batya_lo1 at ssssss, right with dissolve1
+        show batya_lo1 at size, right with dissolve1
         dad "Ты чего тут сидишь, как мышь?"
         hide batya_lo1 with dissolve1
 
         "Он делает шаг внутрь, тяжело опускается на корточки передо мной."
         "Я вжимаю голову в плечи, ожидая удар."
 
-        show batya_lo1 at ssssss, right with dissolve1
+        show batya_lo1 at size, right with dissolve1
         dad "Слушай сюда, Ло. Вся эта дрянь — продажи... Я бросаю. Слышишь?"
         dad "Слышишь? Бросаю. Из-за тебя!"
         dad "Чтобы у тебя все... все по-другому было."
@@ -19726,12 +19718,12 @@ label start:
 
         "Отец протягивает руку, чтобы коснуться моих волос. Его пальцы дрожат."
         "Я замираю, чувствуя смесь страха и робкой, острой надежды."
-        show ll1__1 at ssssss, left with dissolve1
+        show ll1__1 at size, left with dissolve1
         l "”Он останется? Все изменится?”"
         hide ll1__1 with dissolve1
         "Но его рука не достигает цели. Он резко отдергивает ее, словно обжегшись, и с трудом поднимается."
 
-        show ll1__1 at ssssss, left with dissolve1
+        show ll1__1 at size, left with dissolve1
         l "”Обещания... Он постоянно мне что-то обещает.”"
         l "”Господи, пожалуйста, пусть все будет хорошо.”"
         hide ll1__1 with dissolve1
@@ -20056,7 +20048,7 @@ label start:
 
         "И тогда, держа в руках орудие своих преступлений, я наконец слышу ту самую, окончательную правду, что все это время шептало мое подсознание где-то на самой глубине, куда не проникает свет."
         
-        show loran_blackr4 at ssssss, left with dissolve1
+        show loran_blackr4 at size, left with dissolve1
         l "”Я не жертва. Я — монстр.”"
         hide loran_blackr4 with dissolve1
         "Сзади раздается хруст ветки. Потом — тяжелые, размеренные шаги, которые не спутаешь ни с чьими другими."
@@ -20151,7 +20143,7 @@ label start:
         scene loran_child_room with fade
         "Комната маленькая, обои в цветочках, но углы почернели от плесени. За стеной — привычный ад."
         "Громкие, пьяные крики отца, приглушенные всхлипы матери. Я сижу на кровати, вцепившись пальцами в колени."
-        show ll1__2 at ssssss, left with dissolve
+        show ll1__2 at size, left with dissolve
         pause
         hide ll1__2 with dissolve1
         "Не плачу. Папа часто говорит, что плачут только слабые, беспомощные дети."
@@ -20159,14 +20151,14 @@ label start:
         "Дверь с треском распахивается, ударяясь о стену. В проеме — отец."
         "Пахнет дешевым виски, потом и мускатом, словно его самого уже начало разлагать изнутри."
 
-        show batya_lo2 at ssssss, right with dissolve1
+        show batya_lo2 at size, right with dissolve1
         dad "Что уставилась?!"
         hide batya_lo2 with dissolve1
 
         "Он шатается ко мне и опускается на корточки."
         "Я не отвожу взгляд, сжимая челюсти. Пусть видит — я не боюсь. Хотя внутри все сжимается в ледяной комок."
 
-        show batya_lo2 at ssssss, right with dissolve1
+        show batya_lo2 at size, right with dissolve1
         dad "Слушай сюда, Ло. Вся эта муть... барыжничество... Бросаю. Ясно? Бросаю!"
         dad "Из-за тебя, дрянь! Чтобы ты не выросла такой же шлюхой, как твоя мамаша!"
         hide batya_lo2 with dissolve1
@@ -20174,7 +20166,7 @@ label start:
         "Он резко тянется, чтобы схватить меня за волосы."
         "Я инстинктивно отшатываюсь, и его пальцы лишь скользят по воздуху. Он теряет равновесие и чуть не падает."
 
-        show batya_lo2 at ssssss, right with dissolve1
+        show batya_lo2 at size, right with dissolve1
         dad "Чтоб вас обеих..."
         hide batya_lo2 with dissolve1
 
@@ -20182,7 +20174,7 @@ label start:
         "Я сижу, дыша через силу, и чувствую, как та крохотная, глупая надежда, что на секунду шевельнулась внутри, превращается в пепел."
         "И на ее месте вырастает твердое, железное знание."
 
-        show ll1__2 at ssssss, left with dissolve
+        show ll1__2 at size, left with dissolve
         l "”Все, что он может, — только обещать.”"
         l "”И я никогда это не приму. Никогда не прощу их.”"
         hide ll1__2 with dissolve1
@@ -20490,7 +20482,7 @@ label start:
 
         "И тогда, держа в руках орудие своих преступлений, я наконец слышу ту самую, окончательную правду, что все это время шептало мое подсознание:"
         
-        show loran_blackr4 at ssssss, left with dissolve1
+        show loran_blackr4 at size, left with dissolve1
         l "”Я не жертва. Я — монстр.”"
         hide loran_blackr4 with dissolve1
         "Сзади раздается хруст ветки — такой громкий, будто кто-то переломил мне хребет. Тяжелые, размеренные шаги вминают грязь в землю."
@@ -20502,7 +20494,7 @@ label start:
         "Я буду гнить в камере. Кэмерон с удовольствием оставит меня гнить в камере — и будет приходить по ночам смотреть, как тают мои последние человеческие черты."
         "Я останусь одна. Одна с этим ножом в голове."
         "Но что-то щелкает во мне. Глухой, костяной щелчок где-то в глубине черепа, будто сломалась последняя шестеренка, удерживающая разум в узде."
-        show loran_blackr2 at ssssss, left with dissolve1
+        show loran_blackr2 at size, left with dissolve1
         l "”Никогда. Никогда не будь слабой.”"
         hide loran_blackr2 with dissolve1
         "Я резко разворачиваюсь. Лезвие ножа блестит в скупом свете."
@@ -20520,7 +20512,7 @@ label start:
         k "Пыталась водить меня за нос, змея?"
         hide k_1r with dissolve1
         "Я смеюсь. Тихо, надрывно, со свистом в горле."
-        show loran_blackr4 at ssssss, left with dissolve1
+        show loran_blackr4 at size, left with dissolve1
         l "Отпусти меня!"
         hide loran_blackr4 with dissolve1
         "Его рука сжимает меня так, что ребра вот-вот треснут, выживая воздух из легких. И теперь в этом жесте — настоящая, дикая ярость."
@@ -20529,7 +20521,7 @@ label start:
         hide k_1r with dissolve1
         "Резкий выпад головой назад. Макушка врезается прямо в его нос — глухой, влажный удар."
         "Его хватка снова ослабевает. Я слышу сдавленное мычание — полное боли и ярости."
-        show loran_blackr1 at ssssss, left with dissolve1
+        show loran_blackr1 at size, left with dissolve1
         l "”Наконец-то я слышу, как ты скулишь.”"            #БЕЗУМНАЯ ЛОРАН
         hide loran_blackr1 with dissolve1
         "Использую этот миг, чтобы перевернуться, ударить коленом в пах, в то самое место, куда бьют только отчаявшиеся и безумные."
@@ -20646,7 +20638,7 @@ label start:
         play sound "arguing.MP3"
         "Комната маленькая, обои в цветочках, но углы почернели от плесени. За стеной — привычный ад. Я сижу на кровати, вцепившись пальцами в колени, и смотрю в пустоту в шкафу."
         "Там живет Тихий. Он появляется, когда в доме начинается война. Никто его не видит, но я чувствую его присутствие."
-        show ll1__1 at ssssss, left with dissolve1
+        show ll1__1 at size, left with dissolve1
         l "Тихий, я их ненавижу."
         hide ll1__1 with dissolve1
         "И тут же в сознании, словно укол, возникает ответ — чужой, холодный голос."
@@ -20655,27 +20647,27 @@ label start:
         "Дверь с треском распахивается, ударяясь о стену. В проеме — отец."
         "Пахнет дешевым виски, потом и мускатом, словно его самого уже начало разлагать изнутри."
 
-        show batya_lo2 at ssssss, right with dissolve1
+        show batya_lo2 at size, right with dissolve1
         dad "Что уставилась?!"
         hide batya_lo2 with dissolve1
 
         "Он шатается ко мне и опускается на корточки."
         "Я не отвожу взгляд. Чувствую, как Тихий наблюдает. Это придает мне смелости. Пусть видит — я не боюсь. Хотя внутри все сжимается в ледяной комок."
         "    Тихий" "Смотри ему в глаза. Ты сильнее его."
-        show batya_lo2 at ssssss, right with dissolve1
+        show batya_lo2 at size, right with dissolve1
         dad "Из-за тебя, дрянь! Чтобы ты не выросла такой же шлюхой, как твоя мамаша!"
         hide batya_lo2 with dissolve1
 
         "Он резко тянется, чтобы схватить меня за волосы."
         "Я инстинктивно отшатываюсь, и его пальцы лишь скользят по воздуху. Он теряет равновесие и чуть не падает."
-        show batya_lo2 at ssssss, right with dissolve1
+        show batya_lo2 at size, right with dissolve1
         dad "Чтоб вас обеих..."
         hide batya_lo2 with dissolve1
         "    Тихий" "Видишь? Он — ничтожество. Запомни это."
         "Он разворачивается и, ругаясь, вываливается обратно в коридор. Дверь снова хлопает."
         "Я сижу, дыша через силу."
 
-        show ll1__1 at ssssss, left with dissolve1
+        show ll1__1 at size, left with dissolve1
         l "”Я одна. И это навсегда.”"
         hide ll1__1 with dissolve1
         "    Тихий" "Запомни этот гнев. Он твой щит. Не позволяй никому сделать себе больно. Никогда."
@@ -21191,31 +21183,31 @@ label start:
         "Щель в дверях расширяется. Мать. Лицо распухшее, макияж размазан в черные подтеки. Она шатается на пороге."
         "Убедившись, что я не сплю, мама заходит ко мне и садится на край моей кровати."
 
-        show ll1__2 at ssssss, left with dissolve
+        show ll1__2 at size, left with dissolve
         l "Папа ушел?"
         hide ll1__2 with dissolve1
-        show mom_lo2 at ssssss, right with dissolve1
+        show mom_lo2 at size, right with dissolve1
         mom "Конечно ушел, он только на это и способен!"
         hide mom_lo2 with dissolve1
 
         "Ее глаза, мутные и пустые, останавливаются на мне. В них нет ни капли утешения."
         "Я закрываю глаза, и по моим щекам стекают слезы. Но лицо я стараюсь держать невозмутимым — не хочу быть слабой, когда маме нужна поддержка."
 
-        show mom_lo2 at ssssss, right with dissolve1
+        show mom_lo2 at size, right with dissolve1
         mom "Чего ты ноешь?"
         mom "Вся в своего папашу, такая же обиженная жизнью. Будь благодарна, что это на мне срывается этот неудачник, а не на тебе."
         hide mom_lo2 with dissolve1
 
         "Я уже не могу сдержать слезы, а мама замахивается на меня."
 
-        show mom_lo2 at ssssss, right with dissolve1
+        show mom_lo2 at size, right with dissolve1
         mom "Не смей рыдать. Если бы ты не родилась, я бы сбежала еще много лет назад."
         mom "Я желаю тебе той же судьбы, на которую обрекло меня твое появление."
         hide mom_lo2 with dissolve1
         "Мама встает с кровати, и ее пьяные ноги подкашиваются, она падает на пол и начинает кричать."
         "Я с головой зарываюсь под одеяло и затыкаю уши ладонями."
 
-        show ll1__1 at ssssss, left with dissolve
+        show ll1__1 at size, left with dissolve
         l "”Пожалуйста, просто уйди...”"
         hide ll1__1 with dissolve1
 
@@ -21791,25 +21783,25 @@ label start:
         "Щель в дверях расширяется. Мать. Лицо распухшее, макияж размазан в черные подтеки. Она шатается на пороге."
         "Убедившись, что я не сплю, мама заходит ко мне и садится на край моей кровати."
 
-        show ll1__1 at ssssss, left with dissolve
+        show ll1__1 at size, left with dissolve
         l "Папа ушел?"
         hide ll1__1 with dissolve1
-        show mom_lo1 at ssssss, right with dissolve1
+        show mom_lo1 at size, right with dissolve1
         mom "Да, Ло, ушел..."
         hide mom_lo1 with dissolve1
 
         "Я закрываю глаза, и по моим щекам стекают слезы. Но лицо я стараюсь держать невозмутимым — не хочу быть слабой, когда маме нужна поддержка."
 
-        show mom_lo1 at ssssss, right with dissolve1
+        show mom_lo1 at size, right with dissolve1
         mom "Не плачь, моя девочка, дело не в тебе."
         mom "Мы с папой натворили много ошибок, но если мы смогли создать что-то настолько прекрасное, может, все это было не зря?"
         hide mom_lo1 with dissolve1
 
         "Мама приближается ко мне, обнимая, и я чувствую, как от нее пахнет перегаром и чем-то очень горьким."
-        show ll1__1 at ssssss, left with dissolve
+        show ll1__1 at size, left with dissolve
         l "А он вернется?"
         hide ll1__1 with dissolve1
-        show mom_lo1 at ssssss, right with dissolve1
+        show mom_lo1 at size, right with dissolve1
         mom "Не знаю..."
         mom "Понимаешь, Ло, все мужики — козлы. Я очень надеюсь, что ты не повторишь мою судьбу и найдешь себе достойного мужа..."
         hide mom_lo1 with dissolve1
@@ -21817,7 +21809,7 @@ label start:
         "Дверь закрывается."
         "Я медленно ложусь на кровать и начинаю плакать."
 
-        show ll1__1 at ssssss, left with dissolve
+        show ll1__1 at size, left with dissolve
         l "”Вот бы завтра проснуться, а мама с папой помирились, и мы будем жить дружно...”"
         hide ll1__1 with dissolve1
 
