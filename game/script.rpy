@@ -17802,7 +17802,7 @@ label start:
 
         if kamer == 7 and all_known == 1:
             scene seattle with fade
-            play ambience "cameron_seattle_sea.wav" volume 0.28 fadein 2.0 loop
+            play ambience "ocean_bird.mp3" volume 0.28 fadein 2.0 loop
             play music "THE ONE WITH SMILE.mp3" volume 0.28 fadein 2.5
             "Теплый ветер внезапно подхватывает подол моего платья. Я придерживаю юбку обеими руками."
             show l_seattle1 at size, left with dissolve1
@@ -17973,6 +17973,7 @@ label start:
             play sound "thunder.wav"
 
             "Где-то над водой раздается раскат грома."
+            scene black with fade
             stop ambience fadeout 1.0
             stop music fadeout 1.5
             scene kam_room with fade
@@ -18710,6 +18711,7 @@ label start:
                 "Я запускаю руку в его черные волосы, зарываясь в них лицом."
                 "В этой тишине мне становится ясно одно."
                 "Мы окончательно связаны."
+            scene black with fade
             stop music fadeout 2.0
             scene cam_room with fade
             $ ms_set_inventory_blocked(False)
@@ -19530,6 +19532,7 @@ label start:
                 "Но, возможно, начать заново — не значит стать кем-то другим. Не значит избавиться от всего, что было."
                 "Иногда нужно просто решиться оставить прежнее позади."
                 "Ведь все змеи когда-нибудь сбрасывают кожу. Даже гремучие."
+                scene black with fade
 
             else:
 
@@ -19633,7 +19636,7 @@ label start:
                 l "Я не сломанная игрушка, которую надо чинить!"
                 hide loran_blackr3 with dissolve1
                 "Мы оба встаем с земли. Дождь смывает кровь с его лица, но не может смыть боль, которая въелась в морщины, в складки губ, в глаза."
-                show k__rb1 at size, right with dissolve1
+                show k__rb1 at size, right with dissolve1 
                 k "Хватит, Лоран."
                 k "Это конец."
                 hide k__rb1 with dissolve1
@@ -19719,11 +19722,145 @@ label start:
         elif all_known == 1 and kamer <= 6:
             $ ms_set_inventory_blocked(True)
             
+            scene seattle with fade
+            play ambience "ocean_bird.mp3" volume 0.28 fadein 2.0 loop
+            play music "THE ONE WITH SMILE.mp3" volume 0.28 fadein 2.5
+            "Теплый ветер внезапно подхватывает подол моего платья. Я придерживаю юбку обеими руками."
+            show l_seattle1 at size, left with dissolve1
+            l "”Стоило посмотреть прогноз погоды, прежде чем надевать такое платье.”"
+            hide l_seattle1 with dissolve1
+
+            "Мимо меня с визгом пробегают дети. У каждого в руках по водяному пистолету."
+            "Один из них явно не слишком хорошо целится — несколько капель попадают мне на ногу."
+
+            "Я продолжаю идти вдоль набережной. Солнце отражается в воде, а от берега тянет теплым соленым воздухом."
+            "Через некоторое время мы останавливаемся возле небольшой лавки и берем по лимонаду."
+
+            play sound "cameron_phone_vibration.wav"
+            "Я успеваю сделать всего пару глотков, когда в руке начинает вибрировать телефон."
+
+            show l_seattle_p1 at size, left with dissolve1
+            l "Да?"
+            hide l_seattle_p1 with dissolve1
+
+            "   Джулия" "Приве-е-ет."
+
+            show l_seattle_p1 at size, left with dissolve1
+            l "Привет, Джул, как ты?"
+            hide l_seattle_p1 with dissolve1
+
+            "   Джулия" "Я-то нормально, лучше ты расскажи. Как там с поступлением?"
+
+            show l_seattle_p1 at size, left with dissolve1
+            l "Все хорошо, подала документы, осталось ждать."
+            hide l_seattle_p1 with dissolve1
+
+            "   Джулия" "Все будет хорошо."
+
+            show l_seattle_p1 at size, left with dissolve1
+            l "Дай Бог."
+            hide l_seattle_p1 with dissolve1
+
+            "   Джулия" "Ну и как тебе Сиэтл?"
+
+            show l_seattle_p1 at size, left with dissolve1
+            l "Мокро."
+            l "И немного одиноко."
+            hide l_seattle_p1 with dissolve1
+
+            "   Джулия" "Кстати, у меня для тебя хорошая и плохая новость."
+            "   Джулия" "С какой начать?"
+
+            show l_seattle_p1 at size, left with dissolve1
+            l "Давай с плохой."
+            hide l_seattle_p1 with dissolve1
+
+            "   Джулия" "У тебя скоро совсем не останется свободного времени."
+
+            show l_seattle_p1 at size, left with dissolve1
+            l "Та-а-ак... Что ты придумала?"
+            hide l_seattle_p1 with dissolve1
+
+            "   Джулия" "..И я скоро приеду к тебе!"
+
+            show l_seattle_p1 at size, left with dissolve1
+            l "Как?"
+            hide l_seattle_p1 with dissolve1
+
+            "   Джулия" "Да-да! Я уже все продумала."
+            "   Джулия" "Мы с тобой откроем свое агенство по мероприятиям!"
+            
+            show l_seattle_p1 at size, left with dissolve1
+            l "Клянись."
+            hide l_seattle_p1 with dissolve1
+
+            "   Джулия" "Клянусь."
+            "   Джулия" "И я скажу больше. У нас есть потенциальные покупатели."
+            "   Джулия" "Мои знакомые играют свадьбу, и им очень сильно нужны декораторы."
+
+            show l_seattle_p1 at size, left with dissolve1
+            l "Издеваешься!? Я всего один раз помогла украсить парк!"
+            hide l_seattle_p1 with dissolve1
+
+            "   Джулия" "Ты очень сильно себя недооцениваешь."
+            "   Джулия" "Да, сначала будет тяжело, но я же рядом."
+            "   Джулия" "У меня в этом много опыта."
+
+            "Мои губы расползаются в улыбке."
+
+            "   Джулия" "А потом они порекомендуют нас другим, а те — третьим."
+            "   Джулия" "И конкуренции у нас, практически, нет."
+
+            "Она продолжает что-то говорить."
+            "Кажется, о моем будущем рабочем месте, о том, с кем мы может познакомиться, и о том, какими мы должны быть ответственными."
+
+            "Я улыбаюсь, но постепенно перестаю вслушиваться."
+
+            show l_seattle_p1 at size, left with dissolve1
+            l "Джулия?"
+            hide l_seattle_p1 with dissolve1
+
+            "Она не обращает внимания. Продолжает говорить, с таким восторгом, будто все это совершенно нормально."
+
+            show l_seattle_p1 at size, left with dissolve1
+            l "Джулия?.."
+            hide l_seattle_p1 with dissolve1
+
+            "Я перевожу взгляд на небо."
+
+            stop ambience fadeout 2.0
+            stop music fadeout 2.0
+            play music "SOMETHING IS WRONG WITH ME.mp3" volume 0.32 fadein 2.0
+            "Еще недавно солнце заливало всю набережную. Теперь его почти не видно. Над водой собираются тяжелые тучи, заслоняя свет."
+            scene seattle2 with fade
+            show l_seattle_p1 at size, left with dissolve1
+            l "Что-то не так..."
+            hide l_seattle_p1 with dissolve1
+
+            "Я опустаю руку, смотрю на океан."
+
+            show l_seattle11 at size, left with dissolve1
+            l "Это не по настоящему..."
+            hide l_seattle11 with dissolve1
+
+            "   Джулия" "..."
+            
+            show l_seattle11 at size, left with dissolve1
+            l "Я ухожу."
+            hide l_seattle11 with dissolve1
+
+            play sound "thunder.wav"
+
+            "Где-то над водой раздается раскат грома."
+            scene black with fade
+            stop ambience fadeout 1.0
+            stop music fadeout 1.5
             scene police4 with fade
             stop music fadeout 1.5
             play music "THE DETECTIVE REED.mp3" volume 0.34 fadein 2.0
             $ ms_add_journal("police_interview")
-            "Громкие звуки полицейских разговоров выдергивают меня из мыслей."
+           
+            "Громкие звуки полицейских разговоров выдергивают меня из сна."
             "Я сижу в коридоре на жестком пластиковом стуле, ожидая, когда меня пригласят."
             "Кажется, за это время я успела задремать."
             "Голова все еще ватная после вчерашней попойки, а мышцы побаливают от пройденных километров."
@@ -19739,7 +19876,7 @@ label start:
             "В проеме, очерченный резким светом кабинета, возникает Кэмерон Рид. "
             "Он не спрашивает, как я добралась, и не задерживает на мне взгляд. Просто придерживает дверь, ожидая, когда я войду."
 
-            scene police_cam with fade
+            scene police_cam with fade 
             show k_1 at size, right with dissolve1
             k "Мисс Бахман, проходите."
             hide k_1 with dissolve1
@@ -19833,24 +19970,23 @@ label start:
             "Любопытство и нарастающая паника окутывают меня."
             "В прошлый раз одно только имя убийцы дало узнать много, какие еще секреты скрываются в этих файлах?"
             "Я делаю рывок и сгребаю папку на свои колени."
-            # КАТ: документы Питтерсона и копии удостоверений; лицо Таэнады на нескольких фотографиях.
             "Внутри — фотографии: место преступления, застывшее в неестественных ракурсах, копии паспортов и водительских удостоверений."
             stop music fadeout 0.3
             play music "white_noice.MP3" volume 0.22 fadein 0.5
             play sound "folder.mp3"
+            scene mikkinotmikki with fade
             "Я пролистываю первые листы. Стив Миллер. Хан Исыль. Еще какая-то фамилия, которую я не успеваю прочесть."
             "Но везде одно и то же лицо."
-            show loran_7 at size, left with dissolve1
-            l "Да вы издеваетесь..."
-            hide loran_7 with dissolve1
+        
+            l "Чтоб я сдохла..."
+
             $ ms_add_evidence("taenada_identity_documents")
             $ ms_add_journal("taenada_identity")
             "Я резко захлопываю папку."
             play sound "folder.mp3"
+            scene police_cam with fade
             "В горле пересыхает. Хочется немедленно выйти на улицу, вдохнуть воздух и сделать вид, что я ничего не видела."
             stop music fadeout 0.8
-
-            scene police_cam with fade
             play music "THE DETECTIVE REED.mp3" volume 0.25 fadein 1.0
             "Дверь открывается. Я не успеваю убрать папку обратно на стол."
             "Кэмерон входит, бросает короткий взгляд на документы, затем на меня."
@@ -19909,15 +20045,16 @@ label start:
             l "Спасибо. Ты сегодня очень мила."
             hide loran_5 with dissolve1
             "Джулия не улыбается. Она обнимает меня за плечи и на секунду прижимает к себе."
-            show ulia_1 at size, right with dissolve1
+            show ulia_2 at size, right with dissolve1
             "    Джулия" "Я взяла обеденный перерыв. У меня всего час, так что давай сначала найдем место, где можно поесть, а потом ты расскажешь, что случилось."
-            hide ulia_1 with dissolve1
+            hide ulia_2 with dissolve1
             "Я киваю. Сейчас мне проще согласиться, чем пытаться объяснить, почему я сама не знаю, что случилось."
             stop ambience fadeout 0.5
             scene cityday with fade
             play ambience "people.mp3" volume 0.2 fadein 0.8 loop
             play sound "steps.mp3"
-            "Мы идем до небольшого кафе в паре кварталов от участка. Джулия держится рядом, но не задает вопросов, пока мы не оказываемся за столиком у окна."
+            "Мы идем до небольшого кафе в паре кварталов от участка."
+            "Джулия держится рядом, но не задает вопросов, пока мы не оказываемся за столиком у окна."
             scene cafe with fade
             stop ambience fadeout 0.3
             play ambience "cafe.mp3" volume 0.34 fadein 1.0 loop
@@ -19925,7 +20062,7 @@ label start:
             "В кафе негромко разговаривают посетители. За стойкой звенит посуда, кофейная машина шипит паром."
             "Официантка ставит перед нами две чашки и тарелки с обедом."
             play sound "glass.mp3"
-            "Джулия снимает пальто и смотрит на часы."
+            "Джулия смотрит на часы."
             show ulia_1 at size, right with dissolve1
             "    Джулия" "У нас есть минут сорок пять. Я предупредила, что немного задержусь, но лучше не злоупотреблять."
             hide ulia_1 with dissolve1
@@ -19938,21 +20075,20 @@ label start:
             "Она произносит это так просто, что мне нечего возразить."
             play sound "water_pouring3.mp3"
             "Официантка подливает нам воды, и, сделав пару глотков, Джулия начинает допрос."
-            #кат мб?
+            scene cafejulia with fade
             "    Джулия" "Ладно. Давай с самого начала. Почему ты была в участке?"
             l "Это долгая история."
             "    Джулия" "В двух словах."
-            l "Я говорила, что родом из Детройта?"
+            l "Я рассказывала почему уехала их Детройда?"
             "    Джулия" "Нет."
             "    Джулия" "Ты почти ничего не рассказывала о себе. Я знаю какие-то отдельные вещи, но не знаю, как ты вообще жила до того, как приехала сюда."
             "Я смотрю на темную поверхность кофе."
-            l "Я ехала в Сиэтл, чтобы начать новую жизнь."
             l "Если кратко, то я была в абьюзивных отношениях и натворила много глупостей при побеге."
             l "Самой долгоиграющей оказалась невнимательная езда."
             "Джулия перестает крутить ложечку в чашке."
             "    Джулия" "Ты сбила человека?!"
             l "Нет, всего лишь зайца."
-            l "Но из-за этого меня начали подозревать в убийстве, которое расследует Рид."
+            l "Но из-за этого меня начали подозревать в убийстве Микки Питтерсона, которое расследует Рид."
             l "Неужели он тебе ничего не рассказывал?"
             "    Джулия" "Мы не настолько близки, чтобы он выдавал тайны следствия."
             l "Ну, хоть что-то он делает правильно."
@@ -19960,6 +20096,7 @@ label start:
             l "Да, это определенно ему зачтется на страшном суде."
             "Джулия наконец улыбается."
             "    Джулия" "Получается, за тобой теперь слежка?"
+            scene cafe with fade
             "Я делаю глоток кофе. Папка с фотографиями снова всплывает перед глазами."
             stop music fadeout 1.0
             play music "THE TOWN THAT FORGOT.mp3" volume 0.25 fadein 1.5
@@ -19967,65 +20104,109 @@ label start:
             l "Да."
             l "Но я не уверена, кто за мной следит."
             hide loran_2 with dissolve1
+            show ulia_1 at size, right with dissolve1
             "    Джулия" "Что?"
+            hide ulia_1 with dissolve1
             show loran_2 at size, left with dissolve1
             l "Ты рассказывала мне про легенды Мемори Стоун. Про камень, про людей, которые будто исчезали, и про все эти странные истории."
             hide loran_2 with dissolve1
+            show ulia_2 at size, right with dissolve1
             "    Джулия" "Да. И?"
+            hide ulia_2 with dissolve1
             show loran_2 at size, left with dissolve1
             l "Мне кажется, здесь действительно происходит что-то странное."
             hide loran_2 with dissolve1
             "Джулия откидывается на спинку диванчика. Теперь она слушает внимательнее."
+            show ulia_1 at size, right with dissolve1
             "    Джулия" "Ты сейчас серьезно?"
-            show loran_1 at size, left with dissolve1
+            hide ulia_1 with dissolve1
+            show loran_11 at size, left with dissolve1
             l "Я общалась с человеком, которого убили."
-            hide loran_1 with dissolve1
+            hide loran_11 with dissolve1
+            show ulia_5 at size, right with dissolve1
             "    Джулия" "Погоди. В смысле — общалась?"
+            hide ulia_5 with dissolve1
             show loran_2 at size, left with dissolve1
             l "Разговаривала. Видела его. Он отвечал мне, шутил, называл свое имя. Я клянусь тебе, Джулия, он был жив."
             hide loran_2 with dissolve1
+            show ulia_2 at size, right with dissolve1
             "    Джулия" "Того самого, в чьем убийстве тебя обвиняют?"
-            show loran_1 at size, left with dissolve1
+            hide ulia_2 with dissolve1
+            show loran_4 at size, left with dissolve1
             l "Да. Я видела его имя и лицо в документах. Он числится погибшим."
             l "Клянусь, это он."
-            hide loran_1 with dissolve1
+            hide loran_4 with dissolve1
+            show ulia_2 at size, right with dissolve1
             "    Джулия" "Лоран... Может, ты что-то перепутала?"
+            hide ulia_2 with dissolve1
             show loran_2 at size, left with dissolve1
             l "Нет. До тебя я только с ним и общалась."
             hide loran_2 with dissolve1
             "Я нервно кручу чашку за ручку."
+            show loran_2 at size, left with dissolve1
             l "Есть два варианта. Либо он на самом деле не умер, либо у него есть брат-близнец."
+            hide loran_2 with dissolve1
+            show ulia_2 at size, right with dissolve1
             "    Джулия" "А третий?"
+            hide ulia_2 with dissolve1
             show loran_5 at size, left with dissolve1
             l "А третий — это при-и-израк."
             hide loran_5 with dissolve1
             "Я пытаюсь улыбнуться, но Джулия не смеется."
-            "    Джулия" "Это очень жутко. Он называл имя?"
+            show ulia_1 at size, right with dissolve1
+            "    Джулия" "А ты вообще кому-то говорила, что общаешься с этим... Микки Питтерсоном?"
+            hide ulia_1 with dissolve1
             show loran_2 at size, left with dissolve1
-            l "Чоэсо Таэнада."
+            l "Он представлялся Чоэсо Таэнада."
             hide loran_2 with dissolve1
             "Джулия повторяет имя про себя, осторожно разделяя его на слоги."
-            "    Джулия" "Чоэсо... Таэнада. Слушай, я такого не слышала. Но это ведь корейское имя?"
+            show ulia_2 at size, right with dissolve1
+            "    Джулия" "Чоэсо... Таэнада. Слушай, я такого не слышала. Это какое-то японское имя?"
+            hide ulia_2 with dissolve1
             show loran_1 at size, left with dissolve1
             l "Понятия не имею."
+            l "Я не разбираюсь в этих китайских, японских, корейских."
             hide loran_1 with dissolve1
             "Джулия достает из сумки маленький блокнот, записывает имя и смотрит на часы."
+            show ulia_1 at size, right with dissolve1
             "    Джулия" "У меня есть знакомый, который может знать. Он крутится рядом с университетом и местным культурным центром. Давай спрошу."
+            hide ulia_1 with dissolve1
             play sound "phone.mp3"
+            
             "Джулия набирает номер, прикрыв свободное ухо ладонью."
+            show ulia_p1 at size, right with dissolve1
             "    Джулия" "Марк, привет. Это Джулия. Слушай, ты когда-нибудь слышал имя Чоэсо Таэнада?"
+            hide ulia_p1 with dissolve1
+            pause
+            show ulia_p1 at size, right with dissolve1
             "    Джулия" "Чоэсо Таэнада."
+            hide ulia_p1 with dissolve1
+            pause
+            show ulia_p1 at size, right with dissolve1
             "    Джулия" "Я как раз пытаюсь выяснить."
+            hide ulia_p1 with dissolve1
+            pause
+            show ulia_p1 at size, right with dissolve1
             "    Джулия" "Она сейчас там?"
+            hide ulia_p1 with dissolve1
+            pause
+            show ulia_p1 at size, right with dissolve1
             "    Джулия" "Спасибо. Я тебе должна."
+            hide ulia_p1 with dissolve1
             "Джулия кладет трубку и возвращается за стол."
-            "    Джулия" "Похоже, у нас появился план."
+            show ulia_2 at size, right with dissolve1
+            "    Джулия" "Имя, как я и думала, похоже на корейское. И у нас появился план."
+            hide ulia_1 with dissolve1
             show loran_1 at size, left with dissolve1
             l "Тебе же скоро обратно."
             hide loran_1 with dissolve1
+            show ulia_1 at size, right with dissolve1
             "    Джулия" "Мне еще двадцать минут. Это рядом. Успеем."
+            hide ulia_1 with dissolve1
             "Я смотрю на нее, не понимая, почему она продолжает помогать мне, хотя могла бы просто довезти до мотеля и вернуться на работу."
+            show ulia_1 at size, right with dissolve1
             "    Джулия" "Пошли, сходим к культурологу. Только давай быстро."
+            hide ulia_1 with dissolve1
             stop ambience fadeout 0.5 
             stop music fadeout 0.8
             scene cityday with fade
@@ -20035,70 +20216,162 @@ label start:
             "Джулия дважды сверяется с адресом, который ей продиктовали по телефону."
             "    Джулия" "Вот. Кажется, сюда."
             stop ambience fadeout 0.5
-            # Временно используется существующий фон cafe; для финального арта сюда подойдет интерьер корейской лавки при культурном центре.
-            scene cafe with fade
+       
+            scene cafe_tea with fade
+
             play ambience "cafe.mp3" volume 0.28 fadein 0.8 loop
             play music "THE WALLS ARE LISTENING.mp3" volume 0.22 fadein 1.5
             "Мы подходим к небольшому магазинчику при культурном центре. Внутри пахнет чаем, у стены стоят стеллажи с книгами и старые афиши."
-            "За столиком у окна сидит молодая женщина с раскрытой тетрадью. Джулия подходит первой."
-            "    Джулия" "Добрый день. Вы Со Джин Юн?"
-            "    Со Джин" "Да. Чем могу помочь?"
+            "За столиком у окна сидит женщина с раскрытой тетрадью. Джулия подходит первой."
+            show loran_2 at size, left with dissolve1
+            l "”Кого-то она мне напоминает...”"
+            hide loran_2 with dissolve1
+            show ulia_5 at size, right with dissolve1
+            "    Джулия" "Добрый день, Элизабет! Как вы?"
+            hide ulia_5 with dissolve1
+            show docwife at size, right with dissolve1
+            "   Элизабет" "Привет, Джулия, рада видеть."
+            hide docwife with dissolve1
+            show loran_2 at size, left with dissolve1
+            l "”Точно! Пиратка-жена доктора!”"
+            hide loran_2 with dissolve1
+            show docwife at size, right with dissolve1
+            "   Элизабет" "Все хорошо. Здравствуй, Лоран."
+            hide docwife with dissolve1
+            show loran_5 at size, left with dissolve1
+            l "Здравствуйте. Без костюма пирата я вас не узнала."
+            hide loran_5 with dissolve1
+            "Элизабет смеется, вытирая руки."
+            show loran_2 at size, left with dissolve1
+            l "Подождите, вы — культуролог? Я думала, вы выросли здесь. Ну... В Америке."
+            hide loran_2 with dissolve1
+            show docwife at size, right with dissolve1
+            "   Элизабет" "Нет, я родом из Кореи. Здесь мы живем, но часто бываем у меня дома."
+            "   Элизабет" "Марк предупредил, что вы прийдете."
+            "   Элизабет" "Итак, сначала хочу угостить вас нашей новинкой — Улун с персиком, а дела позже."
+            hide docwife with dissolve1
+            show loran_2 at size, left with dissolve1
+            l "Вообще мы немного..."
+            hide loran_2 with dissolve1
+            "Но Джулия перебивает меня."
+            show ulia_5 at size, right with dissolve1
+            "    Джулия" "О, чаечек?! На такое всегда есть время!"
+            hide ulia_5 with dissolve1
+            show loran_2 at size, left with dissolve1
+            l "Мы же поели..."
+            hide loran_2 with dissolve1
+            show ulia_2 at size, right with dissolve1
+            "    Джулия" "Вообще-то это другое."
+            hide ulia_2 with dissolve1
+            "Элизабет дает распоряжение одному из официантов и проводит нас за столик."
+            show loran_2 at size, left with dissolve1
+            l "Вы здесь как... администратор?"
+            hide loran_2 with dissolve1
+            "Джулия наклоняется ко мне."
+            show ulia_5 at size, right with dissolve1
+            "    Джулия" "Это ее лавка."
+            hide ulia_5 with dissolve1
+            show docwife at size, right with dissolve1
+            "   Элизабет" "..."
+            hide docwife with dissolve1
+            show loran_7 at size, left with dissolve1
+            l "Оу."
+            hide loran_7 with dissolve1
+            "Мы садимся за столик у окна. Элизабет опускается напротив нас."
+            show docwife at size, right with dissolve1
+            "   Элизабет" "Чем я могу вам помочь?"
+            hide docwife with dissolve1
+            show ulia_1 at size, right with dissolve1
             "    Джулия" "Марк сказал, вы могли бы подсказать кое-что о корейском имени."
-            "    Со Джин" "Попробуем. Как оно звучит?"
+            hide ulia_1 with dissolve1
+            show docwife at size, right with dissolve1
+            "   Элизабет" "Попробуем. Как оно звучит?"
+            hide docwife with dissolve1
+
             show loran_2 at size, left with dissolve1
             l "Чоэсо Таэнада."
             hide loran_2 with dissolve1
-            "Со Джин слегка хмурится и просит повторить медленнее."
-            "    Со Джин" "Чоэсо... Таэнада?"
+            "Элизабет слегка хмурится и просит повторить медленнее."
+            show docwife2 at size, right with dissolve1
+            "   Элизабет" "Чоэсо... Таэнада?"
+            hide docwife2 with dissolve1
+        
             show loran_1 at size, left with dissolve1
             l "Да. Именно так."
             hide loran_1 with dissolve1
-            "Девушка качает головой."
-            "    Со Джин" "Нет. Это бессмыслица."
+            "Женщина качает головой."
+            show docwife2 at size, right with dissolve1
+            "   Элизабет" "Нет. Это бессмыслица."
+            hide docwife2 with dissolve1
+            show ulia_1 at size, right with dissolve1
             "    Джулия" "Вы уверены?"
-            "    Со Джин" "Абсолютно. Это даже не имя."
+            hide ulia_1 with dissolve1
+            show docwife2 at size, right with dissolve1
+            "   Элизабет" "Абсолютно."
+            hide docwife2 with dissolve1
             "Она берет карандаш и записывает что-то в блокноте."
             play sound "pen.mp3"
-            "    Со Джин" "Возможно, вы услышали не имя, а фразу. Есть выражение «죄로 태어난» — примерно «рожденный грехом»."
-            "Она разворачивает блокнот к нам."
-            "    Со Джин" "Произносится примерно как «чве-ро тэ-о-нан». На слух это могли запомнить как «Чоэсо Таэнада»."
-            show loran_2 at size, left with dissolve1
+            
+            scene tea_screem_e with fade
+
+            "    Элизабет" "Возможно, вы услышали не имя, а фразу. Есть выражение «죄로 태어난» — примерно «рожденный грехом»."
+            "    Элизабет" "Произносится примерно как «чве-ро тэ-о-нан». На слух это могли запомнить как «Чоэсо Таэнада»."
+            
+            scene tea_screem_l with fade
             l "Рожденный... грехом?"
-            hide loran_2 with dissolve1
-            "    Со Джин" "Да. Возможно, часть более длинного предложения. Где именно вы это услышали?"
+            
+            "Она разворачивает блокнот к нам."
+
+            scene tea_screem_e with fade
+
+            "   Элизабет" "Да. Возможно, часть более длинного предложения. Где именно вы это услышали?"
+
             "Джулия переводит взгляд с записи на меня."
+
+            scene tea_screem_u with fade
             "    Джулия" "Лоран?"
+
             "Я не отвечаю."
+
+            scene tea_screem with fade
             "Буквы на странице начинают расплываться. Черные линии будто шевелятся, складываются в знакомые очертания."
             "Я моргаю, но строчки не возвращаются на место. На секунду мне кажется, что между корейскими знаками проступает мое имя."
-            "Джулия замирает с рукой на спинке стула."
-            show ulia_2 at size, right with dissolve1
-            "    Джулия" "Вы это слышали?"
-            hide ulia_2 with dissolve1
-            "Со Джин поднимает голову."
-            "    Со Джин" "Что именно?"
+            
+            scene tea_screem_u with fade
+      
+            "    Джулия" "Мне кажется, или стало холоднее?"
+
+            scene tea_screem_e with fade
+
+            "Элизабет поднимает голову."
+
+            "   Элизабет" "Сквозняк."
+
+            scene tea_screem_u with fade
             "Джулия не отвечает. Она смотрит на меня, и впервые за все время я вижу, что ей действительно страшно."
-            "В стекле за ее спиной отражается зал. Столики, лампы, пустой проход к выходу. И мужчина за дальним столом."
-            "Он сидит, чуть склонив голову, и улыбается мне."
-            "Я резко оборачиваюсь. За дальним столом никого нет."
+            
+            scene tea_screem_u_t with fade
             play sound "tae_laugh.mp3"
-            "Я снова смотрю на отражение. Мужчина все еще там. Теперь он стоит вплотную за спинкой стула Джулии."
-            t "Чоэсо Таэнада."
-            show loran_7 at size, left with dissolve1
+            pause 0.3
+            scene taelaugh with fade
+   
+            scene tea_screem_l_t with fade
             l "Нет..."
-            hide loran_7 with dissolve1
-            "Его губы шевелятся в отражении, но я не слышу слов. Потом он медленно поднимает палец к губам."
-            t "Тише."
-            "Я отступаю, задеваю стол бедром. В реальности за Джулией по-прежнему пусто."
+            #звук падения, крика
+
+            "Я кричу, отталкиваюсь назад и падаю со стула, задевая логтем чашку."
+            scene cafe_tea with fade
+
             show ulia_2 at size, right with dissolve1
-            "    Джулия" "Лоран? Что ты там видишь?"
+            "    Джулия" "Лоран? Что случилось?"
             hide ulia_2 with dissolve1
             show loran_7 at size, left with dissolve1
-            l "Он здесь. Он стоит прямо за тобой."
+            l "Он здесь! Он стоял прямо за тобой!"
             hide loran_7 with dissolve1
             "Джулия резко оборачивается. Ее стул скрипит по полу."
             show ulia_2 at size, right with dissolve1
-            "    Джулия" "Там никого нет. Лоран, посмотри на меня."
+            "    Джулия" "Там никого нет."
+            "    Джулия" "Лоран, посмотри на меня."
             hide ulia_2 with dissolve1
             "Я смотрю обратно в стекло. Отражение мужчины исчезло. На его месте осталась только темная полоса, похожая на след от мокрой ладони."
             t "Лоран..."
@@ -20118,34 +20391,42 @@ label start:
             hide loran_7 with dissolve1
             "Я хватаюсь за край стола, но пальцы не слушаются. В ушах нарастает тонкий, пронзительный звон."
             play sound "heart.mp3"
-            "Со Джин отступает на шаг. Она смотрит не на меня, а на страницу своего блокнота."
+            "Элизабет отступает на шаг. Она смотрит не на меня, а на страницу своего блокнота."
             show ulia_2 at size, right with dissolve1
-            "    Джулия" "Со Джин, принесите воды, пожалуйста."
+            "    Джулия" "Элизабет, принесите воды, пожалуйста."
             hide ulia_2 with dissolve1
-            "    Со Джин" "Конечно."
+            show docwife2 at size, right with dissolve1
+            "   Элизабет" "Конечно."
+            hide docwife2 with dissolve1
+    
             "Джулия подходит ближе, пытается удержать меня за плечи."
             show ulia_2 at size, right with dissolve1
             "    Джулия" "Лоран, ты меня слышишь?"
             hide ulia_2 with dissolve1
             "Я достаю крест и направляю его в сторону, откуда раздавался голос."
-            show loran_7 at size, left with dissolve1
+            show loran_11 at size, left with dissolve1
             l "Именем Божьим приказываю тебя оставить меня в покое, нечестивое!"
-            hide loran_7 with dissolve1
+            hide loran_11 with dissolve1
             "Слова вырываются сами собой, сбиваются, повторяются."
             stop music fadeout 0.2
             play music "white_noice.MP3" volume 0.5
             "В этот самый момент вижу вспышку."
             "Я чувствую запах гари и бензина. Горячий пепел на языке."
-            "Я хватаюсь за голову, падаю на колени."
+            "Хватаюсь за голову, падаю на колени."
+            "Джулия хватает меня за руки, чтоб я не упала на пол."
             play sound "cameron_memory_impact.wav"
             queue sound "heart.mp3"
-            show loran_1 at size, left with dissolve1
-            l "Изыди, лукавый!"
-            hide loran_1 with dissolve1
+            scene lor_screemtea with flashbulb
+      
+            l "Изыди!"
             "Шум. Слишком много шума. Крики, двигатель, голоса людей, мой собственный крик."
-            show loran_1 at size, left with dissolve1
+            "   Тихий" "Нарол ьшижеб... ыТ огеч то ьшеанз еж ыТ..."
             l "Сила Христа приказывает тебе!"
-            hide loran_1 with dissolve1
+            "   Тихий" "Нарол ьшижеб... ыТ огеч то ьшеанз еж ыТ..."
+            l "ХВАТИТ! ПРЕКРАТИ!"
+            "Шум. Слишком много шума. Крики, двигатель, голоса."
+            "   Тихий" "ЛЖВТЛОДЫЖЫ?:№%%?*( ЪЪЪ_ЖЛВТЫЙЦА_??//%%#@! ЫЛЫЛЫЛЫЛЫЛЫ К0РРУПЦИЯ_000 ХЗЪЖЛВТЛОЖЫ??? 010ЖЛВТЫ??!%%#%%# ТЫЫЫЫЫЫЫЫЫЫЫЫ ЛЖВТЛОДЫЖЫ:№%%?* ХЕСВ ХЕСВ ХЕСВ АЛИБУ ЫТ 000ЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖ\nЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖ\nЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖЖ"
+            l "Я НЕ ПОНИМАЮ!"
             "Боль в голове заставляет меня вырывать себе волосы."
             "Вспышка."
 
@@ -20153,7 +20434,7 @@ label start:
             scene memory32 with flashbulb
 
             "Я вижу свои руки в крови."
-            "Вижу, как двигаю камень, копаю влажную грязь."
+            "   Тихий" "ВСПОМНИ!"
             l "Что это? ЧТО ЭТО ТАКОЕ?"
             "Вспышка."
 
@@ -20167,43 +20448,53 @@ label start:
             scene memory28 with flashbulb
 
             "Я вижу, как моя рука хватает пачки денег из сейфа."
-            "И бегу. Бегу из его мира."
 
             scene memory29 with flashbulb
 
-            "Мои руки на руле машины."
-            "Удары по панели."
+            "Моя машина. Я далеко."
 
             scene memory30 with flashbulb
 
-            "Сбитый заяц. Я помню это. Но что было потом?"
+            "Сбитый заяц. Я помню это."
+            "   Тихий" "ВСПОМНИ!"
+            l "Я ПОМНЮ ЭТО!"
+            scene memory30_1 with flashbulb
+            pause 0.2
+            scene memory30 with flashbulb
 
             scene memory31 with flashbulb
 
             "Бегу. Лес."
             "Новая пульсация в голове заставляет меня закричать."
+            "   Джулия" "Лоран!"
+            "Ее голос. Нужно держаться за него."
+            "   ЙИХИТ" "!ИНМОПСВ"
             l "Я ХОЧУ, ЧТОБ ЭТО ЗАКОНЧИЛОСЬ!"
 
             scene memory33 with flashbulb
 
-            "Я падаю, и в следующую секунду вижу знакомое лицо."
-            t "Он всего лишь хочет, чтоб ты вернулась! ТЫ ВЕРНЕШЬ ДЕНЬГИ И ПОЕДЕШЬ СО МНОЙ!"
+            t "Он всего лишь хочет, чтоб ты вернулась!"
+            t "ТЫ ВЕРНЕШЬ ДЕНЬГИ И ПОЕДЕШЬ СО МНОЙ!"
             "Таэнада..."
 
             scene memory38 with flashbulb
 
-            "Я в камере. Я говорю. С кем я говорю? Где Таэнада?"
+            "Я в камере."
+            "   Тихий" "С КЕЕЕМ ТЫ ГОВОРИИИИИИИbbbbbbbbbbbbbbbbbИИИИШЬЬЬЬЬЬЬ???%%$%%&amp;*&amp;()%%#ЖЖЖЖЖ"
             "Я... одна?"
 
             scene memory39 with flashbulb
 
-            "Я в баре. Мое отражение в грязном зеркале за полками. Оно искажено, дробится. Меняется."
-            "Черты становятся чужими. Узкий разрез глаз. Напряженные скулы. Ухмылка, которую я никогда бы себе не позволила. Это лицо Таэнада."
+            "Бар. Мое отражение в грязном зеркале за полками. Оно искажено, дробится. Меняется."
+            "Черты становятся чужими. Напряженные скулы. Ухмылка, которую я никогда бы себе не позволила."
+            "Это лицо Таэнада."
 
             scene memory40 with flashbulb
 
             "Запах попкорна и сладкой ваты. Я на ярмарке. Вокруг проносятся лица людей."
-            "«Просто не говори обо мне никому»."
+            t "Просто не говори обо мне никому. Я стараюсь быть незаметным, не хочу, чтоб кто-то..."
+            t "Зн... зн... зн... знал..."
+            "   Тихий" "...что мы общаемся."
 
             scene memory35 with flashbulb
 
@@ -20211,11 +20502,7 @@ label start:
             "Я чувствую вес ножа в своей ладони."
             l "Я НЕ ВЕРНУСЬ ТУДА!"
             "Это мой голос... Это..."
-            "И тогда пазл сходится."
-            "Микки Питтерсон. Тот, кого послал Грейв..."
             "Его рот открывается в беззвучном крике, я лишь слышу скрежет стали о кость."
-            "Это была я. Я не просто украла деньги у Грейва."
-            "Я была тем монстром, которого искала."
             "Вспышка."
 
             scene memory34 with flashbulb
@@ -20224,11 +20511,10 @@ label start:
             "Руки в крови. Я рою землю, закапывая туда нож и те самые, кровавые деньги Грейва."
             "Я раскрываю глаза."
 
-
             stop music fadeout 0.4
             play music "anxiety.mp3" volume 0.42 fadein 0.8
             play ambience "cafe.mp3" volume 0.16 fadein 0.5 loop
-            scene cafe with flashbulb
+            scene cafe with flashbulb 
             "Мир возвращается рывком. Я снова в помещении культурного центра, на холодном полу, среди осколков чашки."
             "Джулия сидит рядом на корточках. Одной рукой она придерживает меня за плечо, другой пытается убрать волосы с моего лица."
             show ulia_2 at size, right with dissolve1
@@ -20246,9 +20532,9 @@ label start:
             show ulia_2 at size, right with dissolve1
             "    Джулия" "Ты меня пугаешь."
             hide ulia_2 with dissolve1
-            show loran_7 at size, left with dissolve1
+            show loran_5 at size, left with dissolve1
             l "Все в порядке. Я пошутила. Это был розыгрыщ."
-            hide loran_7 with dissolve1
+            hide loran_5 with dissolve1
             "Я пытаюсь подняться, но ноги подкашиваются. Джулия удерживает меня за плечи."
             show ulia_1 at size, right with dissolve1
             "    Джулия" "Ты делаешь только хуже. Я позвоню Риду."
@@ -20270,9 +20556,9 @@ label start:
             show ulia_2 at size, right with dissolve1
             "    Джулия" "Лоран? Стой. Куда ты?"
             hide ulia_2 with dissolve1
-            show loran_7 at size, left with dissolve1
+            show loran_1 at size, left with dissolve1
             l "Мне нужно закончить это."
-            hide loran_7 with dissolve1
+            hide loran_1 with dissolve1
             "Я выхожу через боковую дверь, пока Джулия еще держит трубку."
             "Позади слышу, как она резко произносит мое имя."
             "Я не оборачиваюсь."
@@ -20361,66 +20647,90 @@ label start:
                 stop music fadeout 2.0
                 scene kam_psycho with fade
                 play music "REQUIEM AETERNAM.mp3" volume 0.28 fadein 3.0
-                "Я сижу за столом в психбольнице. Стол прикручен к полу."
-                show loranc_11 at size, left with dissolve1
-                l "”Как и я.”"
-                hide loranc_11 with dissolve1
-                "Время здесь потеряло линейность. Оно сгустилось в комки между уколами. Растягивается в липкую паутину между приемами пищи."
-                "Но снег за окном — настоящий."
-                "Он падает ровным саваном, застилая решетку, и это напоминает, что с тех пор прошло достаточно. Достаточно для того, чтобы внешний мир успел переродиться, пока мой внутренний сгнил заживо."
-                "Последнее, что я помню — суд. Свет был слишком ярким, а голоса — приглушенными, будто доносились из-под толстого слоя воды."
-                "Я стояла и говорила слова, которые должны были означать «вина». Но для меня они значили лишь одно: конец."
-                "Адвокат, которого предоставил суд, сумел убедить их, что я невменяема."
-                "Что во мне сидит чужеродное существо, которое нужно изолировать и изучать. Они не поняли, что чудовище — это и есть я. Единственная, настоящая я."
-                "Ирония в том — что я добралась до Сиэтла. Как и хотела. Но океан... я не вижу."
-                "Сроки моего пребывания здесь не говорят."
-                "Но мне и не нужно знать это."
-                "Это мой личный ад. Выкованный по моим же чертежам. И я заслуживаю каждую минуту, каждую секунду этой тихой, высасывающей пытки."
+                
+                "Стол прикручен к полу. Как и я."
+                "Время снова потеряло линейность. Все ощущается фальшивым."
+                "Но снег за окном кажется настоящим."
+                "Он падает ровным саваном, застилая решетку, и это напоминает, что с тех пор прошло достаточно."
+                "Достаточно для того, чтобы внешний мир успел переродиться, пока мой внутренний сгнил заживо."
+                "Последнее, что я помню — суд."
+                scene judge2 with fade
+                "Я стояла и говорила слова, которые должны были означать «вина»."
+                "Но для меня они значили лишь одно: конец."
+                "Адвокат, которого предоставил мне суд был студентом, только окончившим колледж."
+                "Мне вот-вот должны быть озвучить приговор смертной казни, но, видимо у Бога были другие планы."
+                "Адвокат все таки смог их убедить, что я невминяема."
+                "Что во мне сидит чужеродное существо, которое нужно изолировать и изучать."
+                "Они так и не поняли, что чудовище — это и есть я. Единственная, настоящая я."
+                scene kam_psycho with fade
+                "Ирония в том, что я добралась до Сиэтла, как и хотела."
+                "Но океан... я не вижу."
+                "Сроки нахождения здесь мне не говорят."
+                "Но мне и не нужно это."
+                "Это мой личный ад. И я его заслуживаю."
                 "Моя память давно начала милосердную работу палача."
-                "Она стирает лица — одно за другим, стирает черты, размывает детали, и это хуже любой физической боли."
-                "Поэтому я веду свою войну самоуничтожения."
+                "Она стирает лица, это хуже всего."
+                "Поэтому я веду свою войну."
                 "По ночам, уткнувшись лицом в потолок, я шепчу их имена."
-                "«Микки Питтерсон... Глэдис Хэмсон...» — как заклинание, не дающее мне спать."
+                "«Микки Питтерсон... Глэдис Хэмсон...»"
                 "Я сжимаю веки, впиваясь ногтями в ладони, заставляя память выдать хоть что-то."
-                "Собираю их образы по кусочкам, словно выцветшие, рваные фотографии в старом альбоме моей вины."
-                "Я должна помнить каждую морщинку, каждую родинку, каждый изгиб улыбки. Каждую деталь, что делает их живыми людьми, а не просто двумя сухими записями в уголовном деле."
-                "Потому что если я забуду их лица — я забуду, что сделала. Забуду, чью жизнь оборвала своими же руками."
-                "И тогда мое существование здесь потеряет последний смысл. Я буду держаться за боль, пока не истеку кровью из-под век. Пока мое горло не разорвется от шепота их имен."
-                "Через несколько месяцев мне передали письмо. На конверте было только мое имя, написанное знакомым почерком. Джулия."
-                "Она не пыталась оправдать меня и не просила рассказать, что произошло. Написала лишь, что до сих пор помнит тот вечер, когда мы ели лапшу на ее кухне, спорили о глупостях и смеялись так, будто впереди у нас была целая обычная жизнь."
-                "«Я не знаю, что теперь чувствовать, Лоран. Но тот вечер был настоящим. И та девушка, с которой я его провела, тоже была настоящей. Береги себя. Дж.»"
-                "Я перечитывала письмо, пока не выучила каждую строчку наизусть. Ответить так и не решилась."
-                "Теперь я и вправду совершенно одна."
-                "Отныне. И навсегда. Одна в этом вакууме."
+                "Собираю их образы по крупицам."
+                "Я должна помнить каждую черту. Каждую морщинку. Каждую деталь, что делает их людьми, а не просто двумя записями в уголовном деле."
+                "Потому что если я забуду их лица — я забуду, что сделала."
+                "И тогда мое существование здесь потеряет последний смысл."
+                "Теперь я действительно одна в этом вакууме."
                 "Но вдруг кто-то протягивает мне руку."
                 show loranc_11 at size, left with dissolve1
                 l "Кэмерон?.."
                 hide loranc_11 with dissolve1
                 show taec_5 at size, left with dissolve1
-                t "Кэмерон? Забей ты уже на него."
+                t "Кэмерон? Кого ты там опять себе придумала?"
                 hide taec_5 with dissolve1
                 "Я поднимаю глаза наверх и вижу знакомое, лицо моего старого — или нового? — товарища."
-                scene kam_tae_end with fade
+                show loranc_7 at size, left with dissolve1
                 l "Таэнада?.. Я думала, ты..."
-                "Мой взгляд, затуманенный слезами и годами горя, скользит по его фигуре. Он здесь. В такой же больничной пижаме, бледный, осунувшийся, но... живой. Настоящий?"
+                hide loranc_7 with dissolve1
+                "Мой взгляд, затуманенный слезами и годами горя, скользит по его фигуре. Он здесь. В такой же больничной пижаме, бледный, но... живой."
+                show taec_5 at size, left with dissolve1
                 t "Я что?"
-                "Его голос звучит так, словно он действительно не понимает, о чем я говорю."
+                hide taec_5 with dissolve1
+                show loranc_11 at size, left with dissolve1
                 l "”Неужели мне это все просто привиделось?”"
                 l "Ты настоящий? Не мираж?"
-                "Таэнада усмехается — коротко, сухо, краешком губ, — и разводит руками в театральном, немного нелепом жесте, будто демонстрирует себя со всех сторон."
-                t "Конечно, я настоящий. Разве смог бы мираж сделать это..."
-                "Мужчина касается моей руки. Его пальцы горячие, живые, настоящие — дрожат чуть-чуть, но это дрожь жизни, а не смерти."
-                l "Следил за мной?"
-                "Вместо ответа он протягивает мне пластиковый контейнер с какой-то едой и подмигивает — по-мальчишески, задорно, словно мы не в психбольнице, а в парке на свидании."
-                t "Каюсь, виновен."
+                hide loranc_11 with dissolve1
+                "Таэнада усмехается краешком губ, и разводит руками в театральном жесте и касается моей руки."
+
+                scene kam_tae_end with fade
+   
+                t "Ло, ты опять меня в своих мыслях хоронишь?"
+                t "Мы ведь уже проходили через это. Каждый раз одно и тоже."
+                l "Но я..."
+                t "Знаю, знаю, думала, что убила меня."
+                t "Все таки ты тут одна со мной дружишь, поэтому я готов отвечать на твои дурацкие вопросы."
+                t "Да, Ло, я существую."
+                l "А как же... Грейв... Лес?"
+                t "Кто?"
+                t "Так, ладно."
+                t "Ешь."
+                "Он протягивает мне пластиковый контейнер с какой-то едой и подмигивает."
+                l "Значит этого не было?"
+                t "Мне даже немного льстит, что ты каждый раз придумываешь целые истории с моим участием."
+                t "Но иногда, честно признаться, хотелось бы роль получше."
+                t "А то я, то дом сжигаю, то убиваю тебя..."
+                l "Мотель."
+                t "Неважно. Вечно я у тебя в чем-то виноват."
                 scene kam_tae_end2 with fade
-                "И тогда мои губы, сами того не желая, вопреки всему — годам, боли, крови, которую я пролила, — расплываются в слабой, измученной, но настоящей улыбке. Первой за бесконечно долгое время."
-                l "Придурок."
-                "Таэнада склоняет голову набок, и мою голову пронзает вихрь мыслей."
+                "И тогда мои губы расплываются в усталой улыбке."
+                l "Ты невозможен."
+                "Таэнада склоняет голову набок."
+                t "Зато постоянен. В отличие от твоей памяти."
+                t "Ладно, не хмурься, подруга. Поедай, нас ждет доктор Пайнс."
+                "Я выдыхаю."
                 l "”Таэнада действительно Таэнада... Господь, о чем я думала!”"
                 l "”Пыталась сама себя обвинить в безумии. Дикость.”"
                 "Голос мужчины отрывает меня от раздумий."
                 t "Поиграем в «Контакт»?"
+
             else:
                 "Я не оборачиваюсь. Он уже здесь — и теперь мне некуда отступать."
                 "Я просто сижу на коленях в ледяной жиже, сжимая в онемевших пальцах нож."
@@ -20473,95 +20783,226 @@ label start:
                 k "Хватит, Бахман."
                 k "Это конец."
                 hide k_r1 with dissolve1
-                "Он медленно, почти церемониально, тянется к кобуре на бедре."
-                "Щелчок предохранителя режет звуки дождя, как нож — плоть."
-                play sound "gun.mp3"
-                scene kam_gun_loran with fade
-                "Рид наставляет на меня пистолет."
-                "И в этот миг последняя нить, связывающая меня с этой землей, с этим дождем, с этой грязью, обрывается. Ярость, страх, отчаяние — все это сплавляется в единую, ослепительно-белую вспышку безумия."
-                "Я не отступаю."
-                "Наоборот."
-                "Делаю шаг вперед. Потом еще один. Грязь чавкает под ботинками, отсчитывая шаги к черте, за которой нет возврата."
-                l "Ну же, мистер Рид. Смелее."
-                "Я улыбаюсь. Широко, почти ласково, как ребенку, который боится темноты."
+                "Он медленно тянется к кобуре на бедре. Я вижу, как его рука ложится на рукоять."
+                "Раздаётся щелчок предохранителя."
 
-                "Он хмурится. Не ожидал этого. Ожидал страха, бегства, мольбы — хоть чего-то человеческого."
-                "Я подхожу вплотную. Холодный кружок ствола впивается мне в грудину, отпечатываясь ледяной печатью сквозь мокрую, прилипшую к телу ткань."
+                play sound "gun.mp3"
+
+                scene kam_gun_loran with fade
+
+                "Он медленно, почти не торопясь, тянется к кобуре на бедре."
+                "Я слежу за его рукой. Даже сейчас мне почему-то хочется верить, что он просто пытается меня напугать. Что ему достаточно увидеть мой страх, чтобы успокоиться и опустить оружие."
+                "Но Рид не собирается останавливаться."
+                "Раздаётся щелчок предохранителя."
+                "Я невольно задерживаю дыхание."
+                "Звук получается совсем негромким, почти теряется среди дождя, но я слышу его так отчётливо, словно он прозвучал прямо у моего уха."
+
+                play sound "gun.mp3"
+
+                scene kam_gun_loran with fade
+
+                "Рид направляет на меня пистолет."
+                "Вот и всё. Наверное, именно так всё и заканчивается."
+                "Без предупреждения, без последнего шанса что-нибудь исправить."
+                "Просто один человек решает, что другой больше не должен жить."
+                "Я смотрю на направленное на меня оружие."
+                "В голове крутится слишком много мыслей, и ни за одну не получается ухватиться."
+                l "”Мне страшно.”"
+                "Конечно, страшно. Я вовсе не хочу умирать здесь, под дождём, в этой грязи, от руки человека, которого ещё совсем недавно могла бы принять за обычного прохожего."
+                "Но вместе со страхом приходит какая-то странная злость. На него, на себя, на всё, что привело меня сюда."
+                "Я так долго пыталась выбраться из обстоятельств, которые сильнее меня, что в какой-то момент перестала понимать, где заканчивается необходимость защищаться и начинается моё собственное желание причинить боль."
+                "Наверное, сейчас уже нет никакой разницы."
+                "Я не отступаю."
+                "Наоборот, делаю шаг вперёд."
+                "Грязь хлюпает под ногами, одежда неприятно прилипает к телу. Я чувствую, как холодный дождь стекает по лицу, но не вытираю его."
+
+                l "Ну же, мистер Рид. Смелее."
+                "Рид хмурится. Кажется, он ожидал совершенно другой реакции." 
+                "Наверное, представлял, как я начну пятиться, просить его остановиться или хотя бы попытаюсь объясниться."
+                "Но я уже не собираюсь ничего ему объяснять."
+                "Я подхожу ближе. Настолько, что дуло упирается мне в грудь. Сквозь мокрую ткань я чувствую холод металла."
                 l "Убейте беззащитную девушку. Докажите, что вы такой же, как я."
-                "Голос мой ровный, почти ласковый. Глаза не моргают."
                 l "Так сделайте это, мистер Рид. Закончите эту историю."
-                "Его пальцы сжимают рукоятку, суставы белеют от напряжения. Он смотрит на меня как на угрозу, которую нужно остановить, и больше ни на что."
+                "Он молчит. Его пальцы сильнее сжимают рукоятку пистолета."
+                "Я смотрю ему в глаза и пытаюсь понять, что сейчас происходит у него в голове."
+                "Мне хочется рассмеяться от абсурдности происходящего."
+                "Ещё недавно я думала о совершенно других вещах. О том, что мне нужно пережить сегодняшний день, устроиться на работу, уехать отсюда."
+                "А теперь стою перед человеком с пистолетом и сама подталкиваю его нажать на спуск."
                 l "Слабак."
-                "И тогда я совершаю последний, самый отчаянный и безумный поступок в своей никчемной жизни."
+                "Я произношу это почти шёпотом."
+
                 scene loran_kiss_kam with fade
-                "Я резко, почти молниеносно, отстраняюсь от дула. Но не назад, а в сторону, в мертвую зону его инерции."
-                "Моя рука, будто змея, обвивает воротник его мокрого пальто и с силой, что способна сломать хребет, и притягивает его к себе."
-                "Наше столкновение — не объятие. Это акт агрессии. Атака там, где ее не ждут."
-                "Я прижимаюсь губами к его губам. Он не отвечает на движение и не тянется ко мне — лишь на долю секунды застывает от неожиданного вторжения."
-                "Это не поцелуй. Это — осквернение. Это плевок в лицо всему, что он собой олицетворяет: закону, порядку, контролю, рассудительности."
-                "Я впиваюсь в его губы. Чувствую вкус его крови — металл, соль, страх. Это не близость и не попытка сблизиться: я использую долю секунды, в которую он не успевает отреагировать. Его тело напряжено, руки не обнимают меня — он пытается оттолкнуть меня, но я уже перехожу к следующему движению."
-                "Мои глаза открыты. Я смотрю на него в упор, вижу, как расширяются его зрачки, как дергается кадык."
-                "Я улыбаюсь, видя, как его лицо искажается от отвращения и запоздалой ярости."
-                "И в этот самый миг — пока он пытается отстраниться от меня — моя рука, все еще сжимающая холодную рукоять ножа, совершает последнее движение."
-        
+
+                "Я резко ухожу в сторону от направленного на меня ствола, хватаю Рида за воротник мокрого пальто и притягиваю к себе."
+
+                "На мгновение наши лица оказываются совсем близко. Я чувствую его удивление раньше, чем успеваю осознать собственное движение."
+
+                "Я прижимаюсь губами к его губам."
+
+                "Это совсем не похоже на поцелуй. В нём нет ни нежности, ни желания."
+
+                "Он замирает. Я чувствую, как напрягаются его плечи, как он пытается понять, что я делаю."
+                "Его руки не обнимают меня, он даже не пытается ответить."
+                "Для него это такая же неожиданность, как и для меня самой."
+
+                "Но отступать я не собираюсь."
+
+                "Я впиваюсь в его губы, не давая ему времени прийти в себя."
+                "Он наконец пытается оттолкнуть меня, но этого короткого замешательства оказывается достаточно."
+
+                scene loran_kills_kam2 with fade
+
+                "Я поднимаю нож."
+
+                "Всё происходит почти одновременно."
+                "Рид дёргается, пытаясь оттолкнуть меня. Его движение получается слабым и неуверенным."
+                "Я чувствую, как он теряет равновесие, и отстраняюсь."
+
+                "На его лице больше нет прежней уверенности."
+
                 scene loran_kills_kam with fade
-                "Короткий, резкий толчок в спину. Глухой, влажный звук, когда сталь рассекает плоть и находит что-то мягкое, жизненно важное."
+
+                "Он делает короткий шаг, будто собирается что-то сказать."
+
                 play sound "cameron_memory_impact.wav"
-                "Он вздрагивает всем телом. Его глаза, широко раскрытые, смотрят на меня. Между нами лишь его последний вздох."
-                "Он пытается что-то сказать, но из горла выходит только короткий, влажный выдох."
-                "Я отступаю, выдергивая клинок. Алая струя обжигает кожу на моей руке."
+
+                "Но вместо слов из его горла вырывается только тяжёлый, влажный выдох."
+
+                "Я отступаю. Смотрю на собственную руку. На коже кровь, смешавшаяся с дождевой водой."
+                "Она стекает к запястью, и я машинально пытаюсь вытереть её, но только размазываю."
+
+                "Мне хочется заставить себя отвернуться, но я не могу."
+
                 scene kam_death with fade
-                "Он медленно, почти церемониально, опускается на колени."
-                "Пистолет падает из ослабевших пальцев в грязь."
+
+                "Рид медленно опускается на колени."
+
+                "Сначала он будто пытается удержать равновесие."
+                "Его руки тянутся к земле, пальцы скользят по мокрой грязи. Пистолет вываливается из ослабевшей ладони и падает рядом."
+
                 play sound "stuff.mp3"
-                "Он качается, пытаясь устоять, опереться руками о землю, но силы покидают его. Он тяжело валится на бок, в лужу, где дождь уже смешивается с его кровью."
-                "И в наступившей ночной тишине, нарушаемой лишь шелестом дождя, раздается новый звук. Тяжелый топот, сопение, и затем — пронзительный, душераздирающий скулеж."
-                "Из леса вырывается золотистый комок."
+
+                "Я стою на месте, не решаясь приблизиться. В голове пусто. Всё, что я могу, — смотреть на него и пытаться осознать, что назад дороги уже нет."
+
+                "Дождь продолжает барабанить по земле, по моим плечам, по его неподвижному телу."
+                "Я слышу собственное дыхание. Оно сбивается, и я с трудом заставляю себя сделать нормальный вдох."
+
+                "Наверное, нужно что-то сделать. Убедиться, что он больше не представляет опасности. Уйти отсюда. Спрятать всё, что может меня выдать."
+
+                "Но я лишь поднимаю его пистолет."
+
+                "И вдруг слышу шум со стороны леса."
+
+                "Сначала не понимаю, что это. Тяжёлые шаги, ломкие движения по мокрой траве, частое дыхание. Затем раздаётся скулёж."
+
+                "Я поворачиваю голову."
+
+                "Из-за деревьев выбегает золотистая собака."
+
                 scene kam_death_dog with fade
+
                 play sound "cameron_dog_whine.wav"
-                "Он бросается к телу хозяина, тычется мордой в его шею, в щеку, пытаясь поднять, встряхнуть, вернуть."
-                "Пес издает скулящий, почти человеческий стон. Он лижет лицо Кэмерона, пытаясь залечить ту рану, которую не видит, но чувствует."
-                "Пес тычется носом под его руку, пытаясь перевернуть, разбудить от этого странного сна."
-                "Потом он задирает морду к свинцовому небу и снова издает тот вой — долгий, тоскливый, полный такого первобытного отчаяния и потери, от которого леденеет кровь и сжимается сердце."
-                "Он ложится рядом с Кэмероном, прижимаясь всем своим мощным телом к его боку, и укладывает голову на его грудь."
-                "И в его преданных глазах прямо сейчас медленно появляется понимание того, что его хозяин больше не встанет."
-                "Я делаю шаг назад, но животное даже не смотрит на меня."
-                "Весь его мир, вся его верность и боль теперь сконцентрированы на этом неподвижном теле в грязи."
-                "Я стою и смотрю на них несколько секунд. Или минут. А может и часов."
-                "Потом медленно вытираю нож о промокшую траву. И прячу его в карман куртки."
+
+                "Она несётся прямо к Риду, едва не поскальзываясь на мокрой земле. Подбегает к нему и начинает тыкаться мордой в лицо."
+
+                "Первые несколько секунд я просто наблюдаю за ней. Пёс явно не понимает, что происходит. Он обнюхивает хозяина, лижет его щёку, затем шею, снова возвращается к лицу."
+
+                "Он издаёт короткий жалобный звук и толкает Рида носом в плечо."
+
+                "Тот не реагирует."
+
+                "Мне становится не по себе."
+
+                "Я невольно отвожу взгляд, но звук всё равно не исчезает. В нём столько растерянности, что мне становится тяжело дышать."
+
+                "Наконец собака ложится рядом с ним. Прижимается всем телом к боку Рида и осторожно укладывает голову ему на грудь."
+
+                "Я делаю шаг назад."
+
+                if bird == 2:
+
+                    "Пёс даже не поворачивает головы. Он продолжает лежать, прижавшись к Риду. Его уши слегка вздрагивают от звуков дождя, но сам он не двигается."
+
+                    "Мне хочется поскорее уйти, но одновременно я понимаю, что буду помнить эту картину."
+
+                    "Не лицо Рида, не пистолет и даже не сам момент удара."
+
+                    "А эту собаку."
+
+                    "Я опускаю глаза на свою руку. Кровь уже смешалась с дождевой водой, но её всё ещё достаточно, чтобы напоминать мне о случившемся."
+
+                    "После этого убираю нож и пистолет в карман куртки."
+
+                    "Последний раз смотрю на Рида и его собаку."
+
+                    "Пёс всё ещё лежит рядом с хозяином."
+
+                    "Я отворачиваюсь."
+                    scene black with fade
+
+                else:
+                    "Пес поворачивает голову на меня."
+                    "И в следующую секунду начинает рычать."
+                    "Я смотрю на оружие в своих руках."
+                    "Мне хочется поскорее уйти. Не видеть всей этой трагедии."
+                    "И не ждать, пока этот пес рванет на меня."
+                    "Но не успеваю я и сделать второй шаг, как пес, лая, несется на меня."
+
+                    play sound "shot.mp3" volume 2.0
+                    scene black with fade
+
                 stop ambience fadeout 2.0
                 stop music fadeout 1.0
                 play music "NO WAY BACK.mp3" volume 0.4 fadein 2.0
                 scene road_end with fade
-                "Алый рассвет разливается по небу, как кровь по мокрому асфальту. Этот свет не сулит ничего хорошего — только новую боль, новые кошмары и бесконечную дорогу в никуда."
-                "Я вдавливаю педаль газа в пол, и стальной каркас машины вибрирует, сливаясь с крупной, нервной дрожью в моих руках. Ветер свистит в щели разбитого окна."
-                "Внутри — ледяной вакуум. Ни страха, ни триумфа, ни раскаяния. Только тяжесть ножа в кармане и это липкое, несмываемое ощущение его крови на моих пальцах."
+
+                "Алый рассвет разливается по небу, как кровь по мокрому асфальту."
+                "Я вдавливаю педаль газа в пол. Ветер свистит в щели разбитого окна."
+                "Внутри — ледяной вакуум."
+                "Ни страха, ни триумфа, ни раскаяния. Только тяжесть ножа в кармане и это липкое, несмываемое ощущение его крови на моих пальцах."
                 "Из старого радио тихо льется «Something in the Way» от Nirvana."
-                "Я улыбаюсь. Криво, одними уголками губ, но по-настоящему."
-                "Мне плевать на подписку о невыезде, на розыск, на все их дурацкие законы. Они думали, что могут сломать меня. Запереть в бетонной клетке и наблюдать, как я медленно гнию. Как черви съедают меня изнутри."
-                "Они ошиблись."
-                "На самом дне я нашла не смерть. Не покой. А свою настоящую волю — грязную, жестокую, неубиваемую."
+                "Я улыбаюсь."
+                "Мне плевать на подписку о невыезде."
+                "Они думали, что могут сломать меня. Запереть в бетонной клетке и наблюдать, как я медленно гнию."
+                "На самом дне я нашла не смерть."
                 "«А все звери, которых я поймал в капкан, стали моими питомцами»."
                 "В голове всплывает обрывок фразы, услышанной когда-то из интервью какого-то писателя, того, что писал про клоунов-убийц и обезумевших собак."
                 "Кто-то спросил его, о чем его рассказ «Неисправимый говорит». Он ответил что-то вроде:"
                 "«О том, что все мы в итоге становимся питомцами своих личных монстров»."
-                "Я всегда думала, что монстры — это они. Грейв. Отец. Кэмерон."
+                "Я всегда думала, что монстры — это они."
+                "Грейв. Отец. Кэмерон."
                 "Но нет."
                 "Главный монстр оказался куда ближе. Он жил под моей кожей, дышал моими легкими, смотрел моими глазами."
-                "Машина въезжает в тоннель. Свет фар выхватывает из мрака граффити на стенах. В зеркале заднего вида — мое бледное, уставшее отражение. В глазах — уже ничего человеческого."
-                "Я опускаю взгляд на заднее сиденье."
-                "Там, свернувшись клубком безмятежно спит мой новый попутчик."
-                "Рой."
-                "Пес Кэмерона. Теперь — мой."
-                l "Спи, мальчик. Наша дорога только начинается."
-                "Тоннель заканчивается внезапно — как обрывок чужого сна."
-                "Я вылетаю на открытое пространство, и свет бьет в глаза — яркий, соленый, бесконечный."
+                "Машина въезжает в тоннель."
+                scene road_end2 
+                t "Ну ты и устроила."
+                "Боковым зрением я замечаю движение, и звук зажигалки."
+                l "Микки."
+                t "Предпочитаю другое имя."
+                l "Мне плевать, что ты предпочитаешь."
+                "Микки затягивается сигаретой."
+                t "И куда дальше?"
+                "Я перевожу взгляд на него и забираю сигарету."
+                "Снова смотрю на дорогу."
+                l "Тебя это уже не касается."
+                t "..."
+                l "Исчезни."
+                scene road_end with fade
+                "Выезжаю из тоннеля. На пассажирском сидении пусто."
+                "Я улыбаюсь, подпевая песне."
                 stop music fadeout 2.0
                 stop ambience fadeout 2.0
-                play ambience "cameron_seattle_sea.wav" volume 0.25 fadein 3.0 loop
-                scene ocean_final from below with dissolve
-                "Океан."
-                #анимация где лоран сидит на океане с роем и птички поют 
+                play ambience "ocean_bird.mp3" volume 0.25 fadein 3.0 loop
+                if bird == 2:
+                    scene ocean_final from below with dissolve
+                    pause 
+                else:
+                    scene ocean_final2 from below with dissolve
+                    pause 
+                scene black with fade
+
+
+
     elif all_known == 1 and taenada >= 6 and evil > 0 and end_tae == 1:
         $ ms_set_inventory_blocked(True)
         scene memory26 with fade
