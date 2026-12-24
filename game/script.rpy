@@ -21,8 +21,8 @@ define john = Character('   Джон', color="#ffffff")
 define kparty = Character('   Кэмерон', color="#ffffff")
 define operator = Character('   Оператор 911', color="#ffffff")
 
-image cafe_korean = Transform("cafe_korean.png", size=(config.screen_width, config.screen_height))
-image cafe_korean2 = Transform("cafe_korean2.png", size=(config.screen_width, config.screen_height))
+image cafe_korean = Transform("cafe_korean.jpg", size=(config.screen_width, config.screen_height))
+image cafe_korean2 = Transform("cafe_korean2.jpg", size=(config.screen_width, config.screen_height))
 image cafe_jullor = Transform("cafe_jullor.png", size=(config.screen_width, config.screen_height))
 image cafe_jullor2 = Transform("cafe_jullor2.png", size=(config.screen_width, config.screen_height))
 image cafe_jullor3 = Transform("cafe_jullor3.png", size=(config.screen_width, config.screen_height))
@@ -7785,7 +7785,7 @@ label start:
         gr "Нет. Ненавижу, когда кто-то забирает мой хлеб."
 
         menu:
-            "Уверена, в честной схватке ты бы перехитрил этого недоманьяка.":
+            "Ты лучше.":
                 $ grave += 1
                 $ evil += 1
                 gr "..."
@@ -7793,7 +7793,7 @@ label start:
                 l "”Только если это будет не схватка с самим собой.”"
                 hide loran_2 with dissolve1
 
-            "Теперь сменишь род деятельности на заказные убийства?":
+            "Ты теперь маньяк?":
                 $ evil -= 1
                 gr "..."
                 show loran_2 at size, left
@@ -20945,7 +20945,7 @@ label start:
             stop music fadeout 0.3
             play music "white_noice.MP3" volume 0.22 fadein 0.5
             play sound "folder.mp3"
-            scene mikkinotmikki with fade
+            scene tae_photo with fade
             "Я пролистываю первые листы. Стив Миллер. Хан Исыль. Еще какая-то фамилия, которую я не успеваю прочесть."
             "Но везде одно и то же лицо."
         
