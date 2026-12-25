@@ -6394,12 +6394,8 @@ label start:
     if evil > 0:
         scene 9 with fade
         pause
-        scene 10
-        pause
     else:
         scene 11 with fade
-        pause
-        scene 12 
         pause
     scene black with fade
     play music "SOMETHING IS WRONG WITH ME.mp3" volume 0.4 fadein 2.0
@@ -17921,11 +17917,29 @@ label start:
         pause
         stop music fadeout 1.0
 
-        if evil > 0:
+        if evil > 0 and all_known == 1 and kamer == 7:
             scene 4 with fade
             pause
-        else:
+        elif evil <= 0 and all_known == 1 and kamer == 7:
             scene 6 with fade
+            pause
+        elif evil > 0 and all_known == 0 and kamer == 7:
+            scene 3 with fade
+            pause
+        elif evil <= 0 and all_known == 0 and kamer == 7:
+            scene 12 with fade
+            pause
+        elif evil > 0 and all_known == 1 and kamer <= 6:
+            scene 8 with fade
+            pause
+        elif evil <= 0 and all_known == 1 and kamer <= 6:
+            scene 10 with fade
+            pause
+        elif evil > 0 and all_known == 0 and kamer <= 6:
+            scene 14 with fade
+            pause
+        elif evil <= 0 and all_known == 0 and kamer <= 6:
+            scene 16 with fade
             pause
 
         if kamer == 7:
