@@ -726,22 +726,46 @@ image photo_cam = Transform("photo_cam.png", size=(config.screen_width, config.s
 image photo_cam2 = Transform("photo_cam2.png", size=(config.screen_width, config.screen_height))
 image ocean_final from below = Transform("ocean_final from below.png", size=(config.screen_width, config.screen_height))
 
+image car_forest_night = Transform("car_forest_night.png", size=(config.screen_width, config.screen_height))
+image car_forest_night2 = Transform("car_forest_night2.png", size=(config.screen_width, config.screen_height))
+image cemetery_2016 = Transform("cemetery_2016.png", size=(config.screen_width, config.screen_height))
+image cemetery_20162 = Transform("cemetery_20162.png", size=(config.screen_width, config.screen_height))
+image crimson6_1 = Transform("crimson6_1.png", size=(config.screen_width, config.screen_height))
+image datejul = Transform("datejul.png", size=(config.screen_width, config.screen_height))
+image hyacinth = Transform("hyacinth.png", size=(config.screen_width, config.screen_height))
+image jail = Transform("jail.png", size=(config.screen_width, config.screen_height))
+image jail1 = Transform("jail1.png", size=(config.screen_width, config.screen_height))
+image jail2 = Transform("jail2.png", size=(config.screen_width, config.screen_height))
+image jail3 = Transform("jail3.png", size=(config.screen_width, config.screen_height))
+image jail4 = Transform("jail4.png", size=(config.screen_width, config.screen_height))
+image jullir_kitchen = Transform("jullir_kitchen.png", size=(config.screen_width, config.screen_height))
+image kam_broke_tv = Transform("kam_broke_tv.png", size=(config.screen_width, config.screen_height))
+image kam_death2 = Transform("kam_death2.png", size=(config.screen_width, config.screen_height))
+image kam_kitchen_night = Transform("kam_kitchen_night.png", size=(config.screen_width, config.screen_height))
+image kam_naruchniki2 = Transform("kam_naruchniki2.png", size=(config.screen_width, config.screen_height))
+image kam_st = Transform("kam_st.png", size=(config.screen_width, config.screen_height))
+image knife_eye = Transform("knife_eye.png", size=(config.screen_width, config.screen_height))
+image knife_eye2 = Transform("knife_eye2.png", size=(config.screen_width, config.screen_height))
+image knife_eye3 = Transform("knife_eye3.png", size=(config.screen_width, config.screen_height))
+image loran_blood = Transform("loran_blood.png", size=(config.screen_width, config.screen_height))
+image loran_kills_kam2 = Transform("loran_kills_kam2.png", size=(config.screen_width, config.screen_height))
+image love = Transform("love.png", size=(config.screen_width, config.screen_height))
+image number_jul = Transform("number_jul.png", size=(config.screen_width, config.screen_height))
+image phone_lk = Transform("phone_lk.png", size=(config.screen_width, config.screen_height))
+image screamer_car = Transform("screamer_car.png", size=(config.screen_width, config.screen_height))
+image tae_death = Transform("tae_death.png", size=(config.screen_width, config.screen_height))
+image taelor_forest = Transform("taelor_forest.png", size=(config.screen_width, config.screen_height))
+image taelor_forest2 = Transform("taelor_forest2.png", size=(config.screen_width, config.screen_height))
+image taelor_forest3 = Transform("taelor_forest3.png", size=(config.screen_width, config.screen_height))
+image taelor_forest4 = Transform("taelor_forest4.png", size=(config.screen_width, config.screen_height))
+image taelor_forest5 = Transform("taelor_forest5.png", size=(config.screen_width, config.screen_height))
+image taelor_hug = Transform("taelor_hug.png", size=(config.screen_width, config.screen_height))
+image ulia_house_nohell = Transform("ulia_house_nohell.png", size=(config.screen_width, config.screen_height))
+image ulia_hug = Transform("ulia_hug.png", size=(config.screen_width, config.screen_height))
+image ulia_kitchen_night = Transform("ulia_kitchen_night.png", size=(config.screen_width, config.screen_height))
+image ulia_room_night = Transform("ulia_room_night.png", size=(config.screen_width, config.screen_height))
+
 define dissolve1 = Dissolve(0.2)
-
-# Эмоции спрайтов эпилога. Нумерация файлов: 1 — нейтральная, далее по эмоциям.
-image julia_older neutral = "julia_older1.png"
-image julia_older thoughtful = "julia_older2.png"
-image julia_older warm = "julia_older3.png"
-image julia_older sad = "julia_older4.png"
-
-image cameron_older neutral = "cameron_older1.png"
-image cameron_older thoughtful = "cameron_older2.png"
-image cameron_older warm = "cameron_older3.png"
-image cameron_older sad = "cameron_older4.png"
-
-image baby neutral = "baby1.png"
-image baby curious = "baby2.png"
-image baby happy = "baby3.png"
 
 transform size:
     zoom 0.60
@@ -18766,9 +18790,7 @@ label start:
                 show k_naked at size, right with dissolve1
                 k "Ты уверена?"
                 hide k_naked with dissolve1
-                show loran__6__ at size, left with dissolve1
-                l "Заткнись."
-                hide loran__6__ with dissolve1
+                "Вместо ответа я целую его губы."
                 scene sex_kam1 with fade
                 "Он разворачивает меня к себе спиной. Я лежу на животе, а его руки ложатся на мои бедра."
                 "Сначала губы касаются моей щеки."
@@ -19319,6 +19341,8 @@ label start:
                 t "А когда его посадили, ты еле сдержалась, чтобы не прийти в тюрьму и не выстрелить в него через стекло во время свидания."
                 "Мир замирает."
                 l "Ты не можешь этого знать."
+                if evil > 0:
+                    t "Лоран, посмотри на меня. Приди в себя"
                 t "Я знаю о тебе больше, чем ты можешь себе представить."
                 "Он медленно обходит меня по кругу."
                 scene taelor_forest3 with fade
@@ -19634,64 +19658,75 @@ label start:
 
                     "По одной из дорожек идет женщина. В одной руке она держит небольшой букет цветов, другой — за руку девочку лет трех."
 
-                    "Женщина останавливается возле одной из могил."
-
-                    show julia_older neutral at size, left with dissolve1
-                    show baby neutral at size, center with dissolve1
-
-                    "Джулия поправляет цветы, которые уже лежат у основания надгробия."
-
+                    "Женщина останавливается возле одной из могил и убирает гнилые цветы, которые уже лежат у основания надгробия."
                     "Несколько секунд она молча смотрит на фотографию."
 
                     "Девочка подходит ближе."
-                    show baby curious at size, center with dissolve1
-
+                    show baby2 at size, right with dissolve1
                     "    Дочь" "Мам, кто это?"
+                    hide baby2 with dissolve1
 
+                    show julia_older1 at size, right with dissolve1
                     "    Джулия" "Тетя Лоран, я рассказывала о ней."
+                    hide julia_older1 with dissolve1
 
+                    show baby5 at size, right with dissolve1
                     "    Дочь" "Она красивая."
-                    show baby happy at size, center
+                    hide baby5 with dissolve1
 
+                    show julia_older2 at size, right with dissolve1
                     "    Джулия" "Да..."
+                    hide julia_older2 with dissolve1
 
                     "Девочка переводит взгляд с фотографии на мать."
-
-                    "    Дочь" "Вы дружили?"
+                    show baby2 at size, right with dissolve1
+                    "    Дочь" "Вы были подружками?"
+                    hide baby2 with dissolve1
 
                     "Джулия ненадолго задумывается."
-                    show julia_older thoughtful at size, left with dissolve1
-
+                    show julia_older2 at size, right with dissolve1
                     "    Джулия" "Нет. То есть... мы могли бы ими стать."
+                    hide julia_older2 with dissolve1
 
+                    show baby2 at size, right with dissolve1
                     "    Дочь" "А почему не стали?"
+                    hide baby2 with dissolve1
 
-                    show julia_older sad at size, left
+                    show julia_older4 at size, right with dissolve1
                     "    Джулия" "Думали, что у нас будет еще время..."
+                    hide julia_older4 with dissolve1
 
                     "Она поправляет край букета."
-
                     "Девочка опускает глаза."
 
-                    show baby neutral at size, center
+                    show baby4 at size, right with dissolve1
                     "    Дочь" "Это грустно."
+                    hide baby4 with dissolve1
 
+                    show julia_older4 at size, right with dissolve1
                     "    Джулия" "Очень."
-                    show julia_older sad at size, left
+                    hide julia_older4 with dissolve1
 
                     "Некоторое время они стоят молча."
 
+                    show julia_older1 at size, right with dissolve1
                     "    Джулия" "Ладно. Дай мне немного времени, и поедем дальше."
+                    hide julia_older1 with dissolve1
 
+                    show baby2 at size, right with dissolve1
                     "    Дочь" "А можно я тоже положу цветочек?"
+                    hide baby2 with dissolve1
 
+                    show julia_older5 at size, right with dissolve1
                     "    Джулия" "Конечно."
-                    show julia_older warm at size, left
-                    show baby happy at size, center
+                    hide julia_older5 with dissolve1
+
 
                     "Девочка осторожно берет один цветок из материнского букета и кладет его возле основания камня."
-
+                    show baby5 at size, right with dissolve1
                     "    Дочь" "Привет, тетя Лоран."
+                    hide baby5 with dissolve1
+
                     "За спиной раздаются шаги по мокрому гравию."
                     play sound "steps.mp3"
 
@@ -19701,226 +19736,317 @@ label start:
 
                     "Он немного поседел. На лице появились морщины, но походка и осанка остались прежними."
 
-                    show cameron_older neutral at size, right with dissolve1
-
+                    show cameron_older1 at size, left with dissolve1
                     kparty "Джулия."
+                    hide cameron_older1 with dissolve1
 
                     "Она несколько секунд смотрит на него."
-                    show julia_older thoughtful at size, left with dissolve1
-
+                    show julia_older2 at size, right with dissolve1
                     "    Джулия" "Кэмерон... Ты изменился."
+                    hide julia_older2 with dissolve1
 
+                    show cameron_older5 at size, left with dissolve1
                     kparty "Ты тоже. Повзрослела."
+                    hide cameron_older5 with dissolve1
 
+                    show julia_older1 at size, right with dissolve1
                     "    Джулия" "Не ожидала тебя увидеть."
+                    hide julia_older1 with dissolve1
 
+                    show cameron_older1 at size, left with dissolve1
                     kparty "Взаимно."
+                    hide cameron_older1 with dissolve1
 
                     "Мужчина останавливается возле могилы и опускает взгляд на фотографию."
-                    show cameron_older thoughtful at size, right
 
+                    show julia_older1 at size, right with dissolve1
                     "    Джулия" "Дайен, это Кэмерон. Мой старый друг."
+                    hide julia_older1 with dissolve1
 
+                    show baby1 at size, right with dissolve1
                     "    Дайен" "Она была вашей женой?"
+                    hide baby1 with dissolve1
 
+                    show julia_older2 at size, right with dissolve1
                     "    Джулия" "Дайен!"
+                    hide julia_older2 with dissolve1
 
+                    show cameron_older5 at size, left with dissolve1
                     kparty "Ничего."
-                    "Он наклоняется к девочке и отвечает."
+                    hide cameron_older5 with dissolve1
 
+                    "Он наклоняется к девочке и отвечает."
+                    show cameron_older1 at size, left with dissolve1
                     kparty "Нет, мы были друзьями."
+                    hide cameron_older1 with dissolve1
 
                     "Дочь Джулии кивает."
 
-                    "    Джулия" "Зайка, подождите меня с папой возле машины. Я скоро."
+                    show julia_older1 at size, right with dissolve1
+                    "    Джулия" "Зайка, подожди меня возле машины. Я скоро."
+                    hide julia_older1 with dissolve1
 
+                    show baby1 at size, right with dissolve1
                     "    Дайен" "Хорошо."
+                    hide baby1 with dissolve1
 
                     play sound "steps.mp3"
                     "Девочка убегает к машине."
-                    hide baby with dissolve1
 
                     "Джулия провожает ее взглядом, а затем снова поворачивается к Кэмерону."
 
-                    show julia_older thoughtful at size, left
+                    show julia_older2 at size, right with dissolve1
                     "    Джулия" "Давно не виделись."
+                    hide julia_older2 with dissolve1
 
+                    show cameron_older1 at size, left with dissolve1
                     kparty "Да."
+                    hide cameron_older1 with dissolve1
 
+                    show julia_older2 at size, right with dissolve1
                     "    Джулия" "Года четыре?"
+                    hide julia_older2 with dissolve1
 
+                    show cameron_older1 at size, left with dissolve1
                     kparty "Примерно."
+                    hide cameron_older1 with dissolve1
 
+                    show julia_older2 at size, right with dissolve1
                     "    Джулия" "Ты все еще приезжаешь."
+                    hide julia_older2 with dissolve1
 
+                    show cameron_older1 at size, left with dissolve1
                     kparty "Как и ты."
+                    hide cameron_older1 with dissolve1
 
                     "Между ними повисает неловкая пауза."
 
                     "Кэмерон кладет цветы рядом с теми, что принесла Джулия."
-
                     "Он некоторое время рассматривает надгробие."
 
+                    show cameron_older2 at size, left with dissolve1
                     kparty "У тебя теперь семья."
+                    hide cameron_older2 with dissolve1
 
+                    show julia_older4 at size, right with dissolve1
                     "    Джулия" "Да... Тяжело, но я справляюсь."
+                    hide julia_older4 with dissolve1
 
+                    show cameron_older1 at size, left with dissolve1
                     kparty "Сколько ей?"
+                    hide cameron_older1 with dissolve1
 
+                    show julia_older1 at size, right with dissolve1
                     "    Джулия" "Три в этом году."
+                    hide julia_older1 with dissolve1
 
+                    show cameron_older1 at size, left with dissolve1
                     kparty "Еще совсем малышка."
+                    hide cameron_older1 with dissolve1
 
+                    show julia_older5 at size, right with dissolve1
                     "    Джулия" "Только ей не говори. Она очень хочет повзрослеть."
-                    show julia_older warm at size, left
+                    hide julia_older5 with dissolve1
 
                     "Кэмерон тихо усмехается."
-                    show cameron_older warm at size, right
-
+                    show cameron_older5 at size, left with dissolve1
                     kparty "Прямо как бабушка."
-                    
+                    hide cameron_older5 with dissolve1
+
                     "Джулия хмыкает."
 
+                    show julia_older2 at size, right with dissolve1
                     "    Джулия" "А ты?"
+                    hide julia_older2 with dissolve1
 
+                    show cameron_older1 at size, left with dissolve1
                     kparty "Что я?"
+                    hide cameron_older1 with dissolve1
 
+                    show julia_older2 at size, right with dissolve1
                     "    Джулия" "Так и не женился?"
+                    hide julia_older2 with dissolve1
 
+                    show cameron_older1 at size, left with dissolve1
                     kparty "Нет."
+                    hide cameron_older1 with dissolve1
 
+                    show cameron_older4 at size, left with dissolve1
                     kparty "Наверное, я так и не научился оставлять некоторые вещи в прошлом."
-                    show cameron_older sad at size, right
+                    hide cameron_older4 with dissolve1
 
+                    show julia_older2 at size, right with dissolve1
                     "    Джулия" "Часто думаешь о ней?"
-                    show julia_older thoughtful at size, left
+                    hide julia_older2 with dissolve1
 
+                    show cameron_older4 at size, left with dissolve1
                     kparty "Иногда."
-                    show cameron_older sad at size, right
+                    hide cameron_older4 with dissolve1
 
                     "Пауза."
 
+                    show cameron_older4 at size, left with dissolve1
                     kparty "Наверное, прошло слишком мало времени."
-
                     kparty "Я работал, переезжал, знакомился с девушками. Но все не то."
+                    hide cameron_older4 with dissolve1
 
                     "Он смотрит на надгробие."
 
+                    show cameron_older2 at size, left with dissolve1
                     kparty "И больше всего меня волнует, что некоторые вопросы так и остались без ответа."
-                    show cameron_older thoughtful at size, right
+                    hide cameron_older2 with dissolve1
 
                     "Джулия кивает."
-                    show julia_older sad at size, left
-
+                    show julia_older4 at size, right with dissolve1
                     "    Джулия" "Вы так и не нашли его."
+                    hide julia_older4 with dissolve1
 
+                    show cameron_older4 at size, left with dissolve1
                     kparty "Нет, не нашли."
+                    hide cameron_older4 with dissolve1
 
                     "Он некоторое время молчит, после чего расстегивает сумку."
-
                     "Достает оттуда тонкую записную книжку в потертой обложке."
 
+                    show julia_older2 at size, right with dissolve1
                     "    Джулия" "Что это?"
+                    hide julia_older2 with dissolve1
 
+                    show cameron_older1 at size, left with dissolve1
                     kparty "Ее личный дневник."
+                    hide cameron_older1 with dissolve1
 
                     "Она проводит пальцем по обложке."
 
+                    show julia_older2 at size, right with dissolve1
                     "    Джулия" "Зачем ты таскаешь его с собой?"
+                    hide julia_older2 with dissolve1
 
+                    show cameron_older1 at size, left with dissolve1
                     kparty "Я все еще веду это дело."
+                    hide cameron_older1 with dissolve1
 
                     "Джулия качает головой."
-
                     "Он открывает несколько страниц, исписанных от руки."
 
+                    show julia_older2 at size, right with dissolve1
                     "    Джулия" "Удалось выяснить что-то новое?"
+                    hide julia_older2 with dissolve1
 
+                    show cameron_older2 at size, left with dissolve1
                     kparty "Зря я не поверил ей с самого начала."
                     kparty "Кто-то постоянно следил за ней. Из раза в раз она писала о ком-то, кто своими методами напомнил мне дело Грин-Ривер."
                     kparty "И, кажется, теперь я знаю его имя."
+                    hide cameron_older2 with dissolve1
 
                     "Он перелистывает страницу."
 
+                    show julia_older2 at size, right with dissolve1
                     "    Джулия" "..."
+                    hide julia_older2 with dissolve1
+
+                    show cameron_older2 at size, left with dissolve1
                     kparty "Удивительно то, что они, кажется, подружились. В одной записи она злится на него. В другой словно ждет встречи. Потом снова боится."
-
                     kparty "Ты слышала о Таэ Нада?"
+                    hide cameron_older2 with dissolve1
 
+                    show julia_older2 at size, right with dissolve1
                     "    Джулия" "Что это значит?"
+                    hide julia_older2 with dissolve1
 
+                    show cameron_older2 at size, left with dissolve1
                     kparty "Хотел бы я знать."
                     kparty "Я перерыл все архивы и базы данных, ходил к лингвистам..."
+                    hide cameron_older2 with dissolve1
 
+                    show julia_older2 at size, right with dissolve1
                     "    Джулия" "И ничего не узнал?"
+                    hide julia_older2 with dissolve1
 
+                    show cameron_older2 at size, left with dissolve1
                     kparty "В переводе на английский что-то про рождение."
+                    hide cameron_older2 with dissolve1
 
+                    show julia_older2 at size, right with dissolve1
                     "    Джулия" "Рождение чего?"
+                    hide julia_older2 with dissolve1
 
                     "Кэмерон ничего не отвечает."
 
+                    show julia_older4 at size, right with dissolve1
                     "    Джулия" "Ты не виноват."
+                    hide julia_older4 with dissolve1
 
+                    show cameron_older4 at size, left with dissolve1
                     kparty "Я был рядом с ней."
-
-                    "Он делает небольшую паузу."
-
                     kparty "И все равно не смог защитить."
+                    hide cameron_older4 with dissolve1
 
                     "Кэмерон опускает взгляд."
 
+                    show julia_older4 at size, right with dissolve1
                     "    Джулия" "Ты не мог знать."
+                    hide julia_older4 with dissolve1
 
+                    show cameron_older4 at size, left with dissolve1
                     kparty "Она ведь просила остаться..."
+                    hide cameron_older4 with dissolve1
 
+                    show julia_older4 at size, right with dissolve1
                     "    Джулия" "Кэмерон."
+                    hide julia_older4 with dissolve1
 
                     "Он замолкает."
 
+                    show julia_older4 at size, right with dissolve1
                     "    Джулия" "Ты не мог знать, что произойдет."
+                    hide julia_older4 with dissolve1
 
                     "Кэмерон смотрит на могилу."
-                    show cameron_older sad at size, right
 
                     "Вдалеке раздается голос девочки."
-
+                    show baby1 at size, right with dissolve1
                     "    Дочь" "Мам! Ты скоро?"
+                    hide baby1 with dissolve1
 
                     "Джулия оборачивается."
-
+                    show julia_older5 at size, right with dissolve1
                     "    Джулия" "Да, уже иду!"
+                    hide julia_older5 with dissolve1
 
+                    show cameron_older1 at size, left with dissolve1
                     kparty "Уже пора?"
+                    hide cameron_older1 with dissolve1
 
+                    show julia_older2 at size, right with dissolve1
                     "    Джулия" "Да. Пожалуйста, не теряйся."
                     "    Джулия" "Звони мне. Номер все тот же."
+                    hide julia_older2 with dissolve1
 
                     "Кэмерон улыбается."
-
+                    show cameron_older5 at size, left with dissolve1
                     kparty "До встречи."
+                    hide cameron_older5 with dissolve1
 
                     "Джулия делает несколько шагов, но затем останавливается."
-
+                    show julia_older5 at size, right with dissolve1
                     "    Джулия" "До встречи."
+                    hide julia_older5 with dissolve1
 
                     "Кэмерон остается возле могилы."
-                    show cameron_older sad at size, right
-
                     "Некоторое время он молча смотрит на фотографию."
-
                     "Затем поправляет цветы, которые положил у основания надгробия."
 
+                    show cameron_older4 at size, left with dissolve1
                     kparty "Прощай, Лоран."
+                    hide cameron_older4 with dissolve1
 
                     "Он задерживается еще на несколько секунд, после чего разворачивается и идет по дорожке."
 
                     scene cemetery_20162 with dissolve
 
                     "Кладбище снова пустеет."
-
                     "У подножия одного из надгробий остаются два букета и один отдельно лежащий цветок."
-
                     "Дождь постепенно начинается снова."
                     play ambience "cameron_rain_ambience.wav" volume 0.14 fadein 1.5 loop
                     stop music fadeout 2.0
