@@ -62,6 +62,7 @@ image hell_contest_other = Transform("hell_contest_other.png", size=(config.scre
 image hell_contest_sabine = Transform("hell_contest_sabine.png", size=(config.screen_width, config.screen_height))
 image hell_house_living = Transform("hell_house_living.png", size=(config.screen_width, config.screen_height))
 image hell_house_living2 = Transform("hell_house_living2.png", size=(config.screen_width, config.screen_height))
+image grave_trip_overlay = Transform("grave_trip_overlay.png", size=(config.screen_width, config.screen_height))
 image hell_stage = Transform("hell_stage.png", size=(config.screen_width, config.screen_height))
 image hugs_loran_grave = Transform("hugs_loran_grave.png", size=(config.screen_width, config.screen_height))
 image jullor_hell = Transform("jullor_hell.png", size=(config.screen_width, config.screen_height))
@@ -773,6 +774,23 @@ transform size:
 transform size:
     zoom 0.62
 
+transform grave_trip_color_grade:
+    matrixcolor SaturationMatrix(1.95) * ContrastMatrix(1.12)
+
+transform grave_trip_overlay_pulse:
+    alpha 0.42
+    linear 1.8 alpha 0.58
+    linear 1.8 alpha 0.42
+    repeat
+
+transform grave_trip_warp:
+    xalign 0.5
+    yalign 0.5
+    zoom 1.06
+    linear 0.65 rotate 2.4
+    linear 0.65 rotate -2.4
+    repeat
+
 
 style choice_button_text:
     properties gui.text_properties("choice_button")
@@ -811,6 +829,12 @@ init python:
         "default": [("images/cursor_cross.png", 16, 16)]
     }
 
+    # Постоянный слой для Photoshop-оверлея: выше фонов и спрайтов,
+    # но ниже интерфейса и диалоговых окон.
+    if "trip_effect" not in config.layers:
+        config.layers.insert(config.layers.index("transient"), "trip_effect")
+
+
 default evil = 0
 default kamer = 0
 default grave = 0
@@ -827,6 +851,7 @@ default chose_kam = 0
 default end_grave = 0
 default end_kamer = 0
 default end_tae = 0
+default grave_whack_hits = 0
 default dream_grave = 0
 default took_pills = 0
 default dream_kam = 0
@@ -9052,7 +9077,7 @@ label start:
                 l "”Они настолько близки, что он называет ее по имени?..”"
                 hide l__6 with dissolve1
                 show ulia at size, right with dissolve1
-                "    Джулия" "Конечно. Пока-пока, Кэм."
+                "   Джулия" "Конечно. Пока-пока, Кэм."
                 hide ulia with dissolve1
                 show l__3 at size, left with dissolve1
                 l "”КЭМ?”"
@@ -12570,7 +12595,7 @@ label start:
         hide loran_5 with dissolve1
     
         show ulia_5 at size, right with dissolve1
-        "    Джулия" "А что? Хорошая была юбка."
+        "   Джулия" "А что? Хорошая была юбка."
         hide ulia_5 with dissolve1
     
         "Она улыбается совершенно непринужденно, будто мы с ней знакомы уже несколько лет."
@@ -12580,7 +12605,7 @@ label start:
         hide loran_1 with dissolve1
     
         show ulia_1 at size, right with dissolve1
-        "    Джулия" "Кому?"
+        "   Джулия" "Кому?"
         hide ulia_1 with dissolve1
     
         show loran_5 at size, left with dissolve1
@@ -12590,13 +12615,13 @@ label start:
         "Девушка на секунду замирает, а затем тихо смеется."
     
         show ulia_5 at size, right with dissolve1
-        "    Джулия" "Ладно. Засчитано."
+        "   Джулия" "Ладно. Засчитано."
         hide ulia_5 with dissolve1
     
         "Она переводит взгляд на ступеньки, затем на погашенную вывеску аптеки."
     
         show ulia_1 at size, right with dissolve1
-        "    Джулия" "А ты чего здесь одна?"
+        "   Джулия" "А ты чего здесь одна?"
         hide ulia_1 with dissolve1
     
         show loran_1 at size, left with dissolve1
@@ -12606,7 +12631,7 @@ label start:
         "Я обвожу рукой фасад закрытой аптеки."
     
         show ulia_1 at size, right with dissolve1
-        "    Джулия" "Весьма своеобразный выбор."
+        "   Джулия" "Весьма своеобразный выбор."
         hide ulia_1 with dissolve1
     
         show loran_6 at size, left with dissolve1
@@ -12616,7 +12641,7 @@ label start:
         "Она бросает взгляд через дорогу, в сторону полицейского участка."
     
         show ulia_2 at size, right with dissolve1
-        "    Джулия" "Ты оттуда?"
+        "   Джулия" "Ты оттуда?"
         hide ulia_2 with dissolve1
     
         show loran_1 at size, left with dissolve1
@@ -12624,8 +12649,8 @@ label start:
         hide loran_1 with dissolve1
     
         show ulia_1 at size, right with dissolve1
-        "    Джулия" "Да просто."
-        "    Джулия" "Ты выглядишь так, будто тебе совсем не хочется туда возвращаться."
+        "   Джулия" "Да просто."
+        "   Джулия" "Ты выглядишь так, будто тебе совсем не хочется туда возвращаться."
         hide ulia_1 with dissolve1
     
         "Я смотрю на нее несколько секунд."
@@ -12634,7 +12659,7 @@ label start:
         l "Вы все там такие наблюдательные?"
         hide loran_6 with dissolve1
         show ulia_5 at size, right with dissolve1
-        "    Джулия" "Там — это где?"
+        "Джулия" "Там — это где?"
         hide ulia_5 with dissolve1
         if kamer == 7:
 
@@ -12645,13 +12670,13 @@ label start:
             "Она снова смеется."
         
             show ulia_5 at size, right with dissolve1
-            "    Джулия" "Нет, я вообще-то не полицейская."
+            "Джулия" "Нет, я вообще-то не полицейская."
             hide ulia_5 with dissolve1
         
             "Девушка поднимает папку, которую до этого держала под мышкой."
         
             show ulia_2 at size, right with dissolve1
-            "    Джулия" "Я из городской администрации. Сегодня проверяю, как тут все украсили к празднику."
+            "Джулия" "Я из городской администрации. Сегодня проверяю, как тут все украсили к празднику."
             hide ulia_2 with dissolve1
 
         else:
@@ -12671,8 +12696,8 @@ label start:
         hide loran_5 with dissolve1
     
         show ulia_1 at size, right with dissolve1
-        "    Джулия" "Ты бы видела, что они сделали на главной улице."
-        "    Джулия" "Я уже два часа пытаюсь объяснить взрослым мужчинам, что гирлянда — это не канат для буксировки грузовика."
+        "Джулия" "Ты бы видела, что они сделали на главной улице."
+        "Джулия" "Я уже два часа пытаюсь объяснить взрослым мужчинам, что гирлянда — это не канат для буксировки грузовика."
         hide ulia_1 with dissolve1
     
         "Я невольно усмехаюсь."
@@ -12682,13 +12707,13 @@ label start:
         hide loran_2 with dissolve1
     
         show ulia_5 at size, right with dissolve1
-        "    Джулия" "Спасибо. Хоть кто-то."
+        "Джулия" "Спасибо. Хоть кто-то."
         hide ulia_5 with dissolve1
     
         "Она убирает папку под мышку и прислоняется плечом к фонарному столбу, на который еще несколько минут назад ругалась."
     
         show ulia_1 at size, right with dissolve1
-        "    Джулия" "Кстати, я Джулия. Кажется, мы так и не познакомились."
+        "Джулия" "Кстати, я Джулия. Кажется, мы так и не познакомились."
         hide ulia_1 with dissolve1
     
         show loran_1 at size, left with dissolve1
@@ -12696,7 +12721,7 @@ label start:
         hide loran_1 with dissolve1
     
         show ulia_1 at size, right with dissolve1
-        "    Джулия" "Ну хоть имя узнала, а то Кэм называл тебя мисс Бахман."
+        "Джулия" "Ну хоть имя узнала, а то Кэм называл тебя мисс Бахман."
         hide ulia_1 with dissolve1
         show loran_1 at size, left with dissolve1
         if kamer == 7:
@@ -12708,8 +12733,8 @@ label start:
         hide loran_1 with dissolve1
     
         show ulia_2 at size, right with dissolve1
-        "    Джулия" "Да я дружила с его братом."
-        "    Джулия" "Часто видела его. Достаточно, чтобы знать, насколько он бывает невыносим."
+        "Джулия" "Да я дружила с его братом."
+        "Джулия" "Часто видела его. Достаточно, чтобы знать, насколько он бывает невыносим."
         hide ulia_2 with dissolve1
     
         show loran_7 at size, left with dissolve1
@@ -12717,7 +12742,7 @@ label start:
         hide loran_7 with dissolve1
     
         show ulia_5 at size, right with dissolve1
-        "    Джулия" "А что? Думаешь, я буду делать вид, будто он святой?"
+        "Джулия" "А что? Думаешь, я буду делать вид, будто он святой?"
         hide ulia_5 with dissolve1
     
         "Я неожиданно для себя улыбаюсь."
@@ -12730,9 +12755,9 @@ label start:
     
         show ulia_2 at size, right with dissolve1
         if kamer == 7:
-            "    Джулия" "Так и чего ты... Его ждешь?"
+            "Джулия" "Так и чего ты... Его ждешь?"
         else:
-            "    Джулия" "Ты чего тут сидишь? Ждешь, пока кто-нибудь тебя отсюда выгонит?"
+            "Джулия" "Ты чего тут сидишь? Ждешь, пока кто-нибудь тебя отсюда выгонит?"
         hide ulia_2 with dissolve1
     
         show loran_6 at size, left with dissolve1
@@ -12740,7 +12765,7 @@ label start:
         hide loran_6 with dissolve1
     
         show ulia_1 at size, right with dissolve1
-        "    Джулия" "А чего тогда тут?"
+        "Джулия" "А чего тогда тут?"
         hide ulia_1 with dissolve1
     
         "Я опускаю взгляд на сигарету, которую все еще держу между пальцами."
@@ -12754,7 +12779,7 @@ label start:
         "Вместо этого смотрит на улицу, словно обдумывая что-то."
     
         show ulia_2 at size, right with dissolve1
-        "    Джулия" "Понимаю."
+        "Джулия" "Понимаю."
         hide ulia_2 with dissolve1
     
         "Несколько секунд мы молчим."
@@ -12762,8 +12787,8 @@ label start:
         "Джулия вдруг оживляется, словно вспомнила о чем-то."
     
         show ulia_5 at size, right with dissolve1
-        "    Джулия" "Слушай, я как раз объезжаю город. Мне еще нужно проверить пару мест."
-        "    Джулия" "Можешь составить мне компанию."
+        "Джулия" "Слушай, я как раз объезжаю город. Мне еще нужно проверить пару мест."
+        "Джулия" "Можешь составить мне компанию."
         hide ulia_5 with dissolve1
     
         show loran_7 at size, left with dissolve1
@@ -12771,7 +12796,7 @@ label start:
         hide loran_7 with dissolve1
     
         show ulia_1 at size, right with dissolve1
-        "    Джулия" "Ну, чтобы не разговаривать с фонарными столбами."
+        "Джулия" "Ну, чтобы не разговаривать с фонарными столбами."
         hide ulia_1 with dissolve1
     
         show loran_5 at size, left with dissolve1
@@ -12779,7 +12804,7 @@ label start:
         hide loran_5 with dissolve1
     
         show ulia_5 at size, right with dissolve1
-        "    Джулия" "К сожалению, нет. Хотя некоторые из них явно умнее подрядчиков."
+        "Джулия" "К сожалению, нет. Хотя некоторые из них явно умнее подрядчиков."
         hide ulia_5 with dissolve1
         play sound "laugh_loran2.mp3"
         "Я усмехаюсь и качаю головой."
@@ -12789,7 +12814,7 @@ label start:
         hide loran_5 with dissolve1
     
         show ulia_5 at size, right with dissolve1
-        "    Джулия" "Только тех, кому это необходимо."
+        "Джулия" "Только тех, кому это необходимо."
         hide ulia_5 with dissolve1
     
         show loran_2 at size, left with dissolve1
@@ -12798,8 +12823,8 @@ label start:
 
     
         show ulia_5 at size, right with dissolve1
-        "    Джулия" "Ну так что? Поехали?"
-        "    Джулия" "Обещаю, никаких странных мест. И постараюсь не убивать тебя скучными рассказами о муниципальном благоустройстве."
+        "Джулия" "Ну так что? Поехали?"
+        "Джулия" "Обещаю, никаких странных мест. И постараюсь не убивать тебя скучными рассказами о муниципальном благоустройстве."
         hide ulia_5 with dissolve1
     
         "Я смотрю на нее, затем на полицейский участок через дорогу."
@@ -12825,7 +12850,7 @@ label start:
         hide loran_5 with dissolve1
     
         show ulia_5 at size, right with dissolve1
-        "    Джулия" "Черт, спалила."
+        "Джулия" "Черт, спалила."
         hide ulia_5 with dissolve1
     
         "Она подхватывает папку и направляется к припаркованной неподалеку машине."
@@ -12847,7 +12872,7 @@ label start:
     
         "Джулия ведет машину одной рукой, а другой время от времени набирает номера и ругается."
     
-        "    Джулия" "Ты вообще любишь Хэллоуин?"
+        "Джулия" "Ты вообще любишь Хэллоуин?"
 
         l "Да."
     
@@ -12855,71 +12880,71 @@ label start:
     
         l "Пожалуй, это один из моих любимых праздников."
     
-        "    Джулия" "Серьезно?"
+        "Джулия" "Серьезно?"
 
         l "А что?"
     
-        "    Джулия" "Не знаю. Просто ты выглядишь не как человек, который собирается отмечать."
+        "Джулия" "Не знаю. Просто ты выглядишь не как человек, который собирается отмечать."
 
         l "А как должен выглядеть человек, который собирается отмечать Хэллоуин?"
 
-        "    Джулия" "Ну... хотя бы немного счастливее."
+        "Джулия" "Ну... хотя бы немного счастливее."
 
         l "Буду иметь в виду."
     
         "Джулия улыбается, а затем поворачивает на другую улицу."
 
-        "    Джулия" "У нас сегодня будет небольшое мероприятие. Музыка, костюмы, конкурсы, вся эта праздничная ерунда."
-        "    Джулия" "Я должна там появиться хотя бы ненадолго."
+        "Джулия" "У нас сегодня будет небольшое мероприятие. Музыка, костюмы, конкурсы, вся эта праздничная ерунда."
+        "Джулия" "Я должна там появиться хотя бы ненадолго."
     
         l "Звучит неплохо."
 
-        "    Джулия" "Так поехали со мной."
+        "Джулия" "Так поехали со мной."
     
         "Я поворачиваю голову."
 
         l "И что мне там делать?"
 
-        "    Джулия" "Не знаю, веселиться? Знакомиться?"
+        "Джулия" "Не знаю, веселиться? Знакомиться?"
 
         l "У меня нет костюма."
     
         "Джулия на секунду задумывается."
 
-        "    Джулия" "И что?"
+        "Джулия" "И что?"
  
         l "Как ты себе представляешь Хэллоуин без костюма?"
     
-        "    Джулия" "Ты права."
-        "    Джулия" "Но у меня дома кое-что осталось с прошлых праздников. Можно посмотреть."
+        "Джулия" "Ты права."
+        "Джулия" "Но у меня дома кое-что осталось с прошлых праздников. Можно посмотреть."
     
         "Я поворачиваюсь к ней всем корпусом."
 
         l "Подожди."
         l "Ты сейчас предлагаешь мне поехать к тебе домой?"
 
-        "    Джулия" "Да."
+        "Джулия" "Да."
     
         l "Мы знакомы минут десять."
 
-        "    Джулия" "Одиннадцать, если считать разговор про юбку."
+        "Джулия" "Одиннадцать, если считать разговор про юбку."
     
         "Я недоверчиво смотрю на нее."
 
         l "Не знаю... Вдруг я убийца?"
 
-        "    Джулия" "Ну, значит и костюм мне не понадобится."
+        "Джулия" "Ну, значит и костюм мне не понадобится."
 
         l "..."
 
         "Джулия пожимает плечами."
 
-        "    Джулия" "Не каждый день встречаю девушку, которая сидит одна на ступеньках закрытой аптеки в Хэллоуин."
-        "    Джулия" "К тому же ты вроде нормальная."
+        "Джулия" "Не каждый день встречаю девушку, которая сидит одна на ступеньках закрытой аптеки в Хэллоуин."
+        "Джулия" "К тому же ты вроде нормальная."
 
         l "Вроде?"
 
-        "    Джулия" "Ну, я тебя пока не проверяла."
+        "Джулия" "Ну, я тебя пока не проверяла."
         play sound "laugh_loran2.mp3"
         "Я тихо смеюсь."
     
@@ -12936,7 +12961,7 @@ label start:
         "Она выключает двигатель, забирает папку с пассажирского сиденья и поворачивается ко мне."
     
         show ulia_5 at size, right with dissolve1
-        "    Джулия" "Добро пожаловать."
+        "Джулия" "Добро пожаловать."
         hide ulia_5 with dissolve1
     
         show loran_5 at size, left with dissolve1
@@ -12944,7 +12969,7 @@ label start:
         hide loran_5 with dissolve1
     
         show ulia_2 at size, right with dissolve1
-        "    Джулия" "После такого оскорбления я вообще не уверена, что хочу тебя впускать."
+        "Джулия" "После такого оскорбления я вообще не уверена, что хочу тебя впускать."
         hide ulia_2 with dissolve1
     
         show loran_1 at size, left with dissolve1
@@ -12952,7 +12977,7 @@ label start:
         hide loran_1 with dissolve1
     
         show ulia_5 at size, right with dissolve1
-        "    Джулия" "Да ладно тебе. Пошли уже."
+        "Джулия" "Да ладно тебе. Пошли уже."
         hide ulia_5 with dissolve1
     
         "Она выходит из машины и направляется к дому."
@@ -12977,8 +13002,8 @@ label start:
         "Джулия бросает папку на стол и направляется к холодильнику."
     
         show ulia_2 at size, right with dissolve1
-        "    Джулия" "Так... Дай подумать."
-        "    Джулия" "Есть проблема."
+        "Джулия" "Так... Дай подумать."
+        "Джулия" "Есть проблема."
         hide ulia_2 with dissolve1
     
         show loran_black1 at size, left with dissolve1
@@ -12986,14 +13011,14 @@ label start:
         hide loran_black1 with dissolve1
     
         show ulia_1 at size, right with dissolve1
-        "    Джулия" "Я, кажется, забыла купить продукты."
+        "Джулия" "Я, кажется, забыла купить продукты."
         hide ulia_1 with dissolve1
     
         "Она открывает холодильник и некоторое время изучает его содержимое."
     
         show ulia_2 at size, right with dissolve1
-        "    Джулия" "Так. Молоко, полпачки масла... Что-то, что подозрительно напоминает сыр."
-        "    Джулия" "А, и лапша."
+        "Джулия" "Так. Молоко, полпачки масла... Что-то, что подозрительно напоминает сыр."
+        "Джулия" "А, и лапша."
         hide ulia_2 with dissolve1
     
         show loran_black2 at size, left with dissolve1
@@ -13001,8 +13026,8 @@ label start:
         hide loran_black2 with dissolve1
     
         show ulia_1 at size, right with dissolve1
-        "    Джулия" "Быстрого приготовления. Извини, я дома в основном только сплю."
-        "    Джулия" "Могу предложить это или ничего."
+        "Джулия" "Быстрого приготовления. Извини, я дома в основном только сплю."
+        "Джулия" "Могу предложить это или ничего."
         hide ulia_1 with dissolve1
     
         show loran_black5 at size, left with dissolve1
@@ -13012,7 +13037,7 @@ label start:
         "Джулия оборачивается и смеется."
     
         show ulia_5 at size, right with dissolve1
-        "    Джулия" "Господи, какая ты милая."
+        "Джулия" "Господи, какая ты милая."
         hide ulia_5 with dissolve1
     
         show loran_black10 at size, left with dissolve1
@@ -13026,7 +13051,7 @@ label start:
         "Через несколько минут передо мной появляется тарелка с лапшой."
     
         show ulia_1 at size, right with dissolve1
-        "    Джулия" "Вот. Не ресторанная подача, конечно, но сойдет."
+        "Джулия" "Вот. Не ресторанная подача, конечно, но сойдет."
         hide ulia_1 with dissolve1
     
         show loran_black5 at size, left with dissolve1
@@ -13034,7 +13059,7 @@ label start:
         hide loran_black5 with dissolve1
     
         show ulia_1 at size, right with dissolve1
-        "    Джулия" "Лапшу, извините меня, тоже нужно выдержать, чтоб и не переварить, и сырой не подать."
+        "Джулия" "Лапшу, извините меня, тоже нужно выдержать, чтоб и не переварить, и сырой не подать."
         hide ulia_1 with dissolve1
     
         show loran_black5 at size, left with dissolve1
@@ -13066,8 +13091,8 @@ label start:
         hide loran_black1 with dissolve1
     
         show ulia_1 at size, right with dissolve1
-        "    Джулия" "Раньше больше."
-        "    Джулия" "Сейчас на это почти не остается времени."
+        "Джулия" "Раньше больше."
+        "Джулия" "Сейчас на это почти не остается времени."
         hide ulia_1 with dissolve1
     
         "Она подходит к столу, освобождает место от журналов и садится на край кровати."
@@ -13085,7 +13110,7 @@ label start:
         "Джулия прослеживает мой взгляд и поворачивается к фотографии."
     
         show ulia_5 at size, right with dissolve1
-        "    Джулия" "О боже. Нет."
+        "Джулия" "О боже. Нет."
         hide ulia_5 with dissolve1
     
         show loran_black8 at size, left with dissolve1
@@ -13093,8 +13118,8 @@ label start:
         hide loran_black8 with dissolve1
     
         show ulia_2 at size, right with dissolve1
-        "    Джулия" "Я была ботаничкой."
-        "    Джулия" "Причем самой банальной. Книги, хорошие оценки, библиотека на переменах. Полный комплект."
+        "Джулия" "Я была ботаничкой."
+        "Джулия" "Причем самой банальной. Книги, хорошие оценки, библиотека на переменах. Полный комплект."
         hide ulia_2 with dissolve1
     
         show loran_black5 at size, left with dissolve1
@@ -13102,14 +13127,14 @@ label start:
         hide loran_black5 with dissolve1
     
         show ulia_1 at size, right with dissolve1
-        "    Джулия" "Ты просто не знала моего окружения."
+        "Джулия" "Ты просто не знала моего окружения."
         hide ulia_1 with dissolve1
     
         "Девушка возвращает фотографию на место."
     
         show ulia_2 at size, right with dissolve1
-        "    Джулия" "Брат Кэмерона же учился со мной."
-        "    Джулия" "И, прости Господи, каким же он был придурком."
+        "Джулия" "Брат Кэмерона же учился со мной."
+        "Джулия" "И, прости Господи, каким же он был придурком."
         hide ulia_2 with dissolve1
     
         show loran_black7 at size, left with dissolve1
@@ -13117,8 +13142,8 @@ label start:
         hide loran_black7 with dissolve1
     
         show ulia_1 at size, right with dissolve1
-        "    Джулия" "Еще как. Богатые бездари с золотой ложкой в заднице — вот как я бы описала большую часть его компании."
-        "    Джулия" "Ему, видимо, казалось ужасно смешным цепляться ко мне из-за того, что я предпочитала читать книжки, а не тратить время на всякую ерунду."
+        "Джулия" "Еще как. Богатые бездари с золотой ложкой в заднице — вот как я бы описала большую часть его компании."
+        "Джулия" "Ему, видимо, казалось ужасно смешным цепляться ко мне из-за того, что я предпочитала читать книжки, а не тратить время на всякую ерунду."
         hide ulia_1 with dissolve1
     
         show loran_6 at size, left with dissolve1
@@ -13128,8 +13153,8 @@ label start:
         "Джулия запрокидывает голову и смеется."
     
         show ulia_5 at size, right with dissolve1
-        "    Джулия" "Вот! Именно!"
-        "    Джулия" "Жаль, что я не додумалась сказать ему это тогда."
+        "Джулия" "Вот! Именно!"
+        "Джулия" "Жаль, что я не додумалась сказать ему это тогда."
         hide ulia_5 with dissolve1
     
         show loran_black5 at size, left with dissolve1
@@ -13137,7 +13162,7 @@ label start:
         hide loran_black5 with dissolve1
     
         show ulia_2 at size, right with dissolve1
-        "    Джулия" "Не хочу тратить на него еще двадцать секунд своей жизни."
+        "Джулия" "Не хочу тратить на него еще двадцать секунд своей жизни."
         hide ulia_2 with dissolve1
     
         "Я улыбаюсь, откидываясь чуть назад."
@@ -13149,13 +13174,13 @@ label start:
         "Просто говорит."
     
         show ulia_1 at size, right with dissolve1
-        "    Джулия" "Ладно."
+        "Джулия" "Ладно."
         hide ulia_1 with dissolve1
     
         "Она поворачивается ко мне с хитроватой улыбкой."
         if kamer == 7:
             show ulia_5 at size, right with dissolve1
-            "    Джулия" "А теперь расскажи."
+            "Джулия" "А теперь расскажи."
             hide ulia_5 with dissolve1
         
             show loran_black1 at size, left with dissolve1
@@ -13163,7 +13188,7 @@ label start:
             hide loran_black1 with dissolve1
         
             show ulia_5 at size, right with dissolve1
-            "    Джулия" "Что у вас с Кэмероном?"
+            "Джулия" "Что у вас с Кэмероном?"
             hide ulia_5 with dissolve1
         
             show loran_black7 at size, left with dissolve1
@@ -13171,7 +13196,7 @@ label start:
             hide loran_black7 with dissolve1
         
             show ulia_2 at size, right with dissolve1
-            "    Джулия" "Ну, я видела, как вы друг на друга смотрите."
+            "Джулия" "Ну, я видела, как вы друг на друга смотрите."
             hide ulia_2 with dissolve1
         
             show loran_black6 at size, left with dissolve1
@@ -13183,7 +13208,7 @@ label start:
             hide loran_black2 with dissolve1
         
             show ulia_1 at size, right with dissolve1
-            "    Джулия" "Ага."
+            "Джулия" "Ага."
             hide ulia_1 with dissolve1
         
             show loran_black3 at size, left with dissolve1
@@ -13191,7 +13216,7 @@ label start:
             hide loran_black3 with dissolve1
         
             show ulia_1 at size, right with dissolve1
-            "    Джулия" "Ничего. Просто очень убедительно."
+            "Джулия" "Ничего. Просто очень убедительно."
             hide ulia_1 with dissolve1
         
             show loran_black6 at size, left with dissolve1
@@ -13199,7 +13224,7 @@ label start:
             hide loran_black6 with dissolve1
         
             show ulia_2 at size, right with dissolve1
-            "    Джулия" "Это я уже поняла."
+            "Джулия" "Это я уже поняла."
             hide ulia_2 with dissolve1
         
             show loran_black6 at size, left with dissolve1
@@ -13207,17 +13232,17 @@ label start:
             hide loran_black6 with dissolve1
         
             show ulia_1 at size, right with dissolve1
-            "    Джулия" "Не думаю."
-            "    Джулия" "Кэм вообще довольно закрытый человек. Иногда кажется, что он способен провести целую неделю, не сказав никому ничего лишнего."
-            "    Джулия" "Но он хороший. Правда."
+            "Джулия" "Не думаю."
+            "Джулия" "Кэм вообще довольно закрытый человек. Иногда кажется, что он способен провести целую неделю, не сказав никому ничего лишнего."
+            "Джулия" "Но он хороший. Правда."
             hide ulia_1 with dissolve1
             show loran_black7 at size, left with dissolve1
             pause
             hide loran_black7 with dissolve1
         
             show ulia_1 at size, right with dissolve1
-            "    Джулия" "Работа у него, конечно, на первом месте. Бывает, что он буквально тонет в делах и забывает обо всем остальном."
-            "    Джулия" "Но если немного привыкнуть, с ним бывает весело."
+            "Джулия" "Работа у него, конечно, на первом месте. Бывает, что он буквально тонет в делах и забывает обо всем остальном."
+            "Джулия" "Но если немного привыкнуть, с ним бывает весело."
             hide ulia_1 with dissolve1
         
             show loran_black7 at size, left with dissolve1
@@ -13225,7 +13250,7 @@ label start:
             hide loran_black7 with dissolve1
         
             show ulia_5 at size, right with dissolve1
-            "    Джулия" "Представь себе."
+            "Джулия" "Представь себе."
             hide ulia_5 with dissolve1
         
             "Я невольно вспоминаю его рассказы о семье."
@@ -13243,8 +13268,8 @@ label start:
         hide loran_black1 with dissolve1
     
         show ulia_2 at size, right with dissolve1
-        "    Джулия" "В Мемори Стоун? Достаточно давно."
-        "    Джулия" "А ты?"
+        "Джулия" "В Мемори Стоун? Достаточно давно."
+        "Джулия" "А ты?"
         hide ulia_2 with dissolve1
     
         show loran_black6 at size, left with dissolve1
@@ -13252,7 +13277,7 @@ label start:
         hide loran_black6 with dissolve1
     
         show ulia_1 at size, right with dissolve1
-        "    Джулия" "Откуда?"
+        "Джулия" "Откуда?"
         hide ulia_1 with dissolve1
     
         show loran_black1 at size, left with dissolve1
@@ -13260,7 +13285,7 @@ label start:
         hide loran_black1 with dissolve1
     
         show ulia_1 at size, right with dissolve1
-        "    Джулия" "Ничего себе. Далековато."
+        "Джулия" "Ничего себе. Далековато."
         hide ulia_1 with dissolve1
     
         show loran_black5 at size, left with dissolve1
@@ -13268,7 +13293,7 @@ label start:
         hide loran_black5 with dissolve1
     
         show ulia_1 at size, right with dissolve1
-        "    Джулия" "Одна?"
+        "Джулия" "Одна?"
         hide ulia_1 with dissolve1
     
         "Я ненадолго замолкаю."
@@ -13280,7 +13305,7 @@ label start:
         "Джулия слегка наклоняет голову."
     
         show ulia_2 at size, right with dissolve1
-        "    Джулия" "Не страшно было?"
+        "Джулия" "Не страшно было?"
         hide ulia_2 with dissolve1
     
         show loran_black2 at size, left with dissolve1
@@ -13288,7 +13313,7 @@ label start:
         hide loran_black2 with dissolve1
     
         show ulia_1 at size, right with dissolve1
-        "    Джулия" "Ну, надеюсь, тебе здесь нравится."
+        "Джулия" "Ну, надеюсь, тебе здесь нравится."
         hide ulia_1 with dissolve1
     
         show loran_black1 at size, left with dissolve1
@@ -13296,7 +13321,7 @@ label start:
         hide loran_black1 with dissolve1
     
         show ulia_1 at size, right with dissolve1
-        "    Джулия" "Справедливо."
+        "Джулия" "Справедливо."
         hide ulia_1 with dissolve1
     
         "Мы снова ненадолго замолкаем."
@@ -13313,7 +13338,7 @@ label start:
         "Джулия замечает это."
     
         show ulia_1 at size, right with dissolve1
-        "    Джулия" "Что?"
+        "Джулия" "Что?"
         hide ulia_1 with dissolve1
     
         show loran_black10 at size, left with dissolve1
@@ -13321,7 +13346,7 @@ label start:
         hide loran_black10 with dissolve1
     
         show ulia_5 at size, right with dissolve1
-        "    Джулия" "Ты сейчас выглядишь чуть менее несчастной."
+        "Джулия" "Ты сейчас выглядишь чуть менее несчастной."
         hide ulia_5 with dissolve1
     
         show loran_black5 at size, left with dissolve1
@@ -13329,9 +13354,9 @@ label start:
         hide loran_black5 with dissolve1
     
         show ulia_1 at size, right with dissolve1
-        "    Джулия" "Ладно, хватит."
-        "    Джулия" "Мы ведь не просто так сюда приехали."
-        "    Джулия" "Кстати, до начала вечеринки еще много времени."
+        "Джулия" "Ладно, хватит."
+        "Джулия" "Мы ведь не просто так сюда приехали."
+        "Джулия" "Кстати, до начала вечеринки еще много времени."
         hide ulia_1 with dissolve1
 
         show loran_black5 at size, left with dissolve1
@@ -13339,7 +13364,7 @@ label start:
         hide loran_black5 with dissolve1
 
         show ulia_5 at size, right with dissolve1
-        "    Джулия" "У меня есть идея. Пошли в гостиную."
+        "Джулия" "У меня есть идея. Пошли в гостиную."
         hide ulia_5 with dissolve1
 
         scene ulia_kitchen with fade
@@ -13348,7 +13373,7 @@ label start:
         "Джулия опускается на ковер перед телевизором и вытаскивает из ящика два серых контроллера."
 
         show ulia_1 at size, right with dissolve1
-        "    Джулия" "Ты играла в PlayStation?"
+        "Джулия" "Ты играла в PlayStation?"
         hide ulia_1 with dissolve1
 
         show loran_black7 at size, left with dissolve1
@@ -13356,7 +13381,7 @@ label start:
         hide loran_black7 with dissolve1
         stop music fadeout 1.0
         show ulia_5 at size, right with dissolve1
-        "    Джулия" "Значит, нет. Садись. Сейчас покажу."
+        "Джулия" "Значит, нет. Садись. Сейчас покажу."
         hide ulia_5 with dissolve1
 
         play music "laurent_julia_arcade_loop.mp3" fadein 2.0
@@ -13368,8 +13393,8 @@ label start:
         hide loran_black1 with dissolve1
 
         show ulia_2 at size, right with dissolve1
-        "    Джулия" "Это один из способов. Правда, обычно он заканчивается тем, что тебя хорошенько избивают."
-        "    Джулия" "Смотри. Крестовина двигает персонажа. Квадрат и треугольник — удары руками, крест и круг — ногами. Если нажать назад, можно закрыться от атаки."
+        "Джулия" "Это один из способов. Правда, обычно он заканчивается тем, что тебя хорошенько избивают."
+        "Джулия" "Смотри. Крестовина двигает персонажа. Квадрат и треугольник — удары руками, крест и круг — ногами. Если нажать назад, можно закрыться от атаки."
         hide ulia_2 with dissolve1
 
         "Она показывает мне кнопки на контроллере, а затем выбирает персонажа для себя. Я беру второго бойца."
@@ -13380,8 +13405,8 @@ label start:
         hide loran_black2 with dissolve1
 
         show ulia_1 at size, right with dissolve1
-        "    Джулия" "Ага. Только не выбирай приемы — реагируй. На экране будет появляться буква. Увидела — сразу нажала. Потом пойдут комбинации."
-        "    Джулия" "Попадешь — твоя бойцуха врежет моей. Ошибешься или замешкаешься — моя врежет твоей. Все честно."
+        "Джулия" "Ага. Только не выбирай приемы — реагируй. На экране будет появляться буква. Увидела — сразу нажала. Потом пойдут комбинации."
+        "Джулия" "Попадешь — твоя бойцуха врежет моей. Ошибешься или замешкаешься — моя врежет твоей. Все честно."
         hide ulia_1 with dissolve1
 
         call julia_ringzero_game from _call_julia_ringzero_game
@@ -13393,8 +13418,8 @@ label start:
         "Джулия откидывается на ладони и смотрит на часы."
 
         show ulia_2 at size, right with dissolve1
-        "    Джулия" "Черт. Я совсем забыла. Мне еще нужно в центральный парк."
-        "    Джулия" "Там сегодня будет основная часть праздника, а украшения до сих пор не расставлены. Я должна проверить все до приезда остальных."
+        "Джулия" "Черт. Я совсем забыла. Мне еще нужно в центральный парк."
+        "Джулия" "Там сегодня будет основная часть праздника, а украшения до сих пор не расставлены. Я должна проверить все до приезда остальных."
         hide ulia_2 with dissolve1
 
         show loran_black1 at size, left with dissolve1
@@ -13402,7 +13427,7 @@ label start:
         hide loran_black1 with dissolve1
 
         show ulia_1 at size, right with dissolve1
-        "    Джулия" "Ты ведь не обязана. Я могу справиться сама."
+        "Джулия" "Ты ведь не обязана. Я могу справиться сама."
         hide ulia_1 with dissolve1
 
         show loran_black5 at size, left with dissolve1
@@ -13410,7 +13435,7 @@ label start:
         hide loran_black5 with dissolve1
 
         show ulia_5 at size, right with dissolve1
-        "    Джулия" "Ладно. Но предупреждаю: у меня будет право вето на твои идеи."
+        "Джулия" "Ладно. Но предупреждаю: у меня будет право вето на твои идеи."
         hide ulia_5 with dissolve1
 
         scene park_halloween_base with fade
@@ -13428,7 +13453,7 @@ label start:
         "Вернувшись в комнату, Джулия первым делом направляется к большому шкафу у стены."
     
         show ulia_1 at size, right with dissolve1
-        "    Джулия" "Так. Посмотрим, что у меня осталось."
+        "Джулия" "Так. Посмотрим, что у меня осталось."
         hide ulia_1 with dissolve1
     
         "Внутри обнаруживается настоящий склад вещей. Платья, несколько старых пиджаков, коробки с аксессуарами и даже пара странных головных уборов."
@@ -13438,7 +13463,7 @@ label start:
         hide loran_black5 with dissolve1
     
         show ulia_2 at size, right with dissolve1
-        "    Джулия" "Давно стоило перебрать одежду и отдать половину на благотворительность, но..."
+        "Джулия" "Давно стоило перебрать одежду и отдать половину на благотворительность, но..."
         hide ulia_2 with dissolve1
     
         show loran_black2 at size, left with dissolve1
@@ -13448,8 +13473,8 @@ label start:
         "Джулия приседает перед нижней полкой и начинает перебирать коробки."
     
         show ulia_2 at size, right with dissolve1
-        "    Джулия" "Так... ведьма, пират, какой-то ангел..."
-        "    Джулия" "О, нет. Только не ангел. В прошлый раз у меня отвалились крылья прямо посреди вечеринки."
+        "Джулия" "Так... ведьма, пират, какой-то ангел..."
+        "Джулия" "О, нет. Только не ангел. В прошлый раз у меня отвалились крылья прямо посреди вечеринки."
         hide ulia_2 with dissolve1
     
         show loran_black1 at size, left with dissolve1
@@ -13457,7 +13482,7 @@ label start:
         hide loran_black1 with dissolve1
     
         show ulia_5 at size, right with dissolve1
-        "    Джулия" "Ты бы видела, как я пыталась прикрепить их обратно."
+        "Джулия" "Ты бы видела, как я пыталась прикрепить их обратно."
         hide ulia_5 with dissolve1
     
         "Она откладывает коробку и вытаскивает с вешалки несколько предметов одежды."
@@ -13469,7 +13494,7 @@ label start:
         hide loran_black6 with dissolve1
     
         show ulia_5 at size, right with dissolve1
-        "    Джулия" "Хорошо. Тогда это."
+        "Джулия" "Хорошо. Тогда это."
         hide ulia_5 with dissolve1
     
         "Джулия достает длинное черное платье."
@@ -13485,9 +13510,9 @@ label start:
         hide loran_black2 with dissolve1
     
         show ulia_1 at size, right with dissolve1
-        "    Джулия" "Ну типа."
-        "    Джулия" "Немного переделанный костюм. Я брала его для одной вечеринки несколько лет назад."
-        "    Джулия" "Понравился?"
+        "Джулия" "Ну типа."
+        "Джулия" "Немного переделанный костюм. Я брала его для одной вечеринки несколько лет назад."
+        "Джулия" "Понравился?"
         hide ulia_1 with dissolve1
     
         "Я провожу пальцами по плотной ткани плаща."
@@ -13497,7 +13522,7 @@ label start:
         hide loran_black1 with dissolve1
     
         show ulia_5 at size, right with dissolve1
-        "    Джулия" "Ты же хотела костюм."
+        "Джулия" "Ты же хотела костюм."
         hide ulia_5 with dissolve1
     
         show loran_black6 at size, left with dissolve1
@@ -13505,13 +13530,13 @@ label start:
         hide loran_black6 with dissolve1
     
         show ulia_1 at size, right with dissolve1
-        "    Джулия" "А почему бы и нет? Когда еще выдастся шанс надеть подобное?"
+        "Джулия" "А почему бы и нет? Когда еще выдастся шанс надеть подобное?"
         hide ulia_1 with dissolve1
     
         "Она протягивает мне платье."
     
         show ulia_5 at size, right with dissolve1
-        "    Джулия" "Давай, примеряй."
+        "Джулия" "Давай, примеряй."
         hide ulia_5 with dissolve1
     
         "Я забираю костюм, Джулия забирает свои вещи, и выходит из комнаты."
@@ -13522,13 +13547,13 @@ label start:
         "Через некоторое время она возвращается."
         "Теперь понятно, почему Цезарь не смог устоять."
         show ulia_hell5 at size, right with dissolve1
-        "    Джулия" "Вау! Посмотри на себя."
-        "    Джулия" "Я была права."
+        "Джулия" "Вау! Посмотри на себя."
+        "Джулия" "Я была права."
         hide ulia_hell5 with dissolve1
         "Она подходит ближе и поправляет воротник."
     
         show ulia_hell at size, right with dissolve1
-        "    Джулия" "Так. Теперь макияж."
+        "Джулия" "Так. Теперь макияж."
         hide ulia_hell with dissolve1
     
         "Джулия придвигает к себе небольшую косметичку и выкладывает на стол несколько кистей, карандаш и помаду."
@@ -13538,15 +13563,15 @@ label start:
     
         "Она убирает волосы с моего лица и внимательно рассматривает отражение."
     
-        "    Джулия" "Не дергайся!"
+        "Джулия" "Не дергайся!"
     
         l "Я и не дергаюсь."
     
-        "    Джулия" "Ты только что двинула головой."
+        "Джулия" "Ты только что двинула головой."
     
         l "Потому что ты залезла кисточкой в глаз."
     
-        "    Джулия" "Это часть процесса."
+        "Джулия" "Это часть процесса."
     
         l "У тебя очень сомнительные методы."
     
@@ -13554,52 +13579,52 @@ label start:
     
         "Сначала на кожу ложится светлый тон, затем она берется за глаза. Темные тени постепенно подчеркивают их форму, а тонкая линия подводки делает взгляд заметно выразительнее."
     
-        "    Джулия" "Посмотри вверх."
+        "Джулия" "Посмотри вверх."
     
         l "Ауч!"
     
-        "    Джулия" "Перестань моргать! Терпи."
+        "Джулия" "Перестань моргать! Терпи."
     
         l "Ладно, ладно."
     
         "Она сосредоточенно работает над моими глазами, иногда отстраняясь, чтобы оценить результат."
     
-        "    Джулия" "У тебя красивые глаза."
+        "Джулия" "У тебя красивые глаза."
     
         l "А по-моему цвет болотной тины."
     
-        "    Джулия" "Очень красивой болотной тины."
+        "Джулия" "Очень красивой болотной тины."
     
         l "..."
     
         "Джулия смеется и тянется за помадой."
     
-        "    Джулия" "Последний штрих."
+        "Джулия" "Последний штрих."
     
         "Она аккуратно наносит на губы темный винно-красный оттенок."
     
-        "    Джулия" "Вот теперь..."
-        "    Джулия" "Почти готово."
+        "Джулия" "Вот теперь..."
+        "Джулия" "Почти готово."
     
         "Я смотрю на себя в зеркало."
     
         l "Я похожа на шлюху?"
     
-        "    Джулия" "А ты хотела бы?"
+        "Джулия" "А ты хотела бы?"
     
         "Она убирает несколько прядей волос от моего лица и оценивает макияж."
     
-        "    Джулия" "Красавица. Получилось отлично."
+        "Джулия" "Красавица. Получилось отлично."
     
         l "Значит, я могу открывать собственную крипту?"
     
-        "    Джулия" "Только после вечеринки."
+        "Джулия" "Только после вечеринки."
     
         "Я смеюсь."
     
         l "Слушай..."
     
-        "    Джулия" "М?"
+        "Джулия" "М?"
     
         "Я не сразу решаюсь продолжить."
     
@@ -13607,56 +13632,56 @@ label start:
     
         "Джулия поворачивается ко мне."
     
-        "    Джулия" "В администрации?"
+        "Джулия" "В администрации?"
     
         l "Ага."
     
-        "    Джулия" "А что, ищешь работу?"
+        "Джулия" "А что, ищешь работу?"
     
         l "Пока просто интересуюсь."
     
         "Она задумывается, затем облокачивается о край столика."
     
-        "    Джулия" "Вообще-то мне нужен помощник."
+        "Джулия" "Вообще-то мне нужен помощник."
     
         "Я поднимаю бровь."
     
         l "Серьезно?"
     
-        "    Джулия" "Да. У нас сейчас полно работы с мероприятиями, документами и всякой организационной ерундой."
-        "    Джулия" "Я уже давно собиралась попросить кого-нибудь помочь."
-        "    Джулия" "У тебя есть резюме?"
+        "Джулия" "Да. У нас сейчас полно работы с мероприятиями, документами и всякой организационной ерундой."
+        "Джулия" "Я уже давно собиралась попросить кого-нибудь помочь."
+        "Джулия" "У тебя есть резюме?"
 
         l "Нет."
     
-        "    Джулия" "Опыт работы?"
+        "Джулия" "Опыт работы?"
     
         l "Тоже нет."
     
         "Джулия хмурится."
     
-        "    Джулия" "Рекомендации?"
+        "Джулия" "Рекомендации?"
     
         l "Ты сейчас издеваешься?"
     
         "Она выдерживает паузу, после чего улыбается."
     
-        "    Джулия" "Ладно, разберемся."
+        "Джулия" "Ладно, разберемся."
     
         "Я смеюсь и качаю головой."
     
         l "Вот так просто?"
     
-        "    Джулия" "Ну, резюме можно составить. А насчет остального..."
-        "    Джулия" "Я поговорю с начальством. Нам все равно пригодятся лишние руки."
+        "Джулия" "Ну, резюме можно составить. А насчет остального..."
+        "Джулия" "Я поговорю с начальством. Нам все равно пригодятся лишние руки."
     
         l "Ты даже не знаешь, умею ли я что-нибудь делать."
     
-        "    Джулия" "Зато я знаю, что ты умеешь нормально разговаривать и не путаешь фонарные столбы с рождественскими елками."
+        "Джулия" "Зато я знаю, что ты умеешь нормально разговаривать и не путаешь фонарные столбы с рождественскими елками."
     
         l "Планка у вас, конечно, высокая."
     
-        "    Джулия" "Мы стараемся."
+        "Джулия" "Мы стараемся."
     
         "Мы обе улыбаемся."
     
@@ -13664,12 +13689,12 @@ label start:
     
         l "Ну... было бы здорово."
     
-        "    Джулия" "Договорились. Только не сбегай, когда увидишь количество бумаг."
+        "Джулия" "Договорились. Только не сбегай, когда увидишь количество бумаг."
     
         l "Я постараюсь."
 
         "Джулия вырывает небольшой листок из блокнота и быстро записывает на нем несколько цифр."
-        "    Джулия" "Это мой домашний номер. Если решишь насчет работы — или просто захочешь поболтать, звони."
+        "Джулия" "Это мой домашний номер. Если решишь насчет работы — или просто захочешь поболтать, звони."
         "Я складываю листок и убираю его в карман. Не уверена, что воспользуюсь им, но выбрасывать почему-то не хочется."
     
         scene ulia_room with fade
@@ -13682,13 +13707,13 @@ label start:
         "Джулия подходит ко мне сзади."
     
         show ulia_hell at size, right with dissolve1
-        "    Джулия" "Повернись."
+        "Джулия" "Повернись."
         hide ulia_hell with dissolve1
     
         "Она поправляет плащ на плечах и отступает на шаг."
     
         show ulia_hell at size, right with dissolve1
-        "    Джулия" "Погоди."
+        "Джулия" "Погоди."
         hide ulia_hell with dissolve1
     
         "Джулия берет с туалетного столика небольшое украшение и закрепляет его у застежки плаща."
@@ -13696,7 +13721,7 @@ label start:
         "Затем возвращается ко мне."
     
         show ulia_hell at size, right with dissolve1
-        "    Джулия" "А теперь смотри."
+        "Джулия" "А теперь смотри."
         hide ulia_hell with dissolve1
  
         $ ms_set_inventory_blocked(True)
@@ -13712,7 +13737,7 @@ label start:
     
         "Довольно неплохо."
     
-        "    Джулия" "Ну?"
+        "Джулия" "Ну?"
     
         "Я несколько секунд молчу."
 
@@ -13720,13 +13745,13 @@ label start:
     
         "Джулия довольно хлопает в ладоши."
     
-        "    Джулия" "Я же говорила!"
+        "Джулия" "Я же говорила!"
     
         l "Признаю, у тебя есть вкус."
     
         "Она подходит ближе и осматривает меня еще раз."
     
-        "    Джулия" "Теперь ты действительно похожа на Дракулу."
+        "Джулия" "Теперь ты действительно похожа на Дракулу."
     
         if evil > 0:
             l "Надеюсь многих сегодня покусать."
@@ -13734,21 +13759,21 @@ label start:
             l "Надеюсь, не придется никого кусать."
 
     
-        "    Джулия" "Посмотрим, как пойдет вечер."
+        "Джулия" "Посмотрим, как пойдет вечер."
     
         scene ulia_room with fade
         $ ms_set_inventory_blocked(False)
 
         "Джулия берет сумочку и смотрит на часы."
         show ulia_hell2 at size, right with dissolve1
-        "    Джулия" "Так. Кажется, нам пора."
+        "Джулия" "Так. Кажется, нам пора."
         hide ulia_hell2 with dissolve1
 
         show l_dracula1 at size, left with dissolve1
         l "Уже?"
         hide l_dracula1 with dissolve1
         show ulia_hell5 at size, right with dissolve1
-        "    Джулия" "Да, а то пропустим все самое интересное."
+        "Джулия" "Да, а то пропустим все самое интересное."
         hide ulia_hell5 with dissolve1
         "Я бросаю последний взгляд на зеркало."
     
@@ -13761,8 +13786,8 @@ label start:
     
         "Я забираю свою куртку, но Джулия останавливает меня."
         show ulia_hell5 at size, right with dissolve1
-        "    Джулия" "Издеваешься? Дракула из гетто?"
-        "    Джулия" "Понесешь ее в руках."
+        "Джулия" "Издеваешься? Дракула из гетто?"
+        "Джулия" "Понесешь ее в руках."
         hide ulia_hell5 with dissolve1
         show l_dracula1 at size, left with dissolve1
         l "А если замерзну?"
@@ -13780,13 +13805,13 @@ label start:
         $ ms_add_journal("julia_house") 
     
         show ulia_hell_ at size, right with dissolve1
-        "    Джулия" "Готова?"
+        "Джулия" "Готова?"
         hide ulia_hell_ with dissolve1
         show l_dracula1 at size, left with dissolve1
         l "Напиться — всегда."
         hide l_dracula1 with dissolve1
         show ulia_hell_5 at size, right with dissolve1
-        "    Джулия" "Вот и отлично."
+        "Джулия" "Вот и отлично."
         hide ulia_hell_5 with dissolve1
         "Она открывает машину."
     
@@ -13816,7 +13841,7 @@ label start:
         "Я выхожу из машины и поправляю плащ."
 
         show ulia_hell_ at size, right with dissolve1
-        "    Джулия" "Ну вот. Добрались."
+        "Джулия" "Ну вот. Добрались."
         hide ulia_hell_ with dissolve1
 
         show l_dracula7 at size, left with dissolve1
@@ -13824,7 +13849,7 @@ label start:
         hide l_dracula7 with dissolve1
 
         show ulia_hell_5 at size, right with dissolve1
-        "    Джулия" "А куда же еще?"
+        "Джулия" "А куда же еще?"
         hide ulia_hell_5 with dissolve1
 
         show l_dracula1 at size, left with dissolve1
@@ -13833,7 +13858,7 @@ label start:
         hide l_dracula1 with dissolve1
 
         show ulia_hell_5 at size, right with dissolve1
-        "    Джулия" "Не преувеличивай."
+        "Джулия" "Не преувеличивай."
         hide ulia_hell_5 with dissolve1
 
         "Я снова смотрю на дом, затем на людей, проходящих по дорожке."
@@ -13845,8 +13870,8 @@ label start:
         hide l_dracula2 with dissolve1
 
         show ulia_hell_ at size, right with dissolve1
-        "    Джулия" "Боже, успокойся. Это не закрытая вечеринка."
-        "    Джулия" "Хозяева каждый год разрешают проводить здесь часть городского праздника. Двор большой, места всем хватает."
+        "Джулия" "Боже, успокойся. Это не закрытая вечеринка."
+        "Джулия" "Хозяева каждый год разрешают проводить здесь часть городского праздника. Двор большой, места всем хватает."
         hide ulia_hell_ with dissolve1
 
         show l_dracula1 at size, left with dissolve1
@@ -13854,7 +13879,7 @@ label start:
         hide l_dracula1 with dissolve1
 
         show ulia_hell_5 at size, right with dissolve1
-        "    Джулия" "Только если ты сама не начнешь рассказывать."
+        "Джулия" "Только если ты сама не начнешь рассказывать."
         hide ulia_hell_5 with dissolve1
 
         show l_dracula5 at size, left with dissolve1
@@ -13870,7 +13895,7 @@ label start:
         hide l_dracula7 with dissolve1
 
         show ulia_hell_ at size, right with dissolve1
-        "    Джулия" "Страшно?"
+        "Джулия" "Страшно?"
         hide ulia_hell_ with dissolve1
 
         show l_dracula1 at size, left with dissolve1
@@ -13880,8 +13905,8 @@ label start:
         "Джулия идет рядом, показывает мне столы с едой, место, где разливают напитки."
 
         show ulia_hell_ at size, right with dissolve1
-        "    Джулия" "Там можно перекусить. Напитки вон у того стола. Если захочешь покурить, обычно все выходят на крыльцо с той стороны."
-        "    Джулия" "А там, кажется, уже собираются начать конкурс костюмов."
+        "Джулия" "Там можно перекусить. Напитки вон у того стола. Если захочешь покурить, обычно все выходят на крыльцо с той стороны."
+        "Джулия" "А там, кажется, уже собираются начать конкурс костюмов."
         hide ulia_hell_ with dissolve1
 
         show l_dracula1 at size, left with dissolve1
@@ -13889,14 +13914,14 @@ label start:
         hide l_dracula1 with dissolve1
 
         show ulia_hell_5 at size, right with dissolve1
-        "    Джулия" "Прости, профдеформация."
+        "Джулия" "Прости, профдеформация."
         hide ulia_hell_5 with dissolve1
 
         "Джулия здоровается с несколькими людьми, которые окликают ее с другого конца двора."
         "Судя по всему, здесь она знает практически каждого."
 
         show ulia_hell_ at size, right with dissolve1
-        "    Джулия" "Я ненадолго отойду. Найдешь чем заняться?"
+        "Джулия" "Я ненадолго отойду. Найдешь чем заняться?"
         hide ulia_hell_ with dissolve1
 
         show l_dracula1 at size, left with dissolve1
@@ -13904,7 +13929,7 @@ label start:
         hide l_dracula1 with dissolve1
 
         show ulia_hell_ at size, right with dissolve1
-        "    Джулия" "Не теряйся. Я буду где-то здесь."
+        "Джулия" "Не теряйся. Я буду где-то здесь."
         hide ulia_hell_ with dissolve1
 
         "Она слегка касается моего плеча и уходит в сторону беседки."
@@ -14459,13 +14484,13 @@ label start:
             "И прежде чем я успеваю снова повернуться к Кэмерону, из-за угла появляется Джулия."
 
             show ulia_hell_ at size, right with dissolve1
-            "    Джулия" "Вот вы где!"
+            "Джулия" "Вот вы где!"
             hide ulia_hell_ with dissolve1
 
             "Она переводит взгляд с меня на Кэмерона, а затем довольно улыбается."
 
             show ulia_hell_5 at size, right with dissolve1
-            "    Джулия" "Я как раз вас ищу."
+            "Джулия" "Я как раз вас ищу."
             hide ulia_hell_5 with dissolve1
 
             "Джулия хватает меня за руку."
@@ -14475,13 +14500,13 @@ label start:
             hide l_dracula7 with dissolve1
 
             show ulia_hell_ at size, right with dissolve1
-            "    Джулия" "Лоран! У нас не так много парных костюмов."
+            "Джулия" "Лоран! У нас не так много парных костюмов."
             hide ulia_hell_ with dissolve1
 
             "Она указывает свободной рукой сначала на меня, потом на Кэмерона."
 
             show ulia_hell_5 at size, right with dissolve1
-            "    Джулия" "Ты — Дракула, он — Ван Хельсинг. Вы вообще понимаете, насколько это идеально смотрится вместе?"
+            "Джулия" "Ты — Дракула, он — Ван Хельсинг. Вы вообще понимаете, насколько это идеально смотрится вместе?"
             hide ulia_hell_5 with dissolve1
 
             "Я бросаю короткий взгляд на Кэмерона."
@@ -14491,15 +14516,15 @@ label start:
             hide k_hell7 with dissolve1
 
             show ulia_hell_ at size, right with dissolve1
-            "    Джулия" "Ну, конечно."
-            "    Джулия" "Когда нужна моя помощь я сразу прибегаю по первому зову, а тут мне потребовалась, и сразу настроения нет."
-            "    Джулия" "Эгоист хренов."
+            "Джулия" "Ну, конечно."
+            "Джулия" "Когда нужна моя помощь я сразу прибегаю по первому зову, а тут мне потребовалась, и сразу настроения нет."
+            "Джулия" "Эгоист хренов."
             hide ulia_hell_ with dissolve1
 
             "Она снова тянет меня за руку."
             show ulia_hell_ at size, right with dissolve1
-            "    Джулия" "Пожалуйста, давай хотя бы ты!"
-            "    Джулия" "Это потом повлияет на мою зарплату."
+            "Джулия" "Пожалуйста, давай хотя бы ты!"
+            "Джулия" "Это потом повлияет на мою зарплату."
             hide ulia_hell_ with dissolve1
             show l_dracula2 at size, left with dissolve1
             l "Джулия..."
@@ -14513,7 +14538,7 @@ label start:
             hide l_dracula5 with dissolve1
 
             show ulia_hell_5 at size, right with dissolve1
-            "    Джулия" "Да я жопу порву, чтобы тебя взяли к нам!"
+            "Джулия" "Да я жопу порву, чтобы тебя взяли к нам!"
             hide ulia_hell_5 with dissolve1
             show l_dracula5 at size, left with dissolve1
             l "Ух ты, пошли грязные разговорчики."
@@ -14533,7 +14558,7 @@ label start:
             "У края сцены уже собралась небольшая очередь участников. Рядом стоит столик с какими-то карточками и коробкой для голосования."
 
             show ulia_hell_ at size, right with dissolve1
-            "    Джулия" "Так, стой здесь. Сейчас тебя зарегистрируют."
+            "Джулия" "Так, стой здесь. Сейчас тебя зарегистрируют."
             hide ulia_hell_ with dissolve1
 
             "Джулия подталкивает меня к девушке за столиком. Та записывает мое имя и прикалывает к плащу маленькую карточку с номером."
@@ -14569,8 +14594,8 @@ label start:
             "Я стою рядом с Джулией и наблюдаю, как несколько человек из организации что-то обсуждают с мэром. Тот периодически поглядывает в нашу сторону."
 
             show ulia_hell_5 at size, right with dissolve1
-            "    Джулия" "Спасибо, что согласилась участвовать. Новые люди редко появляются в городе."
-            "    Джулия" "Может, даже победишь."
+            "Джулия" "Спасибо, что согласилась участвовать. Новые люди редко появляются в городе."
+            "Джулия" "Может, даже победишь."
             hide ulia_hell_5 with dissolve1
 
             show l_dracula5 at size, left with dissolve1
@@ -14578,7 +14603,7 @@ label start:
             hide l_dracula5 with dissolve1
 
             show ulia_hell_ at size, right with dissolve1
-            "    Джулия" "А вот увидишь."
+            "Джулия" "А вот увидишь."
             hide ulia_hell_ with dissolve1
 
             "Ведущий снова подходит к микрофону."
@@ -14598,7 +14623,7 @@ label start:
             "Джулия довольно толкает меня локтем."
 
             show ulia_hell_5 at size, right with dissolve1
-            "    Джулия" "Я же говорила!"
+            "Джулия" "Я же говорила!"
             hide ulia_hell_5 with dissolve1
 
             show l_dracula5 at size, left with dissolve1
@@ -14989,7 +15014,7 @@ label start:
             hide l_dracula1 with dissolve1
 
             show ulia_hell_ at size, right with dissolve1
-            "    Джулия" "Налажала."
+            "Джулия" "Налажала."
             hide ulia_hell_ with dissolve1
             
             show l_dracula1 at size, left with dissolve1
@@ -14997,8 +15022,8 @@ label start:
             hide l_dracula1 with dissolve1 
             
             show ulia_hell_5 at size, right with dissolve1
-            "    Джулия" "Главное, мэр увидел, что я не зря тут весь вечер бегаю."
-            "    Джулия" "А теперь еще и знает, что я могу не только гирлянды развешивать, но и людей в приличный вид приводить."
+            "Джулия" "Главное, мэр увидел, что я не зря тут весь вечер бегаю."
+            "Джулия" "А теперь еще и знает, что я могу не только гирлянды развешивать, но и людей в приличный вид приводить."
             hide ulia_hell_5 with dissolve1
 
             show l_dracula5 at size, left with dissolve1
@@ -15006,13 +15031,13 @@ label start:
             hide l_dracula5 with dissolve1
 
             show ulia_hell_5 at size, right with dissolve1
-            "    Джулия" "Твоего тоже."
+            "Джулия" "Твоего тоже."
             hide ulia_hell_5 with dissolve1
 
             "Она оборачивается."
 
             show ulia_hell at size, right with dissolve1
-            "    Джулия" "А куда Кэм пропал? Хотела его поблагодарить за его чушь перед мэром."
+            "Джулия" "А куда Кэм пропал? Хотела его поблагодарить за его чушь перед мэром."
             hide ulia_hell with dissolve1
 
             show l_dracula5 at size, left with dissolve1
@@ -15020,7 +15045,7 @@ label start:
             hide l_dracula5 with dissolve1
 
             show ulia_hell_ at size, right with dissolve1
-            "    Джулия" "Мы же весь день вместе были."
+            "Джулия" "Мы же весь день вместе были."
             hide ulia_hell_ with dissolve1
 
             show l_dracula1 at size, left with dissolve1
@@ -15028,7 +15053,7 @@ label start:
             hide l_dracula1 with dissolve1
 
             show ulia_hell_ at size, right with dissolve1
-            "    Джулия" "А твой?"
+            "Джулия" "А твой?"
             hide ulia_hell_ with dissolve1
 
             show l_dracula4 at size, left with dissolve1
@@ -15045,11 +15070,11 @@ label start:
         else:
             scene hell_stage with fade
             show ulia_hell_ at size, right with dissolve1
-            "    Джулия" "Вот ты где!"
+            "Джулия" "Вот ты где!"
             hide ulia_hell_
 
             show ulia_hell_5 at size, right 
-            "    Джулия" "Я как раз тебя ищу."
+            "Джулия" "Я как раз тебя ищу."
             hide ulia_hell_5 with dissolve1
 
             "Джулия хватает меня за руку."
@@ -15059,7 +15084,7 @@ label start:
             hide l_dracula7 with dissolve1
 
             show ulia_hell_ at size, right with dissolve1
-            "    Джулия" "Выступать!"
+            "Джулия" "Выступать!"
             hide ulia_hell_ with dissolve1
 
             show l_dracula7 at size, left with dissolve1
@@ -15067,8 +15092,8 @@ label start:
             hide l_dracula7 with dissolve1
 
             show ulia_hell_ at size, right with dissolve1
-            "    Джулия" "Лоран, пожалуйста, это нужно, чтоб заметили мою работу!"
-            "    Джулия" "Тут же Мэр!"
+            "Джулия" "Лоран, пожалуйста, это нужно, чтоб заметили мою работу!"
+            "Джулия" "Тут же Мэр!"
             hide ulia_hell_ with dissolve1
             "Я ненадолго задумываюсь, но вздыхаю."
             show l_dracula5 at size, left with dissolve1
@@ -15076,7 +15101,7 @@ label start:
             hide l_dracula5 with dissolve1
 
             show ulia_hell_5 at size, right with dissolve1
-            "    Джулия" "Да я жопу порву, чтобы тебя взяли к нам!"
+            "Джулия" "Да я жопу порву, чтобы тебя взяли к нам!"
             hide ulia_hell_5 with dissolve1
             show l_dracula5 at size, left with dissolve1
             l "Ух ты, пошли грязные разговорчики."
@@ -15090,7 +15115,7 @@ label start:
             "У края сцены уже собралась небольшая очередь участников. Рядом стоит столик с какими-то карточками и коробкой для голосования."
 
             show ulia_hell_ at size, right with dissolve1
-            "    Джулия" "Так, стой здесь. Сейчас тебя зарегистрируют."
+            "Джулия" "Так, стой здесь. Сейчас тебя зарегистрируют."
             hide ulia_hell_ with dissolve1
 
             "Джулия подталкивает меня к девушке за столиком. Та записывает мое имя и прикалывает к плащу маленькую карточку с номером."
@@ -15125,8 +15150,8 @@ label start:
             "Я стою рядом с Джулией и наблюдаю, как несколько человек из организации что-то обсуждают с мэром. Тот периодически поглядывает в нашу сторону."
 
             show ulia_hell_5 at size, right with dissolve1
-            "    Джулия" "Спасибо, что согласилась участвовать. Новые люди редко появляются в городе."
-            "    Джулия" "Может, даже победишь."
+            "Джулия" "Спасибо, что согласилась участвовать. Новые люди редко появляются в городе."
+            "Джулия" "Может, даже победишь."
             hide ulia_hell_5 with dissolve1
 
             show l_dracula5 at size, left with dissolve1
@@ -15134,7 +15159,7 @@ label start:
             hide l_dracula5 with dissolve1
 
             show ulia_hell_ at size, right with dissolve1
-            "    Джулия" "А вот увидишь."
+            "Джулия" "А вот увидишь."
             hide ulia_hell_ with dissolve1
 
             "Ведущий снова подходит к микрофону."
@@ -15154,7 +15179,7 @@ label start:
             "Джулия довольно толкает меня локтем."
 
             show ulia_hell_5 at size, right with dissolve1
-            "    Джулия" "Я же говорила!"
+            "Джулия" "Я же говорила!"
             hide ulia_hell_5 with dissolve1
 
             show l_dracula5 at size, left with dissolve1
@@ -15270,17 +15295,17 @@ label start:
             l "Даже не начинай."
             hide l_dracula1 with dissolve1
             show ulia_hell_5 at size, right with dissolve1
-            "    Джулия" "Я и не собиралась. Ты хотя бы вышла туда одна."
+            "Джулия" "Я и не собиралась. Ты хотя бы вышла туда одна."
             hide ulia_hell_5 with dissolve1
             show l_dracula5 at size, left with dissolve1
             l "Это было самое унизительное выступление в моей жизни."
             hide l_dracula5 with dissolve1
             show ulia_hell5 at size, right with dissolve1
-            "    Джулия" "А мне про грудь понравилось."
+            "Джулия" "А мне про грудь понравилось."
             hide ulia_hell5 with dissolve1
 
         show ulia_hell_5 at size, right with dissolve1
-        "    Джулия" "А теперь я предлагаю напиться!"
+        "Джулия" "А теперь я предлагаю напиться!"
         hide ulia_hell_5 with dissolve1
 
         show l_dracula7 at size, left with dissolve1
@@ -15295,7 +15320,7 @@ label start:
         "Джулия уверенно проходит к столику, будто находится здесь каждый день."
 
         show ulia_hell at size, right with dissolve1
-        "    Джулия" "Так. Что будешь?"
+        "Джулия" "Так. Что будешь?"
         hide ulia_hell with dissolve1
 
         menu:
@@ -15309,7 +15334,7 @@ label start:
                 hide l_dracula1 with dissolve1
 
                 show ulia_hell at size, right with dissolve1
-                "    Джулия" "Осторожнее. Он крепче, чем кажется."
+                "Джулия" "Осторожнее. Он крепче, чем кажется."
                 hide ulia_hell with dissolve1
 
 
@@ -15319,7 +15344,7 @@ label start:
                 "Я нахожу бутылку колы и наливаю себе полный стакан."
 
                 show ulia_hell at size, right with dissolve1
-                "    Джулия" "Не пьешь?"
+                "Джулия" "Не пьешь?"
                 hide ulia_hell with dissolve1
 
                 show l_dracula1 at size, left with dissolve1
@@ -15327,13 +15352,13 @@ label start:
                 hide l_dracula1 with dissolve1
 
                 show ulia_hell at size, right with dissolve1
-                "    Джулия" "Разумно."
+                "Джулия" "Разумно."
                 hide ulia_hell with dissolve1
 
         "Джулия берет себе стакан и устраивается на диване. Я сажусь рядом."
 
         show ulia_hell5 at size, right with dissolve1
-        "    Джулия" "Ну и как тебе наш маленький праздник?"
+        "Джулия" "Ну и как тебе наш маленький праздник?"
         hide ulia_hell5 with dissolve1
 
         show l_dracula5 at size, left with dissolve1
@@ -15341,7 +15366,7 @@ label start:
         hide l_dracula5 with dissolve1
 
         show ulia_hell at size, right with dissolve1
-        "    Джулия" "А что ожидала?"
+        "Джулия" "А что ожидала?"
         hide ulia_hell with dissolve1
 
         show l_dracula1 at size, left with dissolve1
@@ -15349,7 +15374,7 @@ label start:
         hide l_dracula1 with dissolve1
 
         show ulia_hell2 at size, right with dissolve1
-        "    Джулия" "Ну, с последним у нас все в порядке."
+        "Джулия" "Ну, с последним у нас все в порядке."
         hide ulia_hell2 with dissolve1
 
         show l_dracula1 at size, left with dissolve1
@@ -15360,36 +15385,36 @@ label start:
         stop music fadeout 2.0
         scene jullor_hell with fade
 
-        "    Джулия" "Я здесь родилась. Вообще, почти всю свою жизнь провела в Мемори Стоун."
+        "Джулия" "Я здесь родилась. Вообще, почти всю свою жизнь провела в Мемори Стоун."
         
         play music "AMEN.mp3" volume 0.4 fadein 2.0
         l "И никогда не хотелось уехать?"
 
-        "    Джулия" "Еще как. После школы я уехала в Сиэтл, закончила там колледж. Думала, что останусь насовсем."
-        "    Джулия" "Первые пару лет мне даже нравилось. Все новое, столько мест, людей, возможностей. А потом как-то... устала."
+        "Джулия" "Еще как. После школы я уехала в Сиэтл, закончила там колледж. Думала, что останусь насовсем."
+        "Джулия" "Первые пару лет мне даже нравилось. Все новое, столько мест, людей, возможностей. А потом как-то... устала."
         
         l "От Сиэтла?"
-        "    Джулия" "От вечной спешки, пробок, шума. От того, что можешь каждый день проходить мимо сотен людей и ни одного из них не знать."
-        "    Джулия" "Здесь хотя бы не нужно объяснять, кто ты и откуда."
-        "    Джулия" "Все и так знают. Иногда это раздражает, но в последнее время мне этого не хватало."
+        "Джулия" "От вечной спешки, пробок, шума. От того, что можешь каждый день проходить мимо сотен людей и ни одного из них не знать."
+        "Джулия" "Здесь хотя бы не нужно объяснять, кто ты и откуда."
+        "Джулия" "Все и так знают. Иногда это раздражает, но в последнее время мне этого не хватало."
  
         l "То есть ты вернулась к знакомым лицам и сплетням?"
 
-        "    Джулия" "Именно. Причем сплетни здесь намного быстрее почты."
+        "Джулия" "Именно. Причем сплетни здесь намного быстрее почты."
 
         "Она улыбается, но ненадолго задерживает взгляд на стакане."
 
-        "    Джулия" "Моя мама тоже была отсюда. Она почти всю жизнь проработала в администрации, а потом стала мэром."
-        "    Джулия" "Так что я здесь знала буквально каждого. В детстве иногда казалось, что у меня вообще нет личной жизни."
-        "    Джулия" "Стоило что-нибудь натворить, как мама узнавала об этом раньше, чем я успевала вернуться домой."
+        "Джулия" "Моя мама тоже была отсюда. Она почти всю жизнь проработала в администрации, а потом стала мэром."
+        "Джулия" "Так что я здесь знала буквально каждого. В детстве иногда казалось, что у меня вообще нет личной жизни."
+        "Джулия" "Стоило что-нибудь натворить, как мама узнавала об этом раньше, чем я успевала вернуться домой."
     
         l "Удобно. Даже ругаться с родителями не нужно, они уже все знают."
      
-        "    Джулия" "Не то слово."
+        "Джулия" "Не то слово."
 
         scene jullor_hell2 with fade
 
-        "    Джулия" "Мама умерла не так давно. После этого я и решила вернуться."
+        "Джулия" "Мама умерла не так давно. После этого я и решила вернуться."
 
         "Она произносит это спокойно, но улыбка с ее лица постепенно исчезает."
 
@@ -15398,143 +15423,143 @@ label start:
         else:
             l "Сочувствую. Потерять маму — это ужасно."
 
-        "    Джулия" "Спасибо."
-        "    Джулия" "Отец остался в Сиэтле. Он не захотел возвращаться сюда после ее смерти."
-        "    Джулия" "Он всегда говорил, что этот город проклят."
+        "Джулия" "Спасибо."
+        "Джулия" "Отец остался в Сиэтле. Он не захотел возвращаться сюда после ее смерти."
+        "Джулия" "Он всегда говорил, что этот город проклят."
  
         l "Проклят?"
        
-        "    Джулия" "Да. Звучит глупо, знаю."
-        "    Джулия" "Но у Мемори Стоун довольно странная история. Мама рассказывала ее мне с детства."
-        "    Джулия" "Правда, каждый раз немного по-разному."
+        "Джулия" "Да. Звучит глупо, знаю."
+        "Джулия" "Но у Мемори Стоун довольно странная история. Мама рассказывала ее мне с детства."
+        "Джулия" "Правда, каждый раз немного по-разному."
      
         l "Ну теперь ты обязана рассказать."
 
         "Джулия поворачивается ко мне. На этот раз она выглядит серьезнее."
 
-        "    Джулия" "Ладно. Только не смейся. Здесь есть одна легенда, которую местные знают с детства."
+        "Джулия" "Ладно. Только не смейся. Здесь есть одна легенда, которую местные знают с детства."
 
         # КАТ-СЦЕНА: legent1 — Рисованная иллюстрация в стиле старой мрачной книжной гравюры. Конец XIX века. Небольшое поселение среди высоких хвойных деревьев, деревянные дома, лесопилка у реки, дым из труб. На дальнем плане темный склон горы. Сырой осенний день, приглушенные коричневые, серые и зеленые оттенки.
 
         scene legent1 with fade
 
-        "    Джулия" "Сто лет назад, задолго до Мемори Стоун, здесь было другое поселение."
-        "    Джулия" "Называлось Сидар-Флэтс."
+        "Джулия" "Сто лет назад, задолго до Мемори Стоун, здесь было другое поселение."
+        "Джулия" "Называлось Сидар-Флэтс."
 
-        "    Джулия" "Лесопилка, несколько десятков домов, маленький магазин, почтовое отделение."
-        "    Джулия" "Большинство жителей работали на лесозаготовительной компании."
+        "Джулия" "Лесопилка, несколько десятков домов, маленький магазин, почтовое отделение."
+        "Джулия" "Большинство жителей работали на лесозаготовительной компании."
 
-        "    Джулия" "Оно даже не считалось городом. Земля принадлежала компании, дома тоже. Люди просто жили там, работали и растили детей."
+        "Джулия" "Оно даже не считалось городом. Земля принадлежала компании, дома тоже. Люди просто жили там, работали и растили детей."
         scene legent2 with fade
         #пожар
-        "    Джулия" "А потом, в конце октября 1896 года, там случился пожар."
+        "Джулия" "А потом, в конце октября 1896 года, там случился пожар."
 
-        "    Джулия" "По официальной версии, загорелась лесопилка. Огонь быстро перекинулся на дома. Большая часть поселения выгорела за одну ночь."
-        "    Джулия" "Но местные рассказывали другое. В тот вечер управляющий компании собрал рабочих и их семьи в большом здании."
-        "    Джулия" "Там, где сейчас стоит церковь."
+        "Джулия" "По официальной версии, загорелась лесопилка. Огонь быстро перекинулся на дома. Большая часть поселения выгорела за одну ночь."
+        "Джулия" "Но местные рассказывали другое. В тот вечер управляющий компании собрал рабочих и их семьи в большом здании."
+        "Джулия" "Там, где сейчас стоит церковь."
         scene legent3 with fade
         #люди в панике
-        "    Джулия" "Пообещал выдать задержанные деньги и решить вопрос с увольнениями."
-        "    Джулия" "Говорят, когда все разгорелось, двери здания оказались заперты."
+        "Джулия" "Пообещал выдать задержанные деньги и решить вопрос с увольнениями."
+        "Джулия" "Говорят, когда все разгорелось, двери здания оказались заперты."
         scene legent4 with fade
         # КАТ-СЦЕНА: legent3 — Рисованная иллюстрация. Горящее деревянное поселение в ночи. Черные силуэты людей на фоне огня, густой дым закрывает небо. Не показывать подробности гибели людей, акцент на масштабе пожара и невозможности выбраться.
 
-        "    Джулия" "Никто толком не знает, сколько человек погибло."
-        "    Джулия" "Одни говорили о тридцати, другие — о пятидесяти. Тела многих так и не нашли."
+        "Джулия" "Никто толком не знает, сколько человек погибло."
+        "Джулия" "Одни говорили о тридцати, другие — о пятидесяти. Тела многих так и не нашли."
 
-        "    Джулия" "Когда приехали люди из соседних поселений, от Сидар-Флэтс почти ничего не осталось."
+        "Джулия" "Когда приехали люди из соседних поселений, от Сидар-Флэтс почти ничего не осталось."
 
-        "    Джулия" "А самое странное обнаружили уже после пожара."
+        "Джулия" "А самое странное обнаружили уже после пожара."
 
         scene jullor_hell with fade
 
         l "Что именно?"
-        "    Джулия" "Камень."
-        "    Джулия" "Посреди главной улицы стояла огромная черная каменная плита. Никто не помнил, чтобы она там была раньше."
+        "Джулия" "Камень."
+        "Джулия" "Посреди главной улицы стояла огромная черная каменная плита. Никто не помнил, чтобы она там была раньше."
 
         l "Ее просто не заметили раньше?"
     
-        "    Джулия" "Возможно. Но по легенде, камень появился только после пожара."
-        "    Джулия" "На нем были вырезаны какие-то линии."
-        "    Джулия" "Сначала решили, что это имена погибших. Только разобрать их никто не мог."
+        "Джулия" "Возможно. Но по легенде, камень появился только после пожара."
+        "Джулия" "На нем были вырезаны какие-то линии."
+        "Джулия" "Сначала решили, что это имена погибших. Только разобрать их никто не мог."
      
         l "И что, люди решили оставить его посреди улицы?"
       
-        "    Джулия" "Не совсем. Слушай."
+        "Джулия" "Не совсем. Слушай."
 
 
         # КАТ-СЦЕНА: legent4 — Рисованная иллюстрация. Уцелевшие жители стоят вокруг высокой черной каменной плиты среди выгоревших руин. На земле лежат небольшие камни, цветы, детская игрушка. На поверхности большой плиты видны неглубокие символы, похожие на стертые буквы. Серое дождливое небо.
 
         scene legent5 with fade
 
-        "    Джулия" "Выжившие начали приносить к камню маленькие камешки. По одному за каждого человека, которого не удалось найти."
+        "Джулия" "Выжившие начали приносить к камню маленькие камешки. По одному за каждого человека, которого не удалось найти."
 
-        "    Джулия" "Люди вырезали имена, а после дождя на следующий день поверхность снова становилась гладкой."
+        "Джулия" "Люди вырезали имена, а после дождя на следующий день поверхность снова становилась гладкой."
 
-        "    Джулия" "Тогда они перестали пытаться. Просто оставляли у основания по камню за каждого пропавшего."
+        "Джулия" "Тогда они перестали пытаться. Просто оставляли у основания по камню за каждого пропавшего."
 
         scene jullor_hell with fade
 
         l "Погоди. А что стало с теми, кто выжил?"
      
-        "    Джулия" "Многие уехали. Некоторые остались и построили новые дома прямо на месте старого поселения."
-        "    Джулия" "Через несколько лет компания продала землю, а в документах Сидар-Флэтс вообще перестало значиться как поселение."
+        "Джулия" "Многие уехали. Некоторые остались и построили новые дома прямо на месте старого поселения."
+        "Джулия" "Через несколько лет компания продала землю, а в документах Сидар-Флэтс вообще перестало значиться как поселение."
     
         l "В смысле перестало?"
       
-        "    Джулия" "Его убрали с карт."
-        "    Джулия" "Компания утверждала, что там никогда не было постоянного населения. Просто временный рабочий лагерь."
-        "    Джулия" "Представляешь?"
-        "    Джулия" "Люди жили там годами, у них были семьи, дети, дома. А потом на бумаге оказалось, что их будто никогда и не существовало."
+        "Джулия" "Его убрали с карт."
+        "Джулия" "Компания утверждала, что там никогда не было постоянного населения. Просто временный рабочий лагерь."
+        "Джулия" "Представляешь?"
+        "Джулия" "Люди жили там годами, у них были семьи, дети, дома. А потом на бумаге оказалось, что их будто никогда и не существовало."
    
         l "И никто не стал разбираться?"
        
-        "    Джулия" "Кто-то пытался. Но компания была влиятельная, а у многих из тех, кто мог что-то доказать, уже не осталось ни документов, ни родственников."
+        "Джулия" "Кто-то пытался. Но компания была влиятельная, а у многих из тех, кто мог что-то доказать, уже не осталось ни документов, ни родственников."
 
         scene legent6 with fade
         # КАТ-СЦЕНА: legent5 — Рисованная иллюстрация. Старая карта округа на столе, название Cedar Flats перечеркнуто чернилами. Рядом лежит обгоревший лист с неразборчивыми именами. На заднем плане виден силуэт мужчины, который закрывает старую папку.
 
-        "    Джулия" "Говорят, карты переписывали несколько раз."
-        "    Джулия" "Сначала исчезло название поселения, потом и сама дорога к нему. Остались только лесные участки и какие-то безымянные просеки."
+        "Джулия" "Говорят, карты переписывали несколько раз."
+        "Джулия" "Сначала исчезло название поселения, потом и сама дорога к нему. Остались только лесные участки и какие-то безымянные просеки."
 
-        "    Джулия" "Но на некоторых старых картах можно найти это место, если знать, где искать."
+        "Джулия" "Но на некоторых старых картах можно найти это место, если знать, где искать."
 
         # КАТ-СЦЕНА: legent6 — Рисованная иллюстрация. Современный вид Мемори Стоун с высоты холма, но с наложением старого поселения: под современными дорогами и домами проступают очертания сгоревших деревянных строений. В центре — та самая черная каменная плита. Осенний туман, темные хвойные деревья.
 
         scene legent7 with fade
 
-        "    Джулия" "А потом вокруг того камня вырос новый город."
-        "    Джулия" "Люди постепенно вернулись, построили улицы, дома, магазин."
-        "    Джулия" "Так и появилось название Мемори Стоун."
+        "Джулия" "А потом вокруг того камня вырос новый город."
+        "Джулия" "Люди постепенно вернулись, построили улицы, дома, магазин."
+        "Джулия" "Так и появилось название Мемори Стоун."
 
-        "    Джулия" "Поэтому старики и говорят, что мы живем на костях и пепле."
+        "Джулия" "Поэтому старики и говорят, что мы живем на костях и пепле."
 
 
         scene jullor_hell with fade
 
         l "А камень до сих пор там?"
-        "    Джулия" "Да. За церквью в центре."
-        "    Джулия" "Его не стали трогать, когда строили новые дома."
-        "    Джулия" "Мама иногда водила меня туда, когда я была маленькой."
+        "Джулия" "Да. За церквью в центре."
+        "Джулия" "Его не стали трогать, когда строили новые дома."
+        "Джулия" "Мама иногда водила меня туда, когда я была маленькой."
       
         l "И что, он правда выглядит так, будто на нем что-то написано?"
        
-        "    Джулия" "В дождь на поверхности проступают какие-то линии. Очень похожие на буквы. Но стоит камню высохнуть, и ничего не остается."
-        "    Джулия" "Мама говорила, что это просто трещины и вода."
-        "    Джулия" "А отец даже смотреть в его сторону не хотел."
+        "Джулия" "В дождь на поверхности проступают какие-то линии. Очень похожие на буквы. Но стоит камню высохнуть, и ничего не остается."
+        "Джулия" "Мама говорила, что это просто трещины и вода."
+        "Джулия" "А отец даже смотреть в его сторону не хотел."
     
         l "Почему?"
       
-        "    Джулия" "Потому что он считал, что это не памятник погибшим."
-        "    Джулия" "Он говорил, что это крышка."
+        "Джулия" "Потому что он считал, что это не памятник погибшим."
+        "Джулия" "Он говорил, что это крышка."
     
         l "Крышка?"
       
-        "    Джулия" "Как будто камень закрывает что-то под землей."
+        "Джулия" "Как будто камень закрывает что-то под землей."
 
         "Джулия делает небольшой глоток и на секунду замолкает."
 
-        "    Джулия" "Есть еще одна часть легенды. Самая неприятная."
+        "Джулия" "Есть еще одна часть легенды. Самая неприятная."
     
         l "Давай. После крышки меня уже сложно чем-то удивить."
 
@@ -15542,21 +15567,21 @@ label start:
 
         scene legent8 with fade
 
-        "    Джулия" "В ночь пожара, говорят, колокол на лесопилке звонил до самого утра. Хотя сама вышка рухнула еще в первые часы."
+        "Джулия" "В ночь пожара, говорят, колокол на лесопилке звонил до самого утра. Хотя сама вышка рухнула еще в первые часы."
 
-        "    Джулия" "После этого колокол иногда слышали под землей. Особенно в конце октября, когда стоит туман и идет дождь."
+        "Джулия" "После этого колокол иногда слышали под землей. Особенно в конце октября, когда стоит туман и идет дождь."
 
-        "    Джулия" "Старики говорили: если услышишь его и кто-то позовет тебя по имени, не отвечай."
+        "Джулия" "Старики говорили: если услышишь его и кто-то позовет тебя по имени, не отвечай."
 
-        "    Джулия" "Потому что мертвые пытаются перекличкой собрать тех, кого не успели забрать в ту ночь."
+        "Джулия" "Потому что мертвые пытаются перекличкой собрать тех, кого не успели забрать в ту ночь."
 
         scene jullor_hell with fade
 
         l "Звучит как отличная причина переехать."
    
-        "    Джулия" "Вот поэтому отец и не вернулся."
-        "    Джулия" "Он говорит, что мама слишком долго пыталась спасти город, который давно должен был остаться в прошлом."
-        "    Джулия" "И за это поплатилась."
+        "Джулия" "Вот поэтому отец и не вернулся."
+        "Джулия" "Он говорит, что мама слишком долго пыталась спасти город, который давно должен был остаться в прошлом."
+        "Джулия" "И за это поплатилась."
 
         "Она отводит взгляд к окну. На стекле отражаются огни гостиной."
         scene hell_house_living with fade
@@ -15566,8 +15591,8 @@ label start:
                 $ evil -= 1
 
                 show ulia_hell2 at size, right with dissolve1
-                "    Джулия" "Иногда. Особенно когда поздно возвращаюсь домой."
-                "    Джулия" "Но я не могу всю жизнь бояться места, где выросла."
+                "Джулия" "Иногда. Особенно когда поздно возвращаюсь домой."
+                "Джулия" "Но я не могу всю жизнь бояться места, где выросла."
                 hide ulia_hell2 with dissolve1
 
             "Похоже на страшилку для туристов.":
@@ -15575,9 +15600,9 @@ label start:
                 $ evil += 1
 
                 show ulia_hell2 at size, right with dissolve1
-                "    Джулия" "Возможно. Хотя туристов у нас и без того немного."
-                "    Джулия" "Мама всегда говорила, что у каждой легенды есть какая-то причина."
-                "    Джулия" "Даже если половину деталей люди придумали."
+                "Джулия" "Возможно. Хотя туристов у нас и без того немного."
+                "Джулия" "Мама всегда говорила, что у каждой легенды есть какая-то причина."
+                "Джулия" "Даже если половину деталей люди придумали."
                 hide ulia_hell2 with dissolve1
 
             "А твоя мама верила в эту историю?":
@@ -15585,22 +15610,22 @@ label start:
                 $ evil -= 1
 
                 show ulia_hell2 at size, right with dissolve1
-                "    Джулия" "Не знаю. Она никогда не говорила прямо."
-                "    Джулия" "Но она много лет собирала старые документы о поселении. Хотела восстановить имена погибших и вернуть их в городскую историю."
-                "    Джулия" "Говорила, что нельзя позволять людям исчезать дважды."
+                "Джулия" "Не знаю. Она никогда не говорила прямо."
+                "Джулия" "Но она много лет собирала старые документы о поселении. Хотела восстановить имена погибших и вернуть их в городскую историю."
+                "Джулия" "Говорила, что нельзя позволять людям исчезать дважды."
                 hide ulia_hell2 with dissolve1
                 show l_dracula2 at size, left with dissolve1
                 l "И что стало с ее исследованиями?"
                 hide l_dracula2 with dissolve1
                 show ulia_hell at size, right with dissolve1
-                "    Джулия" "Остались в родительском доме. Я пока не решилась все это разбирать."
+                "Джулия" "Остались в родительском доме. Я пока не решилась все это разбирать."
                 hide ulia_hell with dissolve1
 
         "Джулия немного улыбается, но теперь в ее улыбке гораздо меньше прежней легкости."
 
         show ulia_hell5 at size, right with dissolve1
-        "    Джулия" "Не хочу, чтобы ты подумала, будто я живу в каком-то проклятом лесу среди призраков."
-        "    Джулия" "У нас все-таки есть водопровод, электричество и вполне приличная пиццерия."
+        "Джулия" "Не хочу, чтобы ты подумала, будто я живу в каком-то проклятом лесу среди призраков."
+        "Джулия" "У нас все-таки есть водопровод, электричество и вполне приличная пиццерия."
         hide ulia_hell5 with dissolve1
 
         show l_dracula5 at size, left with dissolve1
@@ -15616,7 +15641,7 @@ label start:
         hide l_dracula1 with dissolve1
 
         show ulia_hell2 at size, right with dissolve1
-        "    Джулия" "Несколько недель назад. Он все такой же."
+        "Джулия" "Несколько недель назад. Он все такой же."
         hide ulia_hell2 with dissolve1
 
         show l_dracula2 at size, left with dissolve1
@@ -15624,8 +15649,8 @@ label start:
         hide l_dracula2 with dissolve1
 
         show ulia_hell5 at size, right with dissolve1
-        "    Джулия" "Нет, Лоран. Не слышала."
-        "    Джулия" "И не собираюсь специально проверять."
+        "Джулия" "Нет, Лоран. Не слышала."
+        "Джулия" "И не собираюсь специально проверять."
         hide ulia_hell5 with dissolve1 
 
         if hell_drink == "punch":
@@ -16700,8 +16725,8 @@ label start:
 
         "Джулия приоткрывает один глаз."
         show ulia_hell5 at size, right with dissolve1
-        "    Джулия" "Не-е-е..."
-        "    Джулия" "Просто... немного кружится голова."
+        "Джулия" "Не-е-е..."
+        "Джулия" "Просто... немного кружится голова."
         hide ulia_hell5 with dissolve1
         show l_dracula2 at size, left with dissolve1
         l "Тебя сейчас вырвет?"
@@ -16709,7 +16734,7 @@ label start:
 
         "Она задумывается."
         show ulia_hell5 at size, right with dissolve1
-        "    Джулия" "Не знаю..."
+        "Джулия" "Не знаю..."
         hide ulia_hell5 with dissolve1
 
         "Я вздыхаю и отодвигаю со столика пустые стаканы."
@@ -16718,24 +16743,24 @@ label start:
         hide l_dracula1 with dissolve1
 
         show ulia_hell5 at size, right with dissolve1
-        "    Джулия" "Сейчас..."
+        "Джулия" "Сейчас..."
         hide ulia_hell5 with dissolve1
         show l_dracula3 at size, left with dissolve1
         l "Джулия."
         hide l_dracula3 with dissolve1
         show ulia_hell at size, right with dissolve1
-        "    Джулия" "Щас-щас. Я чуть-чуть только..."
+        "Джулия" "Щас-щас. Я чуть-чуть только..."
         hide ulia_hell with dissolve1
 
         "Она закрывает глаза и устраивается поудобнее."
         show ulia_hell5 at size, right with dissolve1
-        "    Джулия" "Следующий вопрос..."
+        "Джулия" "Следующий вопрос..."
         hide ulia_hell5 with dissolve1
         show l_dracula6 at size, left with dissolve1
         l "Никакого следующего вопроса."
         hide l_dracula6 with dissolve1
         show ulia_hell at size, right with dissolve1
-        "    Джулия" "Лоран?"
+        "Джулия" "Лоран?"
         hide ulia_hell with dissolve1
         show l_dracula1 at size, left with dissolve1
         l "Что?"
@@ -16744,12 +16769,12 @@ label start:
         if kamer == 7:
             "Джулия приоткрывает глаза и поворачивает ко мне голову."
             show ulia_hell5 at size, right with dissolve1
-            "    Джулия" "Тебе..."
+            "Джулия" "Тебе..."
             hide ulia_hell5 with dissolve1
 
             pause 0.5
             show ulia_hell5 at size, right with dissolve1
-            "    Джулия" "Тебе нравится Кэ-э-эмерон?"
+            "Джулия" "Тебе нравится Кэ-э-эмерон?"
             hide ulia_hell5 with dissolve1
 
             "Я замираю."
@@ -16761,7 +16786,7 @@ label start:
             hide l_dracula10 with dissolve1
 
             show ulia_hell5 at size, right with dissolve1
-            "    Джулия" "Я так и зна-а-ала..."
+            "Джулия" "Я так и зна-а-ала..."
             hide ulia_hell5 with dissolve1
 
             show l_dracula3 at size, left with dissolve1
@@ -16781,18 +16806,18 @@ label start:
         else:
             "Джулия приоткрывает глаза и поворачивает ко мне голову."
             show ulia_hell5 at size, right with dissolve1
-            "    Джулия" "Лоран..."
+            "Джулия" "Лоран..."
             hide ulia_hell5 with dissolve1
             pause 0.5
             show ulia_hell5 at size, right with dissolve1
-            "    Джулия" "Ты будешь мое-е-ей подружкой?"
+            "Джулия" "Ты будешь мое-е-ей подружкой?"
             hide ulia_hell5 with dissolve1
             "Я замираю."
             show l_dracula10 at size, left with dissolve1
             l "Сейчас не лучшее время для этого вопроса."
             hide l_dracula10 with dissolve1
             show ulia_hell5 at size, right with dissolve1
-            "    Джулия" "Ну, я о-о-очень хочу."
+            "Джулия" "Ну, я о-о-очень хочу."
             hide ulia_hell5 with dissolve1
             show l_dracula5 at size, left with dissolve1
             l "Тогда поговорим, когда ты будешь в состоянии открыть оба глаза."
@@ -16840,7 +16865,7 @@ label start:
         kparty "Джулия. Вставай."
         hide k_hell2 with dissolve1
         show ulia_hell2 at size, right with dissolve1
-        "    Джулия" "Не хочу-у-у-у..."
+        "Джулия" "Не хочу-у-у-у..."
         hide ulia_hell2 with dissolve1
 
         show k_hell5 at size, right with dissolve1
@@ -16862,14 +16887,14 @@ label start:
         "Добравшись до машины, он открывает заднюю дверь и осторожно усаживает ее на сиденье."
 
         show ulia_hell_5 at size, right with dissolve1
-        "    Джулия" "Лоран..."
+        "Джулия" "Лоран..."
         hide ulia_hell_5 with dissolve1
 
         show l_dracula1 at size, left with dissolve1
         l "Что еще?"
         hide l_dracula1 with dissolve1
         show ulia_hell_5 at size, right with dissolve1
-        "    Джулия" "Не забудь..."
+        "Джулия" "Не забудь..."
         hide ulia_hell_5 with dissolve1
         show l_dracula7 at size, left with dissolve1
         l "Что?"
@@ -16877,9 +16902,9 @@ label start:
 
         show ulia_hell_5 at size, right with dissolve1
         if kamer == 7:
-            "    Джулия" "Кэмерона..."
+            "Джулия" "Кэмерона..."
         else:
-            "    Джулия" "Дать мне свой номер телефона."
+            "Джулия" "Дать мне свой номер телефона."
         hide ulia_hell_5 with dissolve1
 
         "Я прикрываю глаза."
@@ -16920,7 +16945,7 @@ label start:
             hide l_dracula7 with dissolve1
             "Я открываю машину задней двери, нахожу в кармане девушки ключ и забираю его."
             show ulia_hell_ at size, right with dissolve1
-            "    Джулия" "Эй! А ну прочь, у меня дружбан ДЕТЕКТИВ!"
+            "Джулия" "Эй! А ну прочь, у меня дружбан ДЕТЕКТИВ!"
             hide ulia_hell_ with dissolve1
             "Я лишь хмыкаю и убегаю к ее машине."
             "Быстро забираю свои вещи и вернувшись, сую ключи обратно в ее карман."
@@ -16940,7 +16965,7 @@ label start:
         "Она морщится, открывает глаза и несколько секунд просто смотрит на меня."
 
         show ulia_hell_ at size, right with dissolve1
-        "    Джулия" "Мы уже дома?"
+        "Джулия" "Мы уже дома?"
         hide ulia_hell_ with dissolve1
 
         "Кэмерон выходит первым и открывает заднюю дверь. Джулия выбирается наружу, поправляя платье и волосы."
@@ -16950,7 +16975,7 @@ label start:
         "Не успеваю даже пожелать ей спокойной ночи, как она оборачивается ко мне и крепко обнимает."
 
         show ulia_hell_5 at size, right with dissolve1
-        "    Джулия" "Лоран! Я тебя люблю-ю-ю-ю!.."
+        "Джулия" "Лоран! Я тебя люблю-ю-ю-ю!.."
         hide ulia_hell_5 with dissolve1
 
         "Я неловко хлопаю ее по спине."
@@ -16962,8 +16987,8 @@ label start:
         "Джулия отстраняется, берет меня за плечи и внимательно смотрит в лицо."
 
         show ulia_hell_5 at size, right with dissolve1
-        "    Джулия" "Нет, ты послушай."
-        "    Джулия" "Ты мне очень нравишься. Ты классная. И я очень рада, что мы познакомились."
+        "Джулия" "Нет, ты послушай."
+        "Джулия" "Ты мне очень нравишься. Ты классная. И я очень рада, что мы познакомились."
         hide ulia_hell_5 with dissolve1
 
         "Я на секунду теряюсь, не зная, что ответить."
@@ -16976,7 +17001,7 @@ label start:
             "Она вдруг переводит взгляд на Кэмерона."
 
             show ulia_hell_ at size, right with dissolve1
-            "    Джулия" "А ты!"
+            "Джулия" "А ты!"
             hide ulia_hell_ with dissolve1
 
             show k_hell7 at size, right with dissolve1
@@ -16984,8 +17009,8 @@ label start:
             hide k_hell7 with dissolve1
 
             show ulia_hell_ at size, right with dissolve1
-            "    Джулия" "Да, ты!"
-            "    Джулия" "Не дай бог ты ее обидишь, тварь."
+            "Джулия" "Да, ты!"
+            "Джулия" "Не дай бог ты ее обидишь, тварь."
             hide ulia_hell_ with dissolve1
 
             "Я закрываю глаза."
@@ -16997,12 +17022,12 @@ label start:
             hide k_hell5 with dissolve1
 
             show ulia_hell_5 at size, right with dissolve1
-            "    Джулия" "Вот и хорошо."
+            "Джулия" "Вот и хорошо."
             hide ulia_hell_5 with dissolve1
         else:
             "Она вдруг переводит взгляд на Кэмерона."
             show ulia_hell_5 at size, right with dissolve1
-            "    Джулия" "А ты! Спасибо, что помог мне добраться до дома."
+            "Джулия" "А ты! Спасибо, что помог мне добраться до дома."
             hide ulia_hell_5 with dissolve1
             show k_hell1 at size, right with dissolve1
             kparty "Не за что. Отдыхай."
@@ -17010,7 +17035,7 @@ label start:
 
         "Она удовлетворенно кивает. Затем снова поворачивается ко мне и берет за руки."
         show ulia_hell_5 at size, right with dissolve1
-        "    Джулия" "И ты запомни одну вещь."
+        "Джулия" "И ты запомни одну вещь."
         hide ulia_hell_5 with dissolve1
 
         show l_dracula1 at size, left with dissolve1
@@ -17018,7 +17043,7 @@ label start:
         hide l_dracula1 with dissolve1
 
         show ulia_hell_ at size, right with dissolve1
-        "    Джулия" "Если что, вдруг... Мой дом — твой дом. Поняла?"
+        "Джулия" "Если что, вдруг... Мой дом — твой дом. Поняла?"
         hide ulia_hell_ with dissolve1
 
         "Я несколько раз моргаю."
@@ -17028,8 +17053,8 @@ label start:
         hide l_dracula5 with dissolve1
 
         show ulia_hell_5 at size, right with dissolve1
-        "    Джулия" "Нет, ты не поняла."
-        "    Джулия" "Хочешь — приезжай, хочешь — оставайся ночевать. Можешь вообще жить здесь."
+        "Джулия" "Нет, ты не поняла."
+        "Джулия" "Хочешь — приезжай, хочешь — оставайся ночевать. Можешь вообще жить здесь."
         hide ulia_hell_5 with dissolve1
 
         "Я успеваю только улыбнуться, когда Джулия вдруг..."
@@ -17049,7 +17074,7 @@ label start:
         hide k_hell7 with dissolve1
 
         show ulia_hell_5 at size, right with dissolve1
-        "    Джулия" "Все! Пока-пока, солнышки!"
+        "Джулия" "Все! Пока-пока, солнышки!"
         hide ulia_hell_5 with dissolve1
 
         "Она машет нам обеими руками и, слегка покачиваясь, направляется к дому."
@@ -19532,7 +19557,7 @@ label start:
                     "Я беру телефонную трубку."
 
                     show uliajail_1 at size, right with dissolve1
-                    "    Джулия" "Привет, Лоран."
+                    "Джулия" "Привет, Лоран."
                     hide uliajail_1 with dissolve1
 
                     show l_jailp1 at size, left with dissolve1
@@ -19540,48 +19565,48 @@ label start:
                     hide l_jailp1 with dissolve1
 
                     show uliajail_3 at size, right with dissolve1
-                    "    Джулия" "Не смей."
-                    "    Джулия" "Даже не смей вести себя так, будто мы просто встретились за чашкой кофе."
+                    "Джулия" "Не смей."
+                    "Джулия" "Даже не смей вести себя так, будто мы просто встретились за чашкой кофе."
                     hide uliajail_3 with dissolve1
 
                     "Она опускает глаза."
                     "Несколько секунд молчит, собираясь с мыслями."
 
                     show uliajail_2 at size, right with dissolve1
-                    "    Джулия" "Я пять лет не решалась прийти сюда."
-                    "    Джулия" "Сначала мне казалось, что я просто убью тебя, если увижу."
-                    "    Джулия" "Потом я решила, что мне больше нечего у тебя спрашивать."
-                    "    Джулия" "Но, видимо, ошиблась."
+                    "Джулия" "Я пять лет не решалась прийти сюда."
+                    "Джулия" "Сначала мне казалось, что я просто убью тебя, если увижу."
+                    "Джулия" "Потом я решила, что мне больше нечего у тебя спрашивать."
+                    "Джулия" "Но, видимо, ошиблась."
                     hide uliajail_2 with dissolve1
 
                     "Я молчу."
 
                     show uliajail_4 at size, right with dissolve1
-                    "    Джулия" "Я читала материалы дела. Ночевала в участке с разрешения Уокер. Пыталась собрать ту ночь по кускам."
-                    "    Джулия" "Я знаю, что его нашли рядом с тобой."
-                    "    Джулия" "Знаю, что ты пыталась остановить кровь."
-                    "    Джулия" "Но я так и не поняла, что произошло между вами."
+                    "Джулия" "Я читала материалы дела. Ночевала в участке с разрешения Уокер. Пыталась собрать ту ночь по кускам."
+                    "Джулия" "Я знаю, что его нашли рядом с тобой."
+                    "Джулия" "Знаю, что ты пыталась остановить кровь."
+                    "Джулия" "Но я так и не поняла, что произошло между вами."
                     hide uliajail_4 with dissolve1
 
                     "Джулия сжимает телефонную трубку."
 
                     show uliajail_1 at size, right with dissolve1
-                    "    Джулия" "Я помню тот вечер. Помню, как мы смеялись, как ты уехала с ним."
-                    "    Джулия" "Я ведь попросила его не обижать тебя."
+                    "Джулия" "Я помню тот вечер. Помню, как мы смеялись, как ты уехала с ним."
+                    "Джулия" "Я ведь попросила его не обижать тебя."
                     hide uliajail_1 with dissolve1
 
                     "Она горько усмехается."
 
                     show uliajail_2 at size, right with dissolve1
-                    "    Джулия" "Мне было даже грустно, что мы с тобой так не сблизились..."
+                    "Джулия" "Мне было даже грустно, что мы с тобой так не сблизились..."
                     hide uliajail_2 with dissolve1
 
                     "Она замолкает."
                     "На этот раз надолго."
 
                     show uliajail_3 at size, right with dissolve1
-                    "    Джулия" "Почему, Лоран?"
-                    "    Джулия" "Что, блять, между вами случилось?"
+                    "Джулия" "Почему, Лоран?"
+                    "Джулия" "Что, блять, между вами случилось?"
                     hide uliajail_3 with dissolve1
 
                     "Я опускаю глаза и медленно кладу трубку."
@@ -19685,7 +19710,7 @@ label start:
                     hide baby2 with dissolve1
 
                     show julia_older1 at size, right with dissolve1
-                    "    Джулия" "Тетя Лоран, я рассказывала о ней."
+                    "Джулия" "Тетя Лоран, я рассказывала о ней."
                     hide julia_older1 with dissolve1
 
                     show baby5 at size, right with dissolve1
@@ -19693,7 +19718,7 @@ label start:
                     hide baby5 with dissolve1
 
                     show julia_older2 at size, right with dissolve1
-                    "    Джулия" "Да..."
+                    "Джулия" "Да..."
                     hide julia_older2 with dissolve1
 
                     "Девочка переводит взгляд с фотографии на мать."
@@ -19703,7 +19728,7 @@ label start:
 
                     "Джулия ненадолго задумывается."
                     show julia_older2 at size, right with dissolve1
-                    "    Джулия" "Нет. То есть... мы могли бы ими стать."
+                    "Джулия" "Нет. То есть... мы могли бы ими стать."
                     hide julia_older2 with dissolve1
 
                     show baby2 at size, right with dissolve1
@@ -19711,7 +19736,7 @@ label start:
                     hide baby2 with dissolve1
 
                     show julia_older4 at size, right with dissolve1
-                    "    Джулия" "Думали, что у нас будет еще время..."
+                    "Джулия" "Думали, что у нас будет еще время..."
                     hide julia_older4 with dissolve1
 
                     "Она поправляет край букета."
@@ -19722,13 +19747,13 @@ label start:
                     hide baby4 with dissolve1
 
                     show julia_older4 at size, right with dissolve1
-                    "    Джулия" "Очень."
+                    "Джулия" "Очень."
                     hide julia_older4 with dissolve1
 
                     "Некоторое время они стоят молча."
 
                     show julia_older1 at size, right with dissolve1
-                    "    Джулия" "Ладно. Дай мне немного времени, и поедем дальше."
+                    "Джулия" "Ладно. Дай мне немного времени, и поедем дальше."
                     hide julia_older1 with dissolve1
 
                     show baby2 at size, right with dissolve1
@@ -19736,7 +19761,7 @@ label start:
                     hide baby2 with dissolve1
 
                     show julia_older5 at size, right with dissolve1
-                    "    Джулия" "Конечно."
+                    "Джулия" "Конечно."
                     hide julia_older5 with dissolve1
 
 
@@ -19760,7 +19785,7 @@ label start:
 
                     "Она несколько секунд смотрит на него."
                     show julia_older2 at size, right with dissolve1
-                    "    Джулия" "Кэмерон... Ты изменился."
+                    "Джулия" "Кэмерон... Ты изменился."
                     hide julia_older2 with dissolve1
 
                     show cameron_older5 at size, left with dissolve1
@@ -19768,7 +19793,7 @@ label start:
                     hide cameron_older5 with dissolve1
 
                     show julia_older1 at size, right with dissolve1
-                    "    Джулия" "Не ожидала тебя увидеть."
+                    "Джулия" "Не ожидала тебя увидеть."
                     hide julia_older1 with dissolve1
 
                     show cameron_older1 at size, left with dissolve1
@@ -19778,7 +19803,7 @@ label start:
                     "Мужчина останавливается возле могилы и опускает взгляд на фотографию."
 
                     show julia_older1 at size, right with dissolve1
-                    "    Джулия" "Дайен, это Кэмерон. Мой старый друг."
+                    "Джулия" "Дайен, это Кэмерон. Мой старый друг."
                     hide julia_older1 with dissolve1
 
                     show baby1 at size, right with dissolve1
@@ -19786,7 +19811,7 @@ label start:
                     hide baby1 with dissolve1
 
                     show julia_older2 at size, right with dissolve1
-                    "    Джулия" "Дайен!"
+                    "Джулия" "Дайен!"
                     hide julia_older2 with dissolve1
 
                     show cameron_older5 at size, left with dissolve1
@@ -19801,7 +19826,7 @@ label start:
                     "Дочь Джулии кивает."
 
                     show julia_older1 at size, right with dissolve1
-                    "    Джулия" "Зайка, подожди меня возле машины. Я скоро."
+                    "Джулия" "Зайка, подожди меня возле машины. Я скоро."
                     hide julia_older1 with dissolve1
 
                     show baby1 at size, right with dissolve1
@@ -19814,7 +19839,7 @@ label start:
                     "Джулия провожает ее взглядом, а затем снова поворачивается к Кэмерону."
 
                     show julia_older2 at size, right with dissolve1
-                    "    Джулия" "Давно не виделись."
+                    "Джулия" "Давно не виделись."
                     hide julia_older2 with dissolve1
 
                     show cameron_older1 at size, left with dissolve1
@@ -19822,7 +19847,7 @@ label start:
                     hide cameron_older1 with dissolve1
 
                     show julia_older2 at size, right with dissolve1
-                    "    Джулия" "Года четыре?"
+                    "Джулия" "Года четыре?"
                     hide julia_older2 with dissolve1
 
                     show cameron_older1 at size, left with dissolve1
@@ -19830,7 +19855,7 @@ label start:
                     hide cameron_older1 with dissolve1
 
                     show julia_older2 at size, right with dissolve1
-                    "    Джулия" "Ты все еще приезжаешь."
+                    "Джулия" "Ты все еще приезжаешь."
                     hide julia_older2 with dissolve1
 
                     show cameron_older1 at size, left with dissolve1
@@ -19847,7 +19872,7 @@ label start:
                     hide cameron_older2 with dissolve1
 
                     show julia_older4 at size, right with dissolve1
-                    "    Джулия" "Да... Тяжело, но я справляюсь."
+                    "Джулия" "Да... Тяжело, но я справляюсь."
                     hide julia_older4 with dissolve1
 
                     show cameron_older1 at size, left with dissolve1
@@ -19855,7 +19880,7 @@ label start:
                     hide cameron_older1 with dissolve1
 
                     show julia_older1 at size, right with dissolve1
-                    "    Джулия" "Три в этом году."
+                    "Джулия" "Три в этом году."
                     hide julia_older1 with dissolve1
 
                     show cameron_older1 at size, left with dissolve1
@@ -19863,7 +19888,7 @@ label start:
                     hide cameron_older1 with dissolve1
 
                     show julia_older5 at size, right with dissolve1
-                    "    Джулия" "Только ей не говори. Она очень хочет повзрослеть."
+                    "Джулия" "Только ей не говори. Она очень хочет повзрослеть."
                     hide julia_older5 with dissolve1
 
                     "Кэмерон тихо усмехается."
@@ -19874,7 +19899,7 @@ label start:
                     "Джулия хмыкает."
 
                     show julia_older2 at size, right with dissolve1
-                    "    Джулия" "А ты?"
+                    "Джулия" "А ты?"
                     hide julia_older2 with dissolve1
 
                     show cameron_older1 at size, left with dissolve1
@@ -19882,7 +19907,7 @@ label start:
                     hide cameron_older1 with dissolve1
 
                     show julia_older2 at size, right with dissolve1
-                    "    Джулия" "Так и не женился?"
+                    "Джулия" "Так и не женился?"
                     hide julia_older2 with dissolve1
 
                     show cameron_older1 at size, left with dissolve1
@@ -19894,7 +19919,7 @@ label start:
                     hide cameron_older4 with dissolve1
 
                     show julia_older2 at size, right with dissolve1
-                    "    Джулия" "Часто думаешь о ней?"
+                    "Джулия" "Часто думаешь о ней?"
                     hide julia_older2 with dissolve1
 
                     show cameron_older4 at size, left with dissolve1
@@ -19916,7 +19941,7 @@ label start:
 
                     "Джулия кивает."
                     show julia_older4 at size, right with dissolve1
-                    "    Джулия" "Вы так и не нашли его."
+                    "Джулия" "Вы так и не нашли его."
                     hide julia_older4 with dissolve1
 
                     show cameron_older4 at size, left with dissolve1
@@ -19927,7 +19952,7 @@ label start:
                     "Достает оттуда тонкую записную книжку в потертой обложке."
 
                     show julia_older2 at size, right with dissolve1
-                    "    Джулия" "Что это?"
+                    "Джулия" "Что это?"
                     hide julia_older2 with dissolve1
 
                     show cameron_older1 at size, left with dissolve1
@@ -19937,7 +19962,7 @@ label start:
                     "Она проводит пальцем по обложке."
 
                     show julia_older2 at size, right with dissolve1
-                    "    Джулия" "Зачем ты таскаешь его с собой?"
+                    "Джулия" "Зачем ты таскаешь его с собой?"
                     hide julia_older2 with dissolve1
 
                     show cameron_older1 at size, left with dissolve1
@@ -19948,7 +19973,7 @@ label start:
                     "Он открывает несколько страниц, исписанных от руки."
 
                     show julia_older2 at size, right with dissolve1
-                    "    Джулия" "Удалось выяснить что-то новое?"
+                    "Джулия" "Удалось выяснить что-то новое?"
                     hide julia_older2 with dissolve1
 
                     show cameron_older2 at size, left with dissolve1
@@ -19960,7 +19985,7 @@ label start:
                     "Он перелистывает страницу."
 
                     show julia_older2 at size, right with dissolve1
-                    "    Джулия" "..."
+                    "Джулия" "..."
                     hide julia_older2 with dissolve1
 
                     show cameron_older2 at size, left with dissolve1
@@ -19969,7 +19994,7 @@ label start:
                     hide cameron_older2 with dissolve1
 
                     show julia_older2 at size, right with dissolve1
-                    "    Джулия" "Что это значит?"
+                    "Джулия" "Что это значит?"
                     hide julia_older2 with dissolve1
 
                     show cameron_older2 at size, left with dissolve1
@@ -19978,7 +20003,7 @@ label start:
                     hide cameron_older2 with dissolve1
 
                     show julia_older2 at size, right with dissolve1
-                    "    Джулия" "И ничего не узнал?"
+                    "Джулия" "И ничего не узнал?"
                     hide julia_older2 with dissolve1
 
                     show cameron_older2 at size, left with dissolve1
@@ -19986,13 +20011,13 @@ label start:
                     hide cameron_older2 with dissolve1
 
                     show julia_older2 at size, right with dissolve1
-                    "    Джулия" "Рождение чего?"
+                    "Джулия" "Рождение чего?"
                     hide julia_older2 with dissolve1
 
                     "Кэмерон ничего не отвечает."
 
                     show julia_older4 at size, right with dissolve1
-                    "    Джулия" "Ты не виноват."
+                    "Джулия" "Ты не виноват."
                     hide julia_older4 with dissolve1
 
                     show cameron_older4 at size, left with dissolve1
@@ -20003,7 +20028,7 @@ label start:
                     "Кэмерон опускает взгляд."
 
                     show julia_older4 at size, right with dissolve1
-                    "    Джулия" "Ты не мог знать."
+                    "Джулия" "Ты не мог знать."
                     hide julia_older4 with dissolve1
 
                     show cameron_older4 at size, left with dissolve1
@@ -20011,13 +20036,13 @@ label start:
                     hide cameron_older4 with dissolve1
 
                     show julia_older4 at size, right with dissolve1
-                    "    Джулия" "Кэмерон."
+                    "Джулия" "Кэмерон."
                     hide julia_older4 with dissolve1
 
                     "Он замолкает."
 
                     show julia_older4 at size, right with dissolve1
-                    "    Джулия" "Ты не мог знать, что произойдет."
+                    "Джулия" "Ты не мог знать, что произойдет."
                     hide julia_older4 with dissolve1
 
                     "Кэмерон смотрит на могилу."
@@ -20029,7 +20054,7 @@ label start:
 
                     "Джулия оборачивается."
                     show julia_older5 at size, right with dissolve1
-                    "    Джулия" "Да, уже иду!"
+                    "Джулия" "Да, уже иду!"
                     hide julia_older5 with dissolve1
 
                     show cameron_older1 at size, left with dissolve1
@@ -20037,8 +20062,8 @@ label start:
                     hide cameron_older1 with dissolve1
 
                     show julia_older2 at size, right with dissolve1
-                    "    Джулия" "Да. Пожалуйста, не теряйся."
-                    "    Джулия" "Звони мне. Номер все тот же."
+                    "Джулия" "Да. Пожалуйста, не теряйся."
+                    "Джулия" "Звони мне. Номер все тот же."
                     hide julia_older2 with dissolve1
 
                     "Кэмерон улыбается."
@@ -20048,7 +20073,7 @@ label start:
 
                     "Джулия делает несколько шагов, но затем останавливается."
                     show julia_older5 at size, right with dissolve1
-                    "    Джулия" "До встречи."
+                    "Джулия" "До встречи."
                     hide julia_older5 with dissolve1
 
                     "Кэмерон остается возле могилы."
@@ -21199,20 +21224,20 @@ label start:
                 play sound "door_open.mp3"
                 "Она быстро проходит внутрь, окидывает меня взглядом с головы до ног."
                 show ulia_1 at size, right with dissolve1
-                "    Джулия" "Лоран? Господи, что с тобой?"
+                "Джулия" "Лоран? Господи, что с тобой?"
                 hide ulia_1 with dissolve1
                 show loran_4 at size, left with dissolve1
                 l "Ничего. Просто не выспалась."
                 hide loran_4 with dissolve1
                 show ulia_1 at size, right with dissolve1
-                "    Джулия" "Ты выглядишь так, будто тебя переехал грузовик."
+                "Джулия" "Ты выглядишь так, будто тебя переехал грузовик."
                 hide ulia_1 with dissolve1
                 show loran_5 at size, left with dissolve1
                 l "Спасибо. Ты сегодня очень мила."
                 hide loran_5 with dissolve1
                 "Джулия не улыбается. Она обнимает меня за плечи и на секунду прижимает к себе."
                 show ulia_2 at size, right with dissolve1
-                "    Джулия" "Я взяла обеденный перерыв. У меня всего час, так что давай сначала найдем место, где можно поесть, а потом ты расскажешь, что случилось."
+                "Джулия" "Я взяла обеденный перерыв. У меня всего час, так что давай сначала найдем место, где можно поесть, а потом ты расскажешь, что случилось."
                 hide ulia_2 with dissolve1
                 "Я киваю. Сейчас мне проще согласиться, чем пытаться объяснить, почему я сама не знаю, что случилось."
                 stop ambience fadeout 0.5
@@ -21230,85 +21255,85 @@ label start:
                 play sound "glass.mp3"
                 "Джулия смотрит на часы."
                 show ulia_1 at size, right with dissolve1
-                "    Джулия" "У нас есть минут сорок пять. Я предупредила, что немного задержусь, но лучше не злоупотреблять."
+                "Джулия" "У нас есть минут сорок пять. Я предупредила, что немного задержусь, но лучше не злоупотреблять."
                 hide ulia_1 with dissolve1
                 show loran_1 at size, left with dissolve1
                 l "Ты могла не приезжать."
                 hide loran_1 with dissolve1
                 show ulia_5 at size, right with dissolve1
-                "    Джулия" "Не могла."
+                "Джулия" "Не могла."
                 hide ulia_5 with dissolve1
                 "Она произносит это так просто, что мне нечего возразить."
                 play sound "water_pouring3.mp3"
                 "Официантка подливает нам воды, и, сделав пару глотков, Джулия начинает допрос."
                 scene cafe_jullor with fade
-                "    Джулия" "Ладно. Давай с самого начала. Почему ты была в участке?"
+                "Джулия" "Ладно. Давай с самого начала. Почему ты была в участке?"
                 l "Это долгая история."
-                "    Джулия" "В двух словах."
+                "Джулия" "В двух словах."
                 l "Я рассказывала, почему уехала из Детройта?"
-                "    Джулия" "Нет."
-                "    Джулия" "Ты почти ничего не рассказывала о себе. Я знаю какие-то отдельные вещи, но не знаю, как ты вообще жила до того, как приехала сюда."
+                "Джулия" "Нет."
+                "Джулия" "Ты почти ничего не рассказывала о себе. Я знаю какие-то отдельные вещи, но не знаю, как ты вообще жила до того, как приехала сюда."
                 "Я смотрю на темную поверхность кофе."
                 l "Если коротко, мои отношения были... нездоровыми, а во время побега я натворила много глупостей."
                 l "Самой долгоиграющей оказалась невнимательная езда."
                 "Джулия перестает крутить ложечку в чашке."
-                "    Джулия" "Ты сбила человека?!"
+                "Джулия" "Ты сбила человека?!"
                 l "Нет, всего лишь зайца."
                 l "Но из-за этого меня начали подозревать в убийстве, которое расследует Рид."
                 l "Неужели он тебе ничего не рассказывал?"
-                "    Джулия" "Мы не настолько близки, чтобы он выдавал тайны следствия."
+                "Джулия" "Мы не настолько близки, чтобы он выдавал тайны следствия."
                 l "Ну, хоть что-то он делает правильно."
-                "    Джулия" "Он еще нас познакомил."
+                "Джулия" "Он еще нас познакомил."
                 l "Да, это определенно ему зачтется на страшном суде."
                 "Джулия наконец улыбается."
-                "    Джулия" "Получается, за тобой теперь слежка?"
+                "Джулия" "Получается, за тобой теперь слежка?"
                 scene cafe_jullor2 with dissolve
                 "Я делаю глоток кофе. Папка с фотографиями снова всплывает перед глазами."
                 stop music fadeout 1.0
                 l "Да."
                 play music "THE TOWN THAT FORGOT.mp3" volume 0.25 fadein 1.5
                 l "Но я не уверена, кто за мной следит."
-                "    Джулия" "Что?"
+                "Джулия" "Что?"
                 l "Ты рассказывала мне про легенды Мемори Стоун. Про камень, про людей, которые будто исчезали, и про все эти странные истории."
-                "    Джулия" "Да. И?"
+                "Джулия" "Да. И?"
                 l "Мне кажется, здесь действительно происходит что-то странное."
                 "Джулия откидывается на спинку диванчика. Теперь она слушает внимательнее."
-                "    Джулия" "Ты сейчас серьезно?"
+                "Джулия" "Ты сейчас серьезно?"
                 l "Я общалась с человеком, которого убили."
-                "    Джулия" "Погоди. В смысле — общалась?"
+                "Джулия" "Погоди. В смысле — общалась?"
                 l "Разговаривала. Видела его. Он отвечал мне, шутил, называл свое имя. Я клянусь тебе, Джулия, он был жив."
-                "    Джулия" "Того самого, в чьем убийстве тебя обвиняют?"
+                "Джулия" "Того самого, в чьем убийстве тебя обвиняют?"
                 l "Да. Я видела его имя и лицо в документах. Он числится погибшим."
-                "    Джулия" "Лоран... Может, ты что-то перепутала?"
+                "Джулия" "Лоран... Может, ты что-то перепутала?"
                 l "Нет. До тебя я только с ним и общалась."
                 "Я нервно кручу чашку за ручку."
                 l "Есть три варианта. Либо он на самом деле не умер, либо у него есть брат-близнец."
-                "    Джулия" "А третий?"
+                "Джулия" "А третий?"
                 l "А третий — он при-и-израк."
                 "Я пытаюсь улыбнуться, но Джулия не смеется."
-                "    Джулия" "А он рассказывал что-то о себе? Имя, адрес, еще что-то?"
+                "Джулия" "А он рассказывал что-то о себе? Имя, адрес, еще что-то?"
                 l "Он представлялся Чоэсо Таэнада."
                 "Джулия повторяет имя про себя, осторожно разделяя его на слоги."
-                "    Джулия" "Чоэсо... Таэнада. Слушай, я такого не слышала. Это какое-то японское имя?"
+                "Джулия" "Чоэсо... Таэнада. Слушай, я такого не слышала. Это какое-то японское имя?"
                 l "Понятия не имею."
                 l "Я не разбираюсь в этих китайских, японских, корейских."
                 "Джулия достает из сумки маленький блокнот, записывает имя и смотрит на часы."
-                "    Джулия" "У меня есть знакомый, который может знать. Он крутится рядом с университетом и местным культурным центром. Давай спрошу."
+                "Джулия" "У меня есть знакомый, который может знать. Он крутится рядом с университетом и местным культурным центром. Давай спрошу."
                 play sound "phone.mp3"
                 scene cafe_jullor3 with dissolve
                 "Джулия набирает номер, прикрыв свободное ухо ладонью."
-                "    Джулия" "Марк, привет. Это Джулия. Слушай, ты когда-нибудь слышал имя Чоэсо Таэнада?"
-                "    Джулия" "Чоэсо Таэнада."
-                "    Джулия" "Я как раз пытаюсь выяснить."
-                "    Джулия" "Она сейчас там?"
-                "    Джулия" "Спасибо. Я тебе должна."
+                "Джулия" "Марк, привет. Это Джулия. Слушай, ты когда-нибудь слышал имя Чоэсо Таэнада?"
+                "Джулия" "Чоэсо Таэнада."
+                "Джулия" "Я как раз пытаюсь выяснить."
+                "Джулия" "Она сейчас там?"
+                "Джулия" "Спасибо. Я тебе должна."
                 "Джулия кладет трубку."
                 scene cafe_jullor4 with dissolve
-                "    Джулия" "Имя, как я и думала, похоже на корейское. И у нас появился план."
+                "Джулия" "Имя, как я и думала, похоже на корейское. И у нас появился план."
                 l "Тебе же скоро обратно."
-                "    Джулия" "Мне еще двадцать минут. Это рядом. Успеем."
+                "Джулия" "Мне еще двадцать минут. Это рядом. Успеем."
                 "Я смотрю на нее, не понимая, почему она продолжает помогать мне, хотя могла бы просто довезти до мотеля и вернуться на работу."
-                "    Джулия" "Пошли, сходим к культурологу. Только давай быстро."
+                "Джулия" "Пошли, сходим к культурологу. Только давай быстро."
                 stop ambience fadeout 0.5 
                 stop music fadeout 0.8
                 scene cityday with fade
@@ -21317,7 +21342,7 @@ label start:
                 "Мы идем по Элм-стрит. Ветер гонит по тротуару сухие листья, а над витринами покачиваются выцветшие вывески."
                 scene cafe_korean with fade
                 "Джулия дважды сверяется с адресом, который ей продиктовали по телефону."
-                "    Джулия" "Вот. Кажется, сюда."
+                "Джулия" "Вот. Кажется, сюда."
                 stop ambience fadeout 0.5
         
                 scene cafe_korean2 with fade
@@ -21330,7 +21355,7 @@ label start:
                 l "”Кого-то она мне напоминает...”"
                 hide loran_2 with dissolve1
                 show ulia_5 at size, right with dissolve1
-                "    Джулия" "Добрый день, Элизабет! Как вы?"
+                "Джулия" "Добрый день, Элизабет! Как вы?"
                 hide ulia_5 with dissolve1
                 show docwife at size, right with dissolve1
                 "   Элизабет" "Привет, Джулия, рада видеть."
@@ -21358,14 +21383,14 @@ label start:
                 hide loran_2 with dissolve1
                 "Но Джулия перебивает меня."
                 show ulia_5 at size, right with dissolve1
-                "    Джулия" "Благодарю, вы очень добры!"
+                "Джулия" "Благодарю, вы очень добры!"
                 hide ulia_5 with dissolve1
                 show loran_2 at size, left with dissolve1
                 l "Мы же поели..."
                 hide loran_2 with dissolve1
                 "Джулия слегка пихает меня в бок и шепчет сквозь зубы:"
                 show ulia_2 at size, right with dissolve1
-                "    Джулия" "Это традиция."
+                "Джулия" "Это традиция."
                 hide ulia_2 with dissolve1
                 "Элизабет дает распоряжение одному из официантов и проводит нас за столик."
                 show loran_2 at size, left with dissolve1
@@ -21382,7 +21407,7 @@ label start:
                 "   Элизабет" "Итак, чем я могу помочь?"
                 hide docwife with dissolve1
                 show ulia_1 at size, right with dissolve1
-                "    Джулия" "Марк сказал, вы могли бы подсказать кое-что о корейском имени."
+                "Джулия" "Марк сказал, вы могли бы подсказать кое-что о корейском имени."
                 hide ulia_1 with dissolve1
                 show docwife at size, right with dissolve1
                 "   Элизабет" "Попробуем. Как оно звучит?"
@@ -21404,7 +21429,7 @@ label start:
                 "   Элизабет" "Нет. Это бессмыслица."
                 hide docwife2 with dissolve1
                 show ulia_1 at size, right with dissolve1
-                "    Джулия" "Вы уверены?"
+                "Джулия" "Вы уверены?"
                 hide ulia_1 with dissolve1
                 show docwife2 at size, right with dissolve1
                 "   Элизабет" "Абсолютно."
@@ -21429,7 +21454,7 @@ label start:
                 "Джулия переводит взгляд с записи на меня."
 
                 scene tea_screem_u with fade
-                "    Джулия" "Лоран?"
+                "Джулия" "Лоран?"
 
                 "Я не отвечаю."
 
@@ -21439,7 +21464,7 @@ label start:
                 
                 scene tea_screem_u with fade
         
-                "    Джулия" "Мне кажется, или стало холоднее?"
+                "Джулия" "Мне кажется, или стало холоднее?"
 
                 scene tea_screem_e with fade
 
@@ -21462,15 +21487,15 @@ label start:
                 scene cafe_korean2 with fade
 
                 show ulia_2 at size, right with dissolve1
-                "    Джулия" "Лоран? Что случилось?"
+                "Джулия" "Лоран? Что случилось?"
                 hide ulia_2 with dissolve1
                 show loran_7 at size, left with dissolve1
                 l "Он здесь! Он стоял прямо за тобой!"
                 hide loran_7 with dissolve1
                 "Джулия резко оборачивается. Ее стул скрипит по полу."
                 show ulia_2 at size, right with dissolve1
-                "    Джулия" "Там никого нет."
-                "    Джулия" "Лоран, посмотри на меня."
+                "Джулия" "Там никого нет."
+                "Джулия" "Лоран, посмотри на меня."
                 hide ulia_2 with dissolve1
                 "Я смотрю, как на стекле напротив появляется темная полоса, похожая на след от мокрой ладони."
                 t "Лоран..."
@@ -21483,7 +21508,7 @@ label start:
                 play sound "glass_broke.mp3"
                 "Она разбивается с резким звоном."
                 show ulia_2 at size, right with dissolve1
-                "    Джулия" "Лоран, посмотри на меня. Что происходит?"
+                "Джулия" "Лоран, посмотри на меня. Что происходит?"
                 hide ulia_2 with dissolve1
                 show loran_7 at size, left with dissolve1
                 l "Он был тут! Вы не видели?!"
@@ -21492,7 +21517,7 @@ label start:
                 play sound "heart.mp3"
                 "Элизабет отступает на шаг. Она смотрит не на меня, а на страницу своего блокнота."
                 show ulia_2 at size, right with dissolve1
-                "    Джулия" "Элизабет, принесите воды, пожалуйста."
+                "Джулия" "Элизабет, принесите воды, пожалуйста."
                 hide ulia_2 with dissolve1
                 show docwife2 at size, right with dissolve1
                 "   Элизабет" "Конечно."
@@ -21500,7 +21525,7 @@ label start:
         
                 "Джулия подходит ближе, пытается удержать меня за плечи."
                 show ulia_2 at size, right with dissolve1
-                "    Джулия" "Лоран, ты меня слышишь?"
+                "Джулия" "Лоран, ты меня слышишь?"
                 hide ulia_2 with dissolve1
                 "Я достаю крест и направляю его в сторону, откуда раздавался голос."
                 show loran_11 at size, left with dissolve1
@@ -21617,26 +21642,26 @@ label start:
                 "Мир возвращается рывком. Я снова в помещении культурного центра, на холодном полу, среди осколков чашки."
                 "Джулия сидит рядом на корточках. Одной рукой она придерживает меня за плечо, другой пытается убрать волосы с моего лица."
                 show ulia_2 at size, right with dissolve1
-                "    Джулия" "Лоран. Посмотри на меня. Дыши."
+                "Джулия" "Лоран. Посмотри на меня. Дыши."
                 hide ulia_2 with dissolve1
                 show loran_7 at size, left with dissolve1
                 l "Я вспомнила..."
                 hide loran_7 with dissolve1
                 show ulia_1 at size, right with dissolve1
-                "    Джулия" "Что ты вспомнила?"
+                "Джулия" "Что ты вспомнила?"
                 hide ulia_1 with dissolve1
                 show loran_7 at size, left with dissolve1
                 l "Я... Ничего."
                 hide loran_7 with dissolve1
                 show ulia_2 at size, right with dissolve1
-                "    Джулия" "Ты меня пугаешь."
+                "Джулия" "Ты меня пугаешь."
                 hide ulia_2 with dissolve1
                 show loran_5 at size, left with dissolve1
                 l "Все в порядке. Я пошутила. Это был розыгрыш."
                 hide loran_5 with dissolve1
                 "Я пытаюсь подняться, но ноги подкашиваются. Джулия удерживает меня за плечи."
                 show ulia_1 at size, right with dissolve1
-                "    Джулия" "Ты делаешь только хуже. Я позвоню Риду."
+                "Джулия" "Ты делаешь только хуже. Я позвоню Риду."
                 hide ulia_1 with dissolve1
                 show loran_7 at size, left with dissolve1
                 l "Нет."
@@ -21644,7 +21669,7 @@ label start:
                 "Но Джулия уже поднимается и идет к телефону у стойки."
                 play sound "phone.mp3"
                 show ulia_2 at size, right with dissolve1
-                "    Джулия" "Джулия Старк. Позовите детектива Рида."
+                "Джулия" "Джулия Старк. Позовите детектива Рида."
                 hide ulia_2 with dissolve1
                 "В стеклянной двери я снова вижу отражение."
                 "Мужчина стоит на противоположной стороне улицы."
@@ -21653,7 +21678,7 @@ label start:
                 "   Тихий" "Ты же вспомнила. Теперь иди."
                 "Я поднимаюсь. На этот раз ноги меня слушаются."
                 show ulia_2 at size, right with dissolve1
-                "    Джулия" "Лоран? Стой. Куда ты?"
+                "Джулия" "Лоран? Стой. Куда ты?"
                 hide ulia_2 with dissolve1
                 show loran_1 at size, left with dissolve1
                 l "Мне нужно закончить это."
@@ -22147,8 +22172,8 @@ label start:
 
                 "Джулия открывает дверь не сразу. На ее лице сначала появляется обычная приветливая улыбка, но почти мгновенно исчезает."
                 show ulia_2 at size, right with dissolve1
-                "    Джулия" "Лоран?"
-                "    Джулия" "Боже... Что случилось?"
+                "Джулия" "Лоран?"
+                "Джулия" "Боже... Что случилось?"
                 hide ulia_2 with dissolve1
 
                 show loran_11 at size, left with dissolve1
@@ -22158,7 +22183,7 @@ label start:
                 hide loran_11 with dissolve1
 
                 show ulia_5 at size, right with dissolve1
-                "    Джулия" "Конечно, зачем ты вообще спрашиваешь? Заходи."
+                "Джулия" "Конечно, зачем ты вообще спрашиваешь? Заходи."
                 hide ulia_5 with dissolve1
 
                 "Она отступает в сторону. Я переступаю порог, стараясь не оставить за собой слишком много воды."
@@ -22167,7 +22192,7 @@ label start:
                 "Она закрывает дверь, смотрит на мой рюкзак и снова на меня."
 
                 show ulia_2 at size, right with dissolve1
-                "    Джулия" "Будешь чай?"
+                "Джулия" "Будешь чай?"
                 hide ulia_2 with dissolve1
 
                 show loran_1 at size, left with dissolve1
@@ -22175,7 +22200,7 @@ label start:
                 hide loran_1 with dissolve1
 
                 show ulia_1 at size, right with dissolve1
-                "    Джулия" "Заодно и расскажешь, что произошло."
+                "Джулия" "Заодно и расскажешь, что произошло."
                 hide ulia_1 with dissolve1
                 "Джулия берет мой рюкзак и ставит на стул у входа, разворачивается, и подходит к плите."
                 "Я сажусь на диван."
@@ -22183,7 +22208,7 @@ label start:
                 l "Долгая история..."
                 hide loran_2 with dissolve1
                 show ulia_2 at size, right with dissolve1
-                "    Джулия" "Куда-то торопишься?"
+                "Джулия" "Куда-то торопишься?"
                 hide ulia_2 with dissolve1
                 "Я вздыхаю."
 
@@ -22191,23 +22216,23 @@ label start:
                 #коллаж как юл стоит облокотившись на гарнитур или делает чай, лоран на диване
 
                 l "Я рассказывала, почему уехала из Детройта?"
-                "    Джулия" "Нет."
-                "    Джулия" "Ты почти ничего не рассказывала о себе. Я знаю какие-то отдельные вещи, но не знаю, как ты вообще жила до того, как приехала сюда."
+                "Джулия" "Нет."
+                "Джулия" "Ты почти ничего не рассказывала о себе. Я знаю какие-то отдельные вещи, но не знаю, как ты вообще жила до того, как приехала сюда."
                 "Я смотрю на темную поверхность кофе."
                 l "Если коротко, мои отношения были... нездоровыми, а во время побега я натворила много глупостей."
                 l "Самой долгоиграющей оказалась невнимательная езда."
-                "    Джулия" "Ты сбила человека?!"
+                "Джулия" "Ты сбила человека?!"
                 l "Нет, всего лишь зайца."
                 l "Но из-за этого меня начали подозревать в убийстве, которое расследует Рид."
                 l "Неужели он тебе ничего не рассказывал?"
-                "    Джулия" "Мы не настолько близки, чтобы он выдавал тайны следствия."
+                "Джулия" "Мы не настолько близки, чтобы он выдавал тайны следствия."
                 l "Ну, хоть что-то он делает правильно."
-                "    Джулия" "Он еще нас познакомил."
+                "Джулия" "Он еще нас познакомил."
                 l "Да, это определенно ему зачтется на страшном суде."
                 "Джулия наконец улыбается."
-                "    Джулия" "Получается, за тобой теперь слежка?"
+                "Джулия" "Получается, за тобой теперь слежка?"
                 l "Да. И в ночь перед Хэллоуином ко мне кто-то ломился в дверь."
-                "    Джулия" "Ничего себе... И поэтому ты была в участке?"
+                "Джулия" "Ничего себе... И поэтому ты была в участке?"
                 l "Рид и тогда не особо верил мне, говорил что-то типа... люди должны обыскать комнату."
                 l "На следующий день после праздника снова вызвал на допрос."
                 l "Они ничего не нашли. А я, видимо, не смогла объяснить так, чтобы мне поверили."
@@ -22216,7 +22241,7 @@ label start:
                 "Чайник закипает, Джулия разливает кипяток по чашкам и садится ко мне."
 
                 show ulia_2 at size, right with dissolve1
-                "    Джулия" "Он прямо так и сказал, что не верит?"
+                "Джулия" "Он прямо так и сказал, что не верит?"
                 hide ulia_2 with dissolve1
 
                 show loran_1 at size, left with dissolve1
@@ -22224,8 +22249,8 @@ label start:
                 hide loran_1 with dissolve1
 
                 show ulia_1 at size, right with dissolve1
-                "    Джулия" "Мне жаль. Правда."
-                "    Джулия" "Но, Лоран, то, что он пока ничего не нашел, еще не значит, что Кэм тебе не верит."
+                "Джулия" "Мне жаль. Правда."
+                "Джулия" "Но, Лоран, то, что он пока ничего не нашел, еще не значит, что Кэм тебе не верит."
                 hide ulia_1 with dissolve1
 
                 show loran_4 at size, left with dissolve1
@@ -22233,13 +22258,13 @@ label start:
                 hide loran_4 with dissolve1
 
                 show ulia_1 at size, right with dissolve1
-                "    Джулия" "Хорошо. Не будем."
+                "Джулия" "Хорошо. Не будем."
                 hide ulia_1 with dissolve1
 
                 "Я сижу, обхватив чашку ладонями. Тепло постепенно возвращается в пальцы."
 
                 show ulia_1 at size, right with dissolve1
-                "    Джулия" "Я могу задать один вопрос? Если что, не отвечай."
+                "Джулия" "Я могу задать один вопрос? Если что, не отвечай."
                 hide ulia_1 with dissolve1
 
                 show loran_1 at size, left with dissolve1
@@ -22247,7 +22272,7 @@ label start:
                 hide loran_1 with dissolve1
 
                 show ulia_2 at size, right with dissolve1
-                "    Джулия" "Ты приехала попрощаться?"
+                "Джулия" "Ты приехала попрощаться?"
                 hide ulia_2 with dissolve1
 
                 "Я смотрю в чашку. На поверхности чая дрожит отражение лампы."
@@ -22257,7 +22282,7 @@ label start:
                 hide loran_2 with dissolve1
                 "Джулия тяжело вздыхает и немного молчит."
                 show ulia_2 at size, right with dissolve1
-                "    Джулия" "И куда ты теперь?"
+                "Джулия" "И куда ты теперь?"
                 hide ulia_2 with dissolve1
 
                 "Я поднимаю на нее глаза."
@@ -22266,8 +22291,8 @@ label start:
                 hide loran_2 with dissolve1
 
                 show ulia_5 at size, right with dissolve1
-                "    Джулия" "Там здорово."
-                "    Джулия" "Могу дать номер хозяйки, чью квартиру снимала."
+                "Джулия" "Там здорово."
+                "Джулия" "Могу дать номер хозяйки, чью квартиру снимала."
                 hide ulia_5 with dissolve1
 
                 "Я неожиданно смеюсь. Слабо, почти беззвучно, но все-таки смеюсь."
@@ -22277,7 +22302,7 @@ label start:
                 "Джулия отводит взгляд."
 
                 show ulia_1 at size, right with dissolve1
-                "    Джулия" "Мы еще встретимся?"
+                "Джулия" "Мы еще встретимся?"
                 hide ulia_1 with dissolve1
 
                 show loran_5 at size, left with dissolve1
@@ -22285,9 +22310,9 @@ label start:
                 hide loran_5 with dissolve1
 
                 show ulia_5 at size, right with dissolve1
-                "    Джулия" "Что ж, оставим печаль."
-                "    Джулия" "Раз это, возможно, наша последняя встреча..."
-                "    Джулия" "Предлагаю поиграть."
+                "Джулия" "Что ж, оставим печаль."
+                "Джулия" "Раз это, возможно, наша последняя встреча..."
+                "Джулия" "Предлагаю поиграть."
                 hide ulia_5 with dissolve1
 
                 show loran_2 at size, left with dissolve1
@@ -22297,7 +22322,7 @@ label start:
 
                 "Джулия забирает мою пустую чашку и кивает в сторону комнаты."
                 show ulia_5 at size, right with dissolve1
-                "    Джулия" "Пойдем. В спальне теплее, а ты все еще дрожишь."
+                "Джулия" "Пойдем. В спальне теплее, а ты все еще дрожишь."
                 hide ulia_5 with dissolve1
 
                 scene ulia_room_night with fade
@@ -22305,7 +22330,7 @@ label start:
                 "Я задерживаю взгляд на знакомых вещах. Странно: еще недавно я была здесь просто гостьей, а сейчас мне отчаянно хочется, чтобы это место стало домом."
 
                 show ulia_1 at size, right with dissolve1
-                "    Джулия" "Садись. Я принесу тебе плед."
+                "Джулия" "Садись. Я принесу тебе плед."
                 hide ulia_1 with dissolve1
 
                 show loran_1 at size, left with dissolve1
@@ -22313,13 +22338,13 @@ label start:
                 hide loran_1 with dissolve1
 
                 show ulia_5 at size, right with dissolve1
-                "    Джулия" "Лоран, ты приехала ко мне посреди ночи под дождем. Думаю, этап, на котором мы беспокоимся о хлопотах, мы уже прошли."
+                "Джулия" "Лоран, ты приехала ко мне посреди ночи под дождем. Думаю, этап, на котором мы беспокоимся о хлопотах, мы уже прошли."
                 hide ulia_5 with dissolve1
 
                 "Джулия сидит на кровати, прислонившись спиной к изголовью. Она отодвигает подушку, освобождая место рядом с собой."
 
                 show ulia_1 at size, right with dissolve1
-                "    Джулия" "Может, попробуешь поспать?"
+                "Джулия" "Может, попробуешь поспать?"
                 hide ulia_1 with dissolve1
 
                 show loran_4 at size, left with dissolve1
@@ -22327,7 +22352,7 @@ label start:
                 hide loran_4 with dissolve1
 
                 show ulia_5 at size, right with dissolve1
-                "    Джулия" "Тогда просто полежи. Дорога будет тяжелой."
+                "Джулия" "Тогда просто полежи. Дорога будет тяжелой."
                 hide ulia_5 with dissolve1
 
                 "Я осторожно сажусь рядом. Некоторое время мы обе молчим."
@@ -22337,7 +22362,7 @@ label start:
                 hide loran_1 with dissolve1
 
                 show ulia_1 at size, right with dissolve1
-                "    Джулия" "Конечно."
+                "Джулия" "Конечно."
                 hide ulia_1 with dissolve1
 
                 "Я придвигаюсь ближе, собираясь положить голову ей на плечо, но замираю на полпути."
@@ -22368,7 +22393,7 @@ label start:
                 "Я начинаю плакать уже не пытаясь скрыть этого, срываясь на беспомощные, почти детские всхлипы."
 
                 show ulia_2 at size, right with dissolve1
-                "    Джулия" "Эй, тише..."
+                "Джулия" "Эй, тише..."
                 hide ulia_2 with dissolve1
 
                 "Она осторожно касается моего плеча."
@@ -22407,15 +22432,15 @@ label start:
 
                 l "Я, кажется, знаю только религиозные колыбельные."
 
-                "    Джулия" "Правда?"
+                "Джулия" "Правда?"
 
                 l "Угу. Бабушка иногда пела мне их, когда я была маленькой."
             
-                "    Джулия" "Что ж, тогда в следующий раз споешь мне одну из них."
+                "Джулия" "Что ж, тогда в следующий раз споешь мне одну из них."
 
                 "Я немного приподнимаю голову, чтобы посмотреть на нее."
 
-                "    Джулия" "Когда мне понадобится помощь, например."
+                "Джулия" "Когда мне понадобится помощь, например."
 
                 "Она улыбается и снова осторожно приглаживает мои растрепавшиеся волосы."
 
@@ -22435,7 +22460,7 @@ label start:
                 hide loran_2 with dissolve1
 
                 show ulia_1 at size, right with dissolve1
-                "    Джулия" "М?"
+                "Джулия" "М?"
                 hide ulia_1 with dissolve1
 
                 show loran_1 at size, left with dissolve1
@@ -22443,7 +22468,7 @@ label start:
                 hide loran_1 with dissolve1
 
                 show ulia_2 at size, right with dissolve1
-                "    Джулия" "Куда?"
+                "Джулия" "Куда?"
                 hide ulia_2 with dissolve1
 
                 show loran_5 at size, left with dissolve1
@@ -22453,7 +22478,7 @@ label start:
 
                 "Джулия смотрит на меня с такой растерянностью, что я почти смеюсь."
                 show ulia_2 at size, right with dissolve1
-                "    Джулия" "Ты сейчас предлагаешь мне бросить все и уехать с тобой?"
+                "Джулия" "Ты сейчас предлагаешь мне бросить все и уехать с тобой?"
                 hide ulia_2 with dissolve1
 
                 show loran_10 at size, left with dissolve1
@@ -22463,8 +22488,8 @@ label start:
                 hide loran_10 with dissolve1
 
                 show ulia_5 at size, right with dissolve1
-                "    Джулия" "Ты очень смелая, Лоран."
-                "    Джулия" "Мне тоже всегда хотелось быть такой. Взять и сорваться куда-нибудь, не оглядываясь."
+                "Джулия" "Ты очень смелая, Лоран."
+                "Джулия" "Мне тоже всегда хотелось быть такой. Взять и сорваться куда-нибудь, не оглядываясь."
                 hide ulia_5 with dissolve1
 
                 show loran_5 at size, left with dissolve1
@@ -22472,7 +22497,7 @@ label start:
                 hide loran_5 with dissolve1
 
                 show ulia_2 at size, right with dissolve1
-                "    Джулия" "В том, что я больше ценю стабильность. Да и дальше Сиэтла я нигде не была."
+                "Джулия" "В том, что я больше ценю стабильность. Да и дальше Сиэтла я нигде не была."
                 hide ulia_2 with dissolve1
 
                 "Сиэтл."
@@ -22483,7 +22508,7 @@ label start:
                 hide loran_1 with dissolve1
 
                 show ulia_2 at size, right with dissolve1
-                "    Джулия" "Лоран..."
+                "Джулия" "Лоран..."
                 hide ulia_2 with dissolve1
 
                 show loran_5 at size, left with dissolve1
@@ -22492,7 +22517,7 @@ label start:
                 hide loran_5 with dissolve1
 
                 show ulia_1 at size, right with dissolve1
-                "    Джулия" "Лоран."
+                "Джулия" "Лоран."
                 hide ulia_1 with dissolve1
 
                 show loran_5 at size, left with dissolve1
@@ -22500,7 +22525,7 @@ label start:
                 hide loran_5 with dissolve1
 
                 show ulia_2 at size, right with dissolve1
-                "    Джулия" "Работа. Обязательства. У меня есть своя жизнь, которую я не могу просто так оставить."
+                "Джулия" "Работа. Обязательства. У меня есть своя жизнь, которую я не могу просто так оставить."
                 hide ulia_2 with dissolve1
 
                 show loran_2 at size, left with dissolve1
@@ -22509,8 +22534,8 @@ label start:
 
                 "Джулия опускает глаза. Несколько секунд она молчит, подбирая слова."
                 show ulia_5 at size, right with dissolve1
-                "    Джулия" "Знаешь... Меня правда радует мысль путешествовать вместе с тобой."
-                "    Джулия" "Было бы здорово поехать куда-нибудь вместе, спорить из-за музыки, выбирать, где остановиться, а потом вспоминать, как чуть не заблудились."
+                "Джулия" "Знаешь... Меня правда радует мысль путешествовать вместе с тобой."
+                "Джулия" "Было бы здорово поехать куда-нибудь вместе, спорить из-за музыки, выбирать, где остановиться, а потом вспоминать, как чуть не заблудились."
                 hide ulia_5 with dissolve1
 
                 show loran_10 at size, left with dissolve1
@@ -22518,8 +22543,8 @@ label start:
                 hide loran_10 with dissolve1
 
                 show ulia_2 at size, right with dissolve1
-                "    Джулия" "Но я ведь даже не знаю тебя, Лоран."
-                "    Джулия" "Прости... Я не хочу все бросать."
+                "Джулия" "Но я ведь даже не знаю тебя, Лоран."
+                "Джулия" "Прости... Я не хочу все бросать."
                 hide ulia_2 with dissolve1
 
                 "Что-то внутри меня тихо щелкает."
@@ -22533,8 +22558,8 @@ label start:
                     l "Не стоило вообще это предлагать."
                     hide loran_2 with dissolve1
                     show ulia_1 at size, right with dissolve1
-                    "    Джулия" "Лоран, я не сказала, что не хочу проводить с тобой время."
-                    "    Джулия" "Я просто не могу действовать настолько импульсивно."
+                    "Джулия" "Лоран, я не сказала, что не хочу проводить с тобой время."
+                    "Джулия" "Я просто не могу действовать настолько импульсивно."
                     hide ulia_1 with dissolve1
                     show loran_3 at size, left with dissolve1
                     l "Я услышала. Не нужно повторять."
@@ -22547,8 +22572,8 @@ label start:
                     l "Наверное, мне очень хотелось, чтобы кто-нибудь сказал: поехали, не думай ни о чем, я с тобой."
                     hide loran_11 with dissolve1
                     show ulia_1 at size, right with dissolve1
-                    "    Джулия" "Я понимаю. Но я же все равно буду рада провести время с тобой здесь, в Мемори Стоун."
-                    "    Джулия" "Или буду приезжать в гости."
+                    "Джулия" "Я понимаю. Но я же все равно буду рада провести время с тобой здесь, в Мемори Стоун."
+                    "Джулия" "Или буду приезжать в гости."
                     hide ulia_1 with dissolve1
                     show loran_2 at size, left with dissolve1
                     l "Ага."
@@ -22557,7 +22582,7 @@ label start:
 
                 "Джулия осторожно касается моей руки."
                 show ulia_1 at size, right with dissolve1
-                "    Джулия" "Ты можешь остаться до утра..."
+                "Джулия" "Ты можешь остаться до утра..."
                 hide ulia_1 with dissolve1
 
                 show loran_1 at size, left with dissolve1
@@ -22566,7 +22591,7 @@ label start:
                 hide loran_1 with dissolve1
 
                 show ulia_2 at size, right with dissolve1
-                "    Джулия" "Ты уверена, что это безопасно? На улице дождь, и ты совсем вымотана."
+                "Джулия" "Ты уверена, что это безопасно? На улице дождь, и ты совсем вымотана."
                 hide ulia_2 with dissolve1
 
                 show loran_11 at size, left with dissolve1
@@ -22574,7 +22599,7 @@ label start:
                 hide loran_11 with dissolve1
 
                 show ulia_1 at size, right with dissolve1
-                "    Джулия" "В смысле?"
+                "Джулия" "В смысле?"
                 hide ulia_1 with dissolve1
 
                 show loran_1 at size, left with dissolve1
@@ -22583,15 +22608,15 @@ label start:
 
                 "Джулия долго смотрит на меня, но в конце концов медленно кивает."
                 show ulia_1 at size, right with dissolve1
-                "    Джулия" "Хорошо. Я не буду тебя удерживать."
+                "Джулия" "Хорошо. Я не буду тебя удерживать."
                 hide ulia_1 with dissolve1
 
                 "Она поднимается с кровати и подходит к письменному столу. Выдвигает ящик, достает блокнот и ручку."
                 "Я слежу за ней, не понимая, что она собирается делать."
 
                 show ulia_2 at size, right with dissolve1
-                "    Джулия" "Возьми."
-                "    Джулия" "Пожалуйста, когда доберешься, позвони мне."
+                "Джулия" "Возьми."
+                "Джулия" "Пожалуйста, когда доберешься, позвони мне."
                 hide ulia_2 with dissolve1
 
                 show loran_11 at size, left with dissolve1
@@ -22599,16 +22624,16 @@ label start:
                 hide loran_11 with dissolve1
 
                 show ulia_1 at size, right with dissolve1
-                "    Джулия" "Ну, или когда у тебя появятся силы на это."
+                "Джулия" "Ну, или когда у тебя появятся силы на это."
                 hide ulia_1
                 show ulia_2 at size, right
-                "    Джулия" "Я правда не могу поехать с тобой, но мы же можем общаться."
-                "    Джулия" "Обменяемся адресами, будем присылать подарки на рождество, следующим летом можем съездить на Гранд-Каньон."
+                "Джулия" "Я правда не могу поехать с тобой, но мы же можем общаться."
+                "Джулия" "Обменяемся адресами, будем присылать подарки на рождество, следующим летом можем съездить на Гранд-Каньон."
                 hide ulia_2 with dissolve1
 
                 "Она протягивает мне листок. Я смотрю на него, но не нахожу слов."
                 show ulia_1 at size, right with dissolve1
-                "    Джулия" "Обещай, что позвонишь."
+                "Джулия" "Обещай, что позвонишь."
                 hide ulia_1 with dissolve1
 
                 "Я ничего не отвечаю. Только беру бумажку, аккуратно складываю ее и убираю во внутренний карман куртки."
@@ -22617,7 +22642,7 @@ label start:
                 hide loran_1 with dissolve1
 
                 show ulia_1 at size, right with dissolve1
-                "    Джулия" "Лоран..."
+                "Джулия" "Лоран..."
                 hide ulia_1 with dissolve1
 
                 "Я отворачиваюсь прежде, чем она успевает сказать что-то еще."
@@ -24759,6 +24784,306 @@ label start:
         hide loran_cesare2 with dissolve1
         "Он не слушает. Большим пальцем осторожно стирает кровь с кожи, осматривает ссадину и отпускает не сразу."
 
+        camera at grave_trip_color_grade
+        show grave_trip_overlay onlayer trip_effect at grave_trip_overlay_pulse
+        scene hell_house_night with fade
+
+        "Мы идем вдоль улицы, пока Грейв не сворачивает к большому дому с ярко освещенными окнами."
+        "У крыльца стоят несколько машин, а изнутри доносится музыка и громкий смех."
+
+        show loran_cesare5 at size, left with dissolve1
+        l "Подожди. Это что, местный Белый дом?"
+        hide loran_cesare5 with dissolve1
+
+        show grcalig5 at size, right with dissolve1
+        gr "Почти. Только здесь решения принимают под виски и чужие сплетни."
+        hide grcalig5 with dissolve1
+
+        "Грейв достает из кармана фляжку. Я делаю глоток, возвращаю ее и замечаю знакомый маленький сверток."
+        show loran_cesare5 at size, left with dissolve1
+        l "А это на десерт?"
+        hide loran_cesare5 with dissolve1
+
+        show grcalig5 at size, right with dissolve1
+        gr "Ты быстро учишься."
+        hide grcalig5 with dissolve1
+
+        "Я вдыхаю."
+        "Горечь остается на языке, а музыка вдруг становится объемнее, словно ее включили не в доме, а прямо у меня под ребрами."
+        "Грейв смотрит на меня, и его лицо на мгновение кажется нарисованным углем — слишком четким, почти плоским."
+        camera at grave_trip_color_grade, grave_trip_warp
+        "Фонари над крыльцом вытягиваются в длинные светящиеся капли. Дверь дома медленно пульсирует, как огромное веко."
+        "Я моргаю. Обычная дверь. Почти."
+        camera at grave_trip_color_grade
+
+        show grcalig5 at size, right with dissolve1
+        gr "Ну что, готова испортить кому-нибудь вечер?"
+        hide grcalig5 with dissolve1
+
+        show loran_cesare5 at size, left with dissolve1
+        l "Я думала, мы уже этим занимаемся."
+        hide loran_cesare5 with dissolve1
+
+        "Мы подходим к двери. Парень в костюме вампира преграждает нам дорогу."
+
+        show vamp_hell at size, right with dissolve1
+        "    Вампир" "Вас сюда не приглашали."
+        hide vamp_hell with dissolve1
+
+        show grcalig5 at size, right with dissolve1
+        gr "А мы не спрашивали."
+        hide grcalig5 with dissolve1
+
+        "Он пытается закрыть дверь, но Грейв успевает поставить ботинок в проем. Я проскальзываю внутрь следом за ним."
+        scene hell_house_living2 with fade
+
+        "В гостиной собралась почти вся местная компания."
+        "На диванах — Джулия и Кэмерон, у стола — Мэллон. Неподалеку стоят Уокер, Фредди Крюгера спорит с кем-то из гостей."
+        "На столе стаканы, бутылки, миски с закусками и чей-то забытый реквизит. Кажется, мы попали ровно в середину их маленького праздника."
+
+        show ulia_hell5 at size, right with dissolve1
+        "Джулия" "Ого. А вот и незваные гости."
+        hide ulia_hell5 with dissolve1
+
+        show k_hell5 at size, right with dissolve1
+        kparty "Грейв? Не ожидал увидеть тебя здесь."
+        hide k_hell5 with dissolve1
+
+        show m21_hell5 at size, right with dissolve1
+        m2 "Я, наоборот, почему-то совсем не удивлен."
+        hide m21_hell5 with dissolve1
+
+        show grcalig5 at size, right with dissolve1
+        gr "Мэллон, ты сегодня само гостеприимство."
+        hide grcalig5 with dissolve1
+
+        show loran_cesare5 at size, left with dissolve1
+        l "А я-то думала, вы здесь собрались, чтобы обсудить, как поднять настроение населению."
+        hide loran_cesare5 with dissolve1
+
+        show m1_hell5 at size, right with dissolve1
+        viki "Судя по вашему появлению, населению сегодня придется нелегко."
+        hide m1_hell5 with dissolve1
+
+        show npc15 at size, right with dissolve1
+        john "Я правильно понимаю, что дверь теперь можно вообще не закрывать?"
+        hide npc15 with dissolve1
+
+        "Грейв уже чувствует себя как дома. Он берет со стола стакан, нюхает содержимое и возвращает его на место с таким видом, будто проводит экспертизу."
+        show grcalig5 at size, right with dissolve1
+        gr "Слабовато. У вас тут даже выпивка без характера."
+        hide grcalig5 with dissolve1
+
+        show loran_cesare5 at size, left with dissolve1
+        l "Не придирайся. Люди старались."
+        hide loran_cesare5 with dissolve1
+
+        "Я переставляю несколько пластиковых тыкв на полку, выстраивая их в ряд. Самая маленькая почему-то напоминает мне Мэллона."
+        show m21_hell5 at size, right with dissolve1
+        m2 "Даже не думай."
+        hide m21_hell5 with dissolve1
+
+        show loran_cesare5 at size, left with dissolve1
+        l "Я ничего не сказала."
+        hide loran_cesare5 with dissolve1
+
+        "Грейв тем временем усаживается на подлокотник дивана, хотя хозяин дома уже дважды показывает ему на свободное кресло."
+        show grcalig5 at size, right with dissolve1
+        gr "Мне и здесь прекрасно."
+        hide grcalig5 with dissolve1
+
+        "Нас явно не рады видеть. Именно поэтому уходить пока совершенно не хочется."
+
+        if kamer == 6:
+            "Джулия смотрит на меня, но почти сразу переводит внимание на Кэмерона. Ее улыбка становится шире."
+            show ulia_hell5 at size, right with dissolve1
+            "Джулия" "О, ебать. Рид! Ты меня помнишь?"
+            "Джулия" "Я уж думала, ты умеешь разговаривать только с протоколами и подозреваемыми."
+            hide ulia_hell5 with dissolve1
+
+            show k_hell5 at size, right with dissolve1
+            kparty "Помню, Джулия. И, как видишь, иногда разговариваю и с другими людьми."
+            hide k_hell5 with dissolve1
+
+            "Она смеется и касается его рукава, задерживая пальцы чуть дольше, чем нужно."
+            show ulia_hell5 at size, right with dissolve1
+            "Джулия" "А я думала, ты сегодня будешь скучать. Мог бы хотя бы поздороваться первым."
+            hide ulia_hell5 with dissolve1
+
+            "Я смотрю на них, пытаясь понять, почему мне вдруг стало так жарко. Грейв замечает мой взгляд. Потом — руку Джулии на Кэмероне."
+            show grcalig3 at size, right with dissolve1
+            gr "Убери от него руки."
+            hide grcalig3 with dissolve1
+
+            show ulia_hell2 at size, right with dissolve1
+            "Джулия" "Прости?"
+            hide ulia_hell2 with dissolve1
+
+            "Грейв даже не дает ей договорить. Он резко бьет Джулию по лицу. Она отшатывается и натыкается на спинку дивана."
+            show k_hell2 at size, right with dissolve1
+            kparty "Грейв! Ты совсем охуел?!"
+            hide k_hell2 with dissolve1
+
+            "Джулия пытается выпрямиться, но Грейв грубо отталкивает ее обратно на диван. Я хватаю его за плечо прежде, чем он успевает замахнуться снова."
+            show loran_cesare3 at size, left with dissolve1
+            l "Грейв, хватит! Ты что творишь?!"
+            hide loran_cesare3 with dissolve1
+
+            show grcalig3 at size, right with dissolve1
+            gr "Она сама лезет куда не надо."
+            hide grcalig3 with dissolve1
+
+            show m21_hell5 at size, right with dissolve1
+            m2 "Еще одно движение — и я вызову полицию."
+            hide m21_hell5 with dissolve1
+
+            "Мэллон встает между Грейвом и диваном. Кэмерон помогает Джулии подняться. Она отталкивает его руку и сама выпрямляется, не сводя с Грейва злого взгляда."
+            show ulia_hell2 at size, right with dissolve1
+            "Джулия" "Ты больной ублюдок."
+            hide ulia_hell2 with dissolve1
+
+        else:
+            "Джон замечает Джулию и подходит к ней. На его руке пластиковая перчатка с длинными лезвиями — костюм Фредди Крюгера выглядит неожиданно убедительно."
+            show npc15 at size, right with dissolve1
+            john "Ну что, красавица, испугалась?"
+            hide npc15 with dissolve1
+
+            show ulia_hell5 at size, right with dissolve1
+            "Джулия" "Пока нет. Но у тебя есть еще весь вечер, чтобы постараться."
+            hide ulia_hell5 with dissolve1
+
+            "Джон смеется. Джулия не отстраняется, когда он предлагает ей стакан, и некоторое время они болтают, склонившись друг к другу."
+            "Сначала это выглядит безобидно. Потом Джон выпивает еще, начинает перебивать ее и цепляться к каждому слову."
+            show npc14 at size, right with dissolve1
+            john "Ты меня вообще слушаешь? Или тебе плевать?"
+            john "Ты меня не любишь. Я тебе не нужен, да?"
+            hide npc14 with dissolve1
+
+            show ulia_hell2 at size, right with dissolve1
+            "Джулия" "Джон, мы просто разговаривали. Успокойся."
+            hide ulia_hell2 with dissolve1
+
+            "Он хватает ее за запястье. Джулия пытается высвободиться, и тогда Джон с размаху бьет ее ладонью по лицу."
+            show npc14 at size, right with dissolve1
+            john "Да иди ты нахуй, шлюха!"
+            hide npc14 with dissolve1
+
+            "На секунду музыка будто проваливается под пол. Джулия отступает, прижимая ладонь к щеке. Обнимает Грейва."
+            show grcalig3 at size, right with dissolve1
+            gr "Руки убрал."
+            hide grcalig3 with dissolve1
+
+            "Грейв толкает Джона в сторону стола. Тот задевает бутылки, стаканы падают на пол, а Мэллон вскакивает, пытаясь разнять их."
+            show ulia_hell2 at size, right with dissolve1
+            "Джулия" "Отвали от меня, Джон. Я не собираюсь это терпеть."
+            hide ulia_hell2 with dissolve1
+
+            show loran_cesare5 at size, left with dissolve1
+            l "Ну вот. А вечер почти начинался прилично."
+            hide loran_cesare5 with dissolve1
+
+        "После этого никто уже не пытается делать вид, что мы желанные гости. Но и нас это не особенно смущает."
+        "Грейв поднимает с пола маленький пластиковый молоточек — видимо, реквизит для детской игры. Он протягивает его мне."
+        show grcalig5 at size, right with dissolve1
+        gr "Держи. Кажется, у тебя появился повод выпустить пар."
+        hide grcalig5 with dissolve1
+
+        show loran_cesare5 at size, left with dissolve1
+        l "А если я промахнусь?"
+        hide loran_cesare5 with dissolve1
+
+        show k_hell5 at size, right with dissolve1
+        kparty "Я уже не уверен, что хочу знать ответ."
+        hide k_hell5 with dissolve1
+
+        "Кэмерон пытается пройти к другому краю комнаты, но в моем расплывающемся зрении он начинает появляться то за диваном, то возле стола, то у кресла."
+        "Стоит мне моргнуть — он снова выглядывает из очередной дырки, как суслик."
+        show loran_cesare5 at size, left with dissolve1
+        l "Охуеть. Он что, из нор выпрыгивает?"
+        hide loran_cesare5 with dissolve1
+
+        "В голове возникает простая, гениальная мысль: разбить Кэмерону ебало молоточком. Хотя бы виртуально."
+        $ grave_whack_hits = 0
+        $ grave_whack_total = 15
+        $ grave_whack_step = 0
+        while grave_whack_step < grave_whack_total:
+            $ grave_whack_mole = renpy.random.randint(0, 4)
+            $ grave_whack_qte_time = max(0.42, 0.82 - min(grave_whack_step, 8) * 0.045)
+            $ grave_whack_result = renpy.call_screen("grave_whack_round", grave_whack_mole, grave_whack_step + 1, grave_whack_total, grave_whack_qte_time)
+            if grave_whack_result == "hit":
+                $ grave_whack_hits += 1
+            $ grave_whack_step += 1
+
+        if grave_whack_hits >= 8:
+            "Я успеваю поймать его почти в каждой норе. Молоточек мелькает так быстро, что Кэмерон перестает улыбаться даже в моем воображении."
+            show k_hell5 at size, right with dissolve1
+            kparty "Все. Я официально ухожу в отставку."
+            hide k_hell5 with dissolve1
+        elif grave_whack_hits >= 4:
+            "Несколько раз молоточек попадает точно в цель. Остальное время Кэмерон оказывается быстрее меня."
+            show k_hell5 at size, right with dissolve1
+            kparty "Неплохо. Но реакцию тебе еще тренировать и тренировать."
+            hide k_hell5 with dissolve1
+        else:
+            "Кэмерон оказывается слишком юрким. Я бью по пустым норам и один раз чуть не попадаю по собственной туфле."
+            show k_hell5 at size, right with dissolve1
+            kparty "Я бы предложил повторить, но мне дороже лицо."
+            hide k_hell5 with dissolve1
+
+        show m21_hell5 at size, right with dissolve1
+        m2 "Я сейчас наблюдаю коллективное помешательство или новую разновидность развлечений?"
+        hide m21_hell5 with dissolve1
+
+        show grcalig5 at size, right with dissolve1
+        gr "И то и другое."
+        hide grcalig5 with dissolve1
+
+        "Грейв смеется, а я замечаю, что край стола медленно изгибается вверх, будто сделан из мягкой резины."
+        camera at grave_trip_color_grade, grave_trip_warp
+        "Потолок отдаляется. Люстра превращается в огромную медузу, и ее длинные стеклянные щупальца тянутся к полу."
+        "Лица вокруг расплываются, а потом на мгновение становятся плоскими, как маски из папье-маше. У Мэллона вместо глаз будто два темных отверстия, из которых доносится его голос."
+        "Кто-то смеется. Смех повторяется еще раз, потом еще, пока не превращается в треск старой пластинки."
+        show grcalig5 at size, right with dissolve1
+        gr "Ты тоже это видишь?"
+        hide grcalig5 with dissolve1
+
+        show loran_cesare5 at size, left with dissolve1
+        l "Если ты про то, что дом пытается нас съесть, то да."
+        hide loran_cesare5 with dissolve1
+        camera at grave_trip_color_grade
+
+        "Наваждение отступает так же резко, как пришло. Комната снова становится комнатой, а Мэллон — просто человеком, который очень хочет, чтобы мы ушли."
+        "Мы продолжаем портить всем настроение по мелочи: Грейв меняет местами стаканы, я переставляю таблички с именами, а потом мы вдвоем громко спорим о том, какая пластиковая тыква выглядит наиболее подозрительно."
+
+        show m21_hell5 at size, right with dissolve1
+        m2 "Я прошу вас последний раз: просто уйдите."
+        hide m21_hell5 with dissolve1
+
+        show grcalig5 at size, right with dissolve1
+        gr "Слышала? Нас вежливо провожают."
+        hide grcalig5 with dissolve1
+
+        show loran_cesare5 at size, left with dissolve1
+        l "Какой воспитанный дом."
+        hide loran_cesare5 with dissolve1
+
+        "Уокер уже достает телефон, и Грейв наконец решает, что на сегодня достаточно. Он хватает меня за руку и тянет к выходу."
+        scene hell_house_night with fade
+        "Мы вываливаемся на крыльцо прежде, чем кто-нибудь успевает придумать, как именно нас задержать. За дверью снова поднимается шум."
+
+        show grcalig5 at size, right with dissolve1
+        gr "Ну вот. Никого не посадили, дом цел, вечер удался."
+        hide grcalig5 with dissolve1
+
+        show loran_cesare5 at size, left with dissolve1
+        l "У тебя очень странные критерии удачного вечера."
+        hide loran_cesare5 with dissolve1
+
+        "Мы отходим от дома, пока Грейв не отпускает мою руку. Улица немного покачивается, хотя я точно знаю, что стою на месте."
+        hide grave_trip_overlay onlayer trip_effect
+        camera
+
+
 
 
 
@@ -26749,6 +27074,88 @@ screen ringzero_fight_arena(mode, loran_hp, julia_hp, match_no, left_image, righ
 
     timer 3.0 action Return("again")
 
+screen grave_whack_round(mole_index, qte_step, qte_total, qte_time):
+    modal True
+    zorder 250
+    key "game_menu" action NullAction()
+    default grave_whack_holes = ((110, 620), (455, 590), (800, 635), (1145, 590), (1490, 620))
+
+    add Solid("#100b18f2")
+
+    text "МОЛОТОЧЕК ПРОТИВ РИДА":
+        xalign 0.5
+        ypos 42
+        size 44
+        font "fonts/EpilepsySansBold.ttf"
+        color "#fff0f5"
+
+    text "ЛОВИ КЭМЕРОНА, ПОКА ОН ВЫПРЫГИВАЕТ ИЗ НОР":
+        xalign 0.5
+        ypos 112
+        size 22
+        font "fonts/EpilepsySans.ttf"
+        color "#e5cbd6"
+
+    bar:
+        value AnimatedValue(0, 100, qte_time, old_value=100)
+        range 100
+        xalign 0.5
+        ypos 170
+        xsize 760
+        ysize 20
+        left_bar Solid("#ed5c91")
+        right_bar Solid("#302033")
+        thumb None
+
+    text "РАУНД [qte_step] / [qte_total]     ПОПАДАНИЯ: [grave_whack_hits]":
+        xalign 0.5
+        ypos 215
+        size 28
+        font "fonts/EpilepsySansBold.ttf"
+        color "#fff0f5"
+
+    for i in range(len(grave_whack_holes)):
+        frame:
+            xpos grave_whack_holes[i][0]
+            ypos grave_whack_holes[i][1]
+            xsize 250
+            ysize 115
+            padding (0, 0)
+            background Solid("#17101d")
+
+            text "НОРА [i + 1]":
+                xalign 0.5
+                yalign 0.5
+                size 24
+                font "fonts/EpilepsySansBold.ttf"
+                color "#8d778d"
+
+        if mole_index == i:
+            textbutton "КЭМЕРОН\nУДАР!":
+                xpos grave_whack_holes[i][0]
+                ypos grave_whack_holes[i][1] - 190
+                xsize 250
+                ysize 175
+                padding (8, 8)
+                background Solid("#ad315d")
+                hover_background Solid("#f06b9e")
+                text_size 29
+                text_font "fonts/EpilepsySansBold.ttf"
+                text_xalign 0.5
+                text_yalign 0.5
+                text_color "#fff8f2"
+                text_hover_color "#ffffff"
+                action Return("hit")
+
+    text "КЛИКАЙ ПО КЭМУ!":
+        xalign 0.5
+        ypos 920
+        size 25
+        font "fonts/EpilepsySansBold.ttf"
+        color "#fff0f5"
+
+    timer qte_time action Return("timeout")
+
 label julia_ringzero_game:
     $ ringzero_loran_hp = 100
     $ ringzero_julia_hp = 100
@@ -27068,7 +27475,7 @@ label julia_park_decoration_game:
         $ park_step = park_decoration_steps[park_step_index]
 
         show ulia_1 at size, right with dissolve1
-        "    Джулия" "[park_step['dialogue']]"
+        "Джулия" "[park_step['dialogue']]"
         hide ulia_1 with dissolve1
 
         call screen park_decoration_picker(
@@ -27084,10 +27491,10 @@ label julia_park_decoration_game:
 
         show ulia_1 at size, right with dissolve1
         if park_choice_index is None:
-            "    Джулия" "Ладно, оставим это место свободным. Необязательно украшать каждый сантиметр парка."
+            "Джулия" "Ладно, оставим это место свободным. Необязательно украшать каждый сантиметр парка."
         else:
             $ park_decoration_layers.append(park_step["options"][park_choice_index]["image"])
-            "    Джулия" "[park_step['options'][park_choice_index]['reaction']]"
+            "Джулия" "[park_step['options'][park_choice_index]['reaction']]"
         hide ulia_1 with dissolve1
 
         $ park_step_index += 1
@@ -27095,7 +27502,7 @@ label julia_park_decoration_game:
     call screen park_decoration_finished(park_decoration_layers)
 
     show ulia_1 at size, right with dissolve1
-    "    Джулия" "Вот теперь другое дело. Спасибо за помощь."
+    "Джулия" "Вот теперь другое дело. Спасибо за помощь."
     hide ulia_1 with dissolve1
 
     "Джулия делает несколько снимков для отчета, а затем убирает план обратно в папку."
@@ -27279,7 +27686,7 @@ label hell_truth_or_drink:
     scene hell_house_living2 with fade
 
     show ulia_hell5 at size, right with dissolve1
-    "    Джулия" "Кажется, началось."
+    "Джулия" "Кажется, началось."
     hide ulia_hell5 with dissolve1
 
     show l_dracula7 at size, left with dissolve1
@@ -27287,7 +27694,7 @@ label hell_truth_or_drink:
     hide l_dracula7 with dissolve1
 
     show ulia_hell5 at size, right with dissolve1
-    "    Джулия" "Сейчас увидишь. Пойдем."
+    "Джулия" "Сейчас увидишь. Пойдем."
     hide ulia_hell5 with dissolve1
 
     "Я заглядываю в гостиную. На диване и вокруг низкого стола расположилась небольшая компания."
@@ -27309,9 +27716,9 @@ label hell_truth_or_drink:
     "Я замечаю, что места вокруг хватает, задерживаюсь, но все-таки сажусь."
     "Наши с Кэмероном руки оказываются на диване почти рядом. Я делаю вид, что не замечаю."
     show ulia_hell at size, right with dissolve1
-    "    Джулия" "Итак, играем в «Правду или выпивку». Задаешь вопрос — человек либо отвечает, либо пьет. Не хочешь отвечать — никто не пристает."
-    "    Джулия" "Играть с полицией мне всегда страшно."
-    "    Джулия" "Поэтому давайте без допросов..."
+    "Джулия" "Итак, играем в «Правду или выпивку». Задаешь вопрос — человек либо отвечает, либо пьет. Не хочешь отвечать — никто не пристает."
+    "Джулия" "Играть с полицией мне всегда страшно."
+    "Джулия" "Поэтому давайте без допросов..."
     hide ulia_hell with dissolve1
 
     show l_dracula5 at size, left with dissolve1
@@ -27319,8 +27726,8 @@ label hell_truth_or_drink:
     hide l_dracula5 with dissolve1
 
     show ulia_hell5 at size, right with dissolve1
-    "    Джулия" "Начинаешь вливаться."
-    "    Джулия" "Для начала разомнемся. Кто здесь хуже всех переносит проигрыш?"
+    "Джулия" "Начинаешь вливаться."
+    "Джулия" "Для начала разомнемся. Кто здесь хуже всех переносит проигрыш?"
     hide ulia_hell5 with dissolve1
 
     "Несколько человек почти одновременно смотрят на Мэллона."
@@ -27338,13 +27745,13 @@ label hell_truth_or_drink:
     hide m21_hell5 with dissolve1
 
     show ulia_hell5 at size, right with dissolve1
-    "    Джулия" "Поздно."
+    "Джулия" "Поздно."
     hide ulia_hell5 with dissolve1
 
     "Кэмерон делает небольшой глоток и прячет улыбку за стаканом."
 
     show ulia_hell at size, right with dissolve1
-    "    Джулия" "Я начну. Вики, почему ты вообще пошла в полицию?"
+    "Джулия" "Я начну. Вики, почему ты вообще пошла в полицию?"
     hide ulia_hell with dissolve1
 
     show m1_hell4 at size, right with dissolve1
@@ -27386,7 +27793,7 @@ label hell_truth_or_drink:
     hide k_hell4 with dissolve1
 
     show ulia_hell at size, right with dissolve1
-    "    Джулия" "Я рассчитывала на что-то менее серьезное."
+    "Джулия" "Я рассчитывала на что-то менее серьезное."
     hide ulia_hell with dissolve1
 
     show k_hell5 at size, right with dissolve1
@@ -27436,7 +27843,7 @@ label hell_truth_or_drink:
     hide l_dracula5 with dissolve1
 
     show ulia_hell at size, right with dissolve1
-    "    Джулия" "О, мне знакомо. Только я обычно заранее показываю человеку все свои худшие стороны, чтоб потом не удивлялся."
+    "Джулия" "О, мне знакомо. Только я обычно заранее показываю человеку все свои худшие стороны, чтоб потом не удивлялся."
     hide ulia_hell with dissolve1
 
     show l_dracula5 at size, left with dissolve1
@@ -27444,7 +27851,7 @@ label hell_truth_or_drink:
     hide l_dracula5 with dissolve1
 
     show ulia_hell5 at size, right with dissolve1
-    "    Джулия" "Пока нет. Но я не теряю надежды."
+    "Джулия" "Пока нет. Но я не теряю надежды."
     hide ulia_hell5 with dissolve1
 
     show npc15 at size, right with dissolve1
@@ -27463,7 +27870,7 @@ label hell_truth_or_drink:
     hide l_dracula2 with dissolve1
 
     show ulia_hell at size, right with dissolve1
-    "    Джулия" "Эй, это не одно и то же. Ты сейчас используешь мои слова против меня."
+    "Джулия" "Эй, это не одно и то же. Ты сейчас используешь мои слова против меня."
     hide ulia_hell with dissolve1
 
     show l_dracula5 at size, left with dissolve1
@@ -27471,9 +27878,9 @@ label hell_truth_or_drink:
     hide l_dracula5 with dissolve1
 
     show ulia_hell5 at size, right with dissolve1
-    "    Джулия" "В школе у меня почти не было друзей. Одна девчонка из художественного кружка однажды подсела ко мне и позвала помогать с декорациями."
-    "    Джулия" "Она была не подарок, и натворила много хрени, но все-таки... Я до сих пор помню, как она подвинула мне стул и сунула в руки кисть."
-    "    Джулия" "Утром я увидела тебя на ступеньках и вспомнила об этом. Только кисточек и акрила у меня не было."
+    "Джулия" "В школе у меня почти не было друзей. Одна девчонка из художественного кружка однажды подсела ко мне и позвала помогать с декорациями."
+    "Джулия" "Она была не подарок, и натворила много хрени, но все-таки... Я до сих пор помню, как она подвинула мне стул и сунула в руки кисть."
+    "Джулия" "Утром я увидела тебя на ступеньках и вспомнила об этом. Только кисточек и акрила у меня не было."
     hide ulia_hell5 with dissolve1
 
     show l_dracula1 at size, left with dissolve1
@@ -27481,7 +27888,7 @@ label hell_truth_or_drink:
     hide l_dracula1 with dissolve1
 
     show ulia_hell2 at size, right with dissolve1
-    "    Джулия" "Нет. И это уже совсем другая история."
+    "Джулия" "Нет. И это уже совсем другая история."
     hide ulia_hell2 with dissolve1
 
     show l_dracula5 at size, left with dissolve1
@@ -27489,13 +27896,13 @@ label hell_truth_or_drink:
     hide l_dracula5 with dissolve1
 
     show ulia_hell5 at size, right with dissolve1
-    "    Джулия" "Да брось. Тебе спасибо, что у нас за столом есть кто-то, кто еще не знает всех наших худших историй."
+    "Джулия" "Да брось. Тебе спасибо, что у нас за столом есть кто-то, кто еще не знает всех наших худших историй."
     hide ulia_hell5 with dissolve1
 
     "Кэмерон тихо усмехается, когда Джулия поворачивается к нему."
 
     show ulia_hell at size, right with dissolve1
-    "    Джулия" "Кэм, теперь ты. Есть какой-нибудь фетиш, о котором ты не рассказываешь на первом свидании? Или что-то, что тебе нравится в постели, но ты предпочитаешь не афишировать?"
+    "Джулия" "Кэм, теперь ты. Есть какой-нибудь фетиш, о котором ты не рассказываешь на первом свидании? Или что-то, что тебе нравится в постели, но ты предпочитаешь не афишировать?"
     hide ulia_hell with dissolve1
 
     "Я невольно напрягаюсь. Мой взгляд сам собой перемещается на Кэмерона."
@@ -27508,7 +27915,7 @@ label hell_truth_or_drink:
     "Он спокойно подносит стакан к губам и делает глоток."
 
     show ulia_hell5 at size, right with dissolve1
-    "    Джулия" "Ну конечно. В следующий раз будем играть в «Просто правду»."
+    "Джулия" "Ну конечно. В следующий раз будем играть в «Просто правду»."
     hide ulia_hell5 with dissolve1
 
     show m21_hell5 at size, right with dissolve1
@@ -27570,7 +27977,7 @@ label hell_truth_or_drink:
     hide m1_hell6 with dissolve1
 
     show ulia_hell at size, right with dissolve1
-    "    Джулия" "Ты все равно красавица. Правда."
+    "Джулия" "Ты все равно красавица. Правда."
     hide ulia_hell with dissolve1
 
     show m1_hell6 at size, right with dissolve1
@@ -27592,14 +27999,14 @@ label hell_truth_or_drink:
     hide m21_hell5 with dissolve1
 
     show ulia_hell5 at size, right with dissolve1
-    "    Джулия" "Старый подхалим."
+    "Джулия" "Старый подхалим."
     hide ulia_hell5 with dissolve1
 
     "Мэллон подмигивает Вики. Та опускает глаза и прячет улыбку."
     "Я перевожу взгляд на Кэмерона. Он замечает мой интерес и едва заметно прикрывает глаза, словно говоря: «Это то, о чем ты подумала»."
 
     show ulia_hell5 at size, right with dissolve1
-    "    Джулия" "Так, давайте вопрос попроще. Что вы первым замечаете во внешности человека?"
+    "Джулия" "Так, давайте вопрос попроще. Что вы первым замечаете во внешности человека?"
     hide ulia_hell5 with dissolve1
 
     show npc15 at size, right with dissolve1
@@ -27636,7 +28043,7 @@ label hell_truth_or_drink:
     "Джон осторожно снимает салфетку с лезвия. За столом смеются."
 
     show ulia_hell at size, right with dissolve1
-    "    Джулия" "А ты, Джон?"
+    "Джулия" "А ты, Джон?"
     hide ulia_hell with dissolve1
 
     show npc15 at size, right with dissolve1
@@ -27650,7 +28057,7 @@ label hell_truth_or_drink:
     "Джулия качает головой."
 
     show ulia_hell at size, right with dissolve1
-    "    Джулия" "Мэллон, теперь ты."
+    "Джулия" "Мэллон, теперь ты."
     hide ulia_hell with dissolve1
 
     show m21_hell at size, right with dissolve1
@@ -27658,7 +28065,7 @@ label hell_truth_or_drink:
     hide m21_hell with dissolve1
 
     show ulia_hell at size, right with dissolve1
-    "    Джулия" "А если костюм дорогой, а часы дешевые?"
+    "Джулия" "А если костюм дорогой, а часы дешевые?"
     hide ulia_hell with dissolve1
 
     show m21_hell5 at size, right with dissolve1
@@ -27668,7 +28075,7 @@ label hell_truth_or_drink:
     "Мэллон закатывает рукав пиджака и выставляет напоказ Rolex."
 
     show ulia_hell5 at size, right with dissolve1
-    "    Джулия" "А мне такие купишь?"
+    "Джулия" "А мне такие купишь?"
     hide ulia_hell5 with dissolve1
 
     show m21_hell5 at size, right with dissolve1
@@ -27676,7 +28083,7 @@ label hell_truth_or_drink:
     hide m21_hell5 with dissolve1
 
     show ulia_hell at size, right with dissolve1
-    "    Джулия" "Вот поэтому я и не отвечаю."
+    "Джулия" "Вот поэтому я и не отвечаю."
     hide ulia_hell with dissolve1
 
     "Джулия делает большой глоток."
@@ -27686,13 +28093,13 @@ label hell_truth_or_drink:
     hide l_dracula5 with dissolve1
 
     show ulia_hell5 at size, right with dissolve1
-    "    Джулия" "Мемори Стоун пока не готов к тому, что позволяется в Сиэтле."
+    "Джулия" "Мемори Стоун пока не готов к тому, что позволяется в Сиэтле."
     hide ulia_hell5 with dissolve1
 
     "Она поворачивается к Кэмерону."
 
     show ulia_hell at size, right with dissolve1
-    "    Джулия" "Кэ-э-эм. Два предложения. Что тебе нравится во внешности женщин?"
+    "Джулия" "Кэ-э-эм. Два предложения. Что тебе нравится во внешности женщин?"
     hide ulia_hell with dissolve1
 
     show k_hell1 at size, right with dissolve1
@@ -27712,7 +28119,7 @@ label hell_truth_or_drink:
     "Джулия тихо фыркает."
 
     show ulia_hell5 at size, right with dissolve1
-    "    Джулия" "Лоран, теперь ты."
+    "Джулия" "Лоран, теперь ты."
     hide ulia_hell5 with dissolve1
 
     show l_dracula1 at size, left with dissolve1
@@ -27745,11 +28152,11 @@ label hell_truth_or_drink:
     "Не хочу."
     l "”Он просто пьян...”"
     
-    "    Джулия" "Хорошо. А теперь вопрос на засыпку."
+    "Джулия" "Хорошо. А теперь вопрос на засыпку."
     scene hell_house_living2 with fade
     "Я резко одергиваю руку."
     show ulia_hell at size, right with dissolve1
-    "    Джулия" "Кто-нибудь из присутствующих вообще подходит под ваш тип?"
+    "Джулия" "Кто-нибудь из присутствующих вообще подходит под ваш тип?"
     hide ulia_hell with dissolve1
 
     show m21_hell5 at size, right with dissolve1
@@ -27757,7 +28164,7 @@ label hell_truth_or_drink:
     hide m21_hell5 with dissolve1
 
     show ulia_hell5 at size, right with dissolve1
-    "    Джулия" "Отказ засчитан. Пей."
+    "Джулия" "Отказ засчитан. Пей."
     hide ulia_hell5 with dissolve1
 
     "Мэллон с невозмутимым видом поднимает стакан."
@@ -27775,7 +28182,7 @@ label hell_truth_or_drink:
     hide l_dracula7 with dissolve1
 
     show ulia_hell at size, right with dissolve1
-    "    Джулия" "Эй! Ты украл мой ответ."
+    "Джулия" "Эй! Ты украл мой ответ."
     hide ulia_hell with dissolve1
 
     "Джон выставляет пальцы-лезвия в сторону Джулии."
@@ -27785,7 +28192,7 @@ label hell_truth_or_drink:
     hide npc15 with dissolve1
 
     show ulia_hell5 at size, right with dissolve1
-    "    Джулия" "Договорились."
+    "Джулия" "Договорились."
     hide ulia_hell5 with dissolve1
 
     "Все взгляды постепенно переходят к Кэмерону."
@@ -27801,7 +28208,7 @@ label hell_truth_or_drink:
     kparty "Кто-то из присутствующих подходит под мой типаж."
     hide k_hell5 with dissolve1
     show ulia_hell at size, right with dissolve1
-    "    Джулия" "Кэм! Ну хоть намекни."
+    "Джулия" "Кэм! Ну хоть намекни."
     hide ulia_hell with dissolve1
 
     show l_dracula5 at size, left with dissolve1
@@ -27811,13 +28218,13 @@ label hell_truth_or_drink:
     "Кэмерон усмехается и послушно отпивает. Джулия хлопает ладонью по колену."
 
     show ulia_hell5 at size, right with dissolve1
-    "    Джулия" "Какой послушный сегодня."
+    "Джулия" "Какой послушный сегодня."
     hide ulia_hell5 with dissolve1
 
     "Я отвожу взгляд. Кажется, щеки до сих пор горят."
 
     show ulia_hell at size, right with dissolve1
-    "    Джулия" "Лоран? А ты?"
+    "Джулия" "Лоран? А ты?"
     hide ulia_hell with dissolve1
 
     show l_dracula1 at size, left with dissolve1
@@ -27835,7 +28242,7 @@ label hell_truth_or_drink:
     "За столом снова смеются."
 
     show ulia_hell at size, right with dissolve1
-    "    Джулия" "Ладно. Что может сразу отбить у вас желание продолжать общение?"
+    "Джулия" "Ладно. Что может сразу отбить у вас желание продолжать общение?"
     hide ulia_hell with dissolve1
 
     show l_dracula1 at size, left with dissolve1
@@ -27863,7 +28270,7 @@ label hell_truth_or_drink:
     hide m21_hell with dissolve1
 
     show ulia_hell5 at size, right with dissolve1
-    "    Джулия" "Запомнила. Звонить тебе нельзя."
+    "Джулия" "Запомнила. Звонить тебе нельзя."
     hide ulia_hell5 with dissolve1
 
     show m21_hell at size, right with dissolve1
@@ -27871,7 +28278,7 @@ label hell_truth_or_drink:
     hide m21_hell with dissolve1
 
     show ulia_hell at size, right with dissolve1
-    "    Джулия" "Презрение. Можно злиться, спорить, даже наговорить лишнего, но если человек систематически унижает тебя, а потом говорит, что просто честен, я не останусь."
+    "Джулия" "Презрение. Можно злиться, спорить, даже наговорить лишнего, но если человек систематически унижает тебя, а потом говорит, что просто честен, я не останусь."
     hide ulia_hell with dissolve1
 
     show k_hell1 at size, right with dissolve1
@@ -27887,7 +28294,7 @@ label hell_truth_or_drink:
     hide k_hell2 with dissolve1
 
     show ulia_hell at size, right with dissolve1
-    "    Джулия" "Вы двое когда-нибудь разговариваете прямо?"
+    "Джулия" "Вы двое когда-нибудь разговариваете прямо?"
     hide ulia_hell with dissolve1
 
     show l_dracula5 at size, left with dissolve1
@@ -27918,8 +28325,8 @@ label hell_truth_or_drink:
     "Кэмерон коротко делает глоток."
 
     show ulia_hell at size, right with dissolve1
-    "    Джулия" "Ладно, сменим тему."
-    "    Джулия" "Как думаете, можно переспать с человеком и утром не захотеть узнать о нем вообще ничего?"
+    "Джулия" "Ладно, сменим тему."
+    "Джулия" "Как думаете, можно переспать с человеком и утром не захотеть узнать о нем вообще ничего?"
     hide ulia_hell with dissolve1
 
     show m21_hell5 at size, right with dissolve1
@@ -27935,7 +28342,7 @@ label hell_truth_or_drink:
     hide m1_hell4 with dissolve1
 
     show ulia_hell5 at size, right with dissolve1
-    "    Джулия" "Я за то, чтобы человек мог после всего спокойно спросить, не заказать ли нам еще пиццу. Если это невозможно, у нас проблемы."
+    "Джулия" "Я за то, чтобы человек мог после всего спокойно спросить, не заказать ли нам еще пиццу. Если это невозможно, у нас проблемы."
     hide ulia_hell5 with dissolve1
 
     show m21_hell5 at size, right with dissolve1
@@ -27953,7 +28360,7 @@ label hell_truth_or_drink:
     hide k_hell5 with dissolve1
 
     show ulia_hell5 at size, right with dissolve1
-    "    Джулия" "Какой неожиданный ответ от человека, который минуту назад отказался рассказывать о своих предпочтениях."
+    "Джулия" "Какой неожиданный ответ от человека, который минуту назад отказался рассказывать о своих предпочтениях."
     hide ulia_hell5 with dissolve1
 
     show k_hell1 at size, right with dissolve1
@@ -27979,7 +28386,7 @@ label hell_truth_or_drink:
     "Джон протяжно присвистывает."
 
     show ulia_hell5 at size, right with dissolve1
-    "    Джулия" "Так, сейчас искры полетят. Я вас предупредила."
+    "Джулия" "Так, сейчас искры полетят. Я вас предупредила."
     hide ulia_hell5 with dissolve1
 
     "Кэмерон качает головой, но улыбку не скрывает. Выпитое явно сделало его чуть свободнее."
@@ -28010,7 +28417,7 @@ label hell_truth_or_drink:
     hide l_dracula1 with dissolve1
 
     show ulia_hell at size, right with dissolve1
-    "    Джулия" "Все, передаю слово Джону."
+    "Джулия" "Все, передаю слово Джону."
     hide ulia_hell with dissolve1
 
     show npc1 at size, right with dissolve1
@@ -28030,7 +28437,7 @@ label hell_truth_or_drink:
     hide m1_hell with dissolve1
 
     show ulia_hell at size, right with dissolve1
-    "    Джулия" "А если человек не может ждать, пока система соизволит сработать? Ему ведь не объяснишь, что надо подать заявление и прийти через две недели."
+    "Джулия" "А если человек не может ждать, пока система соизволит сработать? Ему ведь не объяснишь, что надо подать заявление и прийти через две недели."
     hide ulia_hell with dissolve1
 
     show m21_hell3 at size, right with dissolve1
@@ -28063,7 +28470,7 @@ label hell_truth_or_drink:
     hide k_hell5 with dissolve1
 
     show ulia_hell at size, right with dissolve1
-    "    Джулия" "Лоран, а тот крестик у тебя для образа, или...?"
+    "Джулия" "Лоран, а тот крестик у тебя для образа, или...?"
     hide ulia_hell with dissolve1
 
     show l_dracula1 at size, left with dissolve1
@@ -28150,7 +28557,7 @@ label hell_truth_or_drink:
     hide m21_hell3 with dissolve1
 
     show ulia_hell at size, right with dissolve1
-    "    Джулия" "Да никто не говорил, что нельзя. Просто ты уже минут пять пытаешься доказать ей, что она дура."
+    "Джулия" "Да никто не говорил, что нельзя. Просто ты уже минут пять пытаешься доказать ей, что она дура."
     hide ulia_hell with dissolve1
 
     show m21_hell5 at size, right with dissolve1
@@ -28218,7 +28625,7 @@ label hell_truth_or_drink:
     "Мэллон откидывается на спинку стула и поднимает стакан."
 
     show ulia_hell at size, right with dissolve1
-    "    Джулия" "Господи, можно мы уже вернемся к игре?"
+    "Джулия" "Господи, можно мы уже вернемся к игре?"
     hide ulia_hell with dissolve1
 
     "Я медленно поворачиваюсь к Джулии."
@@ -28228,7 +28635,7 @@ label hell_truth_or_drink:
     hide l_dracula3 with dissolve1
 
     show ulia_hell at size, right with dissolve1
-    "    Джулия" "Лоран..."
+    "Джулия" "Лоран..."
     hide ulia_hell with dissolve1
 
     show l_dracula3 at size, left with dissolve1
