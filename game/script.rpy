@@ -23091,15 +23091,23 @@ label start:
         "Я поднимаю ее и несколько раз щелкаю колесиком."
         "Забавно. Он почти никогда с ней не расстается."
         "Кладу ее на тумбочку, рядом с его часами."
-        "На полу нахожу кожаные перчатки. Аккуратно складываю их и кладу поверх рубашки."
-        "Хочется, чтобы его вещи лежали на своих местах."
-        "Он увидит порядок и точно останется доволен."
+        "На полу нахожу кожаные перчатки."
+        menu:
+            "Аккуратно сложить их поверх рубашки.":
+                $ evil -= 1
+                "Я разглаживаю ладонью складки на коже и кладу перчатки рядом с остальными вещами."
+                "Хочется, чтобы его вещи лежали на своих местах."
+                "Он увидит порядок и точно останется доволен."
+            "Оставить всё как есть.":
+                $ evil += 1
+                "Я верчу одну перчатку в руках, а потом оставляю ее на полу."
+                "В конце концов, Грейв взрослый человек. Сам разберется со своими вещами."
         "Я осматриваю комнату."
         show l__6gr at size, left with dissolve1
-        l "”Смешно.”"
+        l "”Зачем я это делаю...”"
         l "”Я ведь не горничная.”"
-        l "”Хотя... какая разница?”"
-        l "”Мне просто нечем заняться.”"
+        l "”Хотя...”"
+        l "”Мне ведь просто нечем заняться.”"
         hide l__6gr with dissolve1
         "Я сажусь на край кровати и беру в руки его рубашку."
         "Прижимаю ее к лицу и тут же отбрасываю обратно на кресло."
@@ -23109,23 +23117,34 @@ label start:
 
         "Выдыхаю дым в окно и наблюдаю за жизнью снаружи."
         "На улице обычное утро. Машины, люди, кто-то тащит пакет из магазина. Ничего особенного."
-        "Наверняка у Грейва куча дел. Люди, звонки, деньги, вся эта херня."
         "Я затягиваюсь и отвожу взгляд от улицы."
+        menu:
+            "Потушить сигарету в пепельнице.":
+                $ evil -= 1
+                "Я аккуратно прижимаю окурок к дну пепельницы, чтобы не оставить после себя тлеющий мусор."
+            "Сбросить окурок за окно.":
+                $ evil += 1
+                "Я щелчком отправляю окурок вниз и даже не пытаюсь проследить, куда он упал."
+        l "”Жаль, что я разбила телефон.”"
+        l "”Хоть набрала бы ему, узнала, когда прийдет.”"
+        l "..."
         l "”Не стоит так к нему липнуть. Он этого не любит.”"
         "Я уже собираюсь отойти от окна, когда в коридоре раздаются шаги."
         "Ключ поворачивается в замке."
 
         scene gr_room with dissolve1
-
+        
         "Грейв входит, придерживая плечом дверь. В одной руке у него несколько бумажных пакетов, в другой — связка ключей."
-        "На нем та же одежда, что и обычно. Только куртка расстегнута, а волосы немного растрепались от ветра."
+        show loran_5 at size, left with dissolve1
+        l "Наконец-то пришел.”"
+        hide loran_5 with dissolve1
 
         show gr1 at size, right with dissolve1
         gr "Доброе утро."
         hide gr1 with dissolve1
-        show loran_1 at size, left with dissolve1
+        show loran_5 at size, left with dissolve1
         l "Утро."
-        hide loran_1 with dissolve1
+        hide loran_5 with dissolve1
         show gr1 at size, right with dissolve1
         gr "Уже проснулась?"
         hide gr1 with dissolve1
@@ -23140,61 +23159,54 @@ label start:
         show loran_2 at size, left with dissolve1
         l "Долго тебя не было."
         hide loran_2
-        show gr5 at size, right with dissolve1
+        show gr_5 at size, right with dissolve1
         gr "Соскучилась?"
-        hide gr5
+        hide gr_5
         show loran_6 at size, left with dissolve1
         l "Не дождешься."
         hide loran_6
-        show gr1 at size, right with dissolve1
+        show gr_1 at size, right with dissolve1
         gr "Угу."
-        hide gr1 with dissolve1
+        hide gr_1 with dissolve1
 
         "Он начинает выкладывать покупки."
-        "Две пачки сигарет, несколько бутылок виски, кофе, сок, хлеб, сыр, яйца и пара бумажных коробок с едой из какой-то закусочной."
 
-        show gr5 at size, right with dissolve1
+        show gr_5 at size, right with dissolve1
         gr "И тебе кое-что прихватил."
-        hide gr5
-
-        show gr5 at size, right with dissolve1
-        gr "И тебе кое-что прихватил."
-        hide gr5
+        hide gr_5 with dissolve1
 
         "Он протягивает мне бутылку Red Dog и бумажный пакет."
 
         show loran_7 at size, left with dissolve1
-        l "Пончки?!"
-        hide loran_7
+        l "Пончики?!"
+        hide loran_7 with dissolve1
 
-        show gr1 at size, right with dissolve1
-        gr "Заказал у пекаря."
-        hide gr1
+        show gr_1 at size, right with dissolve1
+        gr "Свежие, как ты любишь."
+        hide gr_1 with dissolve1
 
         show loran_5 at size, left with dissolve1
         l "С ума сойти."
         hide loran_5 with dissolve1
 
+        menu:
+            "Поблагодарить его без привычной насмешки.":
+                l "Ты даже запомнил, какие мне нравятся."
+                "Я говорю это тише, чем собиралась, и прячу улыбку за бумажным пакетом."
+            "Поддеть его, чтобы не показывать радость.":
+                l "Ты решил подкупить меня завтраком?"
+                "Я приподнимаю бровь, хотя улыбка всё равно выдает меня."
+
         "Он коротко смеется и достает из пакета пластиковые вилки и салфетки."
-        show gr1 at size, right with dissolve1
+        show gr_1 at size, right with dissolve1
         gr "Давай есть, пока не остыло."
-        hide gr1 with dissolve1
+        hide gr_1 with dissolve1
 
         "Он открывает одну из коробок и подвигает ее ко мне."
 
         "Мы устраиваемся прямо на кровати, между пакетами, коробками и смятыми одеялами."
 
         "Я подцепляю вилкой кусок еды, но от сжимающего чувства в животе совершенно пропал аппетит."
-
-        show loran_2 at size, left with dissolve1
-        l "Ты хоть что-нибудь себе взял?"
-        hide loran_2
-        show gr1 at size, right with dissolve1
-        gr "Вон."
-        hide gr1
-        show loran_1 at size, left with dissolve1
-        l "Ага."
-        hide loran_1 with dissolve1
 
         "Некоторое время мы едим молча."
 
@@ -23208,20 +23220,20 @@ label start:
         l "”Ладно. Не буду начинать.”"
         hide loran_2 with dissolve1
 
-        show gr1 at size, right with dissolve1
+        show gr_1 at size, right with dissolve1
         gr "Ты сегодня какая-то тихая."
-        hide gr1  with dissolve1
+        hide gr_1  with dissolve1
 
         show loran_1 at size, left with dissolve1
         l "А я обычно много болтаю?"
         hide loran_1 with dissolve1
 
-        show gr1 at size, right
+        show gr_2 at size, right
         gr "Бывает."
-        hide gr1 with dissolve1
+        hide gr_2 with dissolve1
 
         show loran_6 at size, left with dissolve1
-        l "Очень смешно."
+        pause
         hide loran_6 with dissolve1
 
         "Он усмехается и продолжает есть."
@@ -23230,239 +23242,266 @@ label start:
         l "Ты давно встал?"
         hide loran_1 with dissolve1
 
-        show gr1 at size, right with dissolve1
+        show gr_1 at size, right with dissolve1
         gr "Пару часов назад."
-        hide gr1 with dissolve1
+        hide gr_1 with dissolve1
 
         show loran_2 at size, left with dissolve1
-        l "И что успел сделать за это время?"
+        l "Что делал?"
         hide loran_2 with dissolve1
 
         show gr1 at size, right with dissolve1
-        gr "Кое с кем поговорить. Заехать в пару мест. Купить нам завтрак."
+        gr "Кое с кем поговорил, ездил по делам и купил нам завтрак."
         hide gr1 with dissolve1
 
-        show loran_7 at size, left with dissolve1
+        show loran_2 at size, left with dissolve1
         l "Насыщенное утро."
-        hide loran_7 with dissolve1
+        hide loran_2 with dissolve1
 
-        show gr1 at size, right with dissolve1
+        show gr_1 at size, right with dissolve1
         gr "Да уж."
-        hide gr1 with dissolve1
+        hide gr_1 with dissolve1
 
         "Он отставляет пустую коробку и вытирает пальцы салфеткой."
 
-        show gr1 at size, right with dissolve1
-        gr "Кстати, сегодня у нас еще одно дело."
-        hide gr1 with dissolve1
+        show gr_1 at size, right with dissolve1
+        gr "Кстати, сегодня со мной поедешь."
+        hide gr_1 with dissolve1
 
         show loran_2 at size, left with dissolve1
-        l "Какое?"
+        l "Куда?"
         hide loran_2 with dissolve1
 
-        show gr1 at size, right with dissolve1
-        gr "Хэллоуин."
-        hide gr1 with dissolve1
+        show gr_1 at size, right with dissolve1
+        gr "Сегодня Хэллоуин."
+        hide gr_1 with dissolve1
 
-        show loran_7 at size, left with dissolve1
+        show loran_2 at size, left with dissolve1
+        l "”Совсем забыла...”"
+        hide loran_2 with dissolve1
+
+        show loran_6 at size, left with dissolve1
         l "И?"
-        hide loran_7 with dissolve1
+        hide loran_6 with dissolve1
 
-        show gr1 at size, right with dissolve1
+        show gr_1 at size, right with dissolve1
         gr "Праздник, вечеринки, куча народу. Самое время немного поработать."
-        hide gr1 with dissolve1
+        hide gr_1 with dissolve1
 
-        show loran_2 at size, left with dissolve1
+        show loran_1 at size, left with dissolve1
         l "Ты серьезно?"
-        hide loran_2 with dissolve1
+        hide loran_1 with dissolve1
 
-        show gr1 at size, right with dissolve1
+        show gr_1 at size, right with dissolve1
         gr "Вполне."
-        hide gr1 with dissolve1
+        hide gr_1 with dissolve1
 
-        show loran_2 at size, left with dissolve1
+        show loran_6 at size, left with dissolve1
         l "Я думала, мы собирались уехать."
-        hide loran_2 with dissolve1
+        hide loran_6 with dissolve1
 
-        show gr1 at size, right with dissolve1
-        gr "Все в силе, но сначала нужно кое-что закончить."
-        hide gr1 with dissolve1
+        show gr_1 at size, right with dissolve1
+        gr "Все в силе, но сначала нужно чуть подзаработать."
+        gr "Этот городок кишит всяким сбродом."
+        hide gr_1
+        show gr_5 at size, right
+        gr "Чувствую, заработаем за ночь получше, чем за неделю в Детройде."
+        hide gr_5 with dissolve1
 
         "Грейв достает из кармана сигареты и кладет пачку рядом с собой."
 
-        show loran_2 at size, left with dissolve1
+        show loran_5 at size, left with dissolve1
         l "И что именно ты задумал?"
-        hide loran_2 with dissolve1
+        hide loran_5 with dissolve1
 
-        show gr1 at size, right with dissolve1
-        gr "У меня осталось около килограмма товара. Есть люди, которые его ждут."
-        gr "Сегодня Хэллоуин, все будут по вечеринкам. Заодно встречусь с парой знакомых. Разберемся с этим — и сможем спокойно ехать."
-        hide gr1 with dissolve1
+        show gr_1 at size, right with dissolve1
+        gr "У меня осталось пару бриков товара. Есть люди, которые его ждут."
+        gr "Заодно встречусь с парой знакомых."
+        gr "Разберемся с этим — и сможем спокойно ехать."
+        hide gr_1 with dissolve1
+
+        menu:
+            "Напомнить, что покупатели — не просто цифры в его записях.":
+                $ evil -= 1
+                l "Надеюсь, ты хотя бы понимаешь, во что втягиваешь этих людей."
+                "Я не собираюсь читать ему мораль, но мысль о чужих жизнях всё равно неприятно царапает изнутри."
+            "Решить, что каждый сам отвечает за свои решения.":
+                $ evil += 1
+                l "Если им это нужно, пусть сами решают, что им делать."
+                "Я пожимаю плечами. Не мне отвечать за чужие решения."
 
         show loran_2 at size, left with dissolve1
         l "А разве мы можем просто так завалиться на чужую тусовку?"
         hide loran_2 with dissolve1
 
-        show gr5 at size, right with dissolve1
+        show gr_5 at size, right with dissolve1
         gr "Мы можем все."
-        hide gr5 with dissolve1
+        hide gr_5 with dissolve1
 
-        show loran_2 at size, left with dissolve1
-        l "А если там будут копы?"
-        hide loran_2 with dissolve1
+        menu:
+            "Подумать не только о себе, но и о случайных людях.":
+                $ evil -= 1
+                show loran_2 at size, left with dissolve1
+                l "А копы? И те, кто окажется рядом? Не хочу, чтобы кто-то пострадал из-за нашей затеи."
+                hide loran_2 with dissolve1
+            "Проверить, грозит ли опасность лично нам.":
+                $ evil += 1
+                show loran_2 at size, left with dissolve1
+                l "А копы? Не хотелось бы, чтобы они нам помешали."
+                hide loran_2 with dissolve1
 
-        show gr5 at size, right with dissolve1
+        show gr_5 at size, right with dissolve1
         gr "На Хэллоуин?"
-        hide gr5 with dissolve1
+        hide gr_5 with dissolve1
 
         "Он смотрит на меня с едва заметной усмешкой."
 
         show loran_2 at size, left with dissolve1
-        l "Я серьезно. Тут население человек пятьсот, наверняка все друг друга знают."
+        l "Я серьезно. Тут население три землекопа, наверняка все друг друга знают."
         hide loran_2 with dissolve1
 
-        show gr1 at size, right with dissolve1
+        show gr_1 at size, right with dissolve1
         gr "Я знаю, что делаю."
-        hide gr1 with dissolve1
+        hide gr_1 with dissolve1
 
         show loran_2 at size, left with dissolve1
-        l "Но нас всего двое."
+        l "Мы будем вдвоем?"
         hide loran_2 with dissolve1
 
-        show gr1 at size, right with dissolve1
+        show gr_1 at size, right with dissolve1
         gr "И что?"
-        hide gr1 with dissolve1
+        hide gr_1 with dissolve1
 
         show loran_2 at size, left with dissolve1
-        l "Ничего. Просто мы давно не работали вдвоем."
+        l "Ничего. Просто мы давно не работали так."
         hide loran_2 with dissolve1
 
-        show gr1 at size, right with dissolve1
+        show gr_1 at size, right with dissolve1
         gr "Расслабься, ты справишься."
         gr "К тому же теперь мы вместе. Значит, мы сильнее."
-        hide gr1 with dissolve1
+        hide gr_1 with dissolve1
 
         show loran_10 at size, left with dissolve1
         l "”Вместе...”"
         hide loran_10 with dissolve1
 
         show loran_5 at size, left with dissolve1
-        l "Ты прав."
+        l "Ты прав. Развлечемся."
         hide loran_5 with dissolve1
 
-        show gr5 at size, right with dissolve1
-        gr "Вот и отлично."
-        hide gr5 with dissolve1
+        show gr_5 at size, right with dissolve1
+        gr "Узнаю этот настрой."
+        hide gr_5 with dissolve1
 
         "Я откладываю вилку и беру пончик."
 
         show loran_1 at size, left with dissolve1
-        l "А костюмы-то где возьмем?"
+        l "Нам нужны костюмы, чтоб не выделяться."
         hide loran_1 with dissolve1
 
-        show gr1 at size, right with dissolve1
-        gr "В театре."
-        hide gr1 with dissolve1
+        show gr_1 at size, right with dissolve1
+        gr "Возьмем в местном театре."
+        hide gr_1 with dissolve1
 
         show loran_7 at size, left with dissolve1
-        l "В каком еще театре?"
+        l "Чего?"
         hide loran_7 with dissolve1
 
-        show gr1 at size, right with dissolve1
-        gr "В местном. Дадим ему немного на лапу, и он пустит нас в костюмерную."
-        hide gr1 with dissolve1
+        show gr_2 at size, right with dissolve1
+        gr "Дадим охране немного на лапу, и они пустит нас в костюмерную."
+        hide gr_2 with dissolve1
 
         show loran_1 at size, left with dissolve1
         l "Ладно. Тогда я хочу быть ведьмой."
         hide loran_1 with dissolve1
 
-        show gr1 at size, right with dissolve1
+        show gr_7 at size, right with dissolve1
         gr "Почему?"
-        hide gr1 with dissolve1
+        hide gr_7 with dissolve1
 
         show loran_1 at size, left with dissolve1
-        l "Не знаю, Иствикские ведьмы секси."
+        l "Не знаю. Иствикские ведьмы секси."
         l "А ты можешь быть... не знаю. Лягушкой."
         hide loran_1 with dissolve1
 
-        show gr5 at size, right with dissolve1
+        show gr_3 at size, right with dissolve1
         gr "Лягушкой?"
-        hide gr5 with dissolve1
+        hide gr_3 with dissolve1
 
         show loran_5 at size, left with dissolve1
         l "Да. Большой зеленой лягушкой."
         hide loran_5 with dissolve1
 
-        show gr1 at size, right with dissolve1
+        show gr_1 at size, right with dissolve1
         gr "Потрясающе. Могла бы Джека Николсона предложить."
-        hide gr1 with dissolve1
+        hide gr_1 with dissolve1
 
         show loran_5 at size, left with dissolve1
         l "Как можно одеться Джеком Николсоном?"
         hide loran_5 with dissolve1
 
-        show gr5 at size, right with dissolve1
+        show gr_5 at size, right with dissolve1
         gr "Это уже ты решай. А другие варианты есть?"
-        hide gr5 with dissolve1
+        hide gr_5 with dissolve1
 
         show loran_1 at size, left with dissolve1
         l "Кошка и собака? Вампир и жертва? Ангел и демон?"
         hide loran_1 with dissolve1
 
-        show gr1 at size, right with dissolve1
+        show gr_1 at size, right with dissolve1
         gr "Нет."
-        hide gr1 with dissolve1
+        hide gr_1 with dissolve1
 
         show loran_2 at size, left with dissolve1
         l "Семейка Адамс? Бонни и Клайд? Малдер и Скалли?"
         hide loran_2 with dissolve1
 
-        show gr6 at size, right with dissolve1
+        show gr_6 at size, right with dissolve1
         gr "Ты еще Форреста Гампа и Дженни предложи."
-        hide gr6 with dissolve1
+        hide gr_6 with dissolve1
 
         show loran_6 at size, left with dissolve1
         l "Ну конечно. У господина есть предложения получше?"
         hide loran_6 with dissolve1
 
-        show gr1 at size, right with dissolve1
+        show gr_1 at size, right with dissolve1
         gr "Доктор Калигари и Чезаре."
-        hide gr1 with dissolve1
+        hide gr_1 with dissolve1
 
         show loran_1 at size, left with dissolve1
         l "Что-то знакомое."
         hide loran_1 with dissolve1
 
-        show gr1 at size, right with dissolve1
+        show gr_1 at size, right with dissolve1
         gr "Из «Кабинета доктора Калигари»."
-        hide gr1 with dissolve1
+        hide gr_1 with dissolve1
 
         show loran_6 at size, left with dissolve1
         l "Это что, фильм такой?"
         hide loran_6 with dissolve1
 
-        show gr5 at size, right with dissolve1
+        show gr_5 at size, right with dissolve1
         gr "Ужас, Лоран, это же классика."
-        hide gr5 with dissolve1
+        hide gr_5 with dissolve1
 
         show loran_6 at size, left with dissolve1
         l "Ну прости, что не изучаю все фильмы на свете."
         hide loran_6 with dissolve1
 
-        show gr1 at size, right with dissolve1
+        show gr_1 at size, right with dissolve1
         gr "Немецкий фильм, мы его смотрели лет восемь назад."
         gr "Доктор Калигари привозит на ярмарку сомнамбулу по имени Чезаре и показывает его публике. Тот спит, пока доктор не прикажет ему проснуться."
-        hide gr1 with dissolve1
+        hide gr_1 with dissolve1
 
         show loran_2 at size, left with dissolve1
         l "А, это тот, где в конце все оказалось сном собаки?"
         hide loran_2 with dissolve1
 
-        show gr1 at size, right with dissolve1
+        show gr_1 at size, right with dissolve1
         gr "Вернемся домой, заставлю написать эссе о нем."
         gr "Как можно забыть такой фильм?"
         gr "Там же совершенно невероятные декорации. Все эти перекошенные дома, острые углы, тени, нарисованные прямо на стенах. Будто весь мир немного сошел с ума."
-        hide gr1 with dissolve1
+        hide gr_1 with dissolve1
 
         "Грейв говорит об этом с таким увлечением, что я невольно откладываю пончик и поворачиваюсь к нему."
 
@@ -23472,47 +23511,47 @@ label start:
 
         "Он усмехается и закуривает."
 
-        show gr1 at size, right with dissolve1
+        show gr_1 at size, right with dissolve1
         gr "Каждый обязан хотя бы раз в жизни посмотреть Калигари. Хотя бы ради Чезаре."
         gr "У Конрада Фейдта там совершенно безумный взгляд."
         gr "Хоть весь образ очень простой. Белое лицо, темные глаза, черная одежда."
-        hide gr1 with dissolve1
+        hide gr_1 with dissolve1
 
         show loran_2 at size, left with dissolve1
         l "То есть я буду ходить с белым лицом и черными глазами?"
         hide loran_2 with dissolve1
 
-        show gr5 at size, right with dissolve1
+        show gr_5 at size, right with dissolve1
         gr "Примерно."
-        hide gr5 with dissolve1
+        hide gr_5 with dissolve1
 
         show loran_3 at size, left with dissolve1
         l "А почему я вообще должна быть Чезаре?"
         hide loran_3 with dissolve1
 
-        show gr1 at size, right with dissolve1
+        show gr_1 at size, right with dissolve1
         gr "А ты хочешь быть доктором?"
-        hide gr1 with dissolve1
+        hide gr_1 with dissolve1
 
         show loran_2 at size, left with dissolve1
         l "Вообще я бы хотела быть той девушкой, в которой влюблен главный герой."
         hide loran_2 with dissolve1
 
-        show gr2 at size, right with dissolve1
+        show gr_2 at size, right with dissolve1
         gr "Джейн?"
-        hide gr2 with dissolve1
+        hide gr_2 with dissolve1
 
         show loran_6 at size, left with dissolve1
         l "Наверное."
         hide loran_6
 
-        show gr1 at size, right with dissolve1
+        show gr_1 at size, right with dissolve1
         gr "Это скучно. Какой смысл праздновать Хэллоуин, если не собираешься выделиться на фоне остальных?"
-        hide gr1
-
-        show gr5 at size, right with dissolve1
+        gr "В костюме собаки можешь сходить на премьеру мультфильма Дисней."
+        hide gr_1
+        show gr_5 at size, right 
         gr "К тому же тебе пойдет костюм Чезаре."
-        hide gr5 with dissolve1
+        hide gr_5 with dissolve1
 
         show loran_10 at size, left with dissolve1
         l "Ты уже все за меня выбрал?"
@@ -23522,30 +23561,20 @@ label start:
         gr "Я предложил. Если есть идеи лучше, выкладывай."
         hide gr5 with dissolve1
 
-        show loran_6 at size, left with dissolve1
-        l "А сам ты, значит, будешь доктором?"
-        hide loran_6 with dissolve1
-
-        show gr1 at size, right with dissolve1
-        gr "Разумеется."
-        hide gr1 with dissolve1
-
-        "Я собираюсь возразить, но он снова начинает рассказывать о фильме: о том, как актеры двигались, как выглядели декорации, как свет падал на лицо Чезаре."
-        "Грейв знает такие вещи, о которых я даже не задумывалась."
+        "Я собираюсь возразить, но он снова начинает умничать."
 
         show loran_2 at size, left with dissolve1
         l "Ладно. Чезаре так Чезаре."
         hide loran_2 with dissolve1
 
-        show gr5 at size, right with dissolve1
+        show gr_5 at size, right with dissolve1
         gr "Чезаре готов ответить на все ваши вопросы. Чезаре знает все тайны прошлого и будущего. Судите сами, не стесняйтесь!"
-        hide gr5 with dissolve1
+        hide gr_5 with dissolve1
 
-        show loran_5 at size, left with dissolve1
+        show loran_6 at size, left with dissolve1
         l "Ладно, ладно, я же уже согласилась."
-        hide loran_5 with dissolve1
+        hide loran_6 with dissolve1
         
-        "Я закатываю глаза, но все равно улыбаюсь."
         "Кажется, вечер уже не выглядит такой уж плохой затеей."
         "Спустя время Грейв складывает пустые коробки и отодвигает пакет."
 
@@ -23590,27 +23619,11 @@ label start:
         "Мужчина смотрит на деньги, потом на меня. Несколько секунд колеблется, после чего забирает купюры."
         
         show man_theatre at size, right with dissolve1
-        "    Мужчина" "Верните до конца недели."
+        "    Мужчина" "Утром верните."
         hide man_theatre with dissolve1
 
         show gr1 at size, right with dissolve1
         gr "Разумеется."
-        hide gr1
-
-        show loran_2 at size, left with dissolve1
-        l "Удивительно."
-        hide loran_2 with dissolve1
-
-        show gr5 at size, right with dissolve1
-        gr "Что именно?"
-        hide gr5 with dissolve1
-
-        show loran_6 at size, left with dissolve1
-        l "То, что даже тут берут взятки."
-        hide loran_6 with dissolve1
-
-        show gr1 at size, right with dissolve1
-        gr "Я же говорил, что люди везде одинаковые."
         hide gr1 with dissolve1
 
         "Мы проходим за кулисы."
@@ -23654,10 +23667,6 @@ label start:
         l "Потрясающе."
         hide loran_7 with dissolve1
 
-        show gr5 at size, right with dissolve1
-        gr "Я — твоя черника."
-        hide gr5 with dissolve1
-
         "Следом он находит цилиндр и пару старых перчаток."
         "Для меня выбирает узкое черное платье с высоким воротником и несколько кожаных ремней."
 
@@ -23673,74 +23682,13 @@ label start:
 
         #тут кат как он заходит к ней переодетой сам тоже переоделся обнимает ее со спины по-собственнически, пока она смотрит в зеркало на себя
         "Грейв уже переоделся."
-        "В зеркале мы действительно похожи на персонажей какого-то старого кошмара."
+        "В зеркале мы действительно похожи на персонажей какого-то старого хоррора."
 
         l "Ладно. Признаю. Выглядит неплохо."
 
         gr "Я же говорил."
 
         "Грейв берет цилиндр и направляется к выходу из костюмерной."
-
-        scene theatre_stage with dissolve
-
-        "В зале почти темно. На сцене горит одна рабочая лампа, освещая часть декораций."
-        "Грейв выходит на сцену и оборачивается ко мне."
-
-        show grcalig5 at size, right with dissolve1
-        gr "Ну же, Чезаре. Представься публике."
-        hide grcalig5 with dissolve1
-
-        "Я стараюсь сохранить серьезное лицо, хотя мне уже хочется смеяться."
-
-        show grcalig5 at size, right with dissolve1
-        gr "Сколько ему осталось?"
-        hide grcalig5 with dissolve1
-
-        show loran_cesare1 at size, left with dissolve1
-        l "До рассвета."
-        hide loran_cesare1 with dissolve1
-
-        "На несколько минут мы действительно забываем, зачем сюда приехали."
-        "Грейв продолжает изображать доктора, а я нарочно отвечаю ему с совершенно непроницаемым лицом, пока он не подходит ко мне вплотную."
-
-        show loran_cesare10 at size, left with dissolve1
-        l "Что?"
-        hide loran_cesare10 with dissolve1
-
-        show grcalig1 at size, right with dissolve1
-        gr "Ничего. Хорошо получилось."
-        hide grcalig1 with dissolve1
-
-        "Его рука скользит по моей фигуре, поднимаясь от бедер к груди."
-        "Он задерживает на мне взгляд и прикусывает нижнюю губу."
-
-        show loran_cesare5 at size, left with dissolve1
-        l "Значит, оставляем?"
-        hide loran_cesare5
-
-        show grcalig1 at size, right with dissolve1
-        gr "Разумеется."
-        hide grcalig1 with dissolve1
-
-        "Я тянусь к нему за поцелуем, но он сильнее сжимает мою грудь и слегка отталкивает."
-
-        show grcalig1 at size, right with dissolve1
-        gr "Развлечения потом."
-        hide grcalig1
-
-        show loran_cesare10 at size, left with dissolve1
-        l "Как скажешь..."
-        hide loran_cesare10 with dissolve1
-
-        "Я стараюсь не показать, что мне совсем не хочется отходить."
-        "Грейв замечает мое выражение и усмехается."
-
-        show grcalig1 at size, right with dissolve1
-        gr "У нас еще весь вечер впереди."
-        hide grcalig1
-
-        "Он проводит большим пальцем по моей нижней губе, а затем отпускает."
-        "Мне достаточно и этого. Я улыбаюсь, поправляю его воротник и первой направляюсь к двери."
 
         scene theatre_makeup with fade
 
@@ -23751,18 +23699,8 @@ label start:
         "Грейв кладет цилиндр на стол и снимает пиджак, оставляя его на спинке стула."
         "Я подхожу к зеркалу и рассматриваю содержимое баночек."
 
-        show loran_cesare5 at size, left with dissolve1
-        l "Что ж, садись."
-        hide loran_cesare5
-
         "Грейв устраивается перед зеркалом и откидывается на спинку."
-        "Я становлюсь между его коленями."
-
-        show grcalig1 at size, right with dissolve1
-        gr "Постарайся."
-        hide grcalig1
-
-        "Я набираю немного пудры на пушистую кисть."
+        "Я становлюсь между его коленями, набираю немного пудры на пушистую кисть."
         "Он смотрит на меня через зеркало."
 
         scene grim_grave with fade
@@ -23789,7 +23727,11 @@ label start:
 
         gr "И что же ты видишь?"
 
-        l "Красивого мужчину, которому ужасно нравится слушать комплименты."
+        menu:
+            "Сказать прямо, что он красив.":
+                l "Красивого мужчину, которому ужасно нравится слушать комплименты."
+            "Поддеть его за самодовольство.":
+                l "Мужчину, который даже с закрытыми глазами умудряется позировать."
 
         "Грейв тихо смеется."
 
@@ -23810,7 +23752,7 @@ label start:
 
         "Я смеюсь и перехожу к другому глазу."
 
-        l "Кстати, ты ведь не рассчитываешь, что мы продадим весь этот килограмм?"
+        l "Кстати, ты ведь не рассчитываешь, что мы продадим все?"
 
         gr "Нет, конечно."
 
@@ -23848,6 +23790,14 @@ label start:
         gr "Моя память уже не та..."
         gr "Но когда все устроено правильно, тебе и не нужно присутствовать повсюду. Люди знают, что от них требуется, и знают, кому придется объясняться, если они решат забыть."
 
+        menu:
+            "Вспомнить, что за каждым клиентом стоит живой человек.":
+                $ evil -= 1
+                "Меня не отпускает мысль о людях, которые зависят от него и, возможно, давно не видят другого выхода."
+            "Восхититься тем, насколько крепко он держит всех под контролем.":
+                $ evil += 1
+                "В его словах есть что-то пугающе убедительное. Такая власть над людьми кажется почти завораживающей."
+
         "Я снова поднимаю кисть."
 
         l "Я переживаю за тебя."
@@ -23864,12 +23814,10 @@ label start:
 
         "Я качаю головой и продолжаю рисовать темные линии у его висков."
 
-        "Вспоминаю, сколько денег у него было даже тогда, когда мы виделись реже. Машины, которые менялись чаще, чем я успевала к ним привыкнуть."
+        "Вспоминаю, сколько денег у него было даже тогда, когда мы виделись реже."
         "Отели, рестораны, дорогие часы. Люди, которые всегда появлялись рядом, стоило ему попросить."
 
         l "Ты ведь очень богатый."
-
-        gr "Неплохое наблюдение."
 
         l "Почему ты не уехал на Карибы? Или куда там уезжают в фильмах."
 
@@ -23881,78 +23829,525 @@ label start:
 
         "Он улыбается, но вместо ответа протягивает руку и касается моего бедра."
         "Когда я заканчиваю затемнять его глаза, Грейв поворачивается ко мне."
+
         scene theatre_makeup with fade
-        show loran_cesare5 at size, left with dissolve1
+        show loran_cesare_5 at size, left with dissolve1
         l "Готово."
-        hide loran_cesare5
+        hide loran_cesare_5
 
         "Он рассматривает себя в зеркале."
-        show grcalig_1 at size, right with dissolve1
+        show grcalig1 at size, right with dissolve1
         gr "Неплохо."
-        hide grcalig_1
+        hide grcalig1
 
-        show loran_cesare6 at size, left with dissolve1
+        show loran_cesare_6 at size, left with dissolve1
         l "Неплохо?"
-        hide loran_cesare6
+        hide loran_cesare_6
 
-        show grcalig_1 at size, right with dissolve1
+        show grcalig1 at size, right with dissolve1
         gr "Очень неплохо."
         gr "У тебя талант."
-        hide grcalig_1
+        hide grcalig1
 
         "Я чувствую, как расплываюсь в улыбке."
 
-        show loran_cesare5 at size, left with dissolve1
+        show loran_cesare_5 at size, left with dissolve1
         l "Спасибо."
-        hide loran_cesare5 with dissolve1
+        hide loran_cesare_5 with dissolve1
 
         "Теперь я сажусь перед зеркалом."
         "Грейв устраивается за моей спиной, положив руки на спинку стула."
 
-        show grcalig_1 at size, right with dissolve1
-        gr "Давай, нам скоро уходить."
-        hide grcalig_1
+        show grcalig1 at size, right with dissolve1
+        gr "Давай быстрей, нам скоро уходить."
+        hide grcalig1
 
-        show loran_cesare2 at size, left with dissolve1
-        l "Не смотри на меня. Я сегодня опухшая."
-        hide loran_cesare2
+        show loran_cesare_2 at size, left with dissolve1
+        l "Не торопи меня. Я сегодня опухшая."
+        hide loran_cesare_2
 
-        show grcalig_1 at size, right with dissolve1
+        show grcalig1 at size, right with dissolve1
         gr "А мне нравится, когда ты опухшая."
-        hide grcalig_1
+        hide grcalig1
 
         "Грейв наклоняется и целует меня в макушку."
         "Я начинаю наносить белый грим на лицо."
         "Сначала щеки и лоб, потом подбородок и переносицу. Стараюсь распределить краску равномерно, чтобы не оставалось темных пятен."
         "Грейв наблюдает за мной через зеркало. Иногда подсказывает, где я пропустила участок."
 
-        show grcalig_1 at size, right with dissolve1
+        show grcalig1 at size, right with dissolve1
         gr "Вот эту сделай чуть длиннее."
-        hide grcalig_1
+        hide grcalig1
 
         "Я исправляю линию."
 
-        show grcalig_1 at size, right with dissolve1
+        show grcalig1 at size, right with dissolve1
         gr "Да. Так."
-        hide grcalig_1
+        hide grcalig1
 
         "Мне приятно, что он следит за каждым движением. Еще приятнее, что ему нравится результат."
         "Когда я заканчиваю, отодвигаю стул и смотрю на себя."
 
-        show loran_cesare_7 at size, left with dissolve1
+        show loran_cesare7 at size, left with dissolve1
         l "Господи."
-        hide loran_cesare_7
+        hide loran_cesare7
 
-        show grcalig_11 at size, right with dissolve1
+        show grcalig11 at size, right with dissolve1
         gr "Что?"
-        hide grcalig_11
+        hide grcalig11
 
-        show loran_cesare_5 at size, left with dissolve1
+        show loran_cesare5 at size, left with dissolve1
         l "Я действительно похожа на Чезаре."
-        hide loran_cesare_5
+        hide loran_cesare5
+
+        scene theatre_stage with dissolve
+
+        "В зале почти темно. На сцене горит одна рабочая лампа, освещая часть декораций."
+        "Грейв выходит на сцену и оборачивается ко мне."
+
+        show grcalig5 at size, right with dissolve1
+        gr "Ну же, Чезаре. Представься публике."
+        hide grcalig5 with dissolve1
+
+        "Я стараюсь сохранить серьезное лицо, хотя мне уже хочется смеяться."
+
+        show grcalig5 at size, right with dissolve1
+        gr "Сколько ему осталось?"
+        hide grcalig5 with dissolve1
+
+        show loran_cesare1 at size, left with dissolve1
+        l "До рассвета."
+        hide loran_cesare1 with dissolve1
+
+        menu:
+            "Сохранить невозмутимое лицо Чезаре.":
+                "Я чуть склоняю голову и продолжаю смотреть на него так, будто действительно знаю будущее."
+            "Сделать короткий театральный поклон.":
+                "Я нарочито медленно кланяюсь, стараясь не рассмеяться раньше времени."
+
+        "На несколько минут мы действительно забываем, зачем сюда приехали."
+        "Грейв продолжает изображать доктора, а я нарочно отвечаю ему с совершенно непроницаемым лицом, пока он не подходит ко мне вплотную."
+
+        show loran_cesare10 at size, left with dissolve1
+        l "Что?"
+        hide loran_cesare10 with dissolve1
+
+        show grcalig1 at size, right with dissolve1
+        gr "Ничего. Хорошо получилось."
+        hide grcalig1 with dissolve1
+
+        "Его рука скользит по моей фигуре, поднимаясь от бедер к груди."
+        "Он задерживает на мне взгляд и прикусывает нижнюю губу."
+
+        show loran_cesare5 at size, left with dissolve1
+        l "Значит, оставляем?"
+        hide loran_cesare5
+
+        show grcalig1 at size, right with dissolve1
+        gr "Разумеется."
+        hide grcalig1 with dissolve1
+
+        "Я тянусь к нему за поцелуем, но он сильнее сжимает мою грудь и слегка отталкивает."
+
+        show grcalig1 at size, right with dissolve1
+        gr "Развлечения потом."
+        hide grcalig1
+
+        menu:
+            "Послушно отступить и поправить его воротник.":
+                show loran_cesare10 at size, left with dissolve1
+                l "Как скажешь..."
+                hide loran_cesare10 with dissolve1
+                "Я поправляю его воротник, задержав пальцы на ткани чуть дольше необходимого."
+            "Ответить с улыбкой, не скрывая своего настроения.":
+                show loran_cesare10 at size, left with dissolve1
+                l "Тогда не заставляй меня ждать."
+                hide loran_cesare10 with dissolve1
+                "Я слегка толкаю его плечом и первой отвожу взгляд."
+
+        "Я стараюсь не показать, что мне совсем не хочется отходить."
+        "Грейв замечает мое выражение и усмехается."
+
+        show grcalig1 at size, right with dissolve1
+        gr "У нас еще весь вечер впереди."
+        hide grcalig1
+
+        "Он проводит большим пальцем по моей нижней губе, а затем отпускает."
+        "Мне достаточно и этого. Я улыбаюсь, поправляю его воротник и первой направляюсь к двери."
 
 
 
+
+        # ХЭЛЛОУИН. ПЕРВЫЙ ДОМ.
+        # Торговая мини-игра: результат зависит от решений Лоран.
+        $ grave_party_cash = 0
+        $ grave_trade_score = 0
+        $ grave_sexy_look = False
+
+        scene hell_house_living with fade
+
+        "Первый дом находится в нескольких кварталах от театра."
+        "Еще с улицы слышны музыка и пьяные голоса. На крыльце толпятся люди в дешевых масках, кто-то курит, кто-то спорит из-за парковки."
+        "Грейв останавливается у входа и оглядывает дом."
+
+        show grcalig1 at size, right with dissolve1
+        gr "Ну что, Чезаре. Готова предсказывать людям будущее?"
+        hide grcalig1 with dissolve1
+
+        show loran_cesare5 at size, left with dissolve1
+        l "Если будущее у них такое же, как настоящее, лучше не надо."
+        hide loran_cesare5 with dissolve1
+
+        "Грейв достает фляжку. Мы по очереди делаем несколько глотков. Горло обжигает, и я морщусь."
+        "Следом он достает пару маленьких свертков. Я не спрашиваю, что именно в них. Вечер и без того уже кажется слишком громким."
+        "Музыка за дверью будто пробирается прямо под кожу."
+
+        show grcalig1 at size, right with dissolve1
+        gr "Только не теряй голову. Работаем отдельно. Я займусь своими людьми, ты — своими."
+        hide grcalig1 with dissolve1
+
+        show loran_cesare2 at size, left with dissolve1
+        l "То есть ты бросаешь меня одну среди незнакомых идиотов?"
+        hide loran_cesare2 with dissolve1
+
+        show grcalig1 at size, right with dissolve1
+        gr "Ты же у нас самостоятельная. Продашь — отлично. Не продашь — хотя бы не мешай."
+        hide grcalig1 with dissolve1
+
+        "Он поправляет мне воротник, задерживает пальцы у шеи, коротко целует в висок и исчезает в толпе."
+        "Я остаюсь возле лестницы. Нужно найти покупателей. И желательно не тех, кто начнет задавать лишние вопросы."
+
+        menu:
+            "Оставить образ Чезаре строгим и загадочным.":
+                $ grave_sexy_look = False
+                "Я поправляю воротник. Пусть думают, что я странная. Странных обычно запоминают."
+            "Расстегнуть верхние пуговицы и сделать образ соблазнительнее.":
+                $ grave_sexy_look = True
+                "Я расстегиваю пару пуговиц, чуть ослабляю ремни и смотрю на себя в темное стекло окна."
+                "Белое лицо, черные глаза и слишком открытая линия декольте."
+                l "Ну здравствуй, маленькая неприятность."
+                "Если уж продавать что-то этим людям, можно хотя бы использовать то, на что они сами так охотно смотрят."
+
+        "Я глубоко вдыхаю и направляюсь к гостям."
+
+        # ПЕРВЫЙ ПОКУПАТЕЛЬ.
+        "У кухни стоит парень в маске скелета. Он уже успел выпить достаточно, чтобы считать себя обаятельным."
+        h "Ого. Это что, настоящий Чезаре?"
+        l "Зависит от того, насколько хорошо ты себя вел."
+        h "А если плохо?"
+        l "Тогда тебе лучше не знать."
+
+        menu:
+            "Сыграть на его любопытстве и заговорить загадками.":
+                $ grave_trade_score += 2
+                l "У меня есть кое-что, что сделает эту ночь интереснее. Но я не раздаю подарки первому встречному."
+                "Парень сразу перестает улыбаться так самоуверенно и соглашается на сделку."
+                $ grave_party_cash += 80
+            "Назвать цену прямо, не тратя время на спектакль.":
+                $ grave_trade_score += 1
+                l "Хочешь купить — говори. Не хочешь — не задерживай очередь."
+                "Парень морщится, но после короткого торга отсчитывает деньги."
+                $ grave_party_cash += 50
+            "Пошутить над ним и попытаться вытянуть побольше.":
+                $ grave_trade_score -= 1
+                l "С такой маской тебе бы не товар покупать, а в зеркало не смотреть."
+                "Он смеется, но тут же теряет интерес и растворяется среди гостей."
+
+        "Я прячу деньги и оглядываю комнату. Первый покупатель — или почти покупатель. Уже неплохо."
+
+        # ВТОРОЙ ПОКУПАТЕЛЬ.
+        "У окна две девушки спорят с высоким мужчиной в костюме дьявола."
+        "Мужчина то и дело поглядывает в мою сторону, будто решает, подойти или нет."
+
+        menu:
+            "Подойти первой и очаровать его.":
+                $ grave_trade_score += 2
+                if grave_sexy_look:
+                    "Я останавливаюсь рядом с ним, позволяя рассмотреть костюм."
+                    l "Ты так смотришь, будто я могу исполнить одно желание."
+                    "Он переводит взгляд на мой расстегнутый воротник. Я улыбаюсь, не подтверждая и не опровергая его догадки."
+                else:
+                    "Я подхожу с самым невинным выражением лица."
+                    l "Кажется, ты хотел задать мне вопрос."
+                    "Мужчина смущенно смеется и кивает."
+                "Пара комплиментов, несколько шуток — и он уже готов говорить о покупке."
+                $ grave_party_cash += 100
+            "Предложить товар обеим девушкам.":
+                $ grave_trade_score += 1
+                l "Дамы, у меня есть кое-что получше всего, что сегодня предлагают на этой вечеринке."
+                "Одна из них заинтересованно поднимает брови, вторая смотрит на меня с подозрением."
+                "В итоге покупает только первая, зато без долгих уговоров."
+                $ grave_party_cash += 60
+            "Решить, что компания выглядит слишком мутной, и пройти мимо.":
+                "Я задерживаю на них взгляд, но не подхожу. Не каждый человек с деньгами умеет держать язык за зубами."
+
+        "В комнате становится жарче. На стене я замечаю старую фотографию: несколько мужчин стоят возле потрепанного автомобиля."
+        "Один из них подозрительно напоминает Грейва, только моложе и без привычного выражения скуки."
+        l "Надо же..."
+        "На обороте выведена дата и короткая надпись: «До того, как все испортилось»."
+        "Я успеваю рассмотреть только это, прежде чем рядом возникает хозяйка дома."
+
+        fortune "Старые друзья. Когда-то они здесь почти жили."
+        l "Грейв тоже?"
+        fortune "Твой высокий красавчик? Он бывал тут раньше. Не один раз."
+        fortune "Тогда он был другим. Хотя, может, просто мы были моложе."
+        "Она уходит, не дожидаясь моих вопросов."
+        "Выходит, у этого городка с Грейвом гораздо больше общего, чем он рассказал."
+
+        # ТРЕТИЙ ПОКУПАТЕЛЬ.
+        "В коридоре меня перехватывает мужчина в костюме пирата. Он говорит громче, чем нужно, и все время пытается заглянуть мне через плечо."
+        torch "Слышал, у тебя есть кое-что интересное."
+        l "Смотря кто спрашивает."
+        torch "Человек с деньгами."
+        "Он демонстративно похлопывает себя по карману."
+
+        menu:
+            "Потребовать сначала показать деньги.":
+                $ grave_trade_score += 2
+                l "Тогда покажи, что они у тебя действительно есть."
+                "Мужчина закатывает глаза, но достает несколько купюр. После короткого торга сделка проходит быстро."
+                $ grave_party_cash += 100
+            "Сделать вид, что у меня очередь из желающих.":
+                $ grave_trade_score += 1
+                l "Вообще-то ты не первый. Можешь подождать."
+                "Он оглядывается, будто боится упустить возможность, и в итоге соглашается на мою цену."
+                $ grave_party_cash += 70
+            "Попытаться продать ему втридорога.":
+                $ grave_trade_score -= 1
+                l "Для тебя цена вдвое выше."
+                torch "Ты серьезно?"
+                l "Абсолютно."
+                "Он фыркает и уходит, бросив мне вслед что-то неразборчивое."
+
+        # ЧЕТВЕРТЫЙ ПОКУПАТЕЛЬ. МОРАЛЬНЫЙ ВЫБОР.
+        "Возле лестницы появляется совсем молодой парень. Он выглядит потерянным и явно не понимает, куда попал."
+        m1 "Ты... с тем мужиком пришла? В черной куртке?"
+        l "Допустим."
+        m1 "Он сказал, что ты можешь помочь."
+
+        menu:
+            "Отказать и посоветовать ему уйти домой.":
+                $ grave_trade_score -= 1
+                $ evil -= 1
+                l "Тебе лучше не связываться с этим. Иди домой, пока вечер не стал хуже."
+                "Парень благодарно кивает и исчезает за дверью."
+            "Продать ему, не задавая вопросов.":
+                $ grave_trade_score += 1
+                $ evil += 1
+                l "Если пришел за покупкой, не стой столбом."
+                "Он нервно достает деньги. Я забираю их и быстро заканчиваю разговор."
+                $ grave_party_cash += 50
+            "Спросить, зачем ему это, и выслушать.":
+                $ evil -= 1
+                "Парень рассказывает, что поссорился с девушкой и просто хочет перестать думать."
+                "Я смотрю на него и вдруг узнаю в нем себя несколько лет назад."
+                l "Знаешь, это не поможет."
+                "Я возвращаю ему деньги и отворачиваюсь."
+
+        "Я убираю оставшиеся купюры в карман и оглядываюсь в поисках Грейва. Его нигде нет."
+        "В соседней комнате кто-то громко смеется, на кухне разбили бокал, а из коридора доносится спор о чужой куртке."
+
+        if grave_trade_score >= 4:
+            $ grave_trade_result = "good"
+            "К концу обхода у меня набирается вполне приличная сумма."
+            "Я пересчитываю купюры дважды и довольно улыбаюсь."
+            l "Да я, оказывается, прирожденный коммерсант."
+        elif grave_trade_score >= 1:
+            $ grave_trade_result = "mixed"
+            "Несколько сделок проходят удачно, несколько срываются."
+            "Деньги есть, но я рассчитывала на большее."
+            l "Ну... могло быть хуже."
+        else:
+            $ grave_trade_result = "bad"
+            "Купюры в кармане почти не прибавляются."
+            "Кто-то отказывается, кто-то торгуется до последнего, а один мужчина вообще принимает меня за актрису театра."
+            l "Просто прекрасный вечер."
+
+        # ГРЕЙВ ПОПАДАЕТСЯ НА ГЛАЗАХ С ДРУГОЙ.
+        "Я направляюсь в сторону гостиной, когда слышу за спиной оживленный голос."
+        h "Эй! Вы слышали? Там дед совсем с катушек слетел!"
+        m2 "Да он там какую-то бабу зажал. Прямо на глазах у всех!"
+        "Я останавливаюсь и иду туда, куда показывают."
+
+        scene hell_house_living2 with dissolve
+
+        "В комнате тесно и душно."
+        "На диване, среди смятых подушек и пустых бутылок, сидит Грейв."
+        "Рядом с ним какая-то женщина. Ее руки обвиты вокруг его шеи, а он целует ее так, словно совершенно забыл, что в доме есть кто-то еще."
+        "На несколько секунд я просто смотрю."
+        "Музыка продолжает греметь, люди смеются, кто-то проходит мимо с пластиковым стаканом."
+        "А у меня внутри будто что-то резко обрывается."
+
+        l "Грейв?"
+        "Он не сразу замечает меня. Женщина отстраняется первой и бросает на меня любопытный взгляд."
+        gr "Лоран?"
+        "Грейв выглядит скорее удивленным, чем виноватым."
+
+        menu:
+            "Спросить спокойно, что здесь происходит.":
+                $ grave_confrontation = "calm"
+                $ evil -= 1
+                l "Я помешала?"
+                "Грейв смотрит на меня, потом на женщину."
+                gr "Не начинай."
+                l "Я еще ничего не начала."
+            "Улыбнуться женщине и отпустить едкое замечание.":
+                $ grave_confrontation = "sharp"
+                $ evil += 1
+                l "Не знала, что у нас сегодня конкурс на самое преданное внимание."
+                "Женщина хмурится."
+                gr "Лоран, заткнись."
+                l "А что? Я просто знакомлюсь."
+            "Сорваться и устроить сцену.":
+                $ grave_confrontation = "wild"
+                $ evil += 2
+                l "Ты, блядь, издеваешься?"
+                "Я делаю шаг вперед, задевая стоящий рядом столик."
+                "Стаканы падают на пол. Кто-то ругается."
+
+        "Грейв наконец поднимается с дивана. Он что-то говорит мне, но слова расползаются, смешиваясь с музыкой."
+        "Алкоголь и все остальное делают комнату слишком яркой, лица — слишком близкими, а собственные мысли — совершенно неуправляемыми."
+
+        if grave_confrontation == "calm":
+            gr "Мы просто разговаривали."
+            l "С языком во рту?"
+            "Он раздраженно выдыхает."
+            gr "Отойди. Не здесь."
+        elif grave_confrontation == "sharp":
+            gr "Ты решила устроить цирк?"
+            l "Нет, я смотрю представление. Пока довольно посредственное."
+            "Женщина что-то шепчет ему на ухо и пытается подняться."
+        else:
+            gr "Лоран, я сказал — успокойся!"
+            "Он хватает меня за запястье, но я резко выдергиваю руку."
+            l "Не трогай меня!"
+
+        "Кто-то пытается вклиниться между нами. Я отталкиваю его плечом. Он отвечает тем же."
+        "Дальше все происходит слишком быстро: чей-то стакан летит на пол, мужчина у стены толкает другого, женщина визжит, а музыка продолжает играть."
+
+        menu:
+            "Отступить и попытаться уйти из комнаты.":
+                $ grave_chaos = 0
+                $ evil -= 1
+                "Я с трудом заставляю себя отойти. Еще один шаг — и я уже в коридоре."
+            "Толкнуть мужчину, который полез разнимать вас.":
+                $ grave_chaos = 1
+                $ evil += 1
+                "Я толкаю его обеими руками. Он отшатывается и задевает плечом другого гостя."
+            "Швырнуть ближайший пустой стакан в стену.":
+                $ grave_chaos = 2
+                $ evil += 2
+                "Стакан разлетается о стену. Крики становятся громче. Кто-то хватает меня за локоть, но я вырываюсь."
+
+        "В дверях появляется хозяин дома. Он оглядывает разгромленную комнату, потом достает телефон."
+        fortune "Да вы совсем охуели?! Я полицию вызову!"
+        "Грейв резко поворачивает голову."
+        gr "Черт."
+        "Он хватает меня за руку."
+        gr "Уходим. Сейчас."
+
+        "Мы пробираемся через кухню и выскакиваем на задний двор."
+        "За спиной слышны крики, хлопает дверь, кто-то требует вернуть ему куртку."
+        "Я бегу за Грейвом, цепляясь каблуком за неровности дорожки."
+
+        scene grave_road with fade
+
+        "На улице холодно. Мы сворачиваем за угол и останавливаемся возле припаркованных машин."
+        "Из дома все еще доносится шум. Грейв отпускает мою руку и оборачивается."
+
+        if grave_trade_result == "good":
+            "Я достаю из кармана деньги и протягиваю ему."
+            gr "Неплохо."
+            "Он пересчитывает купюры, и уголок его рта приподнимается."
+            gr "Даже очень неплохо. Я думал, ты там будешь только улыбаться и мешать людям."
+            l "А я, между прочим, работала."
+            gr "Вижу."
+            "Он убирает деньги и коротко касается моей щеки."
+            gr "Молодец."
+        elif grave_trade_result == "mixed":
+            "Я протягиваю ему заработанное."
+            gr "И это все?"
+            l "Не все же вокруг миллионеры."
+            "Грейв пересчитывает купюры и хмыкает."
+            gr "Ладно. На первый дом сойдет. В следующий раз постарайся не отвлекаться."
+        else:
+            "Я молча отвожу взгляд."
+            gr "Ну?"
+            l "Что?"
+            gr "Деньги где?"
+            l "Не получилось."
+            "Грейв смотрит на меня несколько секунд, потом достает собственную пачку купюр."
+            gr "То есть я заработал, а ты весь вечер изображала черт знает что?"
+            l "Я пыталась."
+            gr "Плохо пыталась."
+
+        if grave_sexy_look:
+            if grave_trade_result == "good":
+                "Грейв бросает взгляд на мой расстегнутый воротник."
+                gr "И это тоже часть твоей торговли?"
+                l "А что, сработало."
+                "Он усмехается, но в его взгляде появляется что-то неприятное."
+                gr "Смотри, чтобы однажды кто-нибудь не решил, что твоя улыбка — это приглашение."
+            else:
+                "Грейв окидывает меня взглядом с головы до ног."
+                gr "Ты весь вечер крутилась перед этими мужиками в таком виде?"
+                l "Это помогало продавать."
+                gr "Ты выглядела как шлюха, Лоран."
+                "Он произносит это негромко, но от этого слова звучат только хуже."
+                l "Зато ты, видимо, был занят куда более важными делами."
+                "Грейв резко смотрит на меня."
+        else:
+            "Грейв замечает, что я все еще держусь за воротник костюма."
+            gr "Хоть не решила окончательно раздеваться ради пары купюр."
+            l "Не переживай. Твое место никто не занимал."
+            "Он не отвечает, только отворачивается."
+
+        if grave_trade_result == "bad":
+            gr "И еще это представление внутри. Ты хоть понимаешь, сколько внимания мы привлекли?"
+            l "Это ты целовался на виду у всего дома."
+            gr "Не переводи тему."
+            "Он делает шаг ближе."
+            gr "Я дал тебе простую задачу. Продать товар и не устроить проблем. Ты умудрилась провалить и то и другое."
+            "Я чувствую, как злость снова подступает к горлу."
+        elif grave_trade_result == "good":
+            gr "С комнатой мы разберемся. Деньги есть, значит, вечер не совсем пропал."
+            l "А женщина на диване тоже часть сделки?"
+            "Улыбка исчезает с его лица."
+            gr "Не сейчас, Лоран."
+        else:
+            gr "В следующий раз держись рядом и не лезь в чужие разборки."
+            l "Это ты мне говоришь?"
+            "Он смотрит на меня долгим тяжелым взглядом."
+
+        "Мы собираемся идти дальше, но у соседнего дома уже начинается новая ссора."
+        "Двое мужчин стоят посреди тротуара и орут друг на друга. Рядом женщина пытается утащить одного из них за рукав."
+        "    Мужчина" "Да ты охуел, уебище?!"
+        "    Второй мужчина" "Сам ты уебище! Чтоб ты сдох!"
+        "    Женщина" "Да заткнитесь вы оба!"
+        "    Мужчина" "А ты вообще кто такая, блядь?!"
+        "    Женщина" "Да пошел ты! Сам со всеми подряд обжимаешься!"
+        "    Второй мужчина" "Ты сама шалава ебаная, я тебя видел!"
+        "    Женщина" "А ты вообще мразь!"
+
+        "Грейв смотрит на них, потом на меня."
+        gr "Пошли. Не хватало еще влезть в чужую семейную жизнь."
+        "Я невольно фыркаю."
+        l "Кажется, мы уже влезли."
+
+        "Где-то вдалеке раздается сирена. Грейв берет меня за локоть и ускоряет шаг."
+        "В кармане приятно оттягивают ткань заработанные деньги."
+        "Вечер вышел отвратительным, шумным и совершенно не таким, каким я его представляла."
+        "Но, судя по выражению лица Грейва, для него это еще не конец."
+
+        if grave_trade_result == "good":
+            "Он идет рядом молча, время от времени поглядывая на меня с едва заметной усмешкой."
+        elif grave_trade_result == "mixed":
+            "Он курит на ходу и явно обдумывает, как распределить оставшиеся дела."
+        else:
+            "Грейв даже не пытается скрыть раздражение. Кажется, остаток вечера мне придется провести под его недовольным взглядом."
+
+        "Я поправляю съехавшую маску Чезаре и стараюсь не думать о том, что произошло в доме."
+        "Впереди еще несколько адресов."
 
 
         "Но мысли об убийце не оставляют меня. Даже сейчас, в этом безвыходном с моральной точки зрения положении, все равно главным вопросом является его личность."
