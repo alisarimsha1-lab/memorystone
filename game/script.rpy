@@ -1187,6 +1187,65 @@ image fight_ui_button_again_hover = "images/fight/ui/button_again_hover.png"
 image fight_ui_button_exit_idle = "images/fight/ui/button_exit_idle.png"
 image fight_ui_button_exit_hover = "images/fight/ui/button_exit_hover.png"
 
+screen grave_stalk_qte(prompt, choices, qte_time=2.2):
+
+    modal True
+    zorder 250
+    key "game_menu" action NullAction()
+
+    add Solid("#100b18f2")
+
+    frame:
+        xalign 0.5
+        yalign 0.78
+        xsize 1540
+        padding (42, 30)
+        background Solid("#211927ee")
+
+        vbox:
+            spacing 23
+
+            text prompt:
+                xalign 0.5
+                xmaximum 1420
+                text_align 0.5
+                size 32
+                font "fonts/EpilepsySansBold.ttf"
+                color "#fff0f5"
+
+            bar:
+                value AnimatedValue(0, 100, qte_time, old_value=100)
+                range 100
+                xalign 0.5
+                xsize 1360
+                ysize 17
+                left_bar Solid("#c45e85")
+                right_bar Solid("#483442")
+                thumb None
+
+            hbox:
+                xalign 0.5
+                spacing 18
+
+                for choice in choices:
+                    textbutton choice[0]:
+                        xsize 445
+                        ysize 112
+                        padding (12, 12)
+                        background Solid("#493347")
+                        hover_background Solid("#92536e")
+                        text_size 26
+                        text_font "fonts/EpilepsySans.ttf"
+                        text_color "#fff5f5"
+                        text_hover_color "#ffffff"
+                        text_xalign 0.5
+                        text_yalign 0.5
+                        text_align 0.5
+                        action Return(choice[1])
+
+    timer qte_time action Return("timeout")
+
+
 label start:
     $ ms_set_inventory_blocked(True)
     $ persistent.ms_content_setup_done = False
@@ -25711,7 +25770,7 @@ label start:
         "   Майкл" "С конца восьмидесятых тебя не видел."
         hide mafia with dissolve1
         show grcalig5 at size, right with dissolve1
-        gr "Ну конечно. Как ты уехал, приходилось самим справляться. Без твоих наставлений."
+        gr "Ну конечно. Как ты уехал, нам тут пришлось самим разгребать все, что ты оставил. Без твоих наставлений."
         hide grcalig5 with dissolve1
         show mafia at size, right with dissolve1
         "   Майкл" "Не прибедняйся. Слышал, ты и без меня неплохо устроился."
@@ -26500,7 +26559,7 @@ label start:
         play sound "voices.mp3" fadein 0.5 fadeout 2.0
         "Я слышу свое имя из нескольких концов комнаты одновременно. Каждый раз поворачиваюсь, но никто не зовет меня."
 
-        if all_clues == 1: or tae_friend += 1
+        #if all_clues == 1: or tae_friend += 1
         #алисяо поправь кодик
             "   ???" "Ло-о-оран..."
             "Я снова оборачиваюсь к дальнему столику."
@@ -27624,8 +27683,6 @@ label start:
 
         "Грейв обходит главные двери и направляется к служебному входу."
 
-        "Я узнаю его сразу. Здесь мы уже бывали."
-
         show loran_1 at size, left with dissolve1
         l "Надеюсь, на этот раз нас не примут за грабителей."
         hide loran_1 with dissolve1
@@ -28100,158 +28157,739 @@ label start:
 
         "За дверью слышится короткий смешок."
         "Я вздыхаю и принимаюсь снимать платье."
+        scene theatre with fade
+        "Мы выходим из театра. Грейв забирает у меня чехол с платьем и убирает его на заднее сиденье."
 
+        show gr_1 at size, right with dissolve1
+        gr "Отвезу тебя в мотель. Переоденешься, соберешь вещи."
+        hide gr_1 with dissolve1
 
+        show loran_2 at size, left with dissolve1
+        l "А ты?"
+        hide loran_2 with dissolve1
 
+        show gr_1 at size, right with dissolve1
+        gr "Мне надо заехать по делам. Потом в церковь, проверить, что там все готово."
+        gr "Официально распишемся уже в Детройте. После церемонии уезжаем."
+        hide gr_1 with dissolve1
 
+        show loran_1 at size, left with dissolve1
+        l "Мы куда-то торопимся?"
+        hide loran_1 with dissolve1
 
+        show gr_1 at size, right with dissolve1
+        gr "Нет, но не люблю делать все медленно."
+        hide gr_1 with dissolve1
+
+        $ grave_stalk_score = 0
+        $ grave_stalk_missed = 0
+        $ grave_stalk_choice = None
+        $ grave_stalk_caught = False
+        $ grave_wedding_cancelled = False
+
+        "Через несколько минут мы подъезжаем к мотелю. Грейв паркуется у входа и выходит из машины."
+        "Он обходит капот и открывает мне пассажирскую дверь. Я выбираюсь наружу, забирая с заднего сиденья чехол с платьем."
+
+        show gr_5 at size, right with dissolve1
+        gr "Когда вернусь, будь готова."
+        hide gr_5 with dissolve1
+
+        show loran_2 at size, left with dissolve1
+        l "Постараюсь."
+        hide loran_2 with dissolve1
+
+        show gr_1 at size, right with dissolve1
+        gr "Очень великодушно."
+        hide gr_1 with dissolve1
+
+        "Он садится в машину и уезжает."
+
+        scene bg motelroom with fade
+
+        "В номере я оставляю чехол с платьем на спинке шкафа и несколько секунд стою посреди комнаты."
+        "Я должна бы заняться чем-нибудь полезным: собрать вещи, привести себя в порядок."
+        "Но вместо этого снова думаю о Хэллоуине."
+
+        "Майкл. Кристофер. УДО."
+        "Тогда Грейв оборвал разговор, едва Майкл начал говорить о моем отце."
+
+        "Я смотрю на платье. Потом на часы."
+        "Свадьба не отменяется оттого, что у меня появились вопросы. Но и вопросы никуда не исчезнут только потому, что сегодня у нас церемония."
+
+        "Я беру куртку, телефон и ключи от номера."
+
+        show loran_2 at size, left with dissolve1
+        l "Ладно. Раз сам не рассказываешь, придется самой."
+        hide loran_2 with dissolve1
+
+        "Я выхожу из номера и спускаюсь на парковку."
+
+        scene cafe2 with dissolve
+
+        "Я проезжаею несколько кварталов."
+        "Наконец я вижу машину Грейва у кафе."
+        "Я паркуюсь за зданием, выхожу из машины."
+        "Он сидит за рулем, не торопясь выходить."
+        "Я делаю шаг назад, прячась за припаркованным фургоном."
+
+        call screen grave_stalk_qte(
+            "ГРЕЙВ ВЫХОДИТ И ОГЛЯДЫВАЕТ УЛИЦУ. КУДА СПРЯТАТЬСЯ?",
+            [
+                ("Нырнуть за угол здания", "corner"),
+                ("Прижаться к фонарному столбу", "pole"),
+                ("Остаться за фургоном", "van")
+            ],
+            2.2
+        )
+        $ grave_stalk_choice = _return
+
+        if grave_stalk_choice == "corner":
+            $ grave_stalk_score += 1
+            "Я быстро перебегаю к углу здания и прижимаюсь спиной к кирпичной стене."
+            "Грейв закрывает машину и оглядывается еще раз. Его взгляд скользит по тротуару, но до моего укрытия не доходит."
+            "Только когда дверь кафе закрывается за ним, я позволяю себе выдохнуть."
+        elif grave_stalk_choice == "pole":
+            $ grave_stalk_missed += 1
+            "Я прижимаюсь к фонарному столбу, стараясь стать как можно незаметнее."
+            "Получается не особенно убедительно: столб тонкий, а я не настолько плоская, чтобы за ним исчезнуть."
+            "Грейв задерживает взгляд на моей стороне улицы."
+            "Я отворачиваюсь, будто разглядываю афишу на стене."
+            "Черт, надеюсь, не заметил."
+            "Только когда дверь кафе закрывается за ним, я позволяю себе выдохнуть."
+        elif grave_stalk_choice == "van":
+            "Я остаюсь за фургоном, приседая так, чтобы через его окна меня не было видно."
+            "Металлическая дверь пахнет пылью и бензином."
+            "Грейв смотрит в сторону машины еще пару секунд, потом направляется к кафе."
+            "Только когда дверь кафе закрывается за ним, я позволяю себе выдохнуть."
+        else:
+            $ grave_stalk_missed += 1
+            "Я слишком долго выбираю."
+            "Грейв оборачивается, и я успеваю только отвернуться, будто рассматриваю витрину."
+            "Черт, надеюсь, не заметил."
+            "Только когда дверь кафе закрывается за ним, я позволяю себе выдохнуть."
+
+        "Мне нужно понять, когда можно перейти улицу."
+
+        call screen grave_stalk_qte(
+            "ДВЕРЬ КАФЕ ОТКРЫТА. КОГДА ПЕРЕХОДИТЬ?",
+            [
+                ("Дождаться, пока выйдет группа посетителей", "group"),
+                ("Перебежать сразу за Грейвом", "rush"),
+                ("Сделать вид, что проверяю график работы кафе", "phone")
+            ],
+            2.0
+        )
+        $ grave_stalk_choice = _return
+
+        if grave_stalk_choice == "group":
+            $ grave_stalk_score += 1
+            "Я жду, пока из кафе выйдут двое мужчин, громко обсуждающих что-то свое."
+            "Пользуюсь моментом, когда они задерживаются у края тротуара, и спокойно перехожу вместе с ними."
+            "Никто не обращает на меня внимания."
+        elif grave_stalk_choice == "rush":
+            $ grave_stalk_missed += 1
+            "Я решаю не тянуть и быстро перебегаю улицу."
+            "Слишком быстро. Подошва скользит по мокрой плитке, и я едва не теряю равновесие."
+            "Один из прохожих оборачивается."
+            "Черт, надеюсь, не заметил."
+        elif grave_stalk_choice == "phone":
+            "Я опускаю голову и делаю вид, что читаю график работы кафе."
+            "Когда мимо проходят несколько человек, пристраиваюсь к ним и незаметно оказываюсь у входа."
+        else:
+            $ grave_stalk_missed += 1
+            "Я слишком долго смотрю на дверь."
+            "Когда наконец решаюсь перейти, Грейв уже не виден."
+            "Приходится торопиться, чтобы не потерять его окончательно."
+            "Черт, надеюсь, не заметил."
+
+        scene cafe with fade
+
+        "Внутри тихо. Несколько посетителей сидят у окон, у стойки разговаривает бариста, а в дальнем конце зала Грейв выбирает столик у стены."
+        "Он садится так, чтобы видеть вход и большую часть помещения. Разумеется."
+        "Я останавливаюсь у двери, делая вид, что осматриваюсь."
+        "Официантка замечает меня первой."
+
+        show of3 at size, right with dissolve1
+        of "Добрый день. Вы одна?"
+        hide of3 with dissolve1
+
+        "Я перевожу взгляд на нее. У меня есть всего пара секунд, чтобы придумать, зачем я здесь."
+
+        call screen grave_stalk_qte(
+            "ОФИЦИАНТКА ЖДЕТ ОТВЕТА. КАК ПОПРОСИТЬ СТОЛИК?",
+            [
+                ("Сказать, что жду человека, и попросить место у перегородки", "wait"),
+                ("Заказать кофе и остаться у стойки", "takeaway"),
+                ("Попросить столик у окна", "window")
+            ],
+            2.2
+        )
+        $ grave_stalk_choice = _return
+
+        if grave_stalk_choice == "wait":
+            $ grave_stalk_score += 1
+            show loran_5 at size, left with dissolve1
+            l "Да, я жду человека. Он немного задерживается. Можно где-нибудь у стены? Не люблю сидеть прямо на проходе."
+            hide loran_5 with dissolve1
+            show of1 at size, right with dissolve1
+            of "Конечно. У нас есть свободный столик за перегородкой."
+            hide of1 with dissolve1
+            "Официантка провожает меня в глубину зала. Оттуда видно столик Грейва, но из его положения меня почти полностью закрывает декоративная перегородка."
+        elif grave_stalk_choice == "takeaway":
+            show loran_5 at size, left with dissolve1
+            l "Мне, пожалуйста, большой кофе. И можно пока подождать у стойки?"
+            hide loran_5 with dissolve1
+            show of1 at size, right with dissolve1
+            of "Конечно. Можете подождать здесь."
+            hide of1 with dissolve1
+            "Я остаюсь у стойки, где часть зала закрывает высокая кофемашина. Видимость не идеальная, но Грейва можно разглядеть."
+        elif grave_stalk_choice == "window":
+            $ grave_stalk_missed += 1
+            show loran_5 at size, left with dissolve1
+            l "Можно столик у окна?"
+            hide loran_5 with dissolve1
+            show of1 at size, right with dissolve1
+            of "Конечно. Проходите."
+            hide of1 with dissolve1
+            "Официантка указывает на место, откуда открывается прекрасный вид на весь зал. В том числе на меня."
+            "Я сажусь и стараюсь не смотреть в сторону Грейва."
+            "Черт, надеюсь, не заметил."
+        else:
+            $ grave_stalk_missed += 1
+            "Я не успеваю ответить."
+            show loran_5 at size, left with dissolve1
+            l "Кофе. Пожалуйста."
+            hide loran_5 with dissolve1
+            show of1 at size, right with dissolve1
+            of "Хорошо. Где вам будет удобно сесть?"
+            hide of1 with dissolve1
+            "Я показываю на ближайший свободный столик, не успев подумать, насколько он просматривается из глубины зала."
+            "Черт, надеюсь, не заметил."
+
+        "Я заказываю черный кофе и раскрываю меню."
+        "Официантка приносит чашку. Я благодарю ее и ставлю блюдце ближе к себе."
+        "Грейв пока один. Он проверяет телефон, затем кладет его экраном вниз и смотрит в сторону входа."
+        "В какой-то момент его взгляд скользит по залу и задерживается на перегородке."
+        "Мне кажется, он смотрит прямо на меня."
+
+        call screen grave_stalk_qte(
+            "ГРЕЙВ ОГЛЯДЫВАЕТ ЗАЛ. ЧЕМ ПРИКРЫТЬСЯ?",
+            [
+                ("Поднять чашку к губам", "cup"),
+                ("Развернуть меню перед лицом", "menu"),
+                ("Отвернуться к окну", "window")
+            ],
+            1.9
+        )
+        $ grave_stalk_choice = _return
+
+        if grave_stalk_choice == "cup":
+            $ grave_stalk_score += 1
+            "Я хватаю чашку и поднимаю ее к губам. Кофе еще горячий, и я едва не обжигаюсь, но продолжаю пить."
+            "Грейв наконец отводит взгляд."
+        elif grave_stalk_choice == "menu":
+            "Я резко поднимаю меню и делаю вид, что увлеченно читаю раздел с десертами."
+            "Через несколько секунд Грейв возвращается к телефону."
+        elif grave_stalk_choice == "window":
+            $ grave_stalk_missed += 1
+            "Я отворачиваюсь к окну, но движение получается слишком резким."
+            "На стекле отражается, как Грейв еще раз смотрит в мою сторону."
+            "Черт, надеюсь, не заметил."
+        else:
+            $ grave_stalk_missed += 1
+            "Я не успеваю среагировать и замираю над чашкой."
+            "Грейв задерживает взгляд на моей стороне зала."
+            "Черт, надеюсь, не заметил."
+
+        "Официантка возвращается, чтобы проверить, все ли в порядке с заказом."
+        show of3 at size, right with dissolve1
+        of "Вам что-нибудь еще? Может, десерт?"
+        hide of3 with dissolve1
+        "Я замечаю, что Грейв снова поднял голову. Нужно ответить так, будто я действительно пришла сюда просто выпить кофе."
+
+        call screen grave_stalk_qte(
+            "ОФИЦИАНТКА ЖДЕТ ОТВЕТА. ЧТО СКАЗАТЬ?",
+            [
+                ("Спросить, какой десерт она посоветует", "dessert"),
+                ("Попросить счет и закончить кофе", "bill"),
+                ("Сказать, что больше ничего не нужно", "nothing")
+            ],
+            2.0
+        )
+        $ grave_stalk_choice = _return
+
+        if grave_stalk_choice == "dessert":
+            $ grave_stalk_score += 1
+            show loran_5 at size, left with dissolve1
+            l "А что у вас самое удачное? Только не слишком сладкое."
+            hide loran_5 with dissolve1
+            show of1 at size, right with dissolve1
+            of "Тогда, наверное, яблочный пирог. Его сегодня утром испекли."
+            hide of1 with dissolve1
+            show loran_5 at size, left with dissolve1
+            l "Звучит неплохо. Давайте кусочек."
+            hide loran_5 with dissolve1
+            "Официантка записывает заказ и уходит. Я сижу совершенно спокойно, будто действительно выбирала десерт весь этот день."
+        elif grave_stalk_choice == "bill":
+            show loran_5 at size, left with dissolve1
+            l "Пока только счет, пожалуйста. Я немного тороплюсь."
+            hide loran_5 with dissolve1
+            show of1 at size, right with dissolve1
+            of "Конечно."
+            hide of1 with dissolve1
+            "Это звучит достаточно обычно, но теперь мне придется следить за временем."
+        elif grave_stalk_choice == "nothing":
+            show loran_5 at size, left with dissolve1
+            l "Нет, спасибо. Все хорошо."
+            hide loran_5 with dissolve1
+            show of1 at size, right with dissolve1
+            of "Хорошо. Позовите, если что-нибудь понадобится."
+            hide of1 with dissolve1
+            "Я киваю и снова опускаю глаза к меню."
+        else:
+            $ grave_stalk_missed += 1
+            "Я слишком долго молчу."
+            show of1 at size, right with dissolve1
+            of "Мисс?"
+            hide of1 with dissolve1
+            show loran_5 at size, left with dissolve1
+            l "Нет, спасибо. Пока ничего."
+            hide loran_5 with dissolve1
+            "Черт, надеюсь, не заметил."
+
+        if grave_stalk_score >= 3:
+            "Через несколько минут дверь открывается."
+            "В кафе входит Майкл — тот самый мужчина, которого я видела на Хэллоуин."
+            "Он снимает пальто и направляется прямо к Грейву."
+
+            show gr_5 at size, right with dissolve1
+            gr "Я уж думал, ты заставишь меня ждать еще полчаса."
+            hide gr_5 with dissolve1
+            show mafia_ at size, right with dissolve1
+            "   Майкл" "Ты приехал раньше. Это твоя проблема."
+            hide mafia_ with dissolve1
+            show gr_5 at size, right with dissolve1
+            gr "Сколько лет прошло, а ты все такой же гостеприимный."
+            hide gr_5 with dissolve1
+
+            "Они обмениваются рукопожатием."
+
+            "Майкл садится напротив. Официантка подходит почти сразу."
+            show of1 at size, right with dissolve1
+            of "Как обычно?"
+            hide of1 with dissolve1
+            show mafia at size, right with dissolve1
+            "   Майкл" "Да, спасибо."
+            hide mafia with dissolve1
+            show of1 at size, right with dissolve1
+            of "А вам?"
+            hide of1 with dissolve1
+            show gr_1 at size, right with dissolve1
+            gr "Капучино."
+            hide gr_1 with dissolve1
+            "Официантка уходит. Майкл достает из внутреннего кармана тонкую папку и кладет ее на стол между ними."
+
+            "Разговор начинается без вступлений."
+
+            show mafia at size, right with dissolve1
+            "   Майкл" "Я просмотрел последние бумаги. Они опять подняли вопрос по старым долям."
+            hide mafia with dissolve1
+            show gr_1 at size, right with dissolve1
+            gr "Они поднимают его каждый раз, когда думают, что смогут получить больше."
+            hide gr_1 with dissolve1
+            show mafia at size, right with dissolve1
+            "   Майкл" "На этот раз не только те, кто остался в Детройте."
+            "   Майкл" "Письма пришли от людей, которые давно вышли из дела, но считают, что за ними еще что-то числится."
+            hide mafia with dissolve1
+            show gr_5 at size, right with dissolve1
+            gr "Пусть сначала покажут, на чем основаны их требования. Старые договоренности никуда не исчезли только потому, что кому-то захотелось переписать цифры."
+            hide gr_5 with dissolve1
+            show mafia at size, right with dissolve1
+            "   Майкл" "Ты говоришь так, будто я не знаю, как это работает."
+            hide mafia with dissolve1
+            show gr_1 at size, right with dissolve1
+            gr "Тогда зачем спрашиваешь?"
+            hide gr_1 with dissolve1
+
+            "Майкл усмехается и открывает папку."
+
+            show mafia at size, right with dissolve1
+            "   Майкл" "Потому что меня все еще вписывают в эти бумаги. И потому что в конце восьмидесятых мы с тобой начинали в Детройте одно дело, а не два разных."
+            "   Майкл" "Я уехал из города, но это не значит, что можно сделать вид, будто моей части никогда не существовало."
+            hide mafia with dissolve1
+            show gr_1 at size, right with dissolve1
+            gr "Никто не делает вид. Твоя доля была закрыта на тех условиях, которые ты сам принял."
+            hide gr_1 with dissolve1
+            show mafia at size, right with dissolve1
+            "   Майкл" "Мою — да. Но не все вопросы тогда были закрыты. Ты остался в Детройте и продолжил то, что мы строили. Со временем оно обросло новыми людьми, новыми соглашениями, новыми обязательствами."
+            "   Майкл" "Теперь часть тех, кто пришел позже, решила, что старые условия можно пересмотреть. А те, кто был с самого начала, хотят знать, что осталось от их участия."
+            hide mafia with dissolve1
+            show gr_5 at size, right with dissolve1
+            gr "Осталось ровно то, что было оговорено. Я не собираюсь платить дважды за одно и то же только потому, что кому-то не понравилось, как долго я держал все на себе."
+            hide gr_5 with dissolve1
+            show mafia at size, right with dissolve1
+            "   Майкл" "Ты всегда умел красиво объяснить, почему последнее слово должно остаться за тобой."
+            hide mafia with dissolve1
+            show gr_1 at size, right with dissolve1
+            gr "Кто-то должен был остаться и довести это до конца."
+            hide gr_1 with dissolve1
+            show mafia at size, right with dissolve1
+            "   Майкл" "Я не спорю. Я просто хочу, чтобы старые обязательства не превращались в удобную историю, которую каждый пересказывает по-своему."
+            hide mafia with dissolve1
+
+            "Грейв переворачивает несколько листов. Его взгляд быстро пробегает по строчкам."
+
+            show gr_1 at size, right with dissolve1
+            gr "Эти трое получат то, что им причитается. Остальные подпишут отказ от претензий. После этого старый счет закрыт окончательно."
+            hide gr_1 with dissolve1
+            show mafia at size, right with dissolve1
+            "   Майкл" "А если кто-то не согласится?"
+            hide mafia with dissolve1
+            show gr_3 at size, right with dissolve1
+            gr "Тогда он объяснит, на каком основании решил, что может требовать больше."
+            hide gr_3 with dissolve1
+            show mafia at size, right with dissolve1
+            "   Майкл" "Ты уже решил, что будешь делать. Зачем тогда позвал меня?"
+            hide mafia with dissolve1
+            show gr_1 at size, right with dissolve1
+            gr "Потому что ты был там с самого начала. И некоторые до сих пор считают, что твое слово имеет вес."
+            hide gr_1 with dissolve1
+
+            "Майкл некоторое время смотрит на него. Потом закрывает папку."
+
+            show mafia at size, right with dissolve1
+            "   Майкл" "Вот теперь узнаю старого Грейва. Сначала говоришь, что решение уже принято, а потом просишь меня убедить остальных, будто мы его обсуждали."
+            hide mafia with dissolve1
+            show gr_5 at size, right with dissolve1
+            gr "Я не просил тебя убеждать. Я попросил присутствовать."
+            hide gr_5 with dissolve1
+            show mafia at size, right with dissolve1
+            "   Майкл" "Разница, как всегда, принципиальная."
+            hide mafia with dissolve1
+
+            "Майкл снова обращается к Грейву."
+
+            show mafia at size, right with dissolve1
+            "   Майкл" "Кстати, а Кристофер? Ты ведь так и не рассказал, что стало с его долей после того, как его посадили."
+            hide mafia with dissolve1
+
+            "Я перестаю двигать ложечкой."
+
+            show gr_1 at size, right with dissolve1
+            gr "Его доля никуда не исчезла. До последнего оставалась в документах."
+            hide gr_1 with dissolve1
+            show mafia at size, right with dissolve1
+            "   Майкл" "Он был одним из первых, Грейв. И не только потому, что вложил деньги. Он умел говорить с людьми, которых остальные даже слушать не хотели."
+            hide mafia with dissolve1
+            show gr_3 at size, right with dissolve1
+            gr "Я не отрицаю его вклад."
+            hide gr_3 with dissolve1
+            show mafia at size, right with dissolve1
+            "   Майкл" "Тогда не говори о нем так, будто он был случайным партнером, который однажды решил выйти из игры."
+            hide mafia with dissolve1
+            show gr_1 at size, right with dissolve1
+            gr "Он хотел забрать свою долю, Монику, девочку и исчезнуть. Не отвечая за то, что оставил после себя."
+            hide gr_1 with dissolve1
+            show mafia at size, right with dissolve1
+            "   Майкл" "Он хотел забрать семью. Это не одно и то же."
+            hide mafia with dissolve1
+
+            "Я крепче обхватываю чашку."
+
+            show gr_3 at size, right with dissolve1
+            gr "Крис сам знал, во что ввязывался. И сам решил, когда ему стало невыносимо."
+            hide gr_3 with dissolve1
+            show mafia at size, right with dissolve1
+            "   Майкл" "Я помню, как он пытался остановиться. Помню, как Моника приходила ко мне перед моим отъездом из Детройта. Она просила поговорить с ним. Говорила, что больше не вернется в это дерьмо и не хочет, чтобы дочь росла рядом со всем этим."
+            hide mafia with dissolve1
+
+            "Моника. Мама."
+            "Она действительно просила их помочь?"
+
+            show gr_1 at size, right with dissolve1
+            gr "Ты уехал. Не тебе теперь рассуждать, что нужно было делать."
+            hide gr_1 with dissolve1
+            show mafia at size, right with dissolve1
+            "   Майкл" "Может, поэтому и уехал. Я не хотел смотреть, как вы снова затягиваете его обратно."
+            hide mafia with dissolve1
+            show gr_3 at size, right with dissolve1
+            gr "Я никого не затягивал."
+            hide gr_3 with dissolve1
+            show mafia at size, right with dissolve1
+            "   Майкл" "Ты мог не удерживать его силой. Иногда достаточно оставить человеку такой выбор, при котором любой другой путь кажется невозможным."
+            hide mafia with dissolve1
+
+            "Грейв перестает листать бумаги."
+
+            show gr_3 at size, right with dissolve1
+            gr "Осторожнее, Майкл."
+            hide gr_3 with dissolve1
+
+            show mafia at size, right with dissolve1
+            "   Майкл" "Я не обвиняю тебя в том, что случилось с Крисом. Я говорю, что он хотел другого для своей дочери."
+            "   Майкл" "Он боялся, что однажды Лоран заберут в эту жизнь так же, как забрали его самого."
+            hide mafia with dissolve1
+
+            "У меня холодеют пальцы."
+
+            show gr_1 at size, right with dissolve1
+            gr "Она выросла. У нее было все необходимое. Дом, образование, защита. Я не оставил ее на улице."
+            hide gr_1 with dissolve1
+            show mafia at size, right with dissolve1
+            "   Майкл" "Я этого не отрицаю."
+            hide mafia with dissolve1
+            show gr_3 at size, right with dissolve1
+            gr "Тогда к чему этот разговор?"
+            hide gr_3 with dissolve1
+            show mafia at size, right with dissolve1
+            "   Майкл" "К тому, что ты собираешься на ней жениться."
+            hide mafia with dissolve1
+
+            "Я перестаю дышать."
+            "Грейв не отвечает сразу."
+
+            show gr_3 at size, right with dissolve1
+            gr "Это не твое дело."
+            hide gr_3 with dissolve1
+            show mafia at size, right with dissolve1
+            "   Майкл" "Теперь уже, возможно, и не мое. Но я помню Монику. И помню, что Крис просил меня не оставлять их одних, если он не сможет выбраться."
+            hide mafia with dissolve1
+            show gr_1 at size, right with dissolve1
+            gr "Она не была одна."
+            hide gr_1 with dissolve1
+            show mafia at size, right with dissolve1
+            "   Майкл" "Я вижу."
+            hide mafia with dissolve1
+
+            "Майкл смотрит на Грейва еще несколько секунд, потом убирает бумаги в папку."
+
+            show mafia at size, right with dissolve1
+            "   Майкл" "Ладно. По старым делам я поговорю с теми, кто еще остался. Но обещать, что все примут твои условия, не буду."
+            hide mafia with dissolve1
+            show gr_1 at size, right with dissolve1
+            gr "Мне не нужны обещания. Мне нужен ответ."
+            hide gr_1 with dissolve1
+            show mafia at size, right with dissolve1
+            "   Майкл" "Тогда получишь его, когда я поговорю с ними."
+            hide mafia with dissolve1
+
+            "Они поднимаются из-за стола."
+            "Майкл надевает пальто, Грейв оставляет на столе деньги."
+            "Я опускаю голову, когда они проходят мимо моей перегородки."
+            "Только когда дверь кафе закрывается, я позволяю себе выдохнуть."
+
+            "Отец был частью их дела."
+            "Мама знала Майкла. Она пыталась остановить все это."
+            "А Грейв... Грейв не просто знал моих родителей. Он был внутри той жизни, от которой они пытались меня уберечь."
+            "И, когда их не стало, именно он забрал меня к себе."
+
+            "Я не знаю, что из услышанного было правдой, а что каждый из них до сих пор объясняет себе по-своему."
+            "Но теперь у меня появился вопрос, который я больше не смогу забыть: почему отец так боялся, что меня заберут?"
+
+            "Я оставляю деньги за кофе и выхожу на улицу."
+
+            scene parking with fade
+            "Воздух кажется холоднее, чем был несколько минут назад. Я вызываю такси и называю адрес мотеля."
+
+            scene bg motelroom with fade
+            "Вернувшись в номер, я не снимаю куртку сразу. Сажусь на край кровати и смотрю на платье в чехле."
+            "Я могла бы прямо сейчас позвонить Грейву. Могла бы спросить, почему он никогда не рассказывал мне о Кристофере."
+            "Но я уже знаю, какой ответ получу: не сейчас, не здесь, не твое дело."
+            "Я не хочу начинать этот разговор по телефону. И не хочу, чтобы он понял, что я была в кафе."
+
+            if grave >= 6:
+                if evil <= 0:
+                    "Мне хочется верить, что после церемонии он наконец поговорит со мной откровенно. Может, не сразу, но хотя бы попробует."
+                    "Я не хочу превращать этот день в допрос. Но и забыть услышанное уже не смогу."
+                else:
+                    "Я складываю услышанное в голове, как документы в папку. Пока не буду показывать, что знаю. Сначала посмотрю, что он сам собирается рассказать."
+                    "Свадьба не отменяет моих вопросов. Она только делает их важнее."
+            else:
+                if evil <= 0:
+                    "Я не уверена, что он расскажет мне правду добровольно. Но сейчас мне слишком страшно потерять то немногое, что между нами осталось, чтобы начать новую ссору."
+                    "Я попробую дождаться момента, когда он сам будет готов говорить."
+                else:
+                    "Теперь я хотя бы понимаю, что мои подозрения не были пустыми. Я не собираюсь выкладывать ему все карты сразу."
+                    "Пусть пока считает, что я ничего не услышала."
+
+            "Я снимаю куртку, убираю телефон на тумбочку и еще раз проверяю, не помялось ли платье."
+            "День только начинается, а у меня уже ощущение, будто я узнала больше, чем должна была."
+
+        else:
+            $ grave_stalk_caught = True
+            "Я снова поднимаю глаза и вижу, что Грейв больше не смотрит в меню."
+            "Он смотрит прямо на меня."
+            "Я медленно опускаю меню."
+
+            show gr_3 at size, right with dissolve1
+            gr "Лоран."
+            hide gr_3 with dissolve1
+
+            "Он произносит мое имя негромко, почти без выражения. От этого становится только хуже."
+            "Грейв поднимается из-за стола и подходит ко мне."
+
+            show loran_5 at size, left with dissolve1
+            l "Привет."
+            hide loran_5 with dissolve1
+
+            show gr_3 at size, right with dissolve1
+            gr "Вставай."
+            hide gr_3 with dissolve1
+
+            show loran_5 at size, left with dissolve1
+            l "Я еще не допила."
+            hide loran_5 with dissolve1
+
+            show gr_3 at size, right with dissolve1
+            gr "Ты уже достаточно здесь посидела."
+            hide gr_3 with dissolve1
+
+            show loran_3 at size, left with dissolve1
+            l "Эй! Я просто пришла покушать."
+            hide loran_3 with dissolve1
+
+            "Я бросаю взгляд на его столик. Майкл наблюдает за нами, но не вмешивается."
+
+            "Грейв забирает со стола свою куртку и направляется к выходу. Мне остается только взять сумку и пойти следом."
+            "Он не произносит больше ни слова, пока мы не оказываемся на улице."
+
+            scene parking with fade
+            show gr_3 at size, right with dissolve1
+            gr "Ты за мной следила?"
+            hide gr_3 with dissolve1
+
+            show loran_5 at size, left with dissolve1
+            l "Я просто хотела выпить кофе."
+            hide loran_5 with dissolve1
+
+            show gr_3 at size, right with dissolve1
+            gr "Да конечно."
+            hide gr_3 with dissolve1
+
+            "Я отвожу взгляд."
+
+            show gr_3 at size, right with dissolve1
+            gr "В машину. Строго за мной."
+            hide gr_3 with dissolve1
+
+            "Мы едем в мотель."
+            "Я лишь нервно постукиваю по рулю, держась машины Грейва."
+
+            scene bg motelroom with fade
+
+            "В номере Грейв закрывает дверь и наконец поворачивается ко мне."
+            show gr_3 at size, right with dissolve1
+            gr "Ты совсем берега потеряла?"
+            gr "Решила, что можешь следить за мной, как за школьником?"
+            hide gr_3 with dissolve1
+
+            show loran_3 at size, left with dissolve1
+            l "Ты все время говоришь, что у тебя дела. Но стоит мне спросить, что происходит, ты отвечаешь, что это не мое дело."
+            hide loran_3 with dissolve1
+
+            show gr_3 at size, right with dissolve1
+            gr "Потому что не все, что происходит вокруг меня, касается тебя. И уж точно не все люди, с которыми я встречаюсь, должны видеть тебя рядом."
+            hide gr_3 with dissolve1
+
+            show loran_2 at size, left with dissolve1
+            l "Я хотела узнать про отца."
+            hide loran_2 with dissolve1
+
+            show gr_3 at size, right with dissolve1
+            gr "И решила, что подслушивание — лучший способ? Ты даже не знаешь, что именно ищешь."
+            hide gr_3 with dissolve1
+
+            show loran_3 at size, left with dissolve1
+            l "Я знаю, что он был тебе не просто знакомым. И знаю, что ты это скрываешь."
+            hide loran_3 with dissolve1
+
+            show gr_3 at size, right with dissolve1
+            gr "Ты сейчас пытаешься оправдать собственную глупость тем, что у тебя есть вопросы. Это разные вещи."
+            hide gr_3 with dissolve1
+
+            if grave >= 6:
+                if evil <= 0:
+                    show loran_3 at size, left with dissolve1
+                    l "Я не хотела тебя подставить. Мне просто страшно, что я опять ничего не узнаю. Я слышала имя отца на Хэллоуине, потом мне приснился тот разговор... Я не могу сделать вид, что ничего не происходит."
+                    hide loran_3 with dissolve1
+
+                    show gr_1 at size, right with dissolve1
+                    gr "Я понимаю, почему ты полезла за мной. Но это не делает поступок умнее."
+                    hide gr_1 with dissolve1
+
+                    show loran_2 at size, left with dissolve1
+                    l "Тогда скажи хотя бы, что однажды расскажешь. Не сейчас, если не можешь. Но не делай вид, что этого разговора вообще не было."
+                    hide loran_2 with dissolve1
+
+                    show gr_3 at size, right with dissolve1
+                    gr "Я прощаю тебя. Последний раз. Больше не следи за мной и не лезь в подобные встречи. Когда решу, что можно говорить, мы поговорим."
+                    hide gr_3 with dissolve1
+                    "Я киваю. Это не ответ, которого я ждала, но сейчас он хотя бы не отталкивает меня окончательно."
+                else:
+                    show loran_5 at size, left with dissolve1
+                    l "Надо же. А я думала, ты оценишь мою настойчивость."
+                    hide loran_5 with dissolve1
+                    show gr_3 at size, right with dissolve1
+                    gr "Я оценил. И мне не понравилось."
+                    hide gr_3 with dissolve1
+                    show loran_5 at size, left with dissolve1
+                    l "Учту. В следующий раз хотя бы закажу себе отдельный столик и не буду экономить на маскировке."
+                    hide loran_5 with dissolve1
+                    show gr_3 at size, right with dissolve1
+                    gr "Лора, не испытывай мое терпение. Я прощаю тебя в последний раз. Повторится — и разговор будет совсем другим."
+                    hide gr_3 with dissolve1
+                    "Я пожимаю плечом, не показывая, насколько сильно меня задел его тон."
+            else:
+                $ grave_wedding_cancelled = True
+                if evil <= 0:
+                    show loran_3 at size, left with dissolve1
+                    l "Я хотела узнать, что случилось с моим отцом. Это не прихоть. Ты говоришь, что мы будем семьей, но даже не можешь рассказать мне, кем он был для тебя."
+                    hide loran_3 with dissolve1
+                    show gr_3 at size, right with dissolve1
+                    gr "Ты не доверяешь мне, но требуешь, чтобы я доверял тебе. И после сегодняшнего ты хочешь, чтобы я повел тебя к алтарю?"
+                    hide gr_3 with dissolve1
+                    show loran_3 at size, left with dissolve1
+                    l "Я люблю тебя. Я не хочу потерять тебя из-за этого."
+                    hide loran_3 with dissolve1
+                    show gr_3 at size, right with dissolve1
+                    gr "Тогда надо было думать раньше. Я не собираюсь жениться на человеке, который следит за мной и подслушивает мои разговоры. Свадьбы не будет."
+                    hide gr_3 with dissolve1
+                    "Я чувствую, как к горлу подступает ком, но не нахожу слов, которые могли бы его остановить."
+                else:
+                    show loran_5 at size, left with dissolve1
+                    l "Не драматизируй. Я хотела узнать, что ты скрываешь. У меня, между прочим, есть на это причины."
+                    hide loran_5 with dissolve1
+                    show gr_3 at size, right with dissolve1
+                    gr "Ты перешла черту. Я не собираюсь жениться на женщине, которая устраивает за мной слежку."
+                    hide gr_3 with dissolve1
+                    show loran_5 at size, left with dissolve1
+                    l "Тогда не женись. Никто не держит тебя."
+                    hide loran_5 with dissolve1
+                    "Я произношу это холодно, хотя внутри все неприятно сжимается."
+                    show gr_3 at size, right with dissolve1
+                    gr "Отлично. Значит, мы друг друга поняли."
+                    hide gr_3 with dissolve1
+
+            "Грейв берет ключи со стола."
+            if grave_wedding_cancelled:
+                show gr_3 at size, right with dissolve1
+                gr "Мне нужно закончить дела. Не выходи из номера и не устраивай больше сюрпризов."
+                hide gr_3 with dissolve1
+            else:
+                show gr_1 at size, right with dissolve1
+                gr "Мне нужно закончить дела. Когда вернусь, поговорим. И больше никаких фокусов."
+                hide gr_1 with dissolve1
+            "Он выходит, закрывая дверь за собой."
 
         stop music fadeout 2.0
-        "Но мысли об убийце не оставляют меня. Даже сейчас, в этом безвыходном с моральной точки зрения положении, все равно главным вопросом является его личность."
-        l "”Кто бы это мог быть? Кто-то из моих знакомых?..”"
-        l "”Точно не Грейв. Даже если бы он опустился до убийства, он скорее прибил бы меня, а не какую-то старуху.”"
-        l "”Тем более, он привык действовать силой, а не испещренными способами.”"
-        l "”Кэмерон Рид? Тут мотив есть — самому создать дело и распутать его, чтобы стать еще круче в чужих глазах.”"
-        l "”Но он просто сопляк. Мне его даже жаль. Вряд ли в его стерильной жизни есть хотя бы крошечное место деструктиву.”"
-        l "”Таэнада? Да я вообще не знаю, кто он такой, просто какой-то сумасшедший.”"
-        l "”Зачем ему подставлять едва знакомую девушку, расставляя улики так, чтобы ее посадили? Тем более, что на момент первого убийства мы даже не были знакомы.”"
 
-        scene gr_room with fade
-        "Понимая, что я в тупике, я тушу сигарету о стеклянную пепельницу, натягиваю свою пижаму и иду в ванную умываться и чистить зубы."
 
-        scene bathroom_grave with fade
 
-        show loran__1 at size, left with dissolve1
-        l "”Значит, либо эти убийства не связаны, а я схожу с ума, либо это кто-то, кого я не знаю.”"
-        l "”Но этот кто-то точно знает меня.”"
-        hide loran__1 with dissolve1
-        "Прохладная вода на моем лице ощущается спасением, словно я смываю весь негатив за последние дни."
-        "Я выдавливаю на палец едкую зубную пасту Грейва и размазываю по зубам." 
-        "Вдруг слышу, как дверь в номер открывается."
-        "Быстро выплевываю содержимое изо рта и выхожу в комнату."
 
-        scene gr_room with fade
-        "Грейв кладет свою кожаную куртку на тумбочку около входной двери и ставит пакеты с продуктами — вернее, с алкоголем и готовой едой — на пол."
-        show gr_1 at size, right with dissolve1
-        gr "Доброе утро, Лоран."
-        hide gr_1 with dissolve1
-        show loran__1 at size, left with dissolve1
-        l "Доброе."
-        hide loran__1 with dissolve1
-        "Мы обмениваемся короткими кивками, и Грейв кидает мне блистер с таблетками, который я ловлю на рефлексе."
-        show loran__7 at size, left with dissolve1
-        l "Где ты их достал?"
-        hide loran__7 with dissolve1
-        show gr_1 at size, right with dissolve1
-        gr "Бегал в аптеку. Проявил красноречие."
-        hide gr_1 with dissolve1
-        "Я делаю шаг к нему, инстинктивно потянувшись за поцелуем, за подтверждением, что прошлая ночь что-то значила."
-        "Но Грейв отстраняется, как от назойливой мухи, и убирает мои руки с себя, глядя на них с легким недоумением и брезгливостью."
-        show loran__3 at size, left with dissolve1
-        l "”Какого черта?”"
-        hide loran__3 with dissolve1
-        "Я не решаюсь задать этот вопрос вслух, так что просто направляюсь на кровать, но гнев стирает все рамки дозволенности."
-        "Игнорировать ситуацию не удается — я пинаю пакет с продуктами со всей силы. Стекло алкоголя не бьется, зато отдает мне в пальцы тупой болью."
-        show gr_3 at size, right with dissolve1
-        gr "Угомони свою истерику, пока я сам не помог."
-        hide gr_3 with dissolve1
-        "Грейв смотрит на меня с безразличием, но я вижу презрение и отвращение в его глазах."
-        "Я ложусь на кровать и включаю телевизор. Крутят «Молчание ягнят». Ирония судьбы."
-        show gr_1 at size, right with dissolve1
-        gr "Обожаю Джоди Фостер. Одна из красивейших актрис современности."
-        hide gr_1 with dissolve1
-        "Слова Грейва вызывают у меня желание кинуть в него пульт или свалить телевизор ему на голову. Но вместо этого я с силой удерживаю кнопку громкости, повышая ее до максимума, чтоб заглушить Грейва. Заглушить все."
-        "Мужчина быстро подходит ко мне, выхватывает пульт из моих рук и выключает говорящую коробку. Тишина ударяет по ушам."
-        show gr_3 at size, right with dissolve1
-        gr "Черт, да что с тобой?"
-        hide gr_3 with dissolve1
-        show loran__3 at size, left with dissolve1
-        l "А с тобой что? Вчера ты..." 
-        hide loran__3 with dissolve1
-        "Я не успеваю продолжить фразу, как голос Грейва обрывает меня на полуслове:"
-        show gr_1 at size, right with dissolve1
-        gr "То, что было вчера, было вчера. Не путай теплое с мягким. Ты все еще беглянка, которая украла мои деньги, попыталась наебать меня и устроила невероятную заварушку, которую мне придется расхлебывать."
-        if persistent.ms_content_show_sexual:
-            gr "Не думай, что что-то изменилось. Ты все еще должна мне, и если думаешь, что можешь расплатиться дыркой в теле, ошибаешься: она у тебя явно не золотая."
-        else:
-            gr "Не думай, что что-то изменилось. Ты все еще должна мне, и если думаешь, что можешь расплатиться близостью, ошибаешься: этого недостаточно."
-        hide gr_1 with dissolve1
-        "Он подходит ближе ко мне, склоняется над кроватью и шепчет на ухо:"
-        show gr_1 at size, right with dissolve1
-        gr "Твоих умений не хватит и на десятый процент от суммы, которую ты украла."
-        hide gr_1 with dissolve1
-        "Во мне все обрывается. Ярость сменяется леденящей пустотой. Я просто смотрю в стену, не в силах пошевелиться."
-        "Грейв наливает в бокал виски и достает две упаковки китайской еды в картонных упаковках."
-        "Он садится на кровать и протягивает одну мне."
-        show loran__1 at size, left with dissolve1
-        l "Не голодная."
-        hide loran__1 with dissolve1
-        show gr_1 at size, right with dissolve1
-        gr "Ешь."
-        hide gr_1 with dissolve1
-        "Поколебавшись, я все-таки беру коробку и начинаю жадно засовывать в себя холодные спагетти с курицей."
-        show gr_1 at size, right with dissolve1
-        gr "Клиффорд."
-        hide gr_1 with dissolve1
-        "Я непонимающе поднимаю взгляд на Грейва, замирая с палочкой у рта."
-        show gr_1 at size, right with dissolve1
-        gr "Мое имя."
-        hide gr_1 with dissolve1
-        "Моя рука опускается, вываливая еду обратно в упаковку."
-        "Я начинаю что-то вспоминать: обрывки маминых слов, папины звонки, самые старые воспоминания из детства. Имя, которое они ненавидели."
-        show loran__7 at size, left with dissolve1
-        l "Клиффорд? Тот самый Клиффорд?"
-        hide loran__7 with dissolve1
-        "Грейв хмыкает в ответ в знак согласия и продолжает есть."
-        "Мой мозг отказывается переваривать эту информацию, словно какая-то шестеренка моего мироустройства резко встала на место, заставив весь механизм крутиться в другую сторону."
-        "Все то, что я знала эти годы, становится ничем перед этой информацией."
-        show loran__3 at size, left with dissolve1
-        l "Это ты... Это ты разрушил все! Это из-за тебя они... Из-за тебя я..."
-        hide loran__3 with dissolve1
-        "Грейв даже не смотрит на меня, просто ест."
-        "Я поднимаюсь с кровати, и мой голос срывается на крик."
-        show loran__3 at size, left with dissolve1
-        l "Это все из-за тебя! Господи, какая же я дура, я все это время думала, что ты спас меня из добрых побуждений, а у тебя просто голос совести проснулся?"
-        hide loran__3 with dissolve1
-        "Вот теперь взгляд дилера поднимается на меня, а его глаза закатываются."
-        show gr_3 at size, right with dissolve1
-        gr "Не я душил твою мамашу в ее блевотине. Если я где и ошибся, так это в выборе напарника. Слабак. Ссыкло."
-        hide gr_3 with dissolve1
-        show loran__3 at size, left with dissolve1
-        l "Как я раньше не догадалась! Все сходится — откуда тебе было знать, что произошло в моей семье, если ты не был частью всего этого!"
-        hide loran__3 with dissolve1
-        show gr_3 at size, right with dissolve1
-        gr "Успокойся."
-        hide gr_3 with dissolve1
-        show loran__3 at size, left with dissolve1
-        l "Успокоиться?! Если бы не ваша наркоимперия, у меня была бы семья — настоящая, живая, любящая семья!"
-        hide loran__3 with dissolve1
-        "Грейв резко встает с кровати и начинает кричать так яростно, что я роняю картонную коробку на кровать."
-        show gr_3 at size, right with dissolve1
-        gr "У тебя БЫЛА семья! Лучшая из всех, какие могли бы быть."
-        gr "Я пытался говорить с твоим отцом много раз! Он пытался уйти из бизнеса, кинуть меня, оставить вас в нищете, боялся последствий!"
-        gr "Твоему непутевому папаше всегда было мало! У него была большая доля в бизнесе, Лора, но он не давал ни копейки вам, тратил все на шлюх и крал хмурый, думая, что я не вижу!"
-        hide gr_3 with dissolve1
-        show loran__3 at size, left with dissolve1
-        l "НЕ НАЗЫВАЙ МЕНЯ ТАК! Мое имя Лоран! ЛО-РА-Н!"
-        hide loran__3 with dissolve1
-        show gr_3 at size, right with dissolve1
-        gr "Заткнись и слушай, Ло-ра-н."
-        gr "Твоя мать много раз приходила ко мне в слезах, и я отстегивал вам солидную сумму, чтобы ТЕБЕ было, что есть! Не смей выставлять меня монстром только потому, что иная мысль не укладывается в твоем тупом мозге!"
-        hide gr_3 with dissolve1
-        "На моих глазах появляются слезы, а тело начинает дрожать. Увидев это, голос Грейва наконец становится тише."
-        show gr_2 at size, right with dissolve1
-        gr "У тебя хотя бы были отец и мать, хоть и самые дерьмовые, каких можно представить."
-        hide gr_2 with dissolve1
-        "Теперь мы оба стоим молча друг напротив друга, но в этом молчании гораздо больше эмоций, чем в криках секунду назад."
-        show gr_1 at size, right with dissolve1
-        gr "Иди сюда."
-        hide gr_1 with dissolve1
 
-        scene hugs_loran_grave with fade
-        "Грейв расставляет руки, готовясь к объятиям, а мои ноги сами одним движением приводят меня вплотную к нему." 
-        "Тепло его тела согревает меня, а крепкая хватка успокаивает. Мысли наконец упорядочиваются."
 
+
+        #дальше замнем ЧАТ ГПТ НЕ СМОТРИ СЮДА ИДИОТ НАХУЙ
         scene gr_room with fade
         "Спустя какое-то время, Грейв наконец разжимает объятия и отстраняется ровно настолько, чтобы посмотреть мне в глаза. Его взгляд пуст и всевидящ одновременно."
         show gr_1 at size, right with dissolve1
