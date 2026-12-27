@@ -24496,70 +24496,227 @@ label start:
         hide loran_cesare5 with dissolve1
 
         scene theatre_stage with fade
+    #сделать подходящую музыку как из фильма
+        $ caligari_act_score = 0
 
-        "В зале почти темно. На сцене горит одна рабочая лампа, освещая часть декораций."
+        "В зале почти темно. На сцене горят лампы, освещая ее."
+        "Я вхожу на сцену."
+        show loran_cesare7 at size, left with dissolve1
+        l "Ого."
+        hide loran_cesare7 with dissolve1
+        "Похоже, все деньги с казны пошли именно на эту сцену."
+        "Мне кажется, тут поместится все население города."
+
         "Грейв выходит на сцену и оборачивается ко мне."
 
         show grcalig5 at size, right with dissolve1
         gr "Ну же, Чезаре. Представься публике."
         hide grcalig5 with dissolve1
 
-        "Я стараюсь сохранить серьезное лицо, хотя мне уже хочется смеяться."
+        "Я смотрю на него, стараясь сохранить серьезное лицо, хотя мне уже хочется смеяться."
+
+        menu:
+            "Сразу заговорить за Чезаре.":
+                show loran_cesare5 at size, left with dissolve1
+                l "Я — Чезаре. Сомнамбула. Я знаю прошлое и вижу будущее."
+                hide loran_cesare5 with dissolve1
+
+                show grcalig5 at size, right with dissolve1
+                gr "Нет-нет. Вообще-то это немое кино."
+                gr "Чезаре не рассказывает публике, кто он такой. Это работа доктора."
+                gr "Твоя задача — стоять с таким лицом, будто ты уже двадцать три года не разговаривала."
+                hide grcalig5 with dissolve1
+
+                "Я закусываю губу, чтобы не рассмеяться."
+                "Ладно. Налажала."
+
+            "Сначала выдержать паузу.":
+                $ caligari_act_score += 1
+
+                "Я не отвечаю."
+                "Лишь медленно поворачиваю голову к Грейву, не меняя выражения лица."
+                "Несколько секунд просто смотрю на него пустым, неподвижным взглядом."
+
+                show grcalig5 at size, right with dissolve1
+                gr "Вот так гораздо лучше."
+                hide grcalig5 with dissolve1
+
+        "Грейв подходит к высокой декорационной раме, отбрасывающей на пол прямоугольную тень."
+        "Он останавливается возле нее и кладет ладонь на воображаемую крышку."
 
         show grcalig5 at size, right with dissolve1
+        gr "Калигари вышел к публике и торжественно объявил, что сегодня зрители увидят нечто совершенно необыкновенное."
+        hide grcalig5 with dissolve1
+        "Грейв делает широкий жест рукой, словно представляет невидимую толпу."
+        show grcalig7 at size, right with dissolve1
+        gr "Перед вами Чезаре. Сомнамбула, который провел двадцать три года во сне."
+        gr "И сейчас доктор Калигари покажет вам, на что способен человек, переставший принадлежать самому себе."
+        hide grcalig7 with dissolve1
+
+        "Он произносит последнюю фразу уже тише."
+        "Я невольно улыбаюсь. Похоже, роль доктора ему подходит даже слишком хорошо."
+
+        show grcalig5 at size, right with dissolve1
+        gr "Калигари положил руку на крышку ящика и медленно открыл его."
+        gr "Затем он поднял указательный палец и приказал своему сомнамбуле проснуться."
+        gr "Проснись, Чезаре. Твой хозяин приказывает."
+        hide grcalig5 with dissolve1
+
+        menu:
+            "Медленно возвращаться к жизни, по частям.":
+                $ caligari_act_score += 1
+
+                "Я сначала едва заметно шевелю пальцами."
+                "Затем открываю глаза, но не поднимаю головы."
+                "Только спустя несколько секунд медленно выпрямляюсь, будто каждое движение требует от меня усилия."
+                "Мой взгляд остается неподвижным, а руки повисают вдоль тела."
+
+            "Резко выпрямиться и сразу выйти к нему.":
+                "Я распрямляюсь и делаю шаг вперед, словно только что проснулась от обычного сна."
+
+                show grcalig5 at size, right with dissolve1
+                gr "Калигари, конечно, рассчитывал на более продолжительное пробуждение."
+                hide grcalig5 with dissolve1
+
+                "Я едва заметно закатываю глаза, но возвращаюсь в образ."
+
+        "Грейв обходит меня полукругом, внимательно рассматривая результат своей работы."
+
+        show grcalig5 at size, right with dissolve1
+        gr "Калигари обратился к публике и сообщил, что его сомнамбула знает все тайны прошлого и способен видеть будущее."
+        gr "Любой желающий может задать Чезаре вопрос. И тот обязательно даст ответ."
+        hide grcalig5 with dissolve1
+
+        "Грейв слегка наклоняет голову и меняет положение плеч, на мгновение изображая одного из зрителей."
+
+        show grcalig5 at size, right with dissolve1
+        gr "Из толпы вышел молодой человек. Он внимательно посмотрел на сомнамбулу и спросил..."
         gr "Сколько ему осталось?"
         hide grcalig5 with dissolve1
+
+        menu:
+            "Выдержать долгую, тревожную паузу.":
+                $ caligari_act_score += 1
+
+                "Я не отвечаю сразу."
+                "Медленно поднимаю глаза и останавливаю взгляд на Грейве."
+                "Секунда. Другая."
+                "Я почти не двигаюсь, позволяя тишине сделать свою работу."
+
+            "Ответить сразу, не выходя из роли.":
+                "Я едва заметно наклоняю голову, словно ответ давно известен и мне даже не требуется задумываться."
 
         show loran_cesare1 at size, left with dissolve1
         l "До рассвета."
         hide loran_cesare1 with dissolve1
 
+        "Я произношу это совершенно ровно, без угрозы или злорадства."
+        "Просто констатирую факт."
+
         menu:
             "Сохранить невозмутимое лицо Чезаре.":
-                "Я чуть склоняю голову и продолжаю смотреть на него так, будто действительно знаю будущее."
+                $ caligari_act_score += 1
+
+                "Я продолжаю смотреть перед собой, не пытаясь проверить, какое впечатление произвели мои слова."
+                "Даже после ответа не позволяю себе ни улыбки, ни малейшего движения."
+
             "Сделать короткий театральный поклон.":
                 "Я нарочито медленно кланяюсь, стараясь не рассмеяться раньше времени."
+                "Но образ Чезаре окончательно теряет свою жутковатую неподвижность."
+
+        "Грейв довольно улыбается."
+
+        show grcalig5 at size, right with dissolve1
+        gr "Калигари рассмеялся и вышел за дверь."
+        hide grcalig5 with dissolve1
+
+        "Он действительно разворачивается и направляется к выходу со сцены."
+
+        "Я остаюсь стоять неподвижно, продолжая смотреть в пустоту."
+        "Даже когда Грейв скрывается из виду, я не сразу выхожу из образа."
+
+        "Через несколько секунд он возвращается."
 
         "На несколько минут мы действительно забываем, зачем сюда приехали."
         "Грейв продолжает изображать доктора, а я нарочно отвечаю ему с совершенно непроницаемым лицом, пока он не подходит ко мне вплотную."
-
+        #куда-то кат?
         show loran_cesare10 at size, left with dissolve1
         l "Что?"
         hide loran_cesare10 with dissolve1
 
-        show grcalig1 at size, right with dissolve1
-        gr "Ничего. Хорошо получилось."
-        hide grcalig1 with dissolve1
+        if caligari_act_score >= 3:
+
+            show grcalig1 at size, right with dissolve1
+            gr "А говорила, не помнишь."
+            hide grcalig1 with dissolve1
+
+            show loran_cesare5 at size, left with dissolve1
+            l "Я говорила, что давно не пересматривала. Это не одно и то же."
+            hide loran_cesare5 with dissolve1
+
+            show grcalig1 at size, right with dissolve1
+            gr "Разумеется. Принципиальная разница."
+            hide grcalig1 with dissolve1
+
+            "Уголок его губ приподнимается."
+            "Кажется, ему действительно понравилось."
+
+        else:
+
+            show grcalig1 at size, right with dissolve1
+            gr "Ну мда."
+            hide grcalig1 with dissolve1
+
+            show loran_cesare5 at size, left with dissolve1
+            l "Что?"
+            hide loran_cesare5 with dissolve1
+
+            show grcalig1 at size, right with dissolve1
+            gr "Я дал тебе роль человека, который двадцать три года не разговаривал, а ты умудрилась устроить ему целый монолог."
+            hide grcalig1 with dissolve1
+
+            show loran_cesare6 at size, left with dissolve1
+            l "Это была авторская интерпретация."
+            hide loran_cesare6 with dissolve1
+
+            show grcalig1 at size, right with dissolve1
+            gr "Очень смело. Не уверен, что публика готова."
+            hide grcalig1 with dissolve1
+
+            "Я фыркаю, но спорить не стану."
+            "Он, конечно, нашел к чему придраться."
 
         "Его рука скользит по моей фигуре, поднимаясь от бедер к груди."
         "Он задерживает на мне взгляд и прикусывает нижнюю губу."
 
         show loran_cesare5 at size, left with dissolve1
         l "Значит, оставляем?"
-        hide loran_cesare5
+        hide loran_cesare5 with dissolve1
 
-        show grcalig5 at size, right with dissolve1
+        show grcalig1 at size, right with dissolve1
         gr "Разумеется."
-        hide grcalig5 with dissolve1
+        hide grcalig1 with dissolve1
 
         "Я тянусь к нему за поцелуем, но он сильнее сжимает мою грудь и слегка отталкивает."
 
-        show grcalig2 at size, right with dissolve1
+        show grcalig1 at size, right with dissolve1
         gr "Развлечения потом."
-        hide grcalig2
+        hide grcalig1 with dissolve1
 
         menu:
             "Послушно отступить.":
                 show loran_cesare10 at size, left with dissolve1
                 l "Как скажешь..."
                 hide loran_cesare10 with dissolve1
+
                 "Я поправляю его воротник, задержав пальцы на ткани чуть дольше необходимого."
                 "Я стараюсь не показать, что мне совсем не хочется отходить."
+
                 "Грейв замечает мое выражение и усмехается."
 
                 show grcalig1 at size, right with dissolve1
                 gr "У нас еще весь вечер впереди."
-                hide grcalig1
+                hide grcalig1 with dissolve1
 
                 "Он проводит большим пальцем по моей нижней губе, а затем отпускает."
                 "Мне достаточно и этого."
@@ -24567,14 +24724,14 @@ label start:
             "Все равно поцеловать его.":
                 "Я сжимаю его воротник сильнее и впиваюсь в мужские губы."
                 "Грейв вздыхает и почти моментально прерывает поцелуй."
+
                 show loran_cesare5 at size, left with dissolve1
                 l "Какой ты противный."
                 hide loran_cesare5 with dissolve1
-                "Он проводит большим пальцем по моей нижней губе, а затем отпускает."
 
+                "Он проводит большим пальцем по моей нижней губе, а затем отпускает."
         stop music fadeout 1.0
         "Я улыбаюсь и первой направляюсь к двери."
-
     
         # ХЭЛЛОУИН. ПЕРВЫЙ ДОМ.
         # Торговая мини-игра: результат зависит от решений Лоран.
@@ -25495,13 +25652,146 @@ label start:
         "В гостиной собралась почти вся местная компания. На диванах сидят Мистер Рид и рыжая девушка, у стола — Мэллон."
         "У окна разговаривает Уокер, неподалеку стоит мужчина в костюме Фредди Крюгера."
         "На столе стаканы, бутылки, миски с закусками и чей-то забытый реквизит. Музыка не слишком громкая, люди разговаривают небольшими группами."
-
-        "Здесь все устроено иначе, чем в первом доме."
-        "У окна двое мужчин спорят о том, кто испортил старую машину, стоящую у подъезда. На лестнице сидит девушка с размазанной подводкой и телефонной трубкой у уха."
+        "За распахнутыми дверями гостиной виден задний дворик."
+        "Там организовали небольшой конкурс костюмов."
+        "Несколько человек уже собрались возле самодельной сцены."
         "Я замечаю, что Грейв знает, как держаться в этой компании. Я почти забыла, насколько его уважают в достаточно узких кругах."
         "Но это не похоже на тайную сеть знакомых. Скорее, он умеет быстро понять, кто здесь принимает решения и кому достаточно протянуть деньги, чтобы разговор состоялся."
 
-        "Он коротко здоровается с хозяином, обменивается парой фраз с мужчиной у окна и оставляет меня возле гостиной."
+        scene hell_stage with fade 
+        "Я выхожу на задний дворик. Возле небольшой сцены как раз обсуждают участников конкурса костюмов."
+        "Кто-то в длинном плаще примеряет пластиковую корону, а девушка в образе невесты поправляет подол платья."
+        "Я оглядываюсь на Грейва."
+
+        show loran_cesare5 at size, left with dissolve1
+        l "Может, поучаствуем?"
+        hide loran_cesare5 with dissolve1
+
+        show grcalig1 at size, right with dissolve1
+        gr "В чем?"
+        hide grcalig1 with dissolve1
+
+        show loran_cesare5 at size, left with dissolve1
+        l "В конкурсе костюмов. Здесь за это еще и приз дают."
+        l "Можем хотя бы попробовать."
+        hide loran_cesare5 with dissolve1
+
+        show grcalig1 at size, right with dissolve1
+        gr "Нет, спасибо."
+        hide grcalig1 with dissolve1
+
+        show loran_cesare6 at size, left with dissolve1
+        l "Ты даже не подумал."
+        hide loran_cesare6 with dissolve1
+
+        show grcalig1 at size, right with dissolve1
+        gr "Я подумал. Мне неинтересно."
+        hide grcalig1 with dissolve1
+
+        "Я бросаю взгляд на сцену, потом снова на него."
+
+        show loran_cesare5 at size, left with dissolve1
+        l "Да ладно тебе. Необязательно даже выигрывать."
+        hide loran_cesare5 with dissolve1
+
+        show grcalig1 at size, right with dissolve1
+        gr "Лора, мне надо отойти."
+        hide grcalig1 with dissolve1
+
+        if evil <= 0:
+
+            "Я на секунду замолкаю."
+            "Ну конечно. Стоило только предложить провести время вместе, как у него сразу появились дела."
+
+            show loran_cesare6 at size, left with dissolve1
+            l "Да, конечно. А я-то почему-то решила, что мы приехали сюда вместе."
+            hide loran_cesare6 with dissolve1
+
+            show grcalig1 at size, right with dissolve1
+            gr "Мы и приехали."
+            hide grcalig1 with dissolve1
+
+            show loran_cesare6 at size, left with dissolve1
+            l "Ну да. Просто я, видимо, опять слишком многого хочу."
+            l "Попросить тебя постоять со мной рядом чуть дольше пары секунд — уже целое мероприятие."
+            hide loran_cesare6 with dissolve1
+
+            "Грейв смотрит на меня с плохо скрываемым раздражением."
+
+            show grcalig1 at size, right with dissolve1
+            gr "Не начинай."
+            hide grcalig1 with dissolve1
+
+            "Я отвожу взгляд на компанию возле сцены. Кто-то громко смеется, кто-то фотографируется."
+            "И почему-то именно сейчас меня особенно злит, что вокруг столько людей, а мне приходится буквально выпрашивать у него обычное внимание."
+
+            show loran_cesare6 at size, left with dissolve1
+            l "Да я просто подумала, что мы могли бы хоть немного побыть вместе."
+            l "Но, видимо, это слишком сложная задача."
+            hide loran_cesare6 with dissolve1
+
+            show grcalig1 at size, right with dissolve1
+            gr "Лора, чего ты хочешь от меня?"
+            gr "Чтобы мы за ручку ходили по улицам? Чтобы я выходил с тобой на сцену и песни о любви тебе пел?"
+            gr "Очнись."
+            gr "У нас есть дела поважнее. Пора за работу."
+            hide grcalig1 with dissolve1
+
+            "Я прикусываю внутреннюю сторону щеки."
+            "На глаза неожиданно наворачиваются слезы. Я быстро моргаю, надеясь, что он этого не заметил."
+
+            show loran_cesare4 at size, left with dissolve1
+            l "Я не просила тебя петь мне песни..."
+            hide loran_cesare4 with dissolve1
+
+            "Голос звучит тише, чем мне хотелось бы."
+            "Зачем я вообще начала этот разговор."
+
+            show grcalig1 at size, right with dissolve1
+            gr "Вот и прекрасно."
+            hide grcalig1 with dissolve1
+
+            "Он поправляет рукав и уже собирается уходить."
+            "Я смотрю ему вслед, пытаясь вернуть лицу привычное выражение."
+
+        else:
+
+            "Я перевожу взгляд с него на площадку с конкурсом."
+
+            show loran_cesare6 at size, left with dissolve1
+            l "Почему? Боишься проиграть?"
+            hide loran_cesare6 with dissolve1
+
+            show grcalig1 at size, right with dissolve1
+            gr "Не льсти себе."
+            hide grcalig1 with dissolve1
+
+            "Я усмехаюсь."
+
+            show loran_cesare5 at size, left with dissolve1
+            l "Да ладно. Мог бы хотя бы сделать вид, что задумался."
+            l "Я бы даже подумала, что тебе не плевать."
+            hide loran_cesare5 with dissolve1
+
+            show grcalig1 at size, right with dissolve1
+            gr "Я говорю — нет."
+            gr "И мне надо отойти."
+            hide grcalig1 with dissolve1
+
+            show loran_cesare6 at size, left with dissolve1
+            l "Я услышала."
+            hide loran_cesare6 with dissolve1
+
+            "Он задерживает на мне взгляд, словно пытается понять, собираюсь ли я продолжать."
+
+            show grcalig1 at size, right with dissolve1
+            gr "Вот и хорошо."
+            hide grcalig1 with dissolve1
+
+            "Я пожимаю плечом и отворачиваюсь к участникам конкурса."
+            "Ничего страшного. Не в первый раз."
+            "В конце концов, я и без него могу найти себе занятие."
+            "Хотя неприятный осадок все-таки остается."
 
         show loran_cesare2 at size, left with dissolve1
         l "Ты надолго?"
@@ -25512,9 +25802,12 @@ label start:
         hide grcalig1 with dissolve1
 
         show loran_cesare6 at size, left with dissolve1
-        l "”Что ж, видимо, пора работать.”"
+        l "”Что ж...”"
         hide loran_cesare6 with dissolve1
-
+        scene hell_house_living2 with fade
+        "Некоторое время я скитаюсь по дому и оцениваю обстановку."
+        "Успеваю немного выпить, поесть и пару раз выйти покурить."
+        "По итогу, наконец, понимаю, что нужно работать."
         "Первой я замечаю Уокер и Мэллона. Мы уже встречались — и не в самых приятных обстоятельствах."
         "Не думаю, что это хорошая компания для общения."
         "У столика с едой я замечаю парочку в желтом костюме и красном платье."
@@ -25578,7 +25871,8 @@ label start:
 
         show loran_cesare6 at size, left with dissolve1
         l "Я заметила. Даже завидно."
-        l "Но я не про настроение, которое можно изобразить на фотографии. Я про то, после которого наутро вспоминаешь вечер и думаешь: вот это мы дали."
+        l "Но я не про настроение, которое можно изобразить на фотографии."
+        l "Я про то, после которого наутро вспоминаешь вечер и думаешь: вот это мы дали."
         hide loran_cesare6 with dissolve1
 
         show sabine1 at size, right with dissolve1
@@ -25609,7 +25903,8 @@ label start:
         "Я чуть наклоняюсь к ним, понижая голос."
 
         show loran_cesare1 at size, left with dissolve1
-        l "Небольшая штука для тех, кто не собирается заканчивать вечер на первом бокале. Чисто для настроения. Без лишнего шума."
+        l "Небольшая штука для тех, кто не собирается заканчивать вечер на первом бокале."
+        l "Чисто для настроения. Без лишнего шума."
         hide loran_cesare1 with dissolve1
 
         show vasya1 at size, right with dissolve1
@@ -25620,8 +25915,10 @@ label start:
 
         show loran_cesare6 at size, left with dissolve1
         l "Типа... нет."
+        hide loran_cesare6
+        show loran_cesare5 at size, left
         l "Вы вообще когда-нибудь слышали о том, что некоторые вещи не продаются в банках с яркими этикетками?"
-        hide loran_cesare6 with dissolve1
+        hide loran_cesare5 with dissolve1
 
         show sabine1 at size, right with dissolve1
         "   Девушка" "А, ты про какие-то витамины?"
@@ -25690,7 +25987,7 @@ label start:
 
         show loran_cesare6 at size, left with dissolve1
         l "”Боже, какие же тупые.”"
-        l "”Я им практически рекламный буклет на лбу написала, а они всё ещё ищут энергетик.”"
+        l "”Я им практически рекламный буклет на лбу написала, а они все еще ищут энергетик.”"
         hide loran_cesare6 with dissolve1
 
         "Я допиваю остатки из бокала."
@@ -25798,7 +26095,6 @@ label start:
 
         "Джон кивает какой-то девушке из толпы, подзывая к себе."
 
-
         show ulia_hell5 at size, right with dissolve1
         "   Джулия" "Приветик, я Джулия. Кажется, мы с тобой где-то виделись?"
         hide ulia_hell5 with dissolve1
@@ -25838,30 +26134,29 @@ label start:
         l "Добрый вечер, мисс Уокер."
         hide loran_cesare5 with dissolve1
 
-        show m1_hell4 at size, right with dissolve1
-        viki "Лоран. Не ожидала увидеть тебя здесь."
-        hide m1_hell4 with dissolve1
+        show m1_hell at size, right with dissolve1
+        viki "Мисс Бахман. Не ожидала увидеть тебя здесь."
+        hide m1_hell with dissolve1
 
         show loran_cesare2 at size, left with dissolve1
         l "Взаимно."
         hide loran_cesare2 with dissolve1
 
-        show m1_hell4 at size, right with dissolve1
+        show m1_hell at size, right with dissolve1
         viki "Ты с ним?"
-        hide m1_hell4 with dissolve1
+        hide m1_hell with dissolve1
         "На мгновение я напрягаюсь."
         show loran_cesare1 at size, left with dissolve1
         l "Почему спрашиваете?"
         hide loran_cesare1 with dissolve1
 
-        show m1_hell4 at size, right with dissolve1
-        viki "Просто рада знать, что ты не одна."
-        hide m1_hell4 with dissolve1
+        show m1_hell5 at size, right with dissolve1
+        viki "Да так."
+        hide m1_hell5 with dissolve1
 
         stop music fadeout 0.8
 
         "Пару минут мы еще пытаемся поддержать диалог, после чего я встаю и иду в уборную."
-
 
         scene hell_bathroom with dissolve1
 
