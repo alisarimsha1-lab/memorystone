@@ -23315,13 +23315,13 @@ label start:
 
         show loran_2 at size, left with dissolve1
         l "Долго тебя не было."
-        hide loran_2
+        hide loran_2 with dissolve1
         show gr_5 at size, right with dissolve1
         gr "Соскучилась?"
-        hide gr_5
+        hide gr_5 with dissolve1
         show loran_6 at size, left with dissolve1
         l "Не дождешься."
-        hide loran_6
+        hide loran_6 with dissolve1
         show gr_1 at size, right with dissolve1
         gr "Угу."
         hide gr_1 with dissolve1
@@ -26250,11 +26250,11 @@ label start:
             hide grcalig3 with dissolve1
 
             if evil <= 0:
-                show ulia_hell5 at size, left with dissolve1
+                show ulia_hell5 at size, right with dissolve1
                 "   Джулия" "Я ничего не делала!"
                 hide ulia_hell5 with dissolve1
             else:
-                show ulia_hell5 at size, left with dissolve1
+                show ulia_hell5 at size, right with dissolve1
                 "   Джулия" "Я тебя услышала."
                 hide ulia_hell5 with dissolve1
 
@@ -26641,10 +26641,11 @@ label start:
             show grcalig3 at size, right with dissolve1
             gr "Да пошла ты."
             hide grcalig3 with dissolve1
-
+            stop music fadeout 1.5
             "Он разворачивается и уходит. Я остаюсь стоять на месте, пока его шаги не растворяются в шуме улицы. Только когда он уже не может увидеть меня, я разжимаю пальцы."
 
         scene bg motel3 with fade
+        play music "IF I COULD REMEMBER.mp3" volume 0.26 fadein 2.0
         "До мотеля я добираюсь одна. Ноги будто чужие, голова тяжелая, а во рту до сих пор стоит неприятный привкус."
         "Я почти не помню дорогу."
 
@@ -26667,13 +26668,13 @@ label start:
             "Я слишком хорошо знаю этот порядок: сначала он отталкивает, потом оставляет маленькую щель, через которую можно снова к нему приблизиться. И каждый раз я должна быть благодарна за то, что дверь вообще не захлопнули."
             "Мне больно. Просто это не значит, что он должен об этом узнать."
             "Завтра я соберу вещи и уеду из Мемори Стоун. Не потому, что больше ничего к нему не чувствую, а потому, что не хочу снова отдавать ему право решать, сколько мне позволено чувствовать."
-
-        scene bathroom_loran4 with fade
+        scene bathroom with fade
         "В ванной я включаю свет. В зеркале белая краска делает лицо плоским, почти неживым. Темные линии вокруг глаз расплылись, и теперь я больше похожа не на Чезаре, а на человека, который слишком долго не спал."
         "Я снимаю платье и аккуратно складываю его на спинку стула. На ткани осталась затяжка, а один из ремней почти оторвался."
         "Пальцы несколько раз цепляются за застежку. Я злюсь на нее так, будто именно она виновата в том, что случилось."
         "Наконец ремешок поддается. Я оставляю костюм висеть на двери ванной и стягиваю чулки, осторожно снимая остатки грима с края лица."
         "Потом включаю душ."
+        scene bathroom_loran4 with fade
         play sound "shower.mp3" loop volume 0.32 fadein 1.0
         if evil <= 0:
             "Я долго стою под горячей водой, не двигаясь."
@@ -26728,15 +26729,17 @@ label start:
 
         "В коце концов усталость берет верх, и я проваливаюсь в тяжелый, беспокойный сон."
         scene black with fade
-        stop music fadeout 1.5
         pause
+        stop music fadeout 1.5
         scene bg motelroom with fade
+        play sound "window.mp3"
         "Меня будит негромкий стук. Сначала кажется, что это ветка задевает стекло."
         
         play music "MARRY ME.mp3" volume 0.26 fadein 2.0
-        play sound "knock.mp3"
+        play sound "window.mp3"
         "Потом раздается еще один удар — короткий, точный, будто в окно бросили что-то маленькое."
         "Я открываю глаза и замираю. Несколько секунд прислушиваюсь."
+        play sound "window.mp3"
         "Стук повторяется."
         play sound "steps.mp3"
         "Я медленно поднимаюсь с кровати, подхожу к окну и осторожно отдергиваю штору."
