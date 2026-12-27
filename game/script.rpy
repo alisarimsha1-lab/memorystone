@@ -25764,30 +25764,35 @@ label start:
 
         "Грейв поворачивается к нему. На его лице появляется короткая, почти настоящая улыбка."
         show grcalig5 at size, right with dissolve1
-        gr "Майкл?!"
+        gr "Фрэнк!"
         hide grcalig5 with dissolve1
         show mafia at size, right with dissolve1
-        "   Майкл" "С конца восьмидесятых тебя не видел."
+        "   Фрэнк" "С конца восьмидесятых тебя не видел."
         hide mafia with dissolve1
         show grcalig5 at size, right with dissolve1
-        gr "Ну конечно. Как ты уехал, нам тут пришлось самим разгребать все, что ты оставил. Без твоих наставлений."
+        gr "Мир тесен, дружище."
         hide grcalig5 with dissolve1
-        show mafia at size, right with dissolve1
-        "   Майкл" "Не прибедняйся. Слышал, ты и без меня неплохо устроился."
-        hide mafia with dissolve1
 
         "Они обмениваются рукопожатием. Мужчина задерживает его ладонь чуть дольше обычного, словно проверяет, не изменилось ли что-то за эти годы."
         show mafia at size, right with dissolve1
-        "   Майкл" "А Кристофера так и не выпустили по УДО?"
+        "   Фрэнк" "Ну рассказывай, как дела в Детройде?"
+        hide mafia with dissolve1
+
+        show grcalig5 at size, right with dissolve1
+        gr "По-тихоньку."
+        hide grcalig5 with dissolve1
+        show mafia at size, right with dissolve1
+        "   Фрэнк" "Как там Крис?"
+        "   Фрэнк" "Слышал, его тогда посадили. И как он, дождался УДО?"
         hide mafia with dissolve1
 
         "Грейв на мгновение перестает улыбаться."
         show grcalig1 at size, right with dissolve1
-        gr "Нет. Не дождался. Умер."
+        gr "Нет. Умер."
         hide grcalig1 with dissolve1
         
         show mafia at size, right with dissolve1
-        "   Майкл" "Черт. Жаль. Мы с ним ведь..."
+        "   Фрэнк" "Черт. Жаль. Мы с ним ведь..."
         hide mafia with dissolve1
         show grcalig2 at size, right with dissolve1
         gr "Не здесь."
@@ -25795,7 +25800,7 @@ label start:
 
         "Мужчина осекается и коротко кивает."
         show mafia at size, right with dissolve1
-        "   Майкл" "Понял. Рад был увидеть тебя, старина."
+        "   Фрэнк" "Понял. Рад был увидеть тебя, старина."
         hide mafia with dissolve1
 
         "Мужчина не обещает ничего конкретного. Только касается его плеча и отходит. Хозяин дома сам провожает его взглядом, а двое гостей у окна прекращают спор, пока тот проходит мимо."
@@ -28210,8 +28215,8 @@ label start:
         "Я должна бы заняться чем-нибудь полезным: собрать вещи, привести себя в порядок."
         "Но вместо этого снова думаю о Хэллоуине."
 
-        "Майкл. Кристофер. УДО."
-        "Тогда Грейв оборвал разговор, едва Майкл начал говорить о моем отце."
+        "Фрэнк. Кристофер. УДО."
+        "Тогда Грейв оборвал разговор, едва Фрэнк начал говорить о моем отце."
 
         "Я смотрю на платье. Потом на часы."
         "Свадьба не отменяется оттого, что у меня появились вопросы. Но и вопросы никуда не исчезнут только потому, что сегодня у нас церемония."
@@ -28233,11 +28238,11 @@ label start:
         "Я делаю шаг назад, прячась за припаркованным фургоном."
 
         call screen grave_stalk_qte(
-            "ГРЕЙВ ВЫХОДИТ И ОГЛЯДЫВАЕТ УЛИЦУ. КУДА СПРЯТАТЬСЯ?",
+            "СПРЯТАТЬСЯ?",
             [
-                ("Нырнуть за угол здания", "corner"),
-                ("Прижаться к фонарному столбу", "pole"),
-                ("Остаться за фургоном", "van")
+                ("Угол здания", "corner"),
+                ("Фонарному столб", "pole"),
+                ("Остаться на месте.", "van")
             ],
             2.2
         )
@@ -28271,11 +28276,11 @@ label start:
         "Мне нужно понять, когда можно перейти улицу."
 
         call screen grave_stalk_qte(
-            "ДВЕРЬ КАФЕ ОТКРЫТА. КОГДА ПЕРЕХОДИТЬ?",
+            "ПЕРЕХОДИМ?",
             [
-                ("Дождаться, пока выйдет группа посетителей", "group"),
-                ("Перебежать сразу за Грейвом", "rush"),
-                ("Сделать вид, что проверяю график работы кафе", "phone")
+                ("Подождать", "group"),
+                ("Перебежать сразу", "rush"),
+                ("Отвлечься", "phone")
             ],
             2.0
         )
@@ -28305,22 +28310,24 @@ label start:
         scene cafe with fade
 
         "Внутри тихо. Несколько посетителей сидят у окон, у стойки разговаривает бариста, а в дальнем конце зала Грейв выбирает столик у стены."
-        "Он садится так, чтобы видеть вход и большую часть помещения. Разумеется."
+        "Он садится так, чтобы видеть вход и большую часть помещения."
+        "Разумеется."
         "Я останавливаюсь у двери, делая вид, что осматриваюсь."
         "Официантка замечает меня первой."
 
         show of3 at size, right with dissolve1
-        of "Добрый день. Вы одна?"
+        of "Добрый день. Вы будете одна?"
+        of "Где хотите присесть?."
         hide of3 with dissolve1
 
         "Я перевожу взгляд на нее. У меня есть всего пара секунд, чтобы придумать, зачем я здесь."
 
         call screen grave_stalk_qte(
-            "ОФИЦИАНТКА ЖДЕТ ОТВЕТА. КАК ПОПРОСИТЬ СТОЛИК?",
+            "ОФИЦИАНТКА ЖДЕТ ОТВЕТА",
             [
-                ("Сказать, что жду человека, и попросить место у перегородки", "wait"),
-                ("Заказать кофе и остаться у стойки", "takeaway"),
-                ("Попросить столик у окна", "window")
+                ("У перегородки", "wait"),
+                ("У стойки", "takeaway"),
+                ("У окна", "window")
             ],
             2.2
         )
@@ -28329,55 +28336,68 @@ label start:
         if grave_stalk_choice == "wait":
             $ grave_stalk_score += 1
             show loran_5 at size, left with dissolve1
-            l "Да, я жду человека. Он немного задерживается. Можно где-нибудь у стены? Не люблю сидеть прямо на проходе."
+            l "Я жду человека. Он немного задерживается."
+            l "Можно где-нибудь у той перегородки?"
+            l "Не люблю сидеть прямо на проходе."
             hide loran_5 with dissolve1
             show of1 at size, right with dissolve1
-            of "Конечно. У нас есть свободный столик за перегородкой."
+            of "Конечно."
             hide of1 with dissolve1
-            "Официантка провожает меня в глубину зала. Оттуда видно столик Грейва, но из его положения меня почти полностью закрывает декоративная перегородка."
+            show loran_5 at size, left with dissolve1
+            l "И можно сразу заказать кофе. Черный."
+            hide loran_5 with dissolve1
+            "Официантка провожает меня в глубину зала."
+            "Оттуда видно столик Грейва, но из его положения меня почти полностью закрывает декоративная перегородка."
         elif grave_stalk_choice == "takeaway":
             show loran_5 at size, left with dissolve1
-            l "Мне, пожалуйста, большой кофе. И можно пока подождать у стойки?"
+            l "Одна."
+            l "Мне, пожалуйста, черный кофе без сахара. И можно пока подождать у стойки?"
             hide loran_5 with dissolve1
             show of1 at size, right with dissolve1
             of "Конечно. Можете подождать здесь."
             hide of1 with dissolve1
-            "Я остаюсь у стойки, где часть зала закрывает высокая кофемашина. Видимость не идеальная, но Грейва можно разглядеть."
+            "Я остаюсь у стойки, где часть зала закрывает высокая кофемашина."
+            "Видимость не идеальная, но Грейва можно разглядеть."
         elif grave_stalk_choice == "window":
             $ grave_stalk_missed += 1
+
             show loran_5 at size, left with dissolve1
+            l "Одна."
             l "Можно столик у окна?"
+            l "И кофе. Черный."
             hide loran_5 with dissolve1
             show of1 at size, right with dissolve1
             of "Конечно. Проходите."
             hide of1 with dissolve1
-            "Официантка указывает на место, откуда открывается прекрасный вид на весь зал. В том числе на меня."
+            "Официантка указывает на место, откуда открывается прекрасный вид на весь зал."
+            "В том числе на меня."
             "Я сажусь и стараюсь не смотреть в сторону Грейва."
-            "Черт, надеюсь, не заметил."
+            "Черт, надеюсь, не заметит."
         else:
             $ grave_stalk_missed += 1
-            "Я не успеваю ответить."
-            show loran_5 at size, left with dissolve1
-            l "Кофе. Пожалуйста."
-            hide loran_5 with dissolve1
+            "А..."
+            show loran_2 at size, left with dissolve1
+            l "Да, одна."
+            l "Можно сразу черный кофе."
+            hide loran_2 with dissolve1
             show of1 at size, right with dissolve1
-            of "Хорошо. Где вам будет удобно сесть?"
+            of "Хорошо. Так где присядите?"
             hide of1 with dissolve1
             "Я показываю на ближайший свободный столик, не успев подумать, насколько он просматривается из глубины зала."
-            "Черт, надеюсь, не заметил."
+            "Черт, надеюсь, не заметит."
 
-        "Я заказываю черный кофе и раскрываю меню."
+        "Я раскрываю меню."
         "Официантка приносит чашку. Я благодарю ее и ставлю блюдце ближе к себе."
         "Грейв пока один. Он проверяет телефон, затем кладет его экраном вниз и смотрит в сторону входа."
         "В какой-то момент его взгляд скользит по залу и задерживается на перегородке."
         "Мне кажется, он смотрит прямо на меня."
 
         call screen grave_stalk_qte(
-            "ГРЕЙВ ОГЛЯДЫВАЕТ ЗАЛ. ЧЕМ ПРИКРЫТЬСЯ?",
+            "ПРИКРЫТЬСЯ?",
             [
-                ("Поднять чашку к губам", "cup"),
-                ("Развернуть меню перед лицом", "menu"),
-                ("Отвернуться к окну", "window")
+                ("Чашка", "cup"),
+                ("Меню", "menu"),
+                ("Окно", "window")
             ],
             1.9
         )
@@ -28388,8 +28408,8 @@ label start:
             "Я хватаю чашку и поднимаю ее к губам. Кофе еще горячий, и я едва не обжигаюсь, но продолжаю пить."
             "Грейв наконец отводит взгляд."
         elif grave_stalk_choice == "menu":
-            "Я резко поднимаю меню и делаю вид, что увлеченно читаю раздел с десертами."
-            "Через несколько секунд Грейв возвращается к телефону."
+            "Я резко поднимаю ламинированный лист и делаю вид, что увлеченно читаю раздел с десертами."
+            "Через несколько секунд Грейв возвращается к меню."
         elif grave_stalk_choice == "window":
             $ grave_stalk_missed += 1
             "Я отворачиваюсь к окну, но движение получается слишком резким."
@@ -28408,11 +28428,11 @@ label start:
         "Я замечаю, что Грейв снова поднял голову. Нужно ответить так, будто я действительно пришла сюда просто выпить кофе."
 
         call screen grave_stalk_qte(
-            "ОФИЦИАНТКА ЖДЕТ ОТВЕТА. ЧТО СКАЗАТЬ?",
+            "ОФИЦИАНТКА ЖДЕТ ОТВЕТА",
             [
-                ("Спросить, какой десерт она посоветует", "dessert"),
-                ("Попросить счет и закончить кофе", "bill"),
-                ("Сказать, что больше ничего не нужно", "nothing")
+                ("Посоветуйте", "dessert"),
+                ("Счет", "bill"),
+                ("Не нужно", "nothing")
             ],
             2.0
         )
@@ -28421,7 +28441,7 @@ label start:
         if grave_stalk_choice == "dessert":
             $ grave_stalk_score += 1
             show loran_5 at size, left with dissolve1
-            l "А что у вас самое удачное? Только не слишком сладкое."
+            l "А что у вас самое вкусное? Только не слишком сладкое."
             hide loran_5 with dissolve1
             show of1 at size, right with dissolve1
             of "Тогда, наверное, яблочный пирог. Его сегодня утром испекли."
@@ -28431,9 +28451,9 @@ label start:
             hide loran_5 with dissolve1
             "Официантка записывает заказ и уходит. Я сижу совершенно спокойно, будто действительно выбирала десерт весь этот день."
         elif grave_stalk_choice == "bill":
-            show loran_5 at size, left with dissolve1
-            l "Пока только счет, пожалуйста. Я немного тороплюсь."
-            hide loran_5 with dissolve1
+            show loran_2 at size, left with dissolve1
+            l "Счет, пожалуйста. Я немного тороплюсь."
+            hide loran_2 with dissolve1
             show of1 at size, right with dissolve1
             of "Конечно."
             hide of1 with dissolve1
@@ -28452,250 +28472,803 @@ label start:
             show of1 at size, right with dissolve1
             of "Мисс?"
             hide of1 with dissolve1
-            show loran_5 at size, left with dissolve1
+            show loran_2 at size, left with dissolve1
             l "Нет, спасибо. Пока ничего."
-            hide loran_5 with dissolve1
+            hide loran_2 with dissolve1
             "Черт, надеюсь, не заметил."
+    
 
         if grave_stalk_score >= 3:
             "Через несколько минут дверь открывается."
-            "В кафе входит Майкл — тот самый мужчина, которого я видела на Хэллоуин."
-            "Он снимает пальто и направляется прямо к Грейву."
+            "Внутрь входит мужчина в темном пальто. Он не торопится, спокойно оглядывает помещение и наконец замечает Грейва."
+
+            show mafia5 at size, right with dissolve1
+            "   Фрэнк" "Посмотри-ка. А я уж думал, ты не дождешься."
+            hide mafia5 with dissolve1
+
+            show gr_1 at size, right with dissolve1
+            gr "Ты опоздал."
+            hide gr_1 with dissolve1
+
+            show mafia5 at size, right with dissolve1
+            "   Фрэнк" "Это ты раньше пришел."
+            hide mafia5 with dissolve1
+
+            "Грейв поднимается из-за стола и протягивает ему руку."
+
+            show gr_1 at size, right with dissolve1
+            gr "Рад тебя видеть, Фрэнк."
+            hide gr_1 with dissolve1
+
+            show mafia5 at size, right with dissolve1
+            "   Фрэнк" "Взаимно, старина."
+            hide mafia5 with dissolve1
+
+            "Они обмениваются крепким рукопожатием, после чего Фрэнк занимает место напротив."
+
+            "Несколько секунд они просто смотрят друг на друга."
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Черт возьми. Почти двадцать лет."
+            hide mafia with dissolve1
+
+            show gr_1 at size, right with dissolve1
+            gr "Не люблю драматизировать."
+            hide gr_1 with dissolve1
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "А я люблю. Особенно когда человек, который почти двадцать лет не вспоминал о моем существовании, вдруг начинает названивать после одной встречи на Хэллоуин."
+            "   Фрэнк" "Сначала один звонок. Потом второй. Потом ты уже передаешь сообщения через людей."
+            hide mafia with dissolve1
 
             show gr_5 at size, right with dissolve1
-            gr "Я уж думал, ты заставишь меня ждать еще полчаса."
+            gr "Хотел поговорить о делах."
             hide gr_5 with dissolve1
-            show mafia_ at size, right with dissolve1
-            "   Майкл" "Ты приехал раньше. Это твоя проблема."
-            hide mafia_ with dissolve1
+
+            show mafia5 at size, right with dissolve1
+            "   Фрэнк" "Конечно. А я-то думал, ты просто соскучился."
+            hide mafia5 with dissolve1
+
+            show gr_1 at size, right with dissolve1
+            gr "Не исключено."
+            hide gr_1 with dissolve1
+
+            "Фрэнк усмехается."
+
+            show mafia5 at size, right with dissolve1
+            "   Фрэнк" "Слушай, я ведь почти поверил, что ты окончательно про меня забыл."
+            hide mafia5 with dissolve1
+
+            show gr_1 at size, right with dissolve1
+            gr "Я тебя и не забывал."
+            hide gr_1 with dissolve1
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Тогда у нас с тобой разные представления о том, как выглядят дружеские отношения."
+            hide mafia with dissolve1
+
             show gr_5 at size, right with dissolve1
-            gr "Сколько лет прошло, а ты все такой же гостеприимный."
+            gr "Ты обещал связаться со мной, когда обустроишься. Я ждал какое-то время, потом решил, что ты сдох."
             hide gr_5 with dissolve1
 
-            "Они обмениваются рукопожатием."
-
-            "Майкл садится напротив. Официантка подходит почти сразу."
-            show of1 at size, right with dissolve1
-            of "Как обычно?"
-            hide of1 with dissolve1
             show mafia at size, right with dissolve1
-            "   Майкл" "Да, спасибо."
+            "   Фрэнк" "А вот это уже обидно."
+            "   Фрэнк" "Я вполне жив, как видишь. Просто предпочел не возвращаться к тому, что оставил в Детройте."
             hide mafia with dissolve1
-            show of1 at size, right with dissolve1
-            of "А вам?"
-            hide of1 with dissolve1
+
             show gr_1 at size, right with dissolve1
-            gr "Капучино."
+            gr "Ты всегда умел красиво уходить."
             hide gr_1 with dissolve1
-            "Официантка уходит. Майкл достает из внутреннего кармана тонкую папку и кладет ее на стол между ними."
 
-            "Разговор начинается без вступлений."
+            show mafia5 at size, right with dissolve1
+            "   Фрэнк" "А ты всегда умел сделать так, чтобы никто не захотел за тобой следовать."
+            hide mafia5 with dissolve1
+
+            "Оба смеются."
+
+            "Официантка подходит к столику, держа в руках блокнот."
+            show of3 at size, right with dissolve1
+            of "Добрый день. Вам как обычно, мистер Колакурчи?"
+            hide of3 with dissolve1
+
+            "Фрэнк поворачивается к ней."
+
+            show mafia5 at size, right with dissolve1
+            "   Фрэнк" "Да, дорогая. И будьте любезны, принесите нашему гостю хороший кофе."
+            hide mafia5 with dissolve1
+            show of3 at size, right with dissolve1
+            of "Разумеется."
+            hide of3 with dissolve1
+
+            "Она улыбается ему и уходит."
+
+            "Я невольно задерживаю на ней взгляд."
+            show loran_2 at size, left with dissolve1
+            l "”Любопытно. Она произнесла его фамилию с таким уважением, словно перед ней не просто постоянный посетитель.”"
+            l "”И сам Фрэнк держится здесь так, будто ему не нужно ни у кого спрашивать разрешения.”"
+            hide loran_2 with dissolve1
+
+            "Похоже, в этом городке у него есть собственное положение."
+
+            show gr_2 at size, right with dissolve1
+            gr "Я смотрю, тебя здесь знают."
+            hide gr_2 with dissolve1
 
             show mafia at size, right with dissolve1
-            "   Майкл" "Я просмотрел последние бумаги. Они опять подняли вопрос по старым долям."
+            "   Фрэнк" "Только те, кому я доверяю."
             hide mafia with dissolve1
+
             show gr_1 at size, right with dissolve1
-            gr "Они поднимают его каждый раз, когда думают, что смогут получить больше."
+            gr "Звучит почти как лозунг."
             hide gr_1 with dissolve1
-            show mafia at size, right with dissolve1
-            "   Майкл" "На этот раз не только те, кто остался в Детройте."
-            "   Майкл" "Письма пришли от людей, которые давно вышли из дела, но считают, что за ними еще что-то числится."
-            hide mafia with dissolve1
+
+            show mafia5 at size, right with dissolve1
+            "   Фрэнк" "С возрастом начинаешь ценить короткие формулировки."
+            hide mafia5 with dissolve1
+
+            "Фрэнк снимает пальто и аккуратно вешает его на спинку кресла."
+
             show gr_5 at size, right with dissolve1
-            gr "Пусть сначала покажут, на чем основаны их требования. Старые договоренности никуда не исчезли только потому, что кому-то захотелось переписать цифры."
+            gr "И все-таки, как ты здесь оказался?"
             hide gr_5 with dissolve1
-            show mafia at size, right with dissolve1
-            "   Майкл" "Ты говоришь так, будто я не знаю, как это работает."
-            hide mafia with dissolve1
-            show gr_1 at size, right with dissolve1
-            gr "Тогда зачем спрашиваешь?"
-            hide gr_1 with dissolve1
-
-            "Майкл усмехается и открывает папку."
 
             show mafia at size, right with dissolve1
-            "   Майкл" "Потому что меня все еще вписывают в эти бумаги. И потому что в конце восьмидесятых мы с тобой начинали в Детройте одно дело, а не два разных."
-            "   Майкл" "Я уехал из города, но это не значит, что можно сделать вид, будто моей части никогда не существовало."
+            "   Фрэнк" "В смысле?"
             hide mafia with dissolve1
+
             show gr_1 at size, right with dissolve1
-            gr "Никто не делает вид. Твоя доля была закрыта на тех условиях, которые ты сам принял."
+            gr "Мемори Стоун. Не самый очевидный выбор для человека, который большую часть жизни провел в Сиэтле."
             hide gr_1 with dissolve1
+
             show mafia at size, right with dissolve1
-            "   Майкл" "Мою — да. Но не все вопросы тогда были закрыты. Ты остался в Детройте и продолжил то, что мы строили. Со временем оно обросло новыми людьми, новыми соглашениями, новыми обязательствами."
-            "   Майкл" "Теперь часть тех, кто пришел позже, решила, что старые условия можно пересмотреть. А те, кто был с самого начала, хотят знать, что осталось от их участия."
+            "   Фрэнк" "Я все еще в округе Кинг. Никуда из него не уезжал."
+            "   Фрэнк" "Просто со временем Сиэтл перестал меня радовать."
+            "   Фрэнк" "Когда молод, тебе нравится, что вокруг постоянно что-то происходит. Люди, встречи, звонки, бесконечные дела."
+            "   Фрэнк" "А потом в какой-то момент хочется проснуться утром и услышать не сирену, а птицу за окном."
             hide mafia with dissolve1
+
             show gr_5 at size, right with dissolve1
-            gr "Осталось ровно то, что было оговорено. Я не собираюсь платить дважды за одно и то же только потому, что кому-то не понравилось, как долго я держал все на себе."
+            gr "Старость?"
             hide gr_5 with dissolve1
+
             show mafia at size, right with dissolve1
-            "   Майкл" "Ты всегда умел красиво объяснить, почему последнее слово должно остаться за тобой."
-            hide mafia with dissolve1
-            show gr_1 at size, right with dissolve1
-            gr "Кто-то должен был остаться и довести это до конца."
-            hide gr_1 with dissolve1
-            show mafia at size, right with dissolve1
-            "   Майкл" "Я не спорю. Я просто хочу, чтобы старые обязательства не превращались в удобную историю, которую каждый пересказывает по-своему."
+            "   Фрэнк" "Опыт."
+            "   Фрэнк" "И немного здравого смысла, которого мне, видимо, не хватало раньше."
             hide mafia with dissolve1
 
-            "Грейв переворачивает несколько листов. Его взгляд быстро пробегает по строчкам."
+            show gr_5 at size, right with dissolve1
+            gr "Или просто решил, что здесь меньше шансов, что тебя найдут?"
+            hide gr_5 with dissolve1
+
+            "Фрэнк смеется, чуть качая головой."
+
+            show mafia5 at size, right with dissolve1
+            "   Фрэнк" "Почем знать."
+            hide mafia5 with dissolve1
+
+            "Официантка возвращается с двумя чашками."
+            show of3 at size, right with dissolve1
+            of "Ваш кофе, мистер Колакурчи. И еще кое-что от заведения."
+            hide of3 with dissolve1
+            "Она ставит перед Фрэнком небольшую тарелку с десертом."
+
+            show mafia5 at size, right with dissolve1
+            "   Фрэнк" "Вы меня балуете."
+            hide mafia5 with dissolve1
+            show of3 at size, right with dissolve1
+            of "Вы заслужили."
+            hide of3 with dissolve1
+            "Фрэнк благодарит ее легким кивком."
+
+            "Она уходит, улыбаясь."
+
+            "Я снова смотрю на мужчину."
+
+            show loran_2 at size, left with dissolve1
+            l "”Он явно не просто очередной богатый старикашка, который поселился за городом.”"
+            hide loran_2 with dissolve1
+            
+            "Причем, судя по тому, как с ним разговаривают, никто не сомневается в том, что его слово имеет вес."
+
+            "Грейв, похоже, тоже это замечает."
 
             show gr_1 at size, right with dissolve1
-            gr "Эти трое получат то, что им причитается. Остальные подпишут отказ от претензий. После этого старый счет закрыт окончательно."
+            gr "Вижу, ты и здесь успел обрасти знакомствами."
+            hide gr_1 with dissolve1
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Я ведь не в лесу живу."
+            hide mafia with dissolve1
+
+            "Грейв отпивает кофе."
+
+            show gr_5 at size, right with dissolve1
+            gr "Знаешь, я давно хотел с тобой поговорить."
+            hide gr_5 with dissolve1
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Судя по количеству твоих звонков, я уже догадался."
+            hide mafia with dissolve1
+
+            show gr_1 at size, right with dissolve1
+            gr "Не будем ходить вокруг да около."
+            hide gr_1 with dissolve1
+
+            "Грейв отставляет чашку."
+
+            show gr_1 at size, right with dissolve1
+            gr "Конец восьмидесятых."
+            hide gr_1 with dissolve1
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Я уж думал ты и не припомнишь."
+            "   Фрэнк" "Ну приехал я разобраться, закрыть вопрос и вернуться домой. И что?"
+            hide mafia with dissolve1
+
+            show gr_2 at size, right with dissolve1
+            gr "Вместо этого познакомился со мной."
+            hide gr_2 with dissolve1
+
+            show mafia5 at size, right with dissolve1
+            "   Фрэнк" "Да. И до сих пор не уверен, повезло мне или нет."
+            hide mafia5 with dissolve1
+
+            show gr_1 at size, right with dissolve1
+            gr "Тебе повезло."
+            hide gr_1 with dissolve1
+
+            show mafia5 at size, right with dissolve1
+            "   Фрэнк" "Вот теперь я узнаю старого Грейва."
+            "   Фрэнк" "Помню, как ты тогда пришел на ту встречу. Моложе, злее, с совершенно отвратительным костюмом."
+            hide mafia5 with dissolve1
+
+            show gr_5 at size, right with dissolve1
+            gr "Костюм был отличный."
+            hide gr_5 with dissolve1
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Он был ужасен. Но ты единственный за тем столом не пытался мне понравиться."
+            "   Фрэнк" "Все улыбались, предлагали выпить, рассказывали, какие они незаменимые. А ты просто сказал, что они не понимают, о чем договариваются."
+            hide mafia with dissolve1
+
+            show gr_1 at size, right with dissolve1
+            gr "Потому что не понимали."
+            hide gr_1 with dissolve1
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Да. И именно тогда я понял, что с тобой можно иметь дело."
+            hide mafia with dissolve1
+
+            "Фрэнк некоторое время рассматривает Грейва."
+
+            show mafia5 at size, right with dissolve1
+            "   Фрэнк" "У нас тогда получилось неплохо."
+            hide mafia5 with dissolve1
+
+            show gr_1 at size, right with dissolve1
+            gr "Получилось бы еще лучше, если бы ты не решил уехать."
+            hide gr_1 with dissolve1
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Мы ведь договаривались. Я должен был вернуться в Сиэтл."
+            hide mafia with dissolve1
+
+            show gr_5 at size, right with dissolve1
+            gr "Я помню."
+            hide gr_5 with dissolve1
+
+            "Фрэнк делает глоток кофе."
+
+            show gr_1 at size, right with dissolve1
+            gr "Кстати, раз уж мы заговорили о старых делах. Что с тем долгом?"
+            hide gr_1 with dissolve1
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Каким именно?"
+            hide mafia with dissolve1
+
+            show gr_1 at size, right with dissolve1
+            gr "Не притворяйся. Ты прекрасно знаешь."
             hide gr_1 with dissolve1
             show mafia at size, right with dissolve1
-            "   Майкл" "А если кто-то не согласится?"
+            "   Фрэнк" "Я выплатил ту часть, о которой мы договаривались. До последнего цента."
             hide mafia with dissolve1
+
+            show gr_1 at size, right with dissolve1
+            gr "Я не про деньги, Фрэнк."
+            gr "Ты сказал, что свяжешься со мной, когда вернешься домой."
+            hide gr_1 with dissolve1
+
+            "Фрэнк откидывается на спинку кресла."
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Я действительно собирался написать. Просто в Сиэтле оказалось достаточно дел, а потом каждый год находилась причина отложить."
+            hide mafia with dissolve1
+
+            show gr_5 at size, right with dissolve1
+            gr "Почти двадцать лет — довольно долгое ожидание."
+            hide gr_5 with dissolve1
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Я не прошу тебя делать вид, что этого не было."
+            "   Фрэнк" "Но мы ведь не чужие люди."
+            hide mafia with dissolve1
+
+            show gr_1 at size, right with dissolve1
+            gr "Никогда ими не были."
+            hide gr_1 with dissolve1
+
+            "На секунду между ними возникает тишина."
+            "Кажется, они оба вспоминают что-то свое."
+            "Затем Грейв первым возвращается к разговору."
+
+            show gr_1 at size, right with dissolve1
+            gr "Послушай. У меня есть предложение."
+            hide gr_1 with dissolve1
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Я так и думал, что дело не ограничится воспоминаниями."
+            hide mafia with dissolve1
+
+            show gr_5 at size, right with dissolve1
+            gr "Ты всегда видел перспективу."
+            hide gr_5 with dissolve1
+
+            show mafia5 at size, right with dissolve1
+            "   Фрэнк" "И обычно именно это меня в итоге и подводило."
+            hide mafia5 with dissolve1
+
+            show gr_1 at size, right with dissolve1
+            gr "У меня сейчас есть возможность расширить дело. Не просто сохранить то, что с чем ты мне помог в Детройте, а вывести его на другой уровень."
+            gr "У тебя здесь уже есть имя, связи, люди, которым ты доверяешь. У меня есть ресурсы, опыт и возможности."
+            gr "Мы могли бы работать вместе."
+            hide gr_1 with dissolve1
+
+            "Фрэнк не отвечает сразу."
+
+            "Он смотрит на чашку, затем снова на Грейва."
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "И что ты предлагаешь?"
+            hide mafia with dissolve1
+
+            show gr_5 at size, right with dissolve1
+            gr "Начнем с малого. Я пришлю сюда пару своих людей. Не случайных, я выберу тех, кому доверяю сам."
+            gr "Познакомишь их со своими. Посмотрим, что можно объединить, где есть смысл развиваться."
+            gr "Дальше решим."
+            hide gr_5 with dissolve1
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Нет."
+            hide mafia with dissolve1
+
+            show loran_7 at size, left with dissolve1
+            pause
+            hide loran_7 with dissolve1
+
+            show gr_7 at size, right with dissolve1
+            gr "Ты даже не дослушал."
+            hide gr_7 with dissolve1
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Дослушал достаточно."
+            "   Фрэнк" "Я знаю, как ты относишься к своим людям, Грейв. Мне такая система не подходит."
+            hide mafia with dissolve1
+
+            "Улыбка медленно сходит с лица Грейва."
+
             show gr_3 at size, right with dissolve1
-            gr "Тогда он объяснит, на каком основании решил, что может требовать больше."
+            gr "Это еще что значит?"
             hide gr_3 with dissolve1
+
+            show mafia5 at size, right with dissolve1
+            "   Фрэнк" "То, что я сказал. Не хочу, чтобы мои люди смотрели на меня так, будто я спустился к ним с небес."
+            hide mafia5 with dissolve1
+
+            show gr_3 at size, right with dissolve1
+            gr "Ты серьезно?"
+            hide gr_3 with dissolve1
+
             show mafia at size, right with dissolve1
-            "   Майкл" "Ты уже решил, что будешь делать. Зачем тогда позвал меня?"
+            "   Фрэнк" "Вполне."
+            "   Фрэнк" "Я не собираюсь строить из себя пророка, а из своих сотрудников — паству."
+            "   Фрэнк" "У каждого есть своя работа, свои обязанности и своя голова на плечах. Я плачу им за то, что они делают, требую результата и не позволяю забывать, кто принимает решения."
+            "   Фрэнк" "Но мне не нужно, чтобы они любили меня сильнее собственных жен или спрашивали разрешения на каждый вздох."
             hide mafia with dissolve1
+
+            show loran_2 at size, left with dissolve1
+            pause
+            hide loran_2 with dissolve1
+            "Грейв медленно откидывается на спинку дивана."
+
+            show gr_3 at size, right with dissolve1
+            gr "Я не прошу никого меня любить."
+            hide gr_3 with dissolve1
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Знаю. В этом и проблема."
+            hide mafia with dissolve1
+
+            show gr_3 at size, right with dissolve1
+            gr "Объясни."
+            hide gr_3 with dissolve1
+
+            "Фрэнк берет чашку, делает небольшой глоток и только после этого продолжает."
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Ты ведь понимаешь, о чем я говорю."
+            "   Фрэнк" "Я видел твоих людей. Они не просто выполняют приказы."
+            hide mafia
+            show mafia5 at size, right
+            "   Фрэнк" "Они тебе в рот смотрят."
+            hide mafia5 with 
+            show mafia at size, right
+            "   Фрэнк" "И самое занятное — многие из них действительно считают, что все тебе обязаны."
+            hide mafia with dissolve1
+
+            show gr_3 at size, right with dissolve1
+            gr "Потому что я для них сделал больше, чем кто-либо другой."
+            hide gr_3 with dissolve1
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Возможно. Я не собираюсь оспаривать то, что ты помог многим людям."
+            "   Фрэнк" "Но одно дело, когда человек остается рядом, потому что ты хорошо с ним обращаешься, он получает свою долю и знает, на что может рассчитывать."
+            "   Фрэнк" "Другое — когда он не уходит, потому что ты стал для него семьей."
+            hide mafia with dissolve1
+
+            "Грейв перестает улыбаться."
+
+            show gr_3 at size, right with dissolve1
+            gr "И что?"
+            hide gr_3 with dissolve1
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Ничего."
+            "   Фрэнк" "Плохо, когда они начинают путать эту благодарность с обязанностью принадлежать тебе."
+            hide mafia with dissolve1
+
+            show gr_3 at size, right with dissolve1
+            gr "Ты выставляешь все так, будто я держу их на цепи."
+            hide gr_3 with dissolve1
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Я этого не говорил."
+            hide mafia with dissolve1
+
+            "Грейв медленно проводит пальцем по краю чашки."
+
+            show gr_3 at size, right with dissolve1
+            gr "Ты хочешь сказать, что мне нужно им жопу подтирать, и говорить, чтоб предавали меня?"
+            hide gr_3 with dissolve1
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Не переворачивай мои слова."
+            "   Фрэнк" "Я говорю, что они должны оставаться людьми, а не становиться твоими прихожанами.."
+            hide mafia with dissolve1
+
+            show gr_3 at size, right with dissolve1
+            gr "Я не прошу их преклоняться передо мной."
+            hide gr_3 with dissolve1
+
+            "Фрэнк смотрит на него с легкой усмешкой."
+
+            show mafia5 at size, right with dissolve1
+            "   Фрэнк" "Ты просто не мешаешь им это делать."
+            hide mafia5 with dissolve1
+
+            "На несколько секунд за столиком становится тихо."
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Тебя должны уважать. Могут даже бояться. Это нормально. Люди должны понимать, где заканчивается их свобода и начинаются правила."
+            "   Фрэнк" "Но уважение нельзя подменять поклонением."
+            hide mafia with dissolve1
+
+            show gr_3 at size, right with dissolve1
+            gr "И чем, по-твоему, одно отличается от другого?"
+            hide gr_3 with dissolve1
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Человек, который тебя боится до обожания, будет стоять и кивать, и только позже вонзит нож в спину."
+            "   Фрэнк" "Ты не заметишь в их глазах гнильцы изначально."
+            hide mafia with dissolve1
+
+            "Грейв коротко усмехается."
+
+            show gr_3 at size, right with dissolve1
+            gr "Ты слишком консервативен."
+            hide gr_3 with dissolve1
+
+            show mafia5 at size, right with dissolve1
+            "   Фрэнк" "А ты, кажется, недостаточно."
+            hide mafia5 with dissolve1
+
+            "Он немного наклоняется вперед."
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Посмотри на моих людей. Они знают, кто я. Знают, что от меня ждать, и знают, что будет, если подведут."
+            "   Фрэнк" "Я не обязан каждое утро напоминать им, что без меня они никто. Они и без того прекрасно понимают, на каких условиях мы работаем."
+            "   Фрэнк" "Они могут меня не любить. Могут спорить со мной, ругаться, даже считать меня старым упрямым ублюдком."
+            "   Фрэнк" "Но когда нужно сделать дело, я знаю, что на них можно положиться."
+            hide mafia with dissolve1
+
+            show gr_3 at size, right with dissolve1
+            gr "И ты считаешь, что у меня не так?"
+            hide gr_3 with dissolve1
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Я считаю, что ты слишком любишь быть заметным."
+            hide mafia with dissolve1
+
+            "Грейв поднимает на него глаза."
+
             show gr_1 at size, right with dissolve1
-            gr "Потому что ты был там с самого начала. И некоторые до сих пор считают, что твое слово имеет вес."
+            gr "Я обеспечиваю людей. Даю им крышу, работу, деньги. Если у кого-то проблемы, я не отворачиваюсь."
+            gr "Они знают, что могут на меня рассчитывать."
             hide gr_1 with dissolve1
 
-            "Майкл некоторое время смотрит на него. Потом закрывает папку."
+            show loran_2 at size, left with dissolve1
+            l "”Зачем Грейв вообще продолжает с ним спорить? Развернись да уйди...”"
+            hide loran_2 with dissolve1
 
             show mafia at size, right with dissolve1
-            "   Майкл" "Вот теперь узнаю старого Грейва. Сначала говоришь, что решение уже принято, а потом просишь меня убедить остальных, будто мы его обсуждали."
+            "   Фрэнк" "И ты знаешь, что они не откажут тебе, когда понадобится."
             hide mafia with dissolve1
+
+            "Грейв ничего не отвечает."
+            "Фрэнк отодвигает чашку и смотрит на него уже без улыбки."
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Знаешь, что самое забавное? Я помню тебя еще в Детройте."
+            "   Фрэнк" "Ты уже тогда любил заходить в комнату так, будто все присутствующие должны были замолчать."
+            hide mafia with dissolve1
+
             show gr_5 at size, right with dissolve1
-            gr "Я не просил тебя убеждать. Я попросил присутствовать."
+            gr "Они и замолкали."
             hide gr_5 with dissolve1
+
             show mafia at size, right with dissolve1
-            "   Майкл" "Разница, как всегда, принципиальная."
+            "   Фрэнк" "Да."
             hide mafia with dissolve1
 
-            "Майкл снова обращается к Грейву."
+            "Грейв смотрит на него."
 
             show mafia at size, right with dissolve1
-            "   Майкл" "Кстати, а Кристофер? Ты ведь так и не рассказал, что стало с его долей после того, как его посадили."
+            "   Фрэнк" "Но передо мной ты никогда не изображал бога. Ни разу."
+            "   Фрэнк" "Потому что прекрасно понимал: попробуешь — я тебе за это голову оторву."
+            hide mafia with dissolve1
+
+            "Фрэнк произносит это совершенно спокойно, почти весело."
+
+            "Грейв коротко смеется, хотя в его взгляде уже нет прежнего веселья."
+
+            show gr_2 at size, right with dissolve1
+            gr "Ты всегда был чертовски высокого мнения о себе."
+            hide gr_2 with dissolve1
+
+            show mafia5 at size, right with dissolve1
+            "   Фрэнк" "А ты всегда был достаточно умным, чтобы не проверять."
+            hide mafia5 with dissolve1
+
+            "Они несколько секунд смотрят друг на друга."
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Ты ведь понимаешь, что я не просто так об этом говорю."
+            "   Фрэнк" "Мне не нужны люди, которые будут смотреть на тебя как на божество, а потом приходить ко мне и спрашивать, правильно ли они дышат."
+            "   Фрэнк" "Я не собираюсь брать на себя твою паству."
+            hide mafia with dissolve1
+
+            show gr_3 at size, right with dissolve1
+            gr "Ты сейчас говоришь о моем бизнесе или о чем-то другом?"
+            hide gr_3 with dissolve1
+
+            "Фрэнк на секунду опускает глаза."
+
+            show mafia5 at size, right with dissolve1
+            "   Фрэнк" "Ты сам попросил меня быть откровенным."
+            hide mafia5 with dissolve1
+
+            show gr_1 at size, right with dissolve1
+            gr "Я попросил объяснить, почему ты отказываешься."
+            hide gr_1 with dissolve1
+
+            "Фрэнк долго смотрит на него."
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Тогда давай поговорим о Кристофере."
             hide mafia with dissolve1
 
             "Я перестаю двигать ложечкой."
+            show loran_7 at size, left with dissolve1
+            pause
+            hide loran_7 with dissolve1
+
+            show gr_3 at size, right with dissolve1
+            gr "При чем здесь он?"
+            hide gr_3 with dissolve1
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "При том, что я знаю, как ты относился к нему."
+            "   Фрэнк" "Ты помнишь, сколько он вложил в ваше общее дело? Не только денег. Связей, времени, собственной репутации."
+            hide mafia with dissolve1
 
             show gr_1 at size, right with dissolve1
-            gr "Его доля никуда не исчезла. До последнего оставалась в документах."
+            gr "Я никогда не отрицал его вклад."
             hide gr_1 with dissolve1
-            show mafia at size, right with dissolve1
-            "   Майкл" "Он был одним из первых, Грейв. И не только потому, что вложил деньги. Он умел говорить с людьми, которых остальные даже слушать не хотели."
-            hide mafia with dissolve1
-            show gr_3 at size, right with dissolve1
-            gr "Я не отрицаю его вклад."
-            hide gr_3 with dissolve1
-            show mafia at size, right with dissolve1
-            "   Майкл" "Тогда не говори о нем так, будто он был случайным партнером, который однажды решил выйти из игры."
-            hide mafia with dissolve1
-            show gr_1 at size, right with dissolve1
-            gr "Он хотел забрать свою долю, Монику, девочку и исчезнуть. Не отвечая за то, что оставил после себя."
-            hide gr_1 with dissolve1
-            show mafia at size, right with dissolve1
-            "   Майкл" "Он хотел забрать семью. Это не одно и то же."
-            hide mafia with dissolve1
-
-            "Я крепче обхватываю чашку."
-
-            show gr_3 at size, right with dissolve1
-            gr "Крис сам знал, во что ввязывался. И сам решил, когда ему стало невыносимо."
-            hide gr_3 with dissolve1
-            show mafia at size, right with dissolve1
-            "   Майкл" "Я помню, как он пытался остановиться. Помню, как Моника приходила ко мне перед моим отъездом из Детройта. Она просила поговорить с ним. Говорила, что больше не вернется в это дерьмо и не хочет, чтобы дочь росла рядом со всем этим."
-            hide mafia with dissolve1
-
-            "Моника. Мама."
-            "Она действительно просила их помочь?"
-
-            show gr_1 at size, right with dissolve1
-            gr "Ты уехал. Не тебе теперь рассуждать, что нужно было делать."
-            hide gr_1 with dissolve1
-            show mafia at size, right with dissolve1
-            "   Майкл" "Может, поэтому и уехал. Я не хотел смотреть, как вы снова затягиваете его обратно."
-            hide mafia with dissolve1
-            show gr_3 at size, right with dissolve1
-            gr "Я никого не затягивал."
-            hide gr_3 with dissolve1
-            show mafia at size, right with dissolve1
-            "   Майкл" "Ты мог не удерживать его силой. Иногда достаточно оставить человеку такой выбор, при котором любой другой путь кажется невозможным."
-            hide mafia with dissolve1
-
-            "Грейв перестает листать бумаги."
-
-            show gr_3 at size, right with dissolve1
-            gr "Осторожнее, Майкл."
-            hide gr_3 with dissolve1
 
             show mafia at size, right with dissolve1
-            "   Майкл" "Я не обвиняю тебя в том, что случилось с Крисом. Я говорю, что он хотел другого для своей дочери."
-            "   Майкл" "Он боялся, что однажды Лоран заберут в эту жизнь так же, как забрали его самого."
-            hide mafia with dissolve1
-
-            "У меня холодеют пальцы."
-
-            show gr_1 at size, right with dissolve1
-            gr "Она выросла. У нее было все необходимое. Дом, образование, защита. Я не оставил ее на улице."
-            hide gr_1 with dissolve1
-            show mafia at size, right with dissolve1
-            "   Майкл" "Я этого не отрицаю."
-            hide mafia with dissolve1
-            show gr_3 at size, right with dissolve1
-            gr "Тогда к чему этот разговор?"
-            hide gr_3 with dissolve1
-            show mafia at size, right with dissolve1
-            "   Майкл" "К тому, что ты собираешься на ней жениться."
+            "   Фрэнк" "Тогда ответь мне на один вопрос."
+            "   Фрэнк" "Ты выплатил ему его долю до того, как он сел?"
             hide mafia with dissolve1
 
             "Я перестаю дышать."
-            "Грейв не отвечает сразу."
+
+            "Грейв медленно поднимает глаза."
 
             show gr_3 at size, right with dissolve1
-            gr "Это не твое дело."
+            gr "Это тут при чем?"
             hide gr_3 with dissolve1
+
             show mafia at size, right with dissolve1
-            "   Майкл" "Теперь уже, возможно, и не мое. Но я помню Монику. И помню, что Крис просил меня не оставлять их одних, если он не сможет выбраться."
+            "   Фрэнк" "При том, что мы сейчас говорим о доверии."
+            "   Фрэнк" "Ты хочешь, чтобы я снова связал свое имя с твоим делом, доверил тебе людей и поверил, что наши договоренности останутся договоренностями."
+            "   Фрэнк" "А я помню, как все закончилось с человеком, который когда-то сидел с нами за одним столом."
             hide mafia with dissolve1
+
+            show gr_3 at size, right with dissolve1
+            gr "Крис сам сделал свой выбор."
+            hide gr_3 with dissolve1 
+
+            show loran_2 at size, left with dissolve1
+            l "”Нет... Просто одно и тоже имя...”"
+            hide loran_2 with dissolve1
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Я не спрашиваю, какой выбор он сделал."
+            "   Фрэнк" "Я спрашиваю, получил ли он то, что ему причиталось."
+            hide mafia with dissolve1
+
+            "Грейв берет чашку и делает небольшой глоток."
+
             show gr_1 at size, right with dissolve1
-            gr "Она не была одна."
+            gr "Его доля была учтена."
             hide gr_1 with dissolve1
-            show mafia at size, right with dissolve1
-            "   Майкл" "Я вижу."
-            hide mafia with dissolve1
-
-            "Майкл смотрит на Грейва еще несколько секунд, потом убирает бумаги в папку."
 
             show mafia at size, right with dissolve1
-            "   Майкл" "Ладно. По старым делам я поговорю с теми, кто еще остался. Но обещать, что все примут твои условия, не буду."
+            "   Фрэнк" "Я не про цифры в документах, Грейв."
+            "   Фрэнк" "О том, получил ли он возможность забрать свое и уйти."
             hide mafia with dissolve1
+
+            "Грейв не отвечает."
+
+            "Фрэнк смотрит на него уже без улыбки."
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Ты знаешь, что он хотел?"
+            "   Фрэнк" "Он хотел забрать семью. Уехать. Начать все с нуля."
+            "   Фрэнк" "Он не просил тебя строить ему новую жизнь. Ему нужно было только то, что он заработал."
+            hide mafia with dissolve1
+
+            show gr_3 at size, right with dissolve1
+            gr "Ты не знаешь всех обстоятельств."
+            hide gr_3 with dissolve1
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Может быть. Но я помню Кристофера."
+            "   Фрэнк" "И знаю, как он боялся, что однажды его семья окажется втянута во все это."
+            hide mafia with dissolve1
+
+            show loran_4 at size, left with dissolve1
+            pause
+            hide loran_4 with dissolve1
+            "У меня холодеют пальцы."
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Я не собираюсь тебя унижать. Просто не понимаю, зачем ты пытаешься снова построить то же самое."
+            hide mafia with dissolve1
+
+            "Он на мгновение замолкает."
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Кстати, я слышал, ты женишься."
+            hide mafia with dissolve1
+
+            "Грейв ничего не отвечает."
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Поздравляю, старина."
+            "   Фрэнк" "Только скажи мне одну вещь. Как, по-твоему, Кристофер отнесся бы к тому, что ты собираешься жениться на его дочери?"
+            hide mafia with dissolve1
+
+            show loran_11 at size, left with dissolve1
+            l "”Это не совпадение...”"
+            hide loran_11 with dissolve1
+            "Я перестаю дышать."
+
+            "В кафе становится слишком шумно."
+
+            "Звон посуды, голоса посетителей, кофемашина за стойкой — все будто отдаляется."
+
+            "Грейв не удивлен самому вопросу. Он только смотрит на мужчину напротив."
+
+            show gr_3 at size, right with dissolve1
+            gr "Его мнение больше ничего не меняет."
+            hide gr_3 with dissolve1
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Может быть. Но ты ведь знаешь, что он хотел для нее совсем другого."
+            hide mafia with dissolve1
+
+            show gr_3 at size, right with dissolve1
+            gr "Она получила все, что ей было нужно."
+            hide gr_3 with dissolve1
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "И тоже заделала тебя Богом."
+            "   Фрэнк" "Я видел, как она бегала за тобой весь Хэллоуин."
+            "   Фрэнк" "Это же была его дочь?"
+            hide mafia with dissolve1
+
+            "Фрэнк откидывается на спинку кресла."
+
+            "На несколько секунд между ними повисает тишина."
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Послушай. Я не хочу, чтобы мы заканчивали эту встречу ссорой."
+            "   Фрэнк" "Мы с тобой слишком долго знакомы. И слишком многое прошли вместе."
+            "   Фрэнк" "Но я не вернусь в дело."
+            hide mafia with dissolve1
+
             show gr_1 at size, right with dissolve1
-            gr "Мне не нужны обещания. Мне нужен ответ."
+            gr "Подумай еще."
             hide gr_1 with dissolve1
+
             show mafia at size, right with dissolve1
-            "   Майкл" "Тогда получишь его, когда я поговорю с ними."
+            "   Фрэнк" "Я уже подумал."
+            "   Фрэнк" "Ты можешь приезжать ко мне, пить кофе, вспоминать Детройт, ругаться из-за старых историй. Я буду только рад."
+            "   Фрэнк" "Но работать вместе мы больше не будем."
             hide mafia with dissolve1
 
-            "Они поднимаются из-за стола."
-            "Майкл надевает пальто, Грейв оставляет на столе деньги."
-            "Я опускаю голову, когда они проходят мимо моей перегородки."
-            "Только когда дверь кафе закрывается, я позволяю себе выдохнуть."
+            "Фрэнк поднимается, застегивает пальто и протягивает Грейву руку."
 
-            "Отец был частью их дела."
-            "Мама знала Майкла. Она пыталась остановить все это."
-            "А Грейв... Грейв не просто знал моих родителей. Он был внутри той жизни, от которой они пытались меня уберечь."
-            "И, когда их не стало, именно он забрал меня к себе."
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "Но я все равно рад тебя видеть."
+            hide mafia with dissolve1
 
-            "Я не знаю, что из услышанного было правдой, а что каждый из них до сих пор объясняет себе по-своему."
-            "Но теперь у меня появился вопрос, который я больше не смогу забыть: почему отец так боялся, что меня заберут?"
+            show gr_1 at size, right with dissolve1
+            gr "Взаимно."
+            hide gr_1 with dissolve1
 
-            "Я оставляю деньги за кофе и выхожу на улицу."
+            "Они обмениваются рукопожатием."
+
+            "Фрэнк направляется к выходу."
+
+            "Официантка замечает его и улыбается."
+            show of1 at size, right with dissolve1
+            of "Хорошего дня, мистер Колакурчи."
+            hide of1 with dissolve1
+
+            show mafia at size, right with dissolve1
+            "   Фрэнк" "И вам, дорогая."
+            hide mafia with dissolve1
+
+            "Он выходит из кафе."
+
+            "Грейв еще некоторое время сидит неподвижно, глядя на чашку."
+
+            "Затем достает телефон."
+
+            "Я быстро опускаю голову."
+            show loran_3 at size, left with dissolve1
+            l "”Блять!”"
+            hide loran_3 with dissolve1
+
+            "Мне нужно отсюда уходить."
 
             scene parking with fade
             "Воздух кажется холоднее, чем был несколько минут назад. Я вызываю такси и называю адрес мотеля."
 
             scene bg motelroom with fade
             "Вернувшись в номер, я не снимаю куртку сразу. Сажусь на край кровати и смотрю на платье в чехле."
-            "Я могла бы прямо сейчас позвонить Грейву. Могла бы спросить, почему он никогда не рассказывал мне о Кристофере."
-            "Но я уже знаю, какой ответ получу: не сейчас, не здесь, не твое дело."
-            "Я не хочу начинать этот разговор по телефону. И не хочу, чтобы он понял, что я была в кафе."
 
             if grave >= 6:
                 if evil <= 0:
@@ -28712,7 +29285,7 @@ label start:
                     "Теперь я хотя бы понимаю, что мои подозрения не были пустыми. Я не собираюсь выкладывать ему все карты сразу."
                     "Пусть пока считает, что я ничего не услышала."
 
-            "Я снимаю куртку, убираю телефон на тумбочку и еще раз проверяю, не помялось ли платье."
+            "Я снимаю куртку."
             "День только начинается, а у меня уже ощущение, будто я узнала больше, чем должна была."
 
         else:
