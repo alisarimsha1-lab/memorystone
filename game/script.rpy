@@ -23238,7 +23238,27 @@ label start:
         "Возвращаюсь в комнату и поднимаю с пола собственную одежду. Нахожу под кроватью один ботинок, второй вижу возле двери."
         "Водолазку вешаю на спинку стула, колготки кидаю в мусорную корзину."
         "Подбираю пустые бутылки, собираю стаканы и ставлю их на тумбочку."
-        "Заодно замечаю несколько вещей Грейва."
+        
+        "На прикроватной тумбочке лежит раскрытая книга в мягкой обложке."
+        "На обложке — мужчина с безупречным лицом и темным пятном вместо отражения. «Портрет Дориана Грея»."
+        "Книга раскрыта почти в середине, между страницами торчит старый билет."
+        "Я беру томик, стараясь не задеть рассыпанные рядом пепел и крошки табака."
+        "На полях карандашом сделаны короткие пометки. Почерк мелкий, угловатый, местами буквы почти сливаются."
+        "«Цена гедонизма» — читаю я на полях и хмурюсь."
+        "Ниже — еще одна фраза: «Люди охотнее верят лицу, чем поступку»."
+        "Я переворачиваю страницу. Там несколько подчеркнутых строк."
+        "«Чтобы вернуться в собственную молодость, достаточно просто повторить собственные глупости», «прекрасные грехи, как и красивые вещи, доступны только богачам»..."
+        "«Единственный способ избавиться от искушения – поддаться ему»."
+        "Ррядом с последней вопросительный знак и короткое: «удобное оправдание»."
+        "Грейв будто не читал книгу, а спорил с автором."
+        "Я кладу томик на место, но взгляд еще несколько секунд остается на его пометках."
+        "Странно представлять его сидящим здесь ночью, с сигаретой и карандашом, когда весь остальной город давно спит."
+        "Еще страннее — понимать, что ему действительно нравится такое."
+        show l__6gr at size, left with dissolve1
+        l "”Я никогда не пойму такое хобби.”"
+        hide l__6gr with dissolve1
+
+        "Я замечаю несколько вещей Грейва."
         "Его ремень висит на ручке шкафа, возле окна валяется зажигалка."
         "Я поднимаю ее и несколько раз щелкаю колесиком."
         "Забавно. Он почти никогда с ней не расстается."
@@ -23404,8 +23424,282 @@ label start:
 
         "Он отставляет пустую коробку и вытирает пальцы салфеткой."
 
+
+        "Я смотрю на книгу, оставшуюся на тумбочке."
+
+        show loran_2 at size, left with dissolve1
+        l "Ты много читаешь?"
+        hide loran_2 with dissolve1
+
+        "Грейв переводит на меня взгляд."
+
         show gr_2 at size, right with dissolve1
-        gr "Кстати, сегодня со мной поедешь."
+        gr "Залезла в мои вещи?"
+        hide gr_2 with dissolve1
+
+        show loran_5 at size, left with dissolve1
+        l "Она лежала на самом видном месте."
+        hide loran_5 with dissolve1
+
+        show gr_1 at size, right with dissolve1
+        gr "Я люблю классическую литературу."
+        hide gr_1 with dissolve1
+
+        show loran_2 at size, left with dissolve1
+        l "А что ты там подчеркиваешь?"
+        hide loran_2 with dissolve1
+
+        show gr_5 at size, right with dissolve1
+        gr "Так все делают. Отмечаю то, что отзывается внутри."
+        hide gr_5 with dissolve1
+
+        show loran_6 at size, left with dissolve1
+        l "То есть ты читаешь художественную литературу, чтобы потом цитировать?"
+        hide loran_6 with dissolve1
+
+        show gr_1 at size, right with dissolve1
+        gr "Зачем мне цитировать автора? Я способен описывать чувства сам, своими словами."
+        hide gr_1 with dissolve1
+
+        "Он говорит спокойно, почти лениво, но я чувствую, что случайно задела тему, о которой он способен говорить долго."
+
+        show loran_2 at size, left with dissolve1
+        l "И ты согласен с... эм... Дорианом?"
+        hide loran_2 with dissolve1
+
+        show gr_5 at size, right with dissolve1
+        gr "Автором, ты имеешь в виду?"
+        gr "Дориан — это главный герой."
+        hide gr_5 with dissolve1
+
+        show loran_5 at size, left with dissolve1
+        l "Да, с автором."
+        hide loran_5 with dissolve1
+
+        show gr_1 at size, right with dissolve1
+        gr "Ну, я не считаю, что страдания автоматически делают людей хорошими."
+        hide gr_1 with dissolve1
+
+        show loran_1 at size, left with dissolve1
+        l "Разве это не прямой синоним слабости? Как слабый человек может быть хорошим?"
+        hide loran_1 with dissolve1
+
+        "Уголок его рта дергается."
+
+        show gr_2 at size, right with dissolve1
+        gr "Иногда мне кажется, что хороших людей вообще не бывает."
+        gr "А те, что громче всех кричат о собственной тяжелой ноше, как правило, сами виноваты в своих бедах."
+        hide gr_2 with dissolve1
+
+        show loran_1 at size, left with dissolve1
+        l "Не думаю, что есть ноши, тяжелее наших."
+        hide loran_1 with dissolve1
+
+        show gr_1 at size, right with dissolve1
+        gr "Быть сиротой не так уж плохо."
+        gr "Мы самостоятельные, умные, умеем выживать."
+        gr "Нужно уметь принимать свои слабые места и превращать их либо в щит, либо в достоинства."
+        hide gr_1 with dissolve1
+
+        "Я киваю, соглашаясь с его мнением."
+
+        show loran_2 at size, left with dissolve1
+        l "А что еще читаешь?"
+        hide loran_2 with dissolve1
+
+        show gr_1 at size, right with dissolve1
+        gr "Историю, биографии, иногда философию, когда хочется испортить себе вечер."
+        gr "Достоевский, Монтень, Макиавелли. В последнее время перечитываю кое-что из Борхеса."
+        hide gr_1 with dissolve1
+
+        show loran_7 at size, left with dissolve1
+        l "Борхес?"
+        hide loran_7 with dissolve1
+
+        show gr_5 at size, right with dissolve1
+        gr "Аргентинец. Очень любил интеллектуальные конструкции и оставил после себя множество детективных новелл."
+        hide gr_5 with dissolve1
+
+        show loran_1 at size, left with dissolve1
+        l "Это что-то вроде Агаты Кристи?"
+        hide loran_1 with dissolve1
+
+        show gr_1 at size, right with dissolve1
+        gr "Не совсем. Борхес скорее анализировал мировую литературу."
+        gr "Может, ты слышала о четырех циклах?"
+        hide gr_1 with dissolve1
+
+        show loran_1 at size, left with dissolve1
+        l "Не-а."
+        hide loran_1 with dissolve1
+
+        show gr_1 at size, right with dissolve1
+        gr "Я дам тебе прочитать."
+        gr "Если кратко, то Борхес сводит все к четырем базовым сюжетам: осада города, возвращение домой, поиск и самоубийство бога."
+        hide gr_1 with dissolve1
+
+        show loran_2 at size, left with dissolve1
+        l "Не может же быть все так просто."
+        hide loran_2 with dissolve1
+
+        show gr_5 at size, right with dissolve1
+        gr "Ты права. Это скорее философская работа."
+        gr "А ты закончила читать Дойла?"
+        hide gr_5 with dissolve1
+
+        show loran_2 at size, left with dissolve1
+        l "Еще нет. Я не смогла осилить «Этюд в багровых тонах»."
+        hide loran_2 with dissolve1
+
+        show gr_2 at size, right with dissolve1
+        gr "Может, я зря тебе его посоветовал?"
+        gr "Надо будет попробовать Джейн Остин тебе закинуть."
+        hide gr_2 with dissolve1
+
+        show loran_5 at size, left with dissolve1
+        l "За кого ты меня принимаешь?"
+        l "Вообще-то я убивалась по мистеру Дарси еще в средней школе."
+        hide loran_5 with dissolve1
+
+        "Грейв смеется."
+
+        show gr_5 at size, right with dissolve1
+        gr "Прости, недооценил."
+        hide gr_5 with dissolve1
+
+        "Мне нравится, что он не пытается выиграть спор любой ценой. По крайней мере, сейчас."
+
+        show loran_2 at size, left with dissolve1
+        l "Ты вчера тоже читал, когда я уснула?"
+        hide loran_2 with dissolve1
+
+        show gr_5 at size, right with dissolve1
+        gr "Пытался. Ты ворочалась, отбирала одеяло и один раз чуть не ударила меня локтем."
+        hide gr_5 with dissolve1
+
+        show loran_5 at size, left with dissolve1
+        l "Я ничего такого не делала."
+        hide loran_5 with dissolve1
+
+        show gr_5 at size, right with dissolve1
+        gr "Разумеется. Это все происки кровати."
+        hide gr_5 with dissolve1
+
+        "Я смеюсь, но улыбка постепенно сходит на нет."
+
+        show loran_2 at size, left with dissolve1
+        l "А потом ты тихо встал и ушел."
+        hide loran_2 with dissolve1
+
+        show gr_1 at size, right with dissolve1
+        gr "Ты спала, не хотел тебя будить."
+        gr "Мне нужно было съездить по делам."
+        hide gr_1 with dissolve1
+
+        show loran_1 at size, left with dissolve1
+        l "В следующий раз буди."
+        hide loran_1 with dissolve1
+
+        show gr_2 at size, right with dissolve1
+        gr "Зачем тебе это? Если бы мог, я бы и сам никуда не ездил."
+        hide gr_2 with dissolve1
+
+        show loran_1 at size, left with dissolve1
+        l "Я могу помогать тебе, как раньше."
+        hide loran_1 with dissolve1
+
+        show gr_1 at size, right with dissolve1
+        gr "Я знаю."
+        hide gr_1 with dissolve1
+
+        show loran_2 at size, left with dissolve1
+        l "Тогда в чем проблема? Ты больше не доверяешь мне?"
+        hide loran_2 with dissolve1
+
+        "Он смотрит на меня внимательнее."
+
+        show gr_1 at size, right with dissolve1
+        gr "Да."
+        hide gr_1 with dissolve1
+
+        show loran_1 at size, left with dissolve1
+        l "Ого. Из-за этого ты не рассказал про Джеффа?"
+        hide loran_1 with dissolve1
+
+        show gr_1 at size, right with dissolve1
+        gr "Почему тебе не все равно на этого утырка?"
+        hide gr_1 with dissolve1
+
+        show loran_1 at size, left with dissolve1
+        l "Ладно."
+        l "Давай я скажу все прямо, но ты ответишь так же прямо. Договорились?"
+        hide loran_1 with dissolve1
+
+        show gr_1 at size, right with dissolve1
+        gr "Договорились."
+        hide gr_1 with dissolve1
+
+        show loran_1 at size, left with dissolve1
+        l "Если бы на его месте была я, ты бы меня тоже кинул?"
+        hide loran_1 with dissolve1
+
+        "Грейв немного молчит, после чего фыркаю слегкаю массирует висок."
+
+        show gr_1 at size, right with dissolve1
+        gr "Нет."
+        gr "Ты сильно отдалилась от нас в последние годы. Начала тусоватья со странными ребятами."
+        gr "Я знаю, что ты считаешь себя неебически крутой, но ты не такая умная, какой считаешь себя."
+        hide gr_1 with dissolve1
+
+        show loran_6 at size, left with dissolve1
+        l "Ну, спасибо."
+        hide loran_6 with dissolve1
+
+        show gr_1 at size, right with dissolve1
+        gr "Без обид."
+        gr "Просто попытайся посмотреть на это все с моей стороны: ты почти не появляешься дома, потом приходишь, устраиваешь мне скандал, не разобравшись в теме, а на утро..."
+        gr "Ты же, блять, меня ограбила."
+        hide gr_1 with dissolve1
+
+        show loran_3 at size, left with dissolve1
+        l "Это же бред! Все было не так!"
+        hide loran_3 with dissolve1
+
+        show gr_1 at size, right with dissolve1
+        gr "Расскажи свою версию."
+        hide gr_1 with dissolve1
+
+        show loran_1 at size, left with dissolve1
+        l "Ты сам перестал посвещать меня в дела. Перестал брать с собой на встречи."
+        l "Мы почти год никуда не ходили и ничего не смотрели. Я не думала, что ты вообще заметишь мою пропажу."
+        hide loran_1 with dissolve1
+
+        show gr_6 at size, right with dissolve1
+        gr "Почему я должен был постоянно проявлять инициативу, Лора?"
+        gr "Ты пытаешься стать самостоятельной, но обвиняешь меня в том, что я дал тебе возможность расслабиться."
+        hide gr_6 with dissolve1
+
+        show loran_1 at size, left with dissolve1
+        l "Я не понимаю тебя."
+        l "То ты хочешь, чтобы я была сама по себе, то едешь за мной в другой город, чтобы вернуть домой."
+        l "Кто я для тебя? К чему это все приведет?"
+        hide loran_1 with dissolve1
+
+        show gr_1 at size, right with dissolve1
+        gr "Ты мне нравишься. Этого тебе пока недостаточно?"
+        hide gr_1 with dissolve1
+
+        "Я хочу ответить, что недостаточно. Хочу сказать, что вчерашняя ночь для меня не была просто удобным способом скоротать время."
+        
+        show loran_5 at size, left with dissolve1
+        l "Пока — сойдет."
+        hide loran_5 with dissolve1
+
+        show gr_5 at size, right with dissolve1
+        gr "Рад, что мы решили этот вопрос."
+        hide gr_5
+        show gr_2 at size, right
+        gr "Кстати о делах, можешь позже поехать со мной."
         hide gr_2 with dissolve1
 
         show loran_2 at size, left with dissolve1
@@ -23516,8 +23810,28 @@ label start:
 
         "Я откладываю вилку и беру пончик."
 
-        show loran_1 at size, left with dissolve1
-        l "А нам не нужны костюмы, чтоб не выделяться?"
+        show loran_2 at size, left with dissolve1
+        l "Что именно мы будем делать?"
+        hide loran_2 with dissolve1
+
+        show gr_1 at size, right with dissolve1
+        gr "Сначала посмотрим, кто пришел и кто сколько готов потратить."
+        gr "Люди сами сообщают тебе, что им нужно, если не торопить их и не выглядеть голодной."
+        hide gr_1 with dissolve1
+
+        show loran_5 at size, left with dissolve1
+        l "То есть как обычно улыбаться, слушать и делать вид, что мне интересно?"
+        hide loran_5 with dissolve1
+
+        show gr_5 at size, right with dissolve1
+        gr "Ага."
+        hide gr_5 with dissolve1
+
+        show loran_5 at size, left with dissolve1
+        l "Хоть что-то остается прежним."
+        hide loran_5
+        show loran_1 at size, left
+        l "Подожди, а разве нам не нужны костюмы?"
         hide loran_1 with dissolve1
 
         show gr_1 at size, right with dissolve1
@@ -23705,6 +24019,90 @@ label start:
 
         "Я допиваю кофе и встаю с кровати."
 
+
+        "Мы еще некоторое время сидим на кровати. Грейв проверяет содержимое карманов, пересчитывает купюры и складывает их в разные отделения бумажника."
+
+        show gr_1 at size, right with dissolve1
+        gr "Предлагаю выпить перед началом. Мы идем туда, где незнакомцы будут рассказывать нам о своих желаниях, деньгах и проблемах."
+        gr "На трезвую будет тяжеловато."
+        hide gr_1 with dissolve1
+
+        show loran_5 at size, left with dissolve1
+        l "Я люблю, когда торчки прибегают сознаваться в самых страшных грехах."
+        hide loran_5 with dissolve1
+
+        show gr_5 at size, right with dissolve1
+        gr "Да мы ж почти что индульгенции толкаем."
+        hide gr_5 with dissolve1
+
+        show loran_2 at size, left with dissolve1
+        l "А ты сам когда-нибудь исповедовался?"
+        hide loran_2 with dissolve1
+
+        show gr_2 at size, right with dissolve1
+        gr "Нет."
+        hide gr_2 with dissolve1
+
+        show loran_2 at size, left with dissolve1
+        l "Даже в детстве?"
+        hide loran_2 with dissolve1
+
+        show gr_1 at size, right with dissolve1
+        gr "Я не очень люблю рассказывать незнакомым людям то, что они потом могли использовать против меня."
+        hide gr_1 with dissolve1
+
+        show loran_6 at size, left with dissolve1
+        l "Это же другое. Иисус и так все знает."
+        hide loran_6 with dissolve1
+
+        "Грейв застегивает бумажник и убирает его во внутренний карман."
+
+        show gr_5 at size, right with dissolve1
+        gr "Пойдем, теолог, а то останемся без костюмов."
+        hide gr_5 with dissolve1
+
+        "Я принимаю его руку."
+
+        scene cityday_hell with fade
+        "Грейв открывает машину и ждет, пока я устроюсь на пассажирском сиденье. Я пристегиваюсь, убираю волосы за ухо и смотрю на улицу."
+
+        show loran_1 at size, left with dissolve1
+        l "Ты ехал через Монтану?."
+        hide loran_1 with dissolve1
+
+        show gr1 at size, right with dissolve1
+        gr "Ага, а ты?"
+        hide gr1 with dissolve1
+
+        show loran_5 at size, left with dissolve1
+        l "Тоже. Ты заезжал в Макошику?"
+        hide loran_5 with dissolve1
+
+        show gr1 at size, right with dissolve1
+        gr "Не-а. Спешил к тебе, пока глупосте не натворила."
+        gr "А почему спрашиваешь?"
+        hide gr1 with dissolve1
+
+        "Он заводит двигатель. Радио сначала шипит, потом ловит станцию с ведущим, который слишком бодро рассказывает о дорожной обстановке. Грейв убавляет громкость."
+
+        show loran_2 at size, left with dissolve1
+        l "Можем на обратном пути заглянуть туда."
+        l "Говорят, там красиво."
+        hide loran_2 with dissolve1
+
+        show gr1 at size, right with dissolve1
+        gr "Я не могу обещать."
+        hide gr1 with dissolve1
+
+        show loran_6 at size, left with dissolve1
+        l "Почему?"
+        hide loran_6 with dissolve1
+
+        show gr1 at size, right with dissolve1
+        gr "Нужно решать вопрос с канадцами дома."
+        hide gr1 with dissolve1
+
+        "Я вздыхаю и смотрю в окно. Машина дергается."
         stop music fadeout 1.5
         scene theatre with fade
         play music "WELCOME TO MEMORY STONE.mp3" volume 0.3 fadein 2.0
@@ -23811,7 +24209,82 @@ label start:
         gr "Я тебя умоляю. Ты будешь самой сексуальной девушкой в городе."
         hide gr1 with dissolve1
 
+
+        "Я перебираю платье и ремни, пытаясь понять, как именно они должны держаться."
+
+        show loran_3 at size, left with dissolve1
+        l "Я вообще не понимаю, как это должно цепляться."
+        hide loran_3 with dissolve1
+
+        show gr1 at size, right with dissolve1
+        gr "Иди сюда, давай помогу."
+        hide gr1 with dissolve1
+
+        show loran_6 at size, left with dissolve1
+        l "Какие-то БДСМ ассоциации."
+        hide loran_6 with dissolve1
+
+        show gr5 at size, right with dissolve1
+        gr "На тебе — да. На манекене выглядело скучнее."
+        hide gr5 with dissolve1
+
+        "Я приподнимаю платье, разглядывая швы."
+
+        show loran_5 at size, left with dissolve1
+        l "Ты видел, что сейчас происходит с модой?"
+        hide loran_5 with dissolve1
+
+        show gr1 at size, right with dissolve1
+        gr "Примерно."
+        hide gr1 with dissolve1
+
+        show loran_2 at size, left with dissolve1
+        l "Я читала в журнале про уродливый шик. Скоро все начнут ходить в чем-то таком."
+        hide loran_2 with dissolve1
+
+        show gr5 at size, right with dissolve1
+        gr "Да не пизди."
+        hide gr5 with dissolve1
+
+        "Он находит в коробке длинный кожаный ремень и протягивает мне."
+
+        show loran_5 at size, left with dissolve1
+        l "Клянусь."
+        hide loran_5 with dissolve1
+
+        "Он отходит к другой вешалке и снимает с нее пару старых перчаток."
+
+        show gr1 at size, right with dissolve1
+        gr "Соберешь волосы возле ушей?"
+        hide gr1 with dissolve1
+
+        show loran_2 at size, left with dissolve1
+        l "Зачем?"
+        hide loran_2 with dissolve1
+
+        show gr5 at size, right with dissolve1
+        gr "Красиво."
+        hide gr5 with dissolve1
+
+        show loran_5 at size, left with dissolve1
+        l "Кто ты такой и что сделал с Грейвом?"
+        hide loran_5 with dissolve1
+
         "Я беру вещи и ухожу переодеваться."
+
+        show gr1 at size, right with dissolve1
+        gr "Хочешь прикол? Они до сих пор используют декорации из постановки, которой больше двадцати лет."
+        hide gr1 with dissolve1
+
+        show loran_1 at size, left with dissolve1
+        l "И что? Это же, типа, экологично."
+        hide loran_1 with dissolve1
+
+        show gr5 at size, right with dissolve1
+        gr "Ты думаешь, они еще когда-то поставят Сюзанну Андлер?"
+        hide gr5 with dissolve1
+
+        "Я хихикаю и натягиваю платье."
         scene mirror_grlor with fade
         "Когда я возвращаюсь, Грейв уже переоделся. Я останавливаюсь перед зеркалом, проверяя, не перекосился ли воротник."
         "В зеркале мы действительно похожи на персонажей какого-то старого хоррора."
@@ -23845,6 +24318,14 @@ label start:
 
         "Он улыбается, но все-таки послушно закрывает глаза."
 
+        l "Ты боишься чего-то?"
+
+        gr "Это какая-то подводка к тому, что ты увидела ту женщину в зеркале?"
+
+        l "Ее зовут Кровавая Мэри."
+
+        gr "Точно-точно, вы с Джейн ее вызывали."
+
         "Я продолжаю наносить белую основу, стараясь не пропустить кожу у висков и возле ушей."
         "Вблизи его лицо кажется мне почти непривычным. Я знаю каждую мелочь: складку возле глаз, форму губ, небольшую отметину у виска."
         "И все равно не могу перестать рассматривать его."
@@ -23872,6 +24353,7 @@ label start:
         "Он совершенно спокойно позволяет мне возиться с его лицом, иногда чуть поворачивая голову, когда я прошу."
         "Мне нравится, что он сидит передо мной и никуда не торопится."
         "Что сейчас его внимание целиком принадлежит мне."
+
 
         scene grim_grave2 with fade #наносит тени черные
 
@@ -24120,6 +24602,18 @@ label start:
         "Следом он достает пару маленьких свертков. Я не спрашиваю, что именно в них."
         "Музыка за дверью будто пробирается прямо под кожу."
 
+        "Через приоткрытую дверь я вижу гостиную: на стенах висят бумажные гирлянды, возле лестницы стоит картонный гроб, а в углу кто-то пытается прикрепить к потолку огромную паутину."
+        "Люди перемещаются между комнатами с пластиковыми стаканами, спорят о музыке и смеются так громко, будто за стенами не существует ничего, кроме этой ночи."
+        "Местами мне даже становится завидно. Они могут позволить себе быть нелепыми, потому что завтра все равно вернутся домой, к своим обычным делам."
+
+        show loran_cesare2 at size, left with dissolve1
+        l "Обычные люди. Скукота."
+        hide loran_cesare2 with dissolve1
+
+        "Грейв проверяет, на месте ли свертки, и закрывает карман."
+        "Мне нравится, что он доверяет мне часть товара. Не нравится, насколько сильно мне хочется заслужить это доверие."
+
+
         show grcalig1 at size, right with dissolve1
         gr "Только не теряй голову. Работаем отдельно. Я беру стариков, а ты — молодежь."
         hide grcalig1 with dissolve1
@@ -24135,11 +24629,17 @@ label start:
         "Он коротко целует меня в висок и исчезает в толпе."
         "Я остаюсь возле лестницы. Нужно найти покупателей."
 
+
+        "Я не сразу двигаюсь с места. После темной костюмерной и пустого театра гостиная кажется слишком яркой."
+        "Ненавижу людные места, наполненные серой массой. Почему-то вспоминаются утренние цитаты из книги Грейва"
+        "Парень в костюме скелета замечает меня еще до того, как я успеваю подойти. Он поправляет маску, откашливается и расправляет плечи."
+        "Я понимаю, что он ужасно нервничает, и я готовлюсь вцепиться в легкую добычу."
+
         menu:
             "Оставить образ Чезаре строгим.":
                 $ grave_sexy_look = False
                 "Я поправляю воротник. Пусть думают, что я странная. Странных обычно запоминают."
-            "Расстегнуть верхние пуговицы=.":
+            "Расстегнуть верхние пуговицы.":
                 $ grave_sexy_look = True
                 "Я задираю юбку повыше, чуть стягиваю ремни и смотрю на себя в темное стекло окна."
                 show loran_cesare2 at size, left with dissolve1
@@ -24147,8 +24647,8 @@ label start:
                 hide loran_cesare2 with dissolve1
                 "Если уж продавать что-то этим людям, можно хотя бы использовать то, на что они сами так охотно смотрят."
 
-        "Парень в маске скелета стоит возле барной стойки. Он уже успел выпить и теперь пытается перекричать музыку, рассказывая что-то приятелю."
-        "Когда я прохожу мимо, он на секунду замолкает и провожает меня взглядом."
+
+        "Когда я прохожу мимо, пацан на секунду замолкает и провожает меня взглядом."
 
         show loran_cesare5 at size, left with dissolve1
         l "Привет."
@@ -24292,7 +24792,7 @@ label start:
 
                 "Парень громко смеется."
                 show npc4_5 at right, size with dissolve1
-                "   Скелет" "А он не расстал?"
+                "   Скелет" "А он не растаял?"
                 hide npc4_5 with dissolve1
 
                 show loran_cesare6 at size, left with dissolve1
@@ -24551,7 +25051,6 @@ label start:
             l "Да и похуй."
             hide loran_cesare3 with dissolve1
 
-
         "Я направляюсь в сторону гостиной, когда слышу за спиной оживленный голос."
 
         show npc4 at size, right with dissolve1
@@ -24568,10 +25067,16 @@ label start:
 
         "В комнате тесно и душно."
         "На диване, среди смятых подушек и пустых бутылок, сидит Грейв."
+        "Я узнаю его раньше, чем вижу лицо."
+        "Потом замечаю женщину рядом. Она сидит почти вплотную, коленом касается его бедра и что-то говорит ему на ухо."
+        "Грейв наклоняется к ней."
+        "Я могла бы развернуться или решить, что это просто разговор, что я не все вижу, что после сегодняшнего дня у меня нет права делать выводы."
+        "Но он сам кладет ладонь ей на талию."
 
         scene gr_cheating with fade
-        "Рядом с ним какая-то женщина. Ее руки обвиты вокруг его шеи, а он целует ее так, словно совершенно забыл, что в доме есть кто-то еще. Одна его ладонь лежит у нее на талии."
-        "На несколько секунд я просто смотрю."
+
+        "Мне хочется отвернуться и уйти, но я остаюсь."
+        "Я хочу услышать, что он скажет, когда поймет, что я все видела."
         "Музыка продолжает греметь, люди смеются, кто-то проходит мимо с пластиковым стаканом."
         "Все вокруг остается на своих местах, а у меня внутри будто что-то резко обрывается."
         scene hell_house_living3 with fade
@@ -24589,6 +25094,7 @@ label start:
         if evil <= 0:
             $ grave_confrontation = "volatile"
             "Я пытаюсь вдохнуть, но воздух словно застревает где-то в груди."
+            "Я чувствую себя идиоткой."
 
             show loran_cesare3 at size, left with dissolve1
             l "Ты прикалываешься?"
@@ -24620,8 +25126,8 @@ label start:
             show npc11 at size, right with dissolve1
             "   Шлюха" "Лекси."
             hide npc11 with dissolve1
-
-            show loran_cesare3 at size, left with dissolve1
+            
+            show loran_cesare3 at size, left
             l "С языком во рту?"
             hide loran_cesare3 with dissolve1
 
@@ -24643,8 +25149,10 @@ label start:
             hide grcalig1 with dissolve1
 
             show loran_cesare5 at size, left with dissolve1
-            l "Давай быстрее. Нам еще работать."
+            l "Тогда не буду мешать."
             hide loran_cesare5 with dissolve1
+
+            "Я не отвожу глаз. Женщина медленно убирает руку с его шеи."
 
             show grcalig1 at size, right with dissolve1
             gr "И это все?"
@@ -24810,9 +25318,31 @@ label start:
             hide grcalig3 with dissolve1
             "Его пальцы на секунду задерживаются у моей шеи."
 
-        show grcalig3 at size, right with dissolve1
+        
+        "Грейв открывает пассажирскую дверь и ждет. Я не двигаюсь."
+
+        show loran_cesare5 at size, left with dissolve1
+        l "Поедем в другое место зарабатывать сифилис?"
+        hide loran_cesare5 with dissolve1
+
+        show grcalig1 at size, right with dissolve1
+        gr "Сядь в машину. На улице холодно."
+        hide grcalig1 with dissolve1
+
+        show loran_cesare1 at size, left with dissolve1
+        l "Попроси нормально."
+        hide loran_cesare1 with dissolve1
+
+        show grcalig1 at size, right with dissolve1
+        gr "Ты можешь уйти. Я не держу тебя."
+        hide grcalig1 with dissolve1
+
+        "Я смотрю на дорогу, потом на его машину."
+        "Я обхожу машину и сажусь сама, не дожидаясь, пока он снова предложит мне руку."
+
+        show grcalig1 at size, right with dissolve1
         gr "И что у нас по выручке за вечер?"
-        hide grcalig3 with dissolve1
+        hide grcalig1 with dissolve1
 
         if grave_trade_result == "good":
             "Я достаю из кармана деньги и протягиваю ему."
@@ -24917,17 +25447,29 @@ label start:
         hide loran_cesare2 with dissolve1
         "Он не слушает. Большим пальцем осторожно стирает кровь с кожи, осматривает ссадину и отпускает не сразу."
 
+        show loran_cesare1 at size, left with dissolve1
+        l "Мы поедем домой?"
+        hide loran_cesare1 with dissolve1
+
+        show grcalig1 at size, right with dissolve1
+        gr "Нет. Еще один адрес."
+        hide grcalig1 with dissolve1
+
+        show loran_cesare6 at size, left with dissolve1
+        l "Скорее бы закончить."
+        hide loran_cesare6 with dissolve1
+
         scene hell_house_night with fade
 
         "Мы идем вдоль улицы, пока Грейв не сворачивает к большому дому с ярко освещенными окнами."
         "У крыльца стоят несколько машин, а изнутри доносится музыка и громкий смех."
 
-        show loran_cesare5 at size, left with dissolve1
-        l "Подожди. Это что, местный Белый дом?"
-        hide loran_cesare5 with dissolve1
+        show loran_cesare7 at size, left with dissolve1
+        l "Погоди. Это что, местный Белый дом?"
+        hide loran_cesare7 with dissolve1
 
         show grcalig5 at size, right with dissolve1
-        gr "Да забей."
+        gr "Типа того. Да забей, нас никто не узнает."
         hide grcalig5 with dissolve1
 
         "Грейв достает из кармана фляжку. Я делаю глоток, возвращаю ее и замечаю знакомую пачку маленьких свертков."
@@ -24953,6 +25495,25 @@ label start:
         "В гостиной собралась почти вся местная компания. На диванах сидят Мистер Рид и рыжая девушка, у стола — Мэллон."
         "У окна разговаривает Уокер, неподалеку стоит мужчина в костюме Фредди Крюгера."
         "На столе стаканы, бутылки, миски с закусками и чей-то забытый реквизит. Музыка не слишком громкая, люди разговаривают небольшими группами."
+
+        "Здесь все устроено иначе, чем в первом доме."
+        "У окна двое мужчин спорят о том, кто испортил старую машину, стоящую у подъезда. На лестнице сидит девушка с размазанной подводкой и телефонной трубкой у уха."
+        "Я замечаю, что Грейв знает, как держаться в этой компании. Я почти забыла, насколько его уважают в достаточно узких кругах."
+        "Но это не похоже на тайную сеть знакомых. Скорее, он умеет быстро понять, кто здесь принимает решения и кому достаточно протянуть деньги, чтобы разговор состоялся."
+
+        "Он коротко здоровается с хозяином, обменивается парой фраз с мужчиной у окна и оставляет меня возле гостиной."
+
+        show loran_cesare2 at size, left with dissolve1
+        l "Ты надолго?"
+        hide loran_cesare2 with dissolve1
+
+        show grcalig1 at size, right with dissolve1
+        gr "Не знаю. Я найду тебя позже."
+        hide grcalig1 with dissolve1
+
+        show loran_cesare6 at size, left with dissolve1
+        l "”Что ж, видимо, пора работать.”"
+        hide loran_cesare6 with dissolve1
 
         "Первой я замечаю Уокер и Мэллона. Мы уже встречались — и не в самых приятных обстоятельствах."
         "Не думаю, что это хорошая компания для общения."
@@ -25215,25 +25776,107 @@ label start:
         l "Лоран."
         hide loran_cesare5 with dissolve1
 
+        show npc15 at size, right with dissolve1
+        "   Джон" "Красивый костюм. Сама делала?"
+        hide npc15 with dissolve1
+
+        show loran_cesare5 at size, left with dissolve1
+        l "Нет, взяла в театре. Но грим пришлось наносить самостоятельно."
+        hide loran_cesare5 with dissolve1
+
+        show npc15 at size, right with dissolve1
+        "   Джон" "Сочувствую. Я вот уже полчаса пытаюсь не задеть этой штукой собственное лицо."
+        hide npc15 with dissolve1
+
+        show loran_cesare1 at size, left with dissolve1
+        l "А ты давно здесь?"
+        hide loran_cesare1 with dissolve1
+
+        show npc15 at size, right with dissolve1
+        "   Джон" "С самого начала. Меня подруга позвала, она тут, типа, главная."
+        hide npc15 with dissolve1
+
+        "Джон кивает какой-то девушке из толпы, подзывая к себе."
+
+
         show ulia_hell5 at size, right with dissolve1
-        "   Джулия" "Я Джулия, кажется, мы с тобой где-то виделись?"
+        "   Джулия" "Приветик, я Джулия. Кажется, мы с тобой где-то виделись?"
         hide ulia_hell5 with dissolve1
 
         show loran_cesare5 at size, left with dissolve1
         l "Возможно."
         hide loran_cesare5 with dissolve1
+
+        show ulia_hell5 at size, right with dissolve1
+        "   Джулия" "Ты здесь одна?"
+        hide ulia_hell5 with dissolve1
+
+        show loran_cesare2 at size, left with dissolve1
+        l "Тяжело сказать."
+        hide loran_cesare2 with dissolve1
+
+        show ulia_hell2 at size, right with dissolve1
+        "   Джулия" "Сложные отношения, да?"
+        hide ulia_hell2 with dissolve1
+
+        "Я задерживаю взгляд на стакане."
+
+        show loran_cesare2 at size, left with dissolve1
+        l "Ты даже представить себе не можешь."
+        hide loran_cesare2 with dissolve1
+        show ulia_hell5 at size, right with dissolve1
+        "   Джулия" "Тогда не буду лезть. Надеюсь, что вечер у тебя проходит нормально."
+        hide ulia_hell5 with dissolve1
+
+        show loran_cesare5 at size, left with dissolve1
+        l "Спасибо. У тебя, кажется, все гораздо веселее."
+        hide loran_cesare5 with dissolve1
+
+        "Джулия, подхватив печального Джона, мгновенно упархивает в другую комнату."
+        "Уокер, стоящая у окна, на мгновение переводит взгляд на меня."
+        show loran_cesare5 at size, left with dissolve1
+        l "Добрый вечер, мисс Уокер."
+        hide loran_cesare5 with dissolve1
+
+        show m1_hell4 at size, right with dissolve1
+        viki "Лоран. Не ожидала увидеть тебя здесь."
+        hide m1_hell4 with dissolve1
+
+        show loran_cesare2 at size, left with dissolve1
+        l "Взаимно."
+        hide loran_cesare2 with dissolve1
+
+        show m1_hell4 at size, right with dissolve1
+        viki "Ты с ним?"
+        hide m1_hell4 with dissolve1
+        "На мгновение я напрягаюсь."
+        show loran_cesare1 at size, left with dissolve1
+        l "Почему спрашиваете?"
+        hide loran_cesare1 with dissolve1
+
+        show m1_hell4 at size, right with dissolve1
+        viki "Просто рада знать, что ты не одна."
+        hide m1_hell4 with dissolve1
+
         stop music fadeout 0.8
 
         "Пару минут мы еще пытаемся поддержать диалог, после чего я встаю и иду в уборную."
 
+
         scene hell_bathroom with dissolve1
-        play music "BAD TRIP.mp3" volume 0.30 fadein 1.2
 
         play sound "shelest.mp3"
+        "Я закрываю дверь кабинки и опираюсь ладонями о край раковины."
+        "В зеркале мое лицо выглядит чужим: белая кожа, темные глаза, нарисованные тени, которые уже начали собираться в складках у висков."
+        "Снаружи кто-то смеется. Потом раздается звон бокалов. Я пытаюсь вспомнить, когда в последний раз чувствовала себя спокойно рядом с Грейвом."
+        "Я хочу отключить голову хотя бы на час. Не думать о женщине, не вспоминать его лицо, не прокручивать нашу ссору заново."
+
         "Я достаю из кармана сверток."
         "Сначала не происходит ровным счетом ничего. Я успеваю решить, что зря вообще ждала какого-то эффекта."
         "Потом музыка будто становится чуть теплее. Бас отзывается где-то под грудиной, а огни гирлянды на мгновение оставляют за собой тонкие цветные следы."
         "Я моргаю. Следы исчезают."
+        
+        play music "BAD TRIP.mp3" volume 0.30 fadein 1.2
 
         scene hell_house_living with dissolve1
 
@@ -25243,6 +25886,10 @@ label start:
         "Края комнаты слегка плывут, будто я смотрю на них сквозь горячий воздух над асфальтом. Я крепче сжимаю стакан."
         "Голоса начинают наслаиваться друг на друга. Отдельные слова выныривают из общего шума слишком отчетливо, а потом растворяются, не успев сложиться в смысл."
         "Я решаю, что мне просто нужно немного посидеть. Но стоит сделать шаг, как пол под ногами на долю секунды кажется мягким и пружинящим."
+
+        "На стене висит фотография хозяев дома. Они начинают махать мне."
+        "Я почему-то думаю о портрете Дориана Грея и о том, что лицо может оставаться красивым, пока все остальное прячут в темной комнате."
+
         scene ticva with dissolve1
         "Пластиковая тыква на полке будто поворачивает ко мне треугольную улыбку. Я смотрю на нее дольше, чем следует, и только потом понимаю, что она стоит ровно так же, как стояла."
         
@@ -25488,7 +26135,6 @@ label start:
         "Мы вываливаемся на крыльцо прежде, чем кто-нибудь успевает придумать, как именно нас задержать. За дверью снова поднимается шум."
 
         "Мы отходим от дома, пока Грейв не отпускает мою руку. Улица немного покачивается, хотя я точно знаю, что стою на месте."
-        camera
 
         "Я опускаюсь на колени."
         "Грейв начинает держать мои волосы."
@@ -25514,7 +26160,8 @@ label start:
         show grcalig5 at size, right with dissolve1
         gr "Ведь чтобы мы смогли добраться домой, нам нужно чтобы ты... ты... ты..."
         hide grcalig5 
-        #все в прежний цветокор
+        camera
+        stop music fadeout 1.0
         show grcalig3 at size, right
         gr "...Пришла, нахрен, в себя!"
         hide grcalig3 with dissolve1
@@ -25529,7 +26176,6 @@ label start:
         show grcalig1 at size, right with dissolve1
         gr "Отпустило?"
         hide grcalig1 with dissolve1
-        stop music fadeout 1.0
         "Я держусь рукой за живот, второй стираю пот со лба."
 
         play music "FAMILY BUSINESS.mp3" volume 0.30 fadein 1.5
@@ -25541,6 +26187,7 @@ label start:
         show grcalig3 at size, right with dissolve1
         gr "Ты, блять, еще спрашиваешь?"
         hide grcalig3 with dissolve1
+
 
         # Флешбеки и ссора после трипа: по низкому злу Лоран срывается и цепляется за близость;
         # по высокому — удерживает лицо, хотя слова Грейва ранят ее не меньше.
@@ -25601,6 +26248,7 @@ label start:
             hide grcalig3 with dissolve1
 
             "Слова попадают точно туда, куда он целился. На мгновение я даже забываю, что собиралась ответить. Потом поднимаю на него глаза."
+
 
             show loran_cesare3 at size, left with dissolve1
             l "Тогда, может, тебе стоило оставить меня с {i}настоящим{/i} отцом."
@@ -25679,6 +26327,7 @@ label start:
             hide grcalig3 with dissolve1
 
             "На секунду внутри все обрывается. Он знает, что именно этой фразой может достать меня глубже всего. Я не отвожу взгляда и не позволяю лицу измениться."
+
             show loran_cesare3 at size, left with dissolve1
             l "Не смей даже упоминать ее."
             l "Я не просила спасать меня."
@@ -25691,6 +26340,7 @@ label start:
             show loran_cesare5 at size, left with dissolve1
             l "Хорошо."
             hide loran_cesare5 with dissolve1
+
 
             "Грейв смотрит на меня еще несколько секунд, будто ждет, что я все-таки сорвусь или попрошу его остаться. Я не даю ему этого."
             show grcalig3 at size, right with dissolve1
@@ -25723,22 +26373,32 @@ label start:
             "Мне больно. Просто это не значит, что он должен об этом узнать."
             "Завтра я соберу вещи и уеду из Мемори Стоун. Не потому, что больше ничего к нему не чувствую, а потому, что не хочу снова отдавать ему право решать, сколько мне позволено чувствовать."
 
-        "Я поднимаюсь, отряхиваю одежду и убираю волосы с лица."
         scene bathroom_loran4 with fade
+        "В ванной я включаю свет. В зеркале белая краска делает лицо плоским, почти неживым. Темные линии вокруг глаз расплылись, и теперь я больше похожа не на Чезаре, а на человека, который слишком долго не спал."
+        "Я снимаю платье и аккуратно складываю его на спинку стула. На ткани осталась затяжка, а один из ремней почти оторвался."
+        "Пальцы несколько раз цепляются за застежку. Я злюсь на нее так, будто именно она виновата в том, что случилось."
+        "Наконец ремешок поддается. Я оставляю костюм висеть на двери ванной и стягиваю чулки, осторожно снимая остатки грима с края лица."
+        "Потом включаю душ."
         play sound "shower.mp3" loop volume 0.32 fadein 1.0
         if evil <= 0:
-            "Включаю душ и долго стою под горячей водой, не двигаясь."
+            "Я долго стою под горячей водой, не двигаясь."
             "Вода стекает по лицу, по шее, по плечам, но ощущение его пальцев на моей руке никуда не исчезает."
             "Я вспоминаю, как вчера он целовал меня и гладил по волосам."
             "А сутки спустя смотрел так, будто я была самой большой ошибкой его вечера."
             "Если бы он всегда был таким, как сейчас, все было бы проще."
             "Я бы просто ушла."
-            "Опускаю голову под струю и закрываю глаза. Мне хочется плакать, но даже на это не хватает сил."
+            "Но я помню и другой его голос. Тот, которым он рассказывал о фильме, смеялся над моими вопросами и поправлял мне воротник."
+            "Эти воспоминания не делают случившееся менее реальным. Они только мешают мне ненавидеть его так, как мне сейчас хочется."
+            "Я опускаю голову под струю и закрываю глаза. Мне хочется плакать, но даже на это не хватает сил."
+            "Потом все-таки плачу — тихо, беззвучно, почти сердито. Мне кажется унизительным, что он сумел оставить меня в таком состоянии, а сам, вероятно, уже забыл о разговоре."
         else:
-            "Включаю душ и встаю под воду, пока горячие струи не начинают обжигать плечи."
+            "Я встаю под воду, пока горячие струи не начинают обжигать плечи."
             "Вспоминаю, как он нежно целовал меня перед сном. Потом — его слова о матери."
             "Два воспоминания не отменяют друг друга. Он способен на заботу, но также способен ее осквернить."
             "Я сжимаю ладони, пока ногти не впиваются в кожу."
+            "Мне больно. Это простая, неприятная правда. Но я не собираюсь превращать ее в просьбу о милосердии."
+            "Грейв увидел бы мои слезы и решил, что снова получил надо мной власть. Я не дам ему такого удовольствия."
+            "Я выпрямляюсь и смотрю на кафель перед собой, пока дыхание не становится ровным."
         stop sound fadeout 1.0
         "Когда вода становится прохладной, я наконец выключаю кран. Вытираюсь, надеваю пижаму и возвращаюсь в комнату."
 
@@ -25755,13 +26415,23 @@ label start:
             "«Каждый сам за себя, малышка. В этом мире ты либо хищник, либо дичь.»"
             scene bg motelroom with fade
             "Я же тоже не идеальна. Я могла бы поступить на его месте так же."
+            "Я пытаюсь представить, что именно могла бы сделать на его месте. Поцеловать кого-то на вечеринке? Уйти, не предупредив? Сказать человеку, что он сам придумал то, что я ему позволила услышать?"
+            "Мне не нравится ответ."
+            "Бабушка говорила, что вера начинается там, где человек перестает считать себя мерой всего. Я не знаю, насколько хорошо у меня получается следовать ее словам."
+            "Но хотя бы сегодня я могу не делать вид, будто чужая боль ничего не значит. Даже если это боль человека, которого я люблю."
         else:
             "Я ложусь поверх одеяла и оставляю лампу включенной. Завтра уеду. Это решение не нуждается в его одобрении и не должно зависеть от того, придет ли он извиняться."
             "Я повторяю это про себя, пока слова не начинают звучать почти убедительно. Где-то глубоко мне все еще хочется услышать его шаги, но я не собираюсь превращать это желание в действие."
             "Зачем вообще я истерила? Разве мне не похуй, как он относится ко мне?"
             "Грейв всю жизнь вокруг меня бегал, задаривая вниманием и подарками. Какая разница, какой у него характер и какие вещи творит он пьяный?"
             "Лучше быть с тем, кто делает для тебя все, и использовать это в своих целях, чем терпеть отношение такое же или похуже, но от тупого, безработного неудачника."
-        "В конце концов усталость берет верх, и я проваливаюсь в тяжелый, беспокойный сон."
+            "Я думаю о том, как легко произнесла бы это вслух, если бы он сейчас стоял рядом. Как посмотрела бы на него, не моргнув, и заставила бы поверить, что мне все равно."
+            "Но мне не все равно. И от этого я злюсь еще сильнее."
+            "Я не собираюсь просить его о нежности. Если он хочет, чтобы между нами осталась только выгода, я умею считать не хуже него."
+            "Он привык замечать, когда люди начинают от него зависеть. Теперь я буду замечать, когда он сам чего-то хочет."
+            "Я не знаю, получится ли у меня. Но впервые за долгое время мне кажется, что я хотя бы понимаю правила игры."
+
+        "В коце концов усталость берет верх, и я проваливаюсь в тяжелый, беспокойный сон."
         scene black with fade
         stop music fadeout 1.5
         pause
