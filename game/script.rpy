@@ -27148,7 +27148,7 @@ label start:
 
         "Помолвку, кажется, отметили с размахом."
 
-        "В памяти всплывает бутылка, бокалы, какой-то фильм, над которым мы оба смеялись. Потом Грейв наливал еще."
+        "В памяти всплывают бутылка, бокалы, какой-то фильм, над которым мы оба смеялись. Потом Грейв наливал еще."
 
         "Я помню, как пыталась произнести тост."
 
@@ -27170,23 +27170,49 @@ label start:
 
         "Грейв сидит в кресле у окна. На нем только майка. В руках телефон, а рядом на столике стоит стакан воды."
 
-        show gr_5 at size, right with dissolve1
-        gr "Доброе утро, невеста."
-        hide gr_5 with dissolve1
+        if grave >= 6:
+            show gr_5 at size, right with dissolve1
+            gr "Доброе утро, невеста."
+            hide gr_5 with dissolve1
+        else:
+            show gr_1 at size, right with dissolve1
+            gr "Очнулась? Я уже начал думать, что ты решила проспать собственную свадьбу."
+            hide gr_1 with dissolve1
 
         show loran__4 at size, left with dissolve1
         l "Не ори."
         hide loran__4 with dissolve1
 
         show gr_1 at size, right with dissolve1
-        gr "Я сказал всего два слова."
+        gr "Я не орал."
         hide gr_1 with dissolve1
 
         show loran__3 at size, left with dissolve1
-        l "Они были слишком громкими."
+        l "Очень громко."
         hide loran__3 with dissolve1
 
         "Грейв откладывает телефон и смотрит на меня с откровенным весельем."
+
+        if grave < 6:
+            show gr_2 at size, right with dissolve1
+            gr "Вчера у окна ты была куда убедительнее. Я решил, что с утра лучше не делать вид, будто разговора не было."
+            hide gr_2 with dissolve1
+
+            if evil <= 0:
+                show loran__7 at size, left with dissolve1
+                l "Я и не собиралась."
+                hide loran__7 with dissolve1
+
+                "Я отвожу глаза к стакану. Вчера я сама попросила его жениться на мне. И все же теперь, когда он произносит это вслух, мне хочется убедиться, что он не передумал за ночь."
+            else:
+                show loran__5 at size, left with dissolve1
+                l "Я помню, что сказала. Не обязательно теперь дразнить меня этим с самого утра."
+                hide loran__5 with dissolve1
+
+                "Я сама поставила это условие. Было бы странно теперь изображать удивление, но от его спокойствия все равно становится немного не по себе."
+                "Похоже, он действительно собирается выполнить то, о чем мы договорились."
+
+        "Грейв протягивает мне стакан."
 
         show gr_1 at size, right with dissolve1
         gr "Воды?"
@@ -27196,9 +27222,7 @@ label start:
         l "Воды. И желательно новую голову."
         hide loran__4 with dissolve1
 
-        "Он протягивает мне стакан."
-
-        "Я сажусь, осторожно принимая его обеими руками."
+        "Я сажусь, осторожно принимая стакан обеими руками."
 
         show loran__1 at size, left with dissolve1
         l "Сколько я вчера выпила?"
@@ -27221,17 +27245,34 @@ label start:
         l "Звучит ужасно."
         hide loran__2 with dissolve1
 
-        show gr_5 at size, right with dissolve1
-        gr "Ты еще пыталась объяснить мне, почему после свадьбы нам обязательно понадобится дом с бассейном."
-        hide gr_5 with dissolve1
+        if grave >= 6:
+            show gr_5 at size, right with dissolve1
+            gr "Ты еще пыталась объяснить мне, почему после свадьбы нам обязательно понадобится дом с бассейном."
+            hide gr_5 with dissolve1
 
-        show loran__5 at size, left with dissolve1
-        l "А он нам не понадобится?"
-        hide loran__5 with dissolve1
+            show loran__5 at size, left with dissolve1
+            l "А он нам не понадобится?"
+            hide loran__5 with dissolve1
 
-        show gr_5 at size, right with dissolve1
-        gr "Вот видишь. Даже сейчас не отказываешься от своих требований."
-        hide gr_5 with dissolve1
+            show gr_5 at size, right with dissolve1
+            gr "Вот видишь. Даже сейчас не отказываешься от своих требований."
+            hide gr_5 with dissolve1
+        else:
+            show gr_5 at size, right with dissolve1
+            gr "А потом ты начала объяснять, каким должен быть наш дом, сколько в нем комнат и почему мне не стоит спорить с тобой насчет кухни."
+            hide gr_5 with dissolve1
+
+            show loran__5 at size, left with dissolve1
+            l "Я хотя бы разумные вещи говорила?"
+            hide loran__5 with dissolve1
+
+            show gr_2 at size, right with dissolve1
+            gr "Ты требовала отдельную комнату для обуви."
+            hide gr_2 with dissolve1
+
+            show loran__7 at size, left with dissolve1
+            l "Это разумно."
+            hide loran__7 with dissolve1
 
         "Я отпиваю воды и прислоняюсь затылком к стене."
 
@@ -27267,44 +27308,99 @@ label start:
         l "Какие еще планы?"
         hide loran__1 with dissolve1
 
-        show gr_5 at size, right with dissolve1
-        gr "Я все распланировал. Сегодня расписываемся."
-        hide gr_5 with dissolve1
+        if grave >= 6:
+            show gr_5 at size, right with dissolve1
+            gr "Я все распланировал. Сегодня расписываемся."
+            hide gr_5 with dissolve1
 
-        "Я несколько секунд смотрю на него, пытаясь понять, не ослышалась ли."
+            "Я несколько секунд смотрю на него, пытаясь понять, не ослышалась ли."
 
-        show loran__7 at size, left with dissolve1
-        l "Что?"
-        hide loran__7 with dissolve1
+            show loran__7 at size, left with dissolve1
+            l "Что? Сегодня?"
+            hide loran__7 with dissolve1
 
-        show gr_1 at size, right with dissolve1
-        gr "Ты меня прекрасно услышала."
-        hide gr_1 with dissolve1
+            show gr_1 at size, right with dissolve1
+            gr "Именно."
+            hide gr_1 with dissolve1
 
-        show loran__2 at size, left with dissolve1
-        l "Сегодня?"
-        hide loran__2 with dissolve1
+            show loran__1 at size, left with dissolve1
+            l "Грейв, ты хотя бы спал после вчерашнего?"
+            hide loran__1 with dissolve1
 
-        show gr_5 at size, right with dissolve1
-        gr "Именно."
-        hide gr_5 with dissolve1
+            show gr_2 at size, right with dissolve1
+            gr "Достаточно, чтобы понять, что откладывать это не хочется."
+            hide gr_2 with dissolve1
 
-        show loran__1 at size, left with dissolve1
-        l "Грейв, ты хотя бы спал после вчерашнего?"
-        hide loran__1 with dissolve1
+            show loran__7 at size, left with dissolve1
+            l "Ты сейчас серьезно?"
+            hide loran__7 with dissolve1
 
-        show gr_2 at size, right with dissolve1
-        gr "Достаточно, чтобы понять, что откладывать это не хочется."
-        hide gr_2 with dissolve1
+            show gr_5 at size, right with dissolve1
+            gr "Абсолютно. Документы, время, место. Все решаемо."
+            gr "Не вижу смысла растягивать это на несколько месяцев."
+            hide gr_5 with dissolve1
 
-        show loran__7 at size, left with dissolve1
-        l "Ты сейчас серьезно?"
-        hide loran__7 with dissolve1
+            if evil <= 0:
+                "Я не ожидала, что он так быстро перейдет от слов к делу. На секунду забываю даже о головной боли."
+                "Вчерашняя ночь была тяжелой, и я не забыла, что он наговорил."
+                "Но сейчас Грейв говорит о свадьбе так, словно действительно хочет, чтобы она состоялась."
+                "Это вызывает трепет."
+            else:
+                "Он не тянет время и не пытается сделать вид, будто вчерашнее предложение было красивым жестом на один вечер."
+                "Это удобно. Чем меньше неопределенности, тем лучше."
+                "И все же я ловлю себя на том, что внимательно слежу за его лицом, будто мне важно не только то, что он собирается сделать, но и то, насколько ему самому этого хочется."
 
-        show gr_5 at size, right with dissolve1
-        gr "Абсолютно. Документы, время, место. Все решаемо."
-        gr "Не вижу смысла растягивать это на несколько месяцев."
-        hide gr_5 with dissolve1
+        else:
+            show gr_1 at size, right with dissolve1
+            gr "Я распорядился насчет регистрации. Сегодня расписываемся."
+            hide gr_1 with dissolve1
+
+            "Я смотрю на него, пытаясь понять, насколько далеко он успел зайти с того момента, как вчера согласился."
+
+            show loran__7 at size, left with dissolve1
+            l "Сегодня? Ты не шутишь?"
+            hide loran__7 with dissolve1
+
+            show gr_1 at size, right with dissolve1
+            gr "Ты вчера просила не просто согласия на словах. Я собираюсь сделать именно то, о чем мы договорились."
+            hide gr_1 with dissolve1
+
+            if evil <= 0:
+                show loran__2 at size, left with dissolve1
+                l "Я просто не думала, что ты решишь все так быстро."
+                hide loran__2 with dissolve1
+
+                show gr_2 at size, right with dissolve1
+                gr "А ты хотела, чтобы я передумал?"
+                hide gr_2 with dissolve1
+
+                show loran__7 at size, left with dissolve1
+                l "Нет."
+                hide loran__7 with dissolve1
+
+                "Ответ вылетает раньше, чем я успеваю подобрать что-нибудь менее очевидное."
+                "Я сама попросила его об этом. И все равно боялась, что утром он отмахнется, назовет меня пьяной или скажет, что мы оба были не в себе."
+                "Но он не отмахнулся. Может, я действительно смогу построить с ним что-то нормальное, если мы оба хотя бы попробуем."
+            else:
+                show loran__5 at size, left with dissolve1
+                l "Быстро ты."
+                hide loran__5 with dissolve1
+
+                show gr_2 at size, right with dissolve1
+                gr "Ты хотела гарантий. Я не привык растягивать договоренности."
+                hide gr_2 with dissolve1
+
+                show loran__2 at size, left with dissolve1
+                l "Я думала, ты хотя бы дашь мне день привыкнуть к мысли."
+                hide loran__2 with dissolve1
+
+                show gr_1 at size, right with dissolve1
+                gr "Можешь привыкать по дороге."
+                hide gr_1 with dissolve1
+
+                "Я усмехаюсь, но спорить не стану."
+                "Вчера я сама подвела его к этому решению и теперь не собираюсь делать вид, будто меня заставили. Конечно, это не означает, что отныне все станет просто. Я слишком хорошо знаю, с кем связываюсь."
+                "Но отступать сейчас глупо. А если когда-нибудь я пойму, что больше не хочу в этом участвовать, тогда и буду решать, как выбраться."
 
         "Я смотрю на него, потом на стакан в своих руках."
 
@@ -27368,6 +27464,17 @@ label start:
 
         "Я провожу пальцами по шву."
 
+        if grave >= 6:
+            if evil <= 0:
+                "Странно, но именно эта мелочь почему-то трогает меня сильнее, чем все разговоры о свадьбе."
+            else:
+                "Не ожидала, что он станет возиться с этим сам. Не самый необходимый жест, но приятный."
+        else:
+            if evil <= 0:
+                "Я не думала, что он станет заниматься этим сам. После вчерашнего мне почему-то важно, что он не ограничился обещанием у окна и действительно сделал хоть что-то."
+            else:
+                "Вот это уже практично. Не красивые слова и не очередное обещание, а вещь, которую можно проверить."
+
         show loran__5 at size, left with dissolve1
         l "Ничего себе. А ты, оказывается, умеешь."
         hide loran__5 with dissolve1
@@ -27426,7 +27533,15 @@ label start:
 
         "И почему мама так отреагировала на его появление?"
 
-        "Я решаю пока не трогать эту мысль. От нее начинает болеть голова сильнее, чем от вчерашнего алкоголя."
+        if evil <= 0:
+            "Мне хочется спросить Грейва, знает ли он это имя. Но я тут же отбрасываю мысль."
+            "Он только что согласился на брак, и я не хочу превращать первое утро в очередной допрос."
+            "Сначала нужно самой понять, что именно я вспомнила."
+        else:
+            "Я не собираюсь пока выкладывать ему этот сон."
+            "Возможно, он знает больше, чем говорит, а возможно, я просто цепляюсь за случайное имя."
+            "Сначала стоит выяснить, было ли это воспоминанием вообще."
+            "Не вижу смысла задавать вопросы, на которые сама пока не умею сформулировать ответ."
 
         show gr_1 at size, right with dissolve1
         gr "Ты там уснула стоя?"
@@ -27454,15 +27569,23 @@ label start:
         l "Ты подозрительно хорошо подготовился."
         hide loran__2 with dissolve1
 
-        show gr_5 at size, right with dissolve1
-        gr "Кто-то же в этой семье должен."
-        hide gr_5 with dissolve1
+        if grave >= 6:
+            show gr_5 at size, right with dissolve1
+            gr "Кто-то же в этой семье должен."
+            hide gr_5 with dissolve1
+            "Я фыркаю."
+            "Слово «семья» все еще звучит непривычно. Но, кажется, я уже начинаю примерять его к нам."
+        else:
+            show gr_5 at size, right with dissolve1
+            gr "Кто-то же должен заниматься организацией. Ты вчера внесла свою часть."
+            hide gr_5 with dissolve1
 
-        "Я фыркаю."
-
-        "Семье."
-
-        "Слово пока кажется непривычным. Особенно с учетом того, что еще вчера мы умудрились устроить очередной скандал."
+            if evil <= 0:
+                "Я улыбаюсь, пряча лицо за стаканом."
+              
+            else:
+                "Я усмехаюсь. По крайней мере, он не собирается делать вид, что вчерашнего разговора не было."
+                "С остальным разберемся по ходу дела."
 
         "Но кофе сейчас действительно важнее."
 
@@ -27638,13 +27761,35 @@ label start:
         l "Какой же ты невыносимый."
         hide loran_5 with dissolve1
 
-        show gr1 at size, right with dissolve1
-        gr "Зато перспективный жених."
-        hide gr1 with dissolve1
+        if grave >= 6:
+            show gr1 at size, right with dissolve1
+            gr "Зато перспективный жених."
+            hide gr1 with dissolve1
+
+            if evil <= 0:
+                "Я не удерживаю улыбку."
+            else:
+                show loran_5 at size, left with dissolve1
+                l "Пока не решила, считать ли это преимуществом."
+                hide loran_5 with dissolve1
+        else:
+            show gr1 at size, right with dissolve1
+            gr "Зато жених, которого ты вчера так настойчиво просила."
+            hide gr1 with dissolve1
+
+            if evil <= 0:
+                "Я отвожу взгляд, чувствуя, как улыбка сама появляется на лице."
+            else:
+                show loran_5 at size, left with dissolve1
+                l "Не привыкай к тому, что я часто о чем-то прошу."
+                hide loran_5 with dissolve1
+                "Я говорю это легко, хотя сама понимаю, что вчерашний разговор многое изменил."
 
         "Я забираю платье и направляюсь к примерочной."
 
         "Впервые за утро я действительно улыбаюсь."
+
+
 
 
 
