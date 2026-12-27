@@ -1,4 +1,4 @@
-﻿define l = Character('   Лоран', color="#ffffff")
+define l = Character('   Лоран', color="#ffffff")
 define g = Character('   Старуха', color="#ffffff")
 define m1 = Character('   Уокер', color="#ffffff")
 define m2 = Character('   Мэллон', color="#ffffff")
@@ -20,6 +20,23 @@ define viki = Character('   Вики', color="#ffffff")
 define john = Character('   Джон', color="#ffffff")
 define kparty = Character('   Кэмерон', color="#ffffff")
 define operator = Character('   Оператор 911', color="#ffffff")
+# Персонажи свадебной ветки. Исторические фигуры включены в вымышленную альтернативную сцену.
+define w_massino = Character('   Джозеф', color="#ffffff")
+define w_rizzuto = Character('   Вито', color="#ffffff")
+define w_natale = Character('   Ральф', color="#ffffff")
+define w_carrillo = Character('   Амадо', color="#ffffff")
+define w_vitale = Character('   Сальваторе', color="#ffffff")
+define w_gotti = Character('   Джон', color="#ffffff")
+define w_josephine = Character('   Джозефина', color="#ffffff")
+define w_giovanna = Character('   Джованна', color="#ffffff")
+define w_lucy = Character('   Люси', color="#ffffff")
+define w_diana = Character('   Диана', color="#ffffff")
+define w_sonia = Character('   Соня', color="#ffffff")
+define w_kimberly = Character('   Кимберли', color="#ffffff")
+define w_rita = Character('   Рита', color="#ffffff")
+define w_pastor = Character('   Пастор', color="#ffffff")
+define w_nicolo = Character('   Николо', color="#ffffff")
+define w_libertina = Character('   Либертина', color="#ffffff")
 
 image cafe_korean = Transform("cafe_korean.jpg", size=(config.screen_width, config.screen_height))
 image cafe_korean2 = Transform("cafe_korean2.jpg", size=(config.screen_width, config.screen_height))
@@ -119,6 +136,23 @@ image hell_house_2 = Transform("hell_house_2.png", size=(config.screen_width, co
 image hell_house_3 = Transform("hell_house_3.png", size=(config.screen_width, config.screen_height))
 image hell_house_living3 = Transform("hell_house_living3.png", size=(config.screen_width, config.screen_height))
 image gr_cheating = Transform("gr_cheating.png", size=(config.screen_width, config.screen_height))
+image grave_wedding_motel = Transform("grave_wedding_motel.png", size=(config.screen_width, config.screen_height))
+image grave_wedding_church_exterior = Transform("grave_wedding_church_exterior.png", size=(config.screen_width, config.screen_height))
+image grave_wedding_church = Transform("grave_wedding_church.png", size=(config.screen_width, config.screen_height))
+image grave_wedding_vestry = Transform("grave_wedding_vestry.png", size=(config.screen_width, config.screen_height))
+# Дополнительные полноэкранные катсцены свадебной ветки.
+image grave_wedding_convoy_cg = Transform("grave_wedding_convoy_cg.png", size=(config.screen_width, config.screen_height))
+image grave_wedding_groom_departure_cg = Transform("grave_wedding_groom_departure_cg.png", size=(config.screen_width, config.screen_height))
+image grave_wedding_preparation_cg = Transform("grave_wedding_preparation_cg.png", size=(config.screen_width, config.screen_height))
+image grave_wedding_bride_cg = Transform("grave_wedding_bride_cg.png", size=(config.screen_width, config.screen_height))
+image grave_wedding_church_arrival_cg = Transform("grave_wedding_church_arrival_cg.png", size=(config.screen_width, config.screen_height))
+image grave_wedding_church_guests_cg = Transform("grave_wedding_church_guests_cg.png", size=(config.screen_width, config.screen_height))
+image grave_wedding_altar_cg = Transform("grave_wedding_altar_cg.png", size=(config.screen_width, config.screen_height))
+image grave_wedding_vows_cg = Transform("grave_wedding_vows_cg.png", size=(config.screen_width, config.screen_height))
+image gr_cheating2 = Transform("gr_cheating2.png", size=(config.screen_width, config.screen_height))
+image w_pastor = Transform("w_pastor.png", size=(config.screen_width, config.screen_height))
+image w_nicolo = Transform("w_nicolo.png", size=(config.screen_width, config.screen_height))
+image w_libertina = Transform("w_libertina.png", size=(config.screen_width, config.screen_height))
 image hell_bathroom = Transform("hell_bathroom.png", size=(config.screen_width, config.screen_height))
 image ticva = Transform("ticva.png", size=(config.screen_width, config.screen_height))
 image loran_door = Transform("loran_door.png", size=(config.screen_width, config.screen_height))
@@ -24606,7 +24640,7 @@ label start:
         hide loran_cesare5 with dissolve1
 
         scene theatre_stage with fade
-    #сделать подходящую музыку как из фильма
+        #сделать подходящую музыку как из фильма
         $ caligari_act_score = 0
 
         "В зале почти темно. На сцене горят лампы, освещая ее."
@@ -25770,7 +25804,7 @@ label start:
         gr "Фрэнк!"
         hide grcalig5 with dissolve1
         show mafia at size, right with dissolve1
-        "   Фрэнк" "С конца восьмидесятых тебя не видел."
+        "   Фрэнк" "Тыщу лет тебя не видел."
         hide mafia with dissolve1
         show grcalig5 at size, right with dissolve1
         gr "Мир тесен, дружище."
@@ -25795,7 +25829,7 @@ label start:
         hide grcalig1 with dissolve1
         
         show mafia at size, right with dissolve1
-        "   Фрэнк" "Черт. Жаль. Мы с ним ведь..."
+        "   Фрэнк" "Черт. Жаль. А..."
         hide mafia with dissolve1
         show grcalig2 at size, right with dissolve1
         gr "Не здесь."
@@ -29144,9 +29178,9 @@ label start:
             show mafia at size, right with dissolve1
             "   Фрэнк" "Аккуратнее, дорогая."
             hide mafia with dissolve1
-            show loran_4 at size, left with dissolve1
-            l "”Блять...”"
-            hide loran_4 with dissolve1
+            show loran_7 at size, left with dissolve1
+            pause
+            hide loran_7 with dissolve1
             "Я смотрю на него несколько секунд. Издалека он казался... Выше."
             show loran_2 at size, left with dissolve1
             l "Здравствуйте, из... извините."
@@ -29175,7 +29209,6 @@ label start:
             "Фрэнк ненадолго задерживает на мне взгляд."
             show mafia5 at size, right with dissolve1
             "   Фрэнк" "Когда-нибудь. Но не на бегу, дорогая."
-            "   Фрэнк" "И не позволяй никому убеждать тебя, что у тебя нет права спрашивать о собственной семье."
             hide mafia5 with dissolve1
             "Я опускаю глаза."
             show mafia5 at size, right with dissolve1
@@ -29199,7 +29232,7 @@ label start:
 
             if grave >= 6:
                 if evil <= 0:
-                    "Мне хочется верить, что после церемонии он наконец поговорит со мной откровенно."
+                    "Мне хочется верить, что после церемонии Грейв наконец поговорит со мной откровенно."
                 else:
                     "Пока не буду показывать, что знаю. Мне нужно все обдумать."
             else:
@@ -29241,10 +29274,10 @@ label start:
             hide gr_3 with dissolve1
 
             show loran_3 at size, left with dissolve1
-            l "Эй! Я просто пришла покушать."
+            l "Эй! Я просто пришла поесть."
             hide loran_3 with dissolve1
 
-            "Я бросаю взгляд на его столик. Майкл наблюдает за нами, но не вмешивается."
+            "Я бросаю взгляд на его столик. Мужчина наблюдает за нами, но не вмешивается."
 
             "Грейв забирает со стола свою куртку и направляется к выходу. Мне остается только взять сумку и пойти следом."
             "Он не произносит больше ни слова, пока мы не оказываемся на улице."
@@ -29279,7 +29312,7 @@ label start:
             "Спустя пару часов тупого залипания в телевизор раздается щелчок ручки двери."
             "В номер заходит мой ненаглядный."
             show gr_3 at size, right with dissolve1
-            gr "Ты совсем берега потеряла?"
+            gr "И что это было?"
             gr "Решила, что можешь следить за мной, как за школьником?"
             hide gr_3 with dissolve1
 
@@ -29329,7 +29362,7 @@ label start:
                 $ grave_wedding_cancelled = True
                 if evil <= 0:
                     show loran_3 at size, left with dissolve1
-                    l "Я хотела узнать, что случилось с моим отцом. Это не прихоть. Ты говоришь, что мы будем семьей, но даже не можешь рассказать мне, кем он был для тебя."
+                    l "Я хотела узнать, что случилось с моим отцом. Ты говоришь, что мы будем семьей, но даже не можешь рассказать мне, кем он был для тебя."
                     hide loran_3 with dissolve1
                     show gr_3 at size, right with dissolve1
                     gr "Ты не доверяешь мне, но требуешь, чтобы я доверял тебе. И после сегодняшнего ты хочешь, чтобы я повел тебя к алтарю?"
@@ -29369,18 +29402,1448 @@ label start:
 
         stop music fadeout 2.0
 
+        # СВАДЬБА ГРЕЙВА И ЛОРАН
+        $ grave_wedding_after_affair = False
+        $ grave_affair_discovered = False
+        if not grave_wedding_cancelled:
+            if grave_stalk_score >= 3:
+                "Чуть позже слышу шаги в коридоре и узнаю их раньше, чем раздается стук."
+                "Грейв открывает дверь своим ключом, придерживая плечом бумажный пакет."
+                "Мы говорим о пустяках: о дороге, о том, что в мотеле плохо работает кондиционер, о кофе, который здесь умудряются пережечь."
+                "Грейв рассказывает, что внизу утром спорили два постояльца из-за парковочного места."
+                "Я спрашиваю, кто победил."
+                show gr_1 at size, right with dissolve1
+                gr "Тот, кто первым уехал. В подобных спорах это обычно лучший исход."
+                hide gr_1 with dissolve1
+                show loran_1 at size, left with dissolve1
+                l "Ты всегда так решаешь конфликты."
+                hide loran_1 with dissolve1
+                show gr_5 at size, right with dissolve1
+                gr "Почти."
+                hide gr_5 with dissolve1
+                "Он смотрит на меня чуть дольше обычного."
+                show gr_1 at size, right with dissolve1
+                gr "Нервничаешь?"
+                hide gr_1 with dissolve1
+                show loran_2 at size, left with dissolve1
+                l "Ужасно."
+                hide loran_2 with dissolve1
+                show gr_1 at size, right with dissolve1
+                gr "Это нормально."
+                hide gr_1 with dissolve1
+                show loran_3 at size, left with dissolve1
+                l "А ты?"
+                hide loran_3 with dissolve1
+                show gr_5 at size, right with dissolve1
+                gr "Я? Я уже давно перестал нервничать из-за церемоний."
+                hide gr_5 with dissolve1
+                show loran_1 at size, left with dissolve1
+                l "Ты часто бывал на свадьбах?"
+                hide loran_1 with dissolve1
+                show gr_1 at size, right with dissolve1
+                gr "Конечно. Это часть моей работы."
+                hide gr_1 with dissolve1
+                "Я тяжело вздыхаю."
+                show gr_2 at size, right with dissolve1
+                gr "Ну же, Лора, соберись, самое тяжелое только впереди."
+                hide gr_2 with dissolve1
+                "Его телефон коротко вибрирует на тумбочке."
+                "Грейв смотрит на экран, и улыбка исчезает."
+                show gr_1 at size, right with dissolve1
+                gr "Похоже, спокойное утро закончилось."
+                hide gr_1 with dissolve1
+            else:
+                "Несколько минут мы обсуждаем дорогу до церкви и то, где оставить машину."
+                "Грейв спрашивает, не давит ли мне платье в чехле на плечо, когда я переношу его с одного места на другое."
+                "Я говорю, что все в порядке."
+                show loran_1 at size, left with dissolve1
+                l "Ты ведь понимаешь, что до церемонии еще пять часов?"
+                hide loran_1 with dissolve1
+                show gr_1 at size, right with dissolve1
+                gr "Ты даже не представляешь, что нас ждет."
+                hide gr_1 with dissolve1
+                show loran_5 at size, left with dissolve1
+                l "Только не говори, что мы ждем гостей."
+                hide loran_5 with dissolve1
+                show gr_5 at size, right with dissolve1
+                gr "А ты хотела камерную свадьбу на двоих?"
+                hide gr_5
+            scene bg motelroom with dissolve
+            "Первый гудок разрезает разговор."
+            "За ним следует второй, длиннее и настойчивее."
+            "Грейв поднимает голову."
+            show gr_5 at size, right with dissolve1
+            gr "А вот и они."
+            hide gr_5 with dissolve1
+            "Еще один сигнал. Потом сразу несколько, будто на парковку въехала целая колонна машин."
+            "Я подхожу к окну и отодвигаю занавеску."
+            scene grave_wedding_motel with fade
+            "На стоянке перед мотелем уже выстроились автомобили."
+            scene grave_wedding_convoy_cg with dissolve
+            "Колонна выглядит не праздничным кортежем, а чьим-то большим, заранее согласованным прибытием."
+            "Черный Lincoln Town Car стоит почти поперек двух парковочных мест."
+            "За ним — темно-синий Buick, длинный Cadillac с хромированными бамперами и несколько седанов, которые явно видали лучшие годы."
+            "Последней подкатывает светлая машина с открывающимся багажником, из которого торчит букет белых цветов."
+            "Фары не выключают сразу."
+            "Водители сигналят друг другу, переговариваются через опущенные стекла и машут руками."
+            "Из первой машины выходит крупный мужчина в сером костюме."
+            "Он поправляет галстук, смотрит на окна второго этажа и громко хлопает ладонью по крыше автомобиля."
+            "Другой мужчина уже смеется, стоя возле открытой двери."
+            "Кто-то кричит, что они опоздали."
+            "Кто-то отвечает, что опоздал только тот, кто приехал раньше."
+            "Несколько женщин выходят из машин, не дожидаясь, пока мужчины закончат спорить."
+            "Одна держит коробку с обувью, другая — плоский чехол для одежды."
+            "У третьей в руках маленькая дорожная сумка и пакет из дорогого магазина."
+            "Они не выглядят растерянными или случайно оказавшимися здесь."
+            "Наоборот. Каждая будто заранее знает, кому нужно позвонить, кому уступить дорогу и кто сейчас будет говорить громче остальных."
+            "Я смотрю на Грейва."
+            scene bg motelroom with dissolve
+            show loran_2 at size, left with dissolve1
+            l "Не может быть."
+            hide loran_2 with dissolve1
+            show gr_1 at size, right with dissolve1
+            gr "А как иначе."
+            hide gr_1 with dissolve1
+            show loran_5 at size, left with dissolve1
+            l "И ты не мог предупредить, что к нам приедет половина страны?"
+            hide loran_5 with dissolve1
+            show gr_5 at size, right with dissolve1
+            gr "Я не знал, что они решат приехать все одновременно."
+            hide gr_5 with dissolve1
+            show loran_1 at size, left with dissolve1
+            l "Это же ебанный съезд мафии..."
+            hide loran_1 with dissolve1
+            show gr_1 at size, right with dissolve1
+            gr "Они не могли пропустить такой день."
+            hide gr_1 with dissolve1
+            "В дверь стучат трижды."
+            show gr_5 at size, right with dissolve1
+            gr "Заходите."
+            hide gr_5 with dissolve1
+            scene bg motelroom with dissolve
+            "На пороге появляется незнакомый мужчина. За ним стоят еще трое."
+            show w_massino5 at size, right with dissolve1
+            w_massino "А вот и Грейв! Ну и помойку ты выбрал для свадьбы."
+            hide w_massino5 with dissolve1
+            show gr_1 at size, right with dissolve1
+            gr "Джо, черт возьми, ты потолстел!"
+            hide gr_1 with dissolve1
+            show w_massino5 at size, right with dissolve1
+            w_massino "Кто бы говорил."
+            hide w_massino5 with dissolve1
+            show w_nicolo5 at size, right with dissolve1
+            w_nicolo "А это прекрасная дама, да?"
+            hide w_nicolo5 with dissolve1
+            show gr_5 at size, right with dissolve1
+            gr "Руки прочь, она уже занята."
+            hide gr_5 with dissolve1
+            show w_natale at size, right with dissolve1
+            w_natale "Пока что нет."
+            hide w_natale with dissolve1
+            "Я пребываю в абсолютном ужасе."
+            show w_carrillo at size, right with dissolve1
+            w_carrillo "Давайте не смущать девушку. Поехали, выпьем и соберем жениха в дорогу."
+            hide w_carrillo with dissolve1
+            "Мужчина хлопает Грейва по плечу."
+            show loran_1 at size, left with dissolve1
+            l "Простите, а куда именно вы его забираете?"
+            hide loran_1 with dissolve1
+            show w_massino at size, right with dissolve1
+            w_massino "Не переживай, вернем тебе его в лучшем состоянии. Ты его даже не узнаешь"
+            hide w_massino with dissolve1
+            show loran_5 at size, left with dissolve1
+            l "Нелегко вам придется."
+            hide loran_5 with dissolve1
+            show w_massino5 at size, right with dissolve1
+            w_massino "Ах ты ж старый лис, где такую остроумную красавицу откопал? Может, там еще одна такая завалялась?"
+            hide w_massino5 with dissolve1
+            show gr_5 at size, right with dissolve1
+            gr "Боюсь, Джозефина расстроится."
+            hide gr_5 with dissolve1
+            show w_massino5 at size, right with dissolve1
+            w_massino "Ни слова ей об этом разговоре!"
+            hide w_massino5 with dissolve1
+            show w_nicolo at size, right with dissolve1
+            w_nicolo "Пошли уже. Давно у нас не было повода так отдохнуть, парни. Уже лет пять?"
+            hide w_nicolo with dissolve1
+            show gr_5 at size, right with dissolve1
+            gr "Минимум."
+            hide gr_5 with dissolve1
+            "Грейв поворачивается ко мне."
+            show gr_1 at size, right with dissolve1
+            gr "Не скучай."
+            hide gr_1 with dissolve1
+            show loran_5 at size, right with dissolve1
+            l "Постараюсь пережить."
+            hide loran_5 with dissolve1
+            "Он наклоняется и касается губами моей щеки."
+            show gr_1 at size, right with dissolve1
+            gr "Увидимся в церкви."
+            hide gr_1 with dissolve1
+            "Грейв выходит первым. Мужчины следуют за ним, продолжая спорить о костюме, парикмахере и том, кто сегодня отвечает за кольца."
+            scene bg motelroom with dissolve
+            "Дверь закрывается."
+            "Я остаюсь в комнате одна, но тишина длится недолго."
+            "Я не успеваю даже убрать со стола стаканы, когда в дверь снова стучат."
+            "На этот раз не три коротких удара, а один длинный, уверенный."
+            show w_rita at size, right with dissolve1
+            w_rita "Открывай, милая."
+            hide w_rita with dissolve1
+            "Я открываю дверь."
+            "На пороге стоят пять женщин. За их спинами в коридоре видны еще две."
+            "У одной в руках большой чемодан на колесиках, у другой — коробка с банками лака и флаконами."
+            "Третья держит вешалку, на которой висит длинный чехол для одежды."
 
+            show w_giovanna at size, right with dissolve1
+            w_giovanna "Лоран, родная, надеюсь, мы не слишком рано."
+            hide w_giovanna with dissolve1
 
+            show loran_1 at size, left with dissolve1
+            l "Джованна, Боже, ты тоже приехала! Я так рада тебя видеть!"
+            hide loran_1 with dissolve1
+            "Я с теплом обнимаю старую подругу."
+            show w_giovanna5 at size, right with dissolve1
+            w_giovanna "Я рада, что мы снова встретились. Говорят, у вас в последние годы дела плохо идут."
+            w_giovanna "Грейв заезжал прошлой зимой к нам без тебя. Мы спрашивали, куда ты делась, а он только про деньги говорил."
+            w_giovanna "Ну, ты знаешь этих мужчин. Ни на что, кроме трындежа, не способны, но самое главное никогда не обсуждают. Подтверди, Джозефина?"
+            hide w_giovanna5 with dissolve1
+            show w_josephine at size, right with dissolve1
+            w_josephine "Боже сущий, и не то слово! Мы уж боялись, что ты пропала навсегда."
+            w_josephine "А теперь расскажи, как давно это между вами? Скрывали-поди?"
+            hide w_josephine with dissolve1
+            show loran_5 at size, left with dissolve1
+            l "Это произошло случайно."
+            hide loran_5 with dissolve1
+            show w_giovanna at size, right with dissolve1
+            w_giovanna "Вито не поверил, когда услышал! Все повторял, что такого не может быть, Грейв же всегда был убежденным холостяком."
+            hide w_giovanna with dissolve1
+            "Женщина за ее спиной тихо смеется."
+            show w_josephine at size, right with dissolve1
+            w_josephine "Джозеф тоже удивился. Мы вылетели из Нью-Йорка накануне, как только он получил приглашение."
+            w_josephine "Сначала решили, что это розыгрыш."
+            hide w_josephine with dissolve1
+            show w_lucy at size, right with dissolve1
+            w_lucy "Кстати, Джон Готти-младший передал, что приедет отдельно. У него еще одна остановка по дороге."
+            hide w_lucy with dissolve1
+            show w_rita at size, right with dissolve1
+            w_rita "Так, копуши, освободите мне стол."
+            hide w_rita with dissolve1
+            show loran_1 at size, left with dissolve1
+            l "Для чего?.."
+            hide loran_1 with dissolve1
+            "Женщина снимает пальто и аккуратно складывает его на спинку кресла."
+            
+            show w_lucy at size, right with dissolve1
+            w_lucy "Сколько у нас времени?"
+            hide w_lucy with dissolve1
+            show w_giovanna at size, right with dissolve1
+            w_giovanna "Пять часов до церемонии. Чуть меньше, если учесть дорогу."
+            hide w_giovanna with dissolve1
+            show w_dorothy at size, right with dissolve1
+            w_josephine "Тогда начнем с волос. Макияж можно закончить в машине, если придется."
+            hide w_dorothy with dissolve1
+            show loran_7 at size, left with dissolve1
+            l "В машине?"
+            hide loran_7 with dissolve1
+            show w_rita at size, right with dissolve1
+            w_rita "Не волнуйся. Сегодня никто не собирается оставлять тебя на обочине с тушью в руках."
+            hide w_rita with dissolve1
+            "Они входят одна за другой, и комната сразу становится тесной."
+            scene grave_wedding_preparation_cg with dissolve
+            "Одна женщина открывает окно на несколько сантиметров, другая включает настольную лампу."
+            "Кто-то убирает мои вещи, кто-то перекладывает салфетки, кто-то уже спрашивает, где я оставила расческу."
+            "Вопросы звучат одновременно."
+            "Я отвечаю на один, не успевая услышать следующий."
+            w_lucy "Платье где?"
+            l "В чехле, у шкафа."
+            w_josephine "Украшения?"
+            l "В маленькой коробке. Там же серьги."
+            w_giovanna "Туфли?"
+            l "В сумке."
+            w_rita "Хорошо. Значит, все под контролем."
+            "Она ставит передо мной стакан воды."
+            w_lucy "Садись, дорогая."
+            "Люси давит на мои плечи и я сажусь перед зеркалом."
+            "В нем отражаются лица, плечи, руки, косметички и несколько пар внимательных глаз."
+            "У каждой женщины свое представление о том, какой должна быть невеста."
+            "Они не говорят об этом прямо, но спорят уже сейчас."
+            w_josephine "Я бы оставила длину. Не нужно делать из нее другого человека."
+            w_rita "Никто и не собирается. Надо убрать сухие концы и вернуть цвет."
+            w_lucy "И поднять объем у корней. На фотографиях это будет смотреться лучше."
+            w_giovanna "Она должна сама решить, что ей нравится."
+            l "Я бы предпочла, чтобы вы не отрезали мне половину волос."
+            w_rita "Слышали? Невеста высказалась. Половину оставляем."
+            "Они смеются."
+            "Я тоже улыбаюсь, хотя пока не понимаю, что именно происходит."
+            "В какой-то момент мне становится проще позволить им заниматься своим делом."
+            "Рита расстегивает чехол и осторожно вытаскивает платье, не касаясь ткани руками с кремом."
+            w_rita "Красивое."
+            w_josephine "Почти как мое! Где вы такое откопали?"
+            w_lucy "Ну, не надо, твое было не таким сексуальным."
+            w_josephine "Ох, Люси, ты просто завидуешь."
+            l "Грейв много людей позвал?"
+            w_giovanna "Разумеется. Сплетни разлетаются быстрее, чем ты думаешь."
+            w_rita "Тем более, что в нашем круге не так много людей."
+            w_lucy "В прошлом году на помолвку Ника и Элеоноры больше шести сотен людей приехало."
+            w_josephine "Они, кстати, тоже передавали свои извинения."
+            "Рита берет расческу и проводит ею по моим волосам."
+            w_rita "Не отвлекайте невесту разговорами о старых делах. Ей еще нужно пережить собственную свадьбу."
+            l "Мне кажется, разговоры о старых делах уже начались без меня."
+            w_rita "Привыкай к новым порядкам. Скоро ты станешь одной из нас."
+            "Я не знаю, что ответить."
+            "Вместо этого смотрю на отражение Риты."
+            "Она работает быстро и уверенно, но ни разу не тянет за волосы без предупреждения."
+            "Ее пальцы пахнут лаком для волос и дорогим кремом."
+            w_giovanna "Дай ей время."
+            w_josephine "До сих пор не могу поверить, что ты собираешься выйти за Грейва."
+            l "А что обычно говорят о Грейве?"
+            w_rita "Разное. В зависимости от того, кто говорит и сколько ему лет."
+            w_josephine "Большинство людей предпочитают говорить о нем так, будто он до сих пор сидит за соседним столиком."
+            w_lucy "А некоторые — будто он может услышать разговор даже через стену."
+            l "Он настолько страшный?"
+            w_lucy "Нет. Но Ральф уважает его."
+            "Я смотрю на свои руки."
+            l "Вы все давно знакомы с ним?"
+            w_josephine "Дольше, чем ты живешь."
+            w_josephine "Мой муж говорил, что Грейв был одним из самых молодых мужчин в бизнесе."
+            "Люси раскладывает полотенца на подоконнике."
+            w_lucy "Кто-нибудь видел маленький флакон с нейтральным шампунем?"
+            w_giovanna "В боковом кармане. Рядом с ватными дисками."
+            "Она наносит состав тонкой кистью, не торопясь и не разговаривая о пустяках."
+            "Я смотрю, как женщины двигаются вокруг меня."
+            "Они не похожи на подруг, которые собрались отметить девичник."
+            "Каждая из них говорит о дорогих платьях, врачах, поездках и детях так же легко, как о мужчинах, которых не стоит злить."
+            l "Вы все приехали из Сиэтла?"
+            w_lucy "Не все. Джозефина живет за городом. Рита — то здесь, то в Сиэтле."
+            w_josephine "Я давно не живу в городе. Слишком шумно, а меня в последнее время просто достали мигрени."
+            w_rita "Как я тебя понимаю!"
+            w_giovanna "Вито хотел приехать раньше, но у него была встреча."
+            l "Ты говорила, он тоже будет на свадьбе?"
+            w_giovanna "Да. Он обещал закончить вовремя."
+            w_lucy "Я бы посмотрела, как Вито пытается торопить человека, который не желает торопиться."
+            "Женщины смеются."
+            w_rita "Пока состав работает, поговорим о платье. Кто-нибудь видел фату?"
+            l "Фаты не будет."
+            w_josephine "Хорошо. Она часто мешает, особенно если ветер."
+            "Рита опирается на край стола."
+            w_rita "Тогда сделаем волосы открытыми. Мягкие волны, немного объема и никакой башни на голове."
+            l "С этим я согласна."
+            "Люси достает из сумочки несколько заколок с жемчужными головками."
+            w_lucy "Я принесла запасные. На всякий случай."
+            "Она выключает фен и отступает, оценивая результат."
+            "Волосы стали мягче, у корней появился объем, а концы больше не выглядят пересушенными."
+            w_giovanna "Тебе идет."
+            l "Спасибо."
+            "Джозефина наклоняется к Рите и говорит тише, но в тесном номере все равно слышно каждое слово."
+            w_josephine "Ты видела, кто приехал?"
+            w_rita "Всех не пересчитала. Но Массино привез с собой половину старого состава."
+            w_lucy "Ральф не видел некоторых из них с тех пор, как уехал из города."
+            w_giovanna "И все они приехали именно сегодня."
+            if grave < 6:
+                w_rita "Ну, молодец Грейв. Устроил свадьбу, а заодно собрал старых партнеров, которых не видел годами."
+                "Я смотрю на нее в зеркало и вдруг понимаю, что это не просто компания старых знакомых, которые решили поздравить жениха."
+                "Для Грейва сегодняшний день — повод собрать людей, с которыми когда-то связывали его самые большие дела."
+                "Он сумел превратить собственную свадьбу в встречу, на которую некоторые из них не приехали бы по другой причине."
+                l "Понятно. Он и из этого сумел высосать выгоду."
+
+            w_rita "Ладно. Достаточно разговоров о мужчинах. У них и без нас сегодня будет слишком много внимания."
+            "Рита делит волосы на пряди и закрепляет каждую металлическим зажимом."
+            "Люси подает ей щипцы, а Джозефина держит перед зеркалом небольшую коробку с заколками."
+            "Я чувствую тепло у виска и невольно закрываю глаза."
+            "Люси подает тональный крем и маленькую кисть."
+            "Рита проверяет оттенок на коже подбородка и смешивает две капли."
+            w_rita "Тебе поспокойнее или поярче?"
+            l "Поспокойнее. На маскараде я уже на днях побывала."
+            w_lucy "И как?"
+            l "Утомительно. Но костюмы были хорошие."
+            w_josephine "С такими гостями, как сегодня, любой вечер может стать маскарадом."
+            "Джозефина поднимает брови, но тут же переводит разговор на серьги."
+            w_josephine "Покажи коробку. Я хочу увидеть, что ты выбрала."
+            "Я достаю коробочку из сумки."
+            "Внутри лежат серьги и тонкая цепочка."
+            "Пока Джованна наносит помаду, в дверь стучат еще раз."
+            w_lucy "Кто там?"
+            w_josephine "Это от Джозефа."
+            "Рита на секунду поднимает глаза."
+            "Люси открывает дверь и забирает небольшую коробку с печеньем."
+            "Девушки берут выпечку и, придерживая руки у рта, медленно едят."
+            "Я вижу в зеркале собственное лицо: ровный тон кожи, аккуратные локоны, темные ресницы."
+            "Все выглядит почти естественно."
+            "Я ловлю себя на мысли, что вокруг меня собрались женщины, которые знают моего будущего мужа совсем иначе."
+            "Для них он не мужчина, который оставляет на столе чашку кофе."
+            "Он тот, чье имя когда-то решало, кому можно было войти в комнату, а кому лучше развернуться."
+            "Я пытаюсь представить, что они видят, когда смотрят на меня."
+            "Неясно, считают ли они меня счастливицей или человеком, который еще не понял, куда попал."
+            w_josephine "Ты очень красивая."
+            l "Спасибо."
+            w_rita "Сейчас примерим платье, потом — обувь и закрепим все, что нужно."
+            "Дверь снова открывается, и в номер входит молодая женщина с двумя большими пакетами."
+            scene bg motelroom with dissolve
+            show w_diana at size, right with dissolve1
+            w_diana "Извините. Я застряла внизу — кто-то поставил машину прямо перед лестницей."
+            hide w_diana with dissolve1
+            show w_lucy at size, right with dissolve1
+            w_lucy "Диана, ты опоздала."
+            hide w_lucy with dissolve1
+            show w_diana at size, right with dissolve1
+            w_diana "На три минуты. Я уже извинилась."
+            hide w_diana with dissolve1
+            show w_josephine at size, right with dissolve1
+            w_josephine "Тогда у нас три минуты на то, чтобы тебя простить."
+            hide w_josephine with dissolve1
+            "Диана ставит пакеты возле шкафа."
+            "Она моложе остальных, примерно тридцати пяти, с короткой стрижкой и тонкой золотой цепочкой на шее."
+            "Ее платье выглядит слишком нарядным для мотельного номера, но она держится так, будто это совершенно нормально."
+            show w_diana5 at size, right with dissolve1
+            w_diana "Ты Лоран? Я Диана. Мы с мужем прилетели из Нью-Йорка."
+            hide w_diana5 with dissolve1
+            show loran_1 at size, left with dissolve1
+            l "Приятно познакомиться."
+            hide loran_1 with dissolve1
+            show w_diana at size, right with dissolve1
+            w_diana "Взаимно. Я слышала о тебе больше, чем ты можешь представить."
+            hide w_diana with dissolve1
+            show loran_2 at size, left with dissolve1
+            l "Надеюсь, ничего плохого."
+            hide loran_2 with dissolve1
+            "Она улыбается, а потом достает из пакета коробку с туфлями."
+            show w_diana at size, right with dissolve1
+            w_diana "Рита, я привезла запасную пару. На случай, если основная будет натирать."
+            hide w_diana with dissolve1
+            show w_rita at size, right with dissolve1
+            w_rita "Хорошо. Поставь возле платья."
+            hide w_rita with dissolve1
+            "Диана садится на край кресла и начинает наблюдать за работой Риты."
+            "Ее взгляд время от времени возвращается к печенью."
+            show docwife at size, right with dissolve1
+            w_diana "Грейв прислал?"
+            hide docwife with dissolve1
+            show loran_1 at size, left with dissolve1
+            l "Ага. Только что."
+            hide loran_1 with dissolve1
+            show w_diana at size, right with dissolve1
+            w_diana "Он умеет удивлять."
+            hide w_diana with dissolve1
+            "Рита проверяет локоны у лица и поправляет один зажим."
+            show w_rita at size, right with dissolve1
+            w_rita "Так. Теперь платье."
+            hide w_rita with dissolve1
+            "Они помогают мне подняться."
+            "Джозефина держит чехол, Люси освобождает место возле шкафа, а Джованна проверяет, не зацепилась ли ткань за молнию."
+            "Когда платье оказывается в руках Риты, оно кажется тяжелее, чем я помнила."
+            "Ткань холодная и гладкая."
+            "Я снимаю одежду за ширмой, которую Джозефина сооружает из двух простыней."
+            "Женщины разговаривают о мелочах, пока я переодеваюсь."
+            show w_lucy at size, right with dissolve1
+            w_lucy "Обувь не должна быть слишком высокой. В церкви ступени неровные."
+            hide w_lucy with dissolve1
+            show w_rita at size, right with dissolve1
+            w_rita "Все, перестаньте пугать невесту."
+            hide w_rita with dissolve1
+            "Я осторожно надеваю платье."
+            "Рита помогает застегнуть его на спине, затем расправляет ткань на плечах."
+            "Платье сидит точно по фигуре, не обтягивая слишком сильно."
+            "Нижняя часть ложится ровной линией, а лиф выглядит гораздо строже, чем в чехле."
+            "Я смотрю на себя в зеркало."
+            "Впервые за день у меня возникает ощущение, что свадьба действительно происходит."
+            show loran_w2 at size, left with dissolve1
+            l "Это странно."
+            hide loran_w2 with dissolve1
+            show w_giovanna at size, right with dissolve1
+            w_giovanna "Что именно?"
+            hide w_giovanna with dissolve1
+            show loran_w1 at size, left with dissolve1
+            l "Я ожидала почувствовать что-то другое, когда увижу себя в платье."
+            hide loran_w1 with dissolve1
+            show w_josephine at size, right with dissolve1
+            w_josephine "А что ты чувствуешь?"
+            hide w_josephine with dissolve1
+            show loran_w2 at size, left with dissolve1
+            l "Страх."
+            hide loran_w2 with dissolve1
+            "Джованна подходит ближе."
+            show w_giovanna at size, right with dissolve1
+            w_giovanna "Главное, чтобы ты помнила: ты можешь передумать в любую минуту. Никто не имеет права тащить тебя к алтарю."
+            hide w_giovanna with dissolve1
+            show loran_w1 at size, left with dissolve1
+            l "Я знаю."
+            hide loran_w1 with dissolve1
+            "Я произношу это тише, чем хотела."
+            "Джованна кивает и отходит к окну."
+            "Рита возвращается к платью."
+            show w_rita at size, right with dissolve1
+            w_rita "Хорошо. Теперь обувь."
+            hide w_rita with dissolve1
+            "Люси приносит туфли и ставит их рядом со стулом."
+            "Я сажусь и осторожно надеваю первую."
+            show w_lucy at size, right with dissolve1
+            w_lucy "Удобные?"
+            hide w_lucy with dissolve1
+            show loran_w1 at size, left with dissolve1
+            l "Пока да."
+            hide loran_w1 with dissolve1
+            show w_lucy at size, right with dissolve1
+            w_lucy "Тогда не снимай их до церкви. Нога привыкнет."
+            hide w_lucy with dissolve1
+            show w_josephine at size, right with dissolve1
+            w_josephine "И не ходи слишком быстро. Длинное платье не прощает спешки."
+            hide w_josephine with dissolve1
+            "Я делаю несколько шагов по комнате."
+            "Подол не цепляется за обувь."
+            show w_rita at size, right with dissolve1
+            w_rita "Вот теперь можно показать тебя людям."
+            hide w_rita with dissolve1
+            scene grave_wedding_bride_cg with dissolve
+            "Она берет маленькое зеркало и проверяет, как укладка выглядит сзади."
+            "Я поворачиваюсь, стараясь не задеть стол."
+            "Женщины начинают говорить одновременно."
+            w_lucy "Очень хорошо."
+            w_josephine "Ничего лишнего."
+            w_diana "Он не сможет отвести от тебя глаз."
+            w_giovanna "Ты прекрасна, Лоран."
+            "Рита смотрит на меня в зеркало и не улыбается."
+            w_rita "Главное — не дай ему решить, что это он тебя сделал такой."
+            l "Что?"
+            w_rita "Я сказала: не испачкай платье. Он потом будет ворчать."
+            "Она отворачивается раньше, чем я успеваю спросить."
+            "Мне кажется, я ослышалась."
+            "Но Рита уже берет маленькую кисть и проверяет край макияжа."
+            w_lucy "Мужчины. Уже спорят, куда ехать дальше."
+            w_diana "Сальваторе опять будет рассказывать, как он все организовал."
+            w_josephine "Пусть рассказывает."
+            "Я подхожу к окну."
+            "Машины уже стоят у входа."
+            "За окном серое небо медленно светлеет."
+            scene bg motelroom with dissolve
+            "Номер уже не похож на место, где я провела утро."
+            "На столе лежат сложенные полотенца, пустые флаконы и салфетки с пятнами косметики."
+            "Чехол от платья убран в шкаф."
+            "Косметички закрыты, расчески собраны, лишние вещи разложены по сумкам."
+            "Рита проверяет, не остался ли где-нибудь ее телефон."
+            show w_rita at size, right with dissolve1
+            w_rita "Хорошо. Теперь ты можешь спокойно ехать."
+            hide w_rita with dissolve1
+            show loran_w1 at size, left with dissolve1
+            l "Вы отдельно поедете?"
+            hide loran_w1 with dissolve1
+            show w_lucy at size, right with dissolve1
+            w_lucy "Да. Нам нужно встретить гостей и проверить, все ли готово."
+            hide w_lucy with dissolve1
+            show w_giovanna at size, right with dissolve1
+            w_giovanna "Я поеду с тобой. У меня есть место в машине."
+            hide w_giovanna with dissolve1
+            show loran_w5 at size, left with dissolve1
+            l "Спасибо. Но я не хочу никого задерживать."
+            hide loran_w5 with dissolve1
+            show w_giovanna at size, right with dissolve1
+            w_giovanna "Ты никого не задерживаешь."
+            hide w_giovanna with dissolve1
+            "Рита складывает в сумку последнюю кисть."
+            show w_rita at size, right with dissolve1
+            w_rita "Я поеду с Норой. Нам надо забрать цветы и коробку с карточками."
+            hide w_rita with dissolve1
+            show loran_w1 at size, 12 with dissolve1
+            l "Спасибо за волосы и макияж."
+            hide loran_w1 with dissolve1
+            show w_rita5 at size, right with dissolve1
+            w_rita "Не за что. Ты была хорошей клиенткой."
+            hide w_rita5 with dissolve1
+            "Она целует меня в щеку."
+            "Ее губы оставляют на коже почти незаметный след помады."
+            "Я вытираю его салфеткой."
+            show w_rita at size, right with dissolve1
+            w_rita "Кстати, не трогай лицо руками. Все испортишь."
+            hide w_rita with dissolve1
+            show loran_w5 at size, 12 with dissolve1
+            l "Я постараюсь."
+            hide loran_w5 with dissolve1
+            "Рита улыбается."
+            "На секунду мне кажется, что в этом жесте есть что-то личное."
+            "Потом она отворачивается и берет сумку."
+            "Диана помогает мне застегнуть маленькую сумочку."
+            show docwife at size, right with dissolve1
+            w_diana "Помада внутри. И две салфетки."
+            hide docwife with dissolve1
+            show loran_w1 at size, 12 with dissolve1
+            l "Спасибо."
+            hide loran_w1 with dissolve1
+            "Джованна берет меня под руку."
+            show w_giovanna at size, right with dissolve1
+            w_giovanna "Пойдем. Я помогу тебе спуститься."
+            hide w_giovanna with dissolve1
+            "Мы выходим в коридор."
+            "Женщины идут следом, обсуждая, кто заберет цветы и кто проверит, не забыли ли кольца."
+            "Несколько постояльцев мотеля стоят у окна и наблюдают за автомобилями."
+            "Один мужчина пытается вытащить чемодан из багажника, но вынужден отступить, когда мимо проходит Вито Риццуто."
+            "Массино замечает нас возле входа."
+            scene grave_wedding_motel with dissolve
+            show w_massino at size, right with dissolve1
+            w_massino "Вот и невеста."
+            hide w_massino with dissolve1
+            show loran_w1 at size, left with dissolve1
+            l "А жених?"
+            hide loran_w1 with dissolve1
+            show w_massino at size, right with dissolve1
+            w_massino "Жив, здоров и уже жалеет, что согласился на нашу помощь."
+            hide w_massino with dissolve1
+            show w_rizzuto at size, right with dissolve1
+            w_rizzuto "Он хотел сбежать от парикмахера через боковую дверь."
+            hide w_rizzuto with dissolve1
+            show w_carrillo at size, right with dissolve1
+            w_carrillo "Я сказал, что это неуважение к мастеру."
+            hide w_carrillo with dissolve1
+            show w_massino at size, right with dissolve1
+            w_massino "А я сказал, что он все равно не успеет."
+            hide w_massino with dissolve1
+            "Мужчины смеются."
+            show w_massino at size, right with dissolve1
+            w_massino "Он приедет отдельно. У него еще одно дело."
+            hide w_massino with dissolve1
+            "Люси уже зовет нас к машинам."
+            show w_lucy at size, right with dissolve1
+            w_lucy "Лоран, садись ко мне. Так будет проще с платьем."
+            hide w_lucy with dissolve1
+            "Джованна открывает заднюю дверь темно-синего Buick."
+            show w_giovanna at size, right with dissolve1
+            w_giovanna "Аккуратно. Не зацепи подол."
+            hide w_giovanna with dissolve1
+
+            scene wedding_car with fade
+            "Я сажусь на заднее сиденье."
+            "Джозефина размещается рядом, придерживая букет."
+            "Диана и Джованна садятся вперед."
+            "Рита уезжает с Норой в другой машине."
+            "Колонна трогается не сразу."
+            "Сначала один водитель подает сигнал, потом второй."
+            "Наконец машины выезжают со стоянки одна за другой."
+            scene grave_wedding_church_exterior with fade
+            "Церковь стоит на тихой улице, в стороне от главной дороги."
+            "Кирпичные стены потемнели от дождя, а у входа под навесом собралось несколько человек."
+            "На ступенях поставили большие корзины с белыми цветами."
+            "Внутри видны теплые огни и темные силуэты людей."
+            "Машины останавливаются вдоль тротуара."
+            "Кто-то уже выходит навстречу."
+            "Я поправляю волосы и проверяю, не сместилась ли помада."
+            show loran_w2 at size, 12 with dissolve1
+            l "Я готова."
+            hide loran_w2 with dissolve1
+            show w_michelle at size, right with dissolve1
+            w_giovanna "Тогда пойдем."
+            hide w_michelle with dissolve1
+            "Я выбираюсь из машины."
+            "Подол платья мягко касается ступеней."
+            "Джованна придерживает меня за локоть."
+            "Джозефина подает букет."
+            "Я поднимаю взгляд на двери."
+            "Они распахиваются, и разговоры внутри становятся отчетливее."
+            scene grave_wedding_church with fade
+            "В церкви пахнет воском, старым деревом и цветами."
+            "Свет проходит через высокие окна и ложится на деревянные скамьи."
+            "На каждой скамье лежит небольшая карточка с программой церемонии."
+            "В передней части зала стоят два больших букета."
+            "У алтаря поправляют микрофон и проверяют ноты."
+            "Музыкант у органа перебирает несколько аккордов, не начиная мелодию."
+            "Гости сидят небольшими группами."
+            "Мужчины разговаривают вполголоса, но их смех все равно слышен из дальнего конца зала."
+            "Женщины рассматривают цветы, платья и друг друга."
+            "Когда я появляюсь в проходе, несколько разговоров обрываются."
+            "Я чувствую на себе десятки взглядов."
+            "Не все из них любопытные. Некоторые оценивают меня так, будто пытаются сопоставить с уже услышанными историями."
+            show loran_w1 at size, left with dissolve1
+            l "Здравствуйте."
+            hide loran_w1 with dissolve1
+            "Я не знаю, кому именно адресую приветствие."
+            show w_lucy at size, right with dissolve1
+            w_lucy "Лоран, позволь представить тебя Кимберли Албанезе."
+            hide w_lucy with dissolve1
+            show w_kimberly5 at size, right with dissolve1
+            w_kimberly "Милая, поздравляю. Я Кимберли. Мой муж работал с Грейвом до того, как у нас появились дети."
+            hide w_kimberly5 with dissolve1
+            show loran_w1 at size, left with dissolve1
+            l "Очень приятно."
+            hide loran_w1 with dissolve1
+            show w_kimberly at size, right with dissolve1
+            w_kimberly "Ты чудесно выглядишь. Он будет доволен."
+            hide w_kimberly with dissolve1
+            "Она пожимает мне руку, а потом наклоняется и целует в щеку."
+            "От нее пахнет дорогими духами и мятными леденцами."
+            show w_kimberly at size, right with dissolve1
+            w_kimberly "Если тебе что-нибудь понадобится, скажи. Сегодня здесь все свои."
+            hide w_kimberly with dissolve1
+            "Она произносит последние слова с такой уверенностью, будто не замечает, что я знаю далеко не всех."
+            show w_vitale at size, right with dissolve1
+            w_vitale "Поздравляю, Лоран. Надеюсь, у вас будет спокойная жизнь."
+            hide w_vitale with dissolve1
+            "Я не успеваю ответить."
+            "Сальваторе отходит, освобождая место следующему гостю."
+            show w_sonia at size, right with dissolve1
+            w_sonia "Лоран? Я Соня Барраган. Поздравляю вас обоих."
+            hide w_sonia with dissolve1
+            show loran_1 at size, left with dissolve1
+            l "Спасибо."
+            hide loran_1 with dissolve1
+            show w_sonia at size, right with dissolve1
+            w_sonia "Я слышала, вы с Грейвом начали отношения совсем недавно."
+            hide w_sonia with dissolve1
+            show loran_2 at size, left with dissolve1
+            l "Относительно."
+            hide loran_2 with dissolve1
+            show docwife2 at size, right with dissolve1
+            w_sonia "Тогда желаю вам поскорее привыкнуть друг к другу."
+            hide docwife2 with dissolve1
+            "Ее муж, стоящий рядом, касается ее локтя."
+            show w_carrillo at size, right with dissolve1
+            w_carrillo "Не мучай невесту."
+            hide w_carrillo with dissolve1
+            show w_sonia at size, right with dissolve1
+            w_sonia "Я просто разговариваю."
+            hide w_sonia with dissolve1
+            "Они улыбаются и отходят."
+            "Я остаюсь возле прохода, не зная, куда поставить букет."
+            "Джованна замечает это и забирает его у меня."
+            show w_giovanna at size, right with dissolve1
+            w_giovanna "Поставим рядом с остальными. Тебе лучше оставить руки свободными."
+            hide w_giovanna with dissolve1
+            "Она уносит цветы к боковому столику."
+            "Я оглядываю зал."
+            "Люди продолжают подходить."
+            "Один мужчина называет себя старым другом Грейва и тут же извиняется, что не привез подарок."
+            "Пожилой мужчина спрашивает, не устала ли я, и предлагает стакан воды."
+            "Другой гость передает мне маленький конверт."
+            "Я благодарю, хотя не знаю, что внутри."
+            "Все это происходит почти одновременно."
+            "Я улыбаюсь, киваю, пожимаю руки и каждый раз повторяю свое имя."
+            "Мне кажется, что я попала на собрание, где все давно знают друг друга, а меня пригласили только потому, что сегодня должен состояться важный пункт повестки."
+            if evil <= 0:
+                "Я стараюсь запомнить каждое лицо."
+                "Мне хочется, чтобы никто не подумал, будто я высокомерная или невоспитанная."
+                "Каждое поздравление на секунду становится проверкой: правильно ли я улыбнулась, достаточно ли тепло ответила, не показалась ли глупой."
+                "Я чувствую, как щеки начинают болеть от постоянной улыбки."
+                "Но стоит кому-нибудь отвернуться, я тут же ищу глазами знакомое лицо."
+                "Мне хочется, чтобы Грейв был рядом."
+                "Чтобы он положил ладонь мне на спину и дал понять всем этим людям, что я здесь не случайно."
+                "И одновременно я боюсь, что его присутствие сделает меня еще более зависимой от чужого одобрения."
+            else:
+                "Я запоминаю только то, что может пригодиться."
+                "Кто держится ближе к Массино, кто чаще смотрит на дверь, кто говорит о Грейве как о старом друге, а кто не произносит его имени вовсе."
+                "Улыбка остается на лице, но внутри я уже раскладываю людей по группам."
+                "В этой комнате никто не пришел просто так."
+                "Каждый хочет что-то показать: преданность, статус, близость, старую обиду или право находиться рядом."
+                "Мне не нужно знать их истории целиком, чтобы понять сам принцип."
+                "Грейв умеет создавать вокруг себя пространство, в котором даже поздравление становится жестом."
+            if grave >= 6:
+                "Я замечаю, что некоторые гости ищут глазами Грейва, а потом смотрят на меня."
+                "Когда наши взгляды встречаются, они сразу улыбаются."
+                "Они не спрашивают, как я оказалась рядом с ним."
+                "Для них достаточно того, что он выбрал меня и сегодня собирается выйти со мной к алтарю."
+            else:
+                "Некоторые гости смотрят на меня дольше, чем того требует вежливость."
+                "Я понимаю, что они знают о наших отношениях больше, чем хотели бы сказать вслух."
+                "Или просто умеют замечать, когда между двумя людьми что-то не так."
+                "Никто не спрашивает, почему Грейва до сих пор нет."
+                "Это молчание постепенно становится заметнее любых вопросов."
+            "У алтаря проверяют цветы."
+            "Пастор беседует с мужчиной из первого ряда и время от времени поглядывает на часы."
+            "Музыкант снова перебирает несколько аккордов."
+            "Я подхожу к боковому столику, где лежат программы церемонии."
+            "На первой странице напечатаны наши имена."
+            "На второй — короткая последовательность песен и молитв."
+            "Я читаю их, хотя уже знаю, что там написано."
+            "Внизу страницы указано время начала."
+            "До него остается меньше получаса."
+            show w_giovanna at size, right with dissolve1
+            w_giovanna "Лоран, ты хорошо себя чувствуешь?"
+            hide w_giovanna with dissolve1
+            show loran_w1 at size, left with dissolve1
+            l "Да. Просто немного устала."
+            hide loran_w1 with dissolve1
+            show w_michelle at size, right with dissolve1
+            w_giovanna "Тогда посиди. Не нужно стоять все время."
+            hide w_michelle with dissolve1
+            "Она пододвигает мне стул у стены."
+            show loran_w5 at size, left with dissolve1
+            l "Спасибо."
+            hide loran_w5 with dissolve1
+            "Я сажусь и осторожно расправляю платье."
+            "Через несколько секунд рядом появляется Массино."
+            show w_massino at size, right with dissolve1
+            w_massino "Вас уже успели поздравить все, кроме меня."
+            hide w_massino with dissolve1
+            show loran_w1 at size, left with dissolve1
+            l "Вы поздравляли меня еще в мотеле."
+            hide loran_w1 with dissolve1
+            show w_harry5 at size, right with dissolve1
+            w_massino "Это было до того, как вы стали выглядеть как невеста. Теперь придется повторить."
+            hide w_harry5 with dissolve1
+            show loran_w5 at size, left with dissolve1
+            l "Тогда принимаю поздравления еще раз."
+            hide loran_w5 with dissolve1
+            "Я снова смотрю на вход."
+            "За дверями слышны голоса и шум машин."
+            "Пастор проверяет часы."
+            "Джозеф Массино проходит к нему и говорит что-то вполголоса."
+            "Пастор кивает."
+            if grave < 6:
+                "Я замечаю, что у алтаря по-прежнему пусто."=
+                "Грейва нигде нет."
+                "Сначала я думаю, что он задержался у входа."
+                "Потом проверяю боковой проход."
+                "Там стоят два мужчины, которые о чем-то говорят вполголоса."
+                "Один из них замечает меня и сразу замолкает."
+                "Я спрашиваю, не видел ли он жениха."
+                show w_gotti at size, right with dissolve1
+                w_gotti "Он был здесь несколько минут назад. Кажется, ушел поговорить с пастором."
+                hide w_gotti with dissolve1
+                show loran_w1 at size, right with dissolve1
+                l "Спасибо."
+                hide loran_w1 with dissolve1
+                "Мужчина отводит взгляд."
+                "Я иду дальше по узкому коридору."
+                "За дверью слышно, как кто-то передвигает стул."
+                "Потом раздается тихий смех."
+                "Я останавливаюсь."
+                "На двери висит небольшая табличка: «Ризница»."
+                "Ручка опущена не до конца."
+                "Я слышу голос Риты."
+                "Она произносит что-то тихо, почти шепотом."
+                "Затем раздается знакомый голос Грейва."
+                "Я узнаю его мгновенно."
+                "Мне кажется, что в эту секунду все звуки в церкви становятся глуше."
+                "Я могла бы развернуться."
+                "Могла бы постучать и дать им время привести себя в порядок."
+                "Могла бы сделать вид, что ошиблась дверью."
+                "Но пальцы сами ложатся на ручку."
+                "Я открываю дверь."
+                scene grave_wedding_vestry with dissolve
+                "Ризница небольшая, с узким окном и деревянным шкафом для церковных принадлежностей."
+                "На столе лежат раскрытая книга, несколько листов бумаги и коробка с запасными свечами."
+                "Стул отодвинут к стене."
+                "Грейв стоит вплотную к Рите, которая сидит на краю стола."
+                "Ее юбка смята и поднята выше колен, одна нога согнута и упирается в край кресла."
+                scene gr_cheating2 with dissolve
+                "Я вижу все, что не должна была видеть."
+                "Его ладонь на ее бедре."
+                "Ее пальцы на его рубашке."
+                "Их близость, которую невозможно объяснить случайным разговором."
+                "Мой взгляд цепляется за детали, будто если рассмотреть их достаточно внимательно, происходящее станет чем-то другим."
+                "Но ничего другого здесь нет."
+                "Только Грейв и женщина, которая утром расчесывала мне волосы."
+                "Та самая женщина, которая сказала не трогать лицо, чтобы не испортить макияж."
+                "Та самая, которая держала платье, когда я переодевалась."
+                "Та самая, которая только что пожелала мне удачи."
+                scene grave_wedding_vestry with dissolve
+                "Грейв наконец поворачивается."
+                show gr_w3 at size, right with dissolve1
+                gr "Лоран."
+                hide gr_w3 with dissolve1
+                show w_rita at size, right with dissolve1
+                w_rita "Я..."
+                hide w_rita with dissolve1
+                "Она пытается поправить платье, но путается в застежке."
+                "Грейв не спешит ей помогать."
+                show loran_w2 at size, left with dissolve1
+                l "Продолжайте."
+                hide loran_w2 with dissolve1
+                "Мой голос звучит чужим."
+                "Я слышу, как Рита тихо втягивает воздух."
+                "Она смотрит то на него, то на меня."
+                "Ее пальцы все еще держат край расстегнутой блузки."
+                if evil <= 0:
+                    $ grave_affair_discovered = True
+                    "Внутри будто что-то проваливается."
+                    "Я делаю вдох, но он не доходит до легких."
+                    "Комната становится слишком тесной."
+                    "Я чувствую запах ее духов — тот самый, который стоял в номере, когда она склонилась над моими волосами."
+                    "От этого становится хуже."
+                    "Я смотрю на ее руки и не могу перестать думать о том, как недавно она касалась моего лица."
+                    show loran_w3 at size, left with dissolve1
+                    l "Ты...?"
+                    hide loran_w3 with dissolve1
+                    show gr_w3 at size, right with dissolve1
+                    gr "Ты видишь, что происходит."
+                    hide gr_w3 with dissolve1
+                    show loran_w3 at size, left with dissolve1
+                    l "Я не хочу видеть."
+                    hide loran_w3 with dissolve1
+                    "Голос срывается на последнем слове."
+                    show loran_w3 at size, left with dissolve1
+                    l "Я не хочу это видеть, Грейв."
+                    hide loran_w3 with dissolve1
+                    show gr_w3 at size, right with dissolve1
+                    gr "Тогда выйди."
+                    hide gr_w3 with dissolve1
+                    "Я несколько секунд смотрю на него, не понимая, как можно произнести такое спокойно."
+                    show loran_w3 at size, left with dissolve1
+                    l "Ты серьезно?"
+                    hide loran_w3 with dissolve1
+                    show gr_w3 at size, right with dissolve1
+                    gr "Сейчас не время для разговора."
+                    hide gr_w3 with dissolve1
+                    show loran_w3 at size, left with dissolve1
+                    l "А когда время? После свадьбы? В машине? Когда мы будем возвращаться домой?"
+                    hide loran_w3 with dissolve1
+                    show gr_w3 at size, right with dissolve1
+                    gr "Лоран, не повышай голос."
+                    hide gr_w3 with dissolve1
+                    "Я чувствую, как к лицу приливает жар."
+                    "Мне хочется закричать, но я не могу подобрать даже одно цельное предложение."
+                    show loran_w3 at size, left with dissolve1
+                    l "Ты собирался жениться на мне."
+                    hide loran_w3 with dissolve1
+                    show gr_w3 at size, right with dissolve1
+                    gr "Я собираюсь."
+                    hide gr_w3 with dissolve1
+                    show loran_w3 at size, left with dissolve1
+                    l "И поэтому ты здесь?"
+                    hide loran_w3 with dissolve1
+                    "Я слышу собственный смех — короткий, неприятный и совершенно неуместный."
+                    show loran_w3 at size, left with dissolve1
+                    l "Ты оставил меня среди людей, которые поздравляют нас, пока я не знаю, куда деваться от их улыбок. Я сидела там и ждала тебя."
+                    hide loran_w3 with dissolve1
+                    show gr_w3 at size, right with dissolve1
+                    gr "Ты сама этого хотела."
+                    hide gr_w3 with dissolve1
+                    "Эта фраза попадает точно туда, куда он целился."
+                    "Я на секунду закрываю глаза."
+                    show loran_w3 at size, left with dissolve1
+                    l "Пожалуйста, не говори так."
+                    hide loran_w3 with dissolve1
+                    show gr_w3 at size, right with dissolve1
+                    gr "Как?"
+                    hide gr_w3 with dissolve1
+                    "Рита делает маленький шаг в сторону."
+                    show w_rita at size, right with dissolve1
+                    w_rita "Я не хотела, чтобы ты увидела это так."
+                    hide w_rita with dissolve1
+                    show loran_w3 at size, left with dissolve1
+                    l "А как ты, блять, хотела?"
+                    hide loran_w3 with dissolve1
+                    "Она опускает глаза."
+                    show w_rita at size, right with dissolve1
+                    w_rita "Я не думала, что..."
+                    hide w_rita with dissolve1
+                    show loran_3 at size, left with dissolve1
+                    l "Иди нахуй, тупая, мерзкая шлюха."
+                    hide loran_3 with dissolve1
+                    "Я чувствую, как подступает тошнота."
+                    "Слюна становится горькой."
+                    "Я прижимаю ладонь к животу, стараясь не согнуться."
+                    show loran_w3 at size, left with dissolve1
+                    l "Меня сейчас вырвет."
+                    hide loran_w3 with dissolve1
+                    "Я делаю шаг назад."
+                    "Пятка цепляется за край коврика."
+                    "Джованна где-то в другом конце церкви зовет кого-то по имени."
+                    "Я слышу голоса, музыку и движение стульев."
+                    "Снаружи все продолжается, словно ничего не случилось."
+                else:
+                    $ grave_affair_discovered = True
+                    "Я не отступаю."
+                    "Внутри все сжимается, но лицо остается неподвижным."
+                    "Я успеваю заметить каждую мелочь: расстегнутый ворот рубашки, смятый край юбки Риты, ее помаду на его коже."
+                    "Я не собираюсь делать вид, будто не понимаю увиденного."
+                    "И не собираюсь доставлять им удовольствие своим потрясением."
+                    show loran_w5 at size, left with dissolve1
+                    l "Застегни рубашку."
+                    hide loran_w5 with dissolve1
+                    "Грейв смотрит на меня."
+                    show gr_w3 at size, right with dissolve1
+                    gr "Что?"
+                    hide gr_w3 with dissolve1
+                    show loran_w5 at size, left with dissolve1
+                    l "Ты меня слышал."
+                    hide loran_w5 with dissolve1
+                    "Он медленно застегивает верхнюю пуговицу."
+                    "Рита торопливо поправляет блузку."
+                    "Грейв делает шаг ко мне, но я не двигаюсь."
+                    show gr_w3 at size, right with dissolve1
+                    gr "Отойди от двери."
+                    hide gr_w3 with dissolve1
+                    show loran_w5 at size, left with dissolve1
+                    l "Нет."
+                    hide loran_w5 with dissolve1
+                    "Мы смотрим друг на друга."
+                    "Я не чувствую себя сильной."
+                    "Я просто не собираюсь показывать ему, насколько сильно меня задело происходящее."
+                    "Моя рука остается неподвижной на ткани платья."
+                    "Пальцы сжимают ее так сильно, что ногти впиваются в ладонь."
+                    "Но лицо не меняется."
+                menu:
+                    "Отменить свадьбу и уйти":
+                        $ grave_wedding_cancelled = True
+                        "Я больше не хочу стоять в этой комнате."
+                        "Не хочу смотреть на него, не хочу слышать его голос и не хочу выходить к алтарю под взглядами людей, которые ничего не знают."
+                        if evil <= 0:
+                            "Я отступаю к двери, стараясь удержать дыхание ровным."
+                            "Слезы все-таки выступают, но я не позволяю им упасть."
+                            "Я выхожу, не закрывая дверь."
+                            "Мне кажется, что если я обернусь, то останусь здесь еще на один разговор."
+                        else:
+                            "Я смотрю на него еще несколько секунд."
+                            "Решение уже принято, но мне нужно произнести его вслух."
+                            show loran_w5 at size, left with dissolve1
+                            l "Свадьбы не будет."
+                            hide loran_w5 with dissolve1
+                            show gr_w3 at size, right with dissolve1
+                            gr "Не торопись с заявлениями."
+                            hide gr_w3 with dissolve1
+                            show loran_w5 at size, left with dissolve1
+                            l "Я не тороплюсь. Я наконец-то перестала ждать."
+                            hide loran_w5 with dissolve1
+                            "Я выхожу и закрываю дверь за собой."
+                    "Все равно выйти к алтарю":
+                        $ grave_wedding_after_affair = True
+                        "Я смотрю на него и понимаю, что сейчас не могу позволить себе еще один разговор."
+                        if evil <= 0:
+                            "Я хочу уйти. Хочу добежать до машины, закрыться в ней и не слышать ни одного голоса."
+                            "Но за дверью уже ждут люди. И я не могу представить, что выйду к ним без него, а потом буду объяснять, почему все закончилось."
+                            "Это не любовь и не прощение. Это страх остаться одной в комнате, где все уже знают, что я должна быть счастлива."
+                            show loran_w11 at size, left with dissolve1
+                            l "Приводи себя в порядок и иди к алтарю."
+                            hide loran_w11 with dissolve1
+                            show gr_w1 at size, right with dissolve1
+                            gr "Ты уверена?"
+                            hide gr_w1 with dissolve1
+                            show loran_w3 at size, left with dissolve1
+                            l "Нет."
+                            hide loran_w3 with dissolve1
+                            "Я выпрямляю плечи."
+                            show loran_w1 at size, left with dissolve1
+                            l "Но ты мне обязан."
+                            hide loran_w1 with dissolve1
+                        else:
+                            "Я не позволю ему превратить эту комнату в место, где он решает, что будет дальше."
+                            "Если я уйду сейчас, он сможет рассказать остальным свою версию."
+                            "Если выйду к алтарю, по крайней мере, выбор останется моим."
+                            show loran_w5 at size, left with dissolve1
+                            l "Я выйду к алтарю."
+                            hide loran_w5 with dissolve1
+                            show gr_w3 at size, right with dissolve1
+                            gr "После того, что ты увидела?"
+                            hide gr_w3 with dissolve1
+                            show loran_w5 at size, left with dissolve1
+                            l "Не заставляй меня повторять."
+                            hide loran_w5 with dissolve1
+                if not grave_wedding_cancelled:
+                    scene grave_wedding_church with fade
+                    "Когда я возвращаюсь в церковь, разговоры уже стихли."
+                    "Музыкант сидит у органа."
+                    "Массино стоит у прохода и смотрит на меня."
+                    show w_massino at size, right with dissolve1
+                    w_massino "Все в порядке?"
+                    hide w_massino with dissolve1
+                    show loran_w5 at size, left with dissolve1
+                    l "Да."
+                    hide loran_w5 with dissolve1
+                    "Он не верит, но не задает второго вопроса."
+                    "Через несколько секунд в боковом проходе появляется Грейв."
+                    "Он идет спокойно, застегивая пиджак."
+                    "Его волосы уложены, ворот рубашки ровный, на лацкане закреплена белая бутоньерка."
+                    "Он выглядит так, будто все это время находился в соседней комнате и просто задержался."
+                    "Когда он проходит мимо меня, его взгляд на мгновение касается моего лица."
+                    "Грейв направляется к алтарю."
+                else:
+                    "Я остаюсь одна в коридоре."
+                    "В церкви продолжают ждать."
+                    "Через открытую дверь я вижу, как пастор складывает бумаги и тихо говорит с Массино."
+                    "Никто не подходит ко мне."
+                    "Я иду к боковому выходу."
+                    "На улице слишком ярко после полумрака церкви."
+                    "Я останавливаюсь на верхней ступени и пытаюсь вдохнуть."
+                    "Машины все еще стоят вдоль тротуара."
+                    "Я спускаюсь по ступеням и иду к парковке."
+                    "За спиной закрывается дверь церкви."
+                    stop music fadeout 2.0
+            if grave >= 6:
+                scene grave_wedding_altar_cg with fade
+                "Когда я поворачиваюсь к алтарю, Грейв уже там."
+                "Он стоит рядом с пастором, чуть развернувшись ко входу."
+                "Темный костюм сидит на нем безупречно."
+                "Белая рубашка застегнута до самого ворота, галстук завязан ровно, на лацкане закреплена небольшая белая бутоньерка."
+                "Его волосы уложены назад, но не слишком гладко."
+                "На лице нет той привычной усмешки, которую я так часто вижу в разговорах."
+                "Он выглядит почти непривычно серьезным."
+                "И невероятно красивым."
+                "Я замечаю, что гости уже смотрят в мою сторону."
+                "Музыкант перестает перебирать клавиши."
+                "Кто-то просит остальных подняться."
+                "Грейв делает шаг вперед."
+                "Его взгляд встречается с моим."
+                "На секунду мне кажется, что все люди в церкви исчезли."
+                "Остается только он."
+                "И я, стоящая в конце прохода в белом платье."
+                
+                scene grave_wedding_church with fade
+                show gr_w1 at size, right with dissolve1
+                gr "Ты прекрасно выглядишь."
+                hide gr_w1 with dissolve1
+                show loran_w1 at size, left with dissolve1
+                l "Ты тоже."
+                hide loran_w1 with dissolve1
+                show gr_w5 at size, right with dissolve1
+                gr "Я старался."
+                hide gr_w5 with dissolve1
+                show loran_w5 at size, left with dissolve1
+                l "Заметно."
+                hide loran_w5 with dissolve1
+                "Он протягивает мне руку."
+                "Я вкладываю в нее свою ладонь."
+                "Его пальцы крепко обхватывают мои."
+                show gr_w1 at size, right with dissolve1
+                gr "Пойдем."
+                hide gr_w1 with dissolve1
+                "Мы поворачиваемся к алтарю."
+                "Грейв не отпускает мою руку, пока мы идем по проходу."
+                "На первых рядах сидят Джозеф Массино, Вито Риццуто, Люси Натале, Джованна Каммаллери и остальные гости."
+                "Когда мы останавливаемся перед пастором, Грейв слегка поворачивает голову ко мне."
+                show gr_w1 at size, right with dissolve1
+                gr "Не смотри на них."
+                hide gr_w1 with dissolve1
+                show loran_w1 at size, left with dissolve1
+                l "Я и не смотрю."
+                hide loran_w1 with dissolve1
+                show gr_w5 at size, right with dissolve1
+                gr "Хорошо."
+                hide gr_w5 with dissolve1
+                "Я замечаю тонкую складку между его бровями."
+                "Кажется, он действительно нервничает."
+                "И это почему-то трогает сильнее, чем если бы он сказал об этом прямо."
+            elif not grave_wedding_cancelled:
+                "Я вижу Грейва у алтаря уже после того, как выхожу из бокового прохода."
+                "Он стоит прямо, как будто ничего не произошло."
+                "Темный костюм сидит безупречно."
+                "Белая рубашка застегнута, галстук ровный, волосы уложены назад."
+                "Он выглядит так, как и должен выглядеть человек, который собирается жениться."
+                "Я иду к нему, не поднимая глаз на гостей."
+                "Грейв не протягивает мне руку сразу."
+                "Только когда я останавливаюсь рядом, он кладет ладонь на мою."
+                "Его пальцы холодные."
+                "Он смотрит на меня, но ничего не говорит."
+                scene grave_wedding_church with 
+            
+            "Пастор выходит на середину небольшого возвышения."
+            "Это пожилой мужчина с мягким голосом и серебристыми волосами."
+            "На нем темный костюм и простой белый воротник."
+            "Он проверяет свои записи, затем смотрит на гостей."
+            show w_pastor at size, right with dissolve1
+            w_pastor "Друзья, пожалуйста, присаживайтесь."
+            hide w_pastor with dissolve1
+            "Скамьи скрипят, когда люди занимают места."
+            "Музыкант закрывает ноты и кладет руки на клавиши."
+            "Пастор ждет, пока в зале станет тихо."
+            show w_pastor at size, right with dissolve1
+            w_pastor "Дорогие друзья, мы собрались сегодня здесь, перед Богом и друг перед другом, чтобы стать свидетелями союза двух людей."
+            w_pastor "Свадьба — это не только торжественный день и не только обещание, произнесенное перед близкими."
+            w_pastor "Это начало общей жизни, в которой двое учатся принимать решения вместе, делить радость и нести ответственность за то, что происходит между ними."
+            w_pastor "Мы пришли сюда не для того, чтобы утверждать, будто любовь всегда проста."
+            w_pastor "Мы пришли, чтобы напомнить: обещания имеют смысл именно потому, что жизнь не всегда бывает простой."
+            hide w_pastor with dissolve1
+            "Пастор переводит взгляд на Грейва."
+            show w_pastor at size, right with dissolve1
+            w_pastor "Клиффорд и Лоран пригласили сегодня нас разделить с ними этот момент."
+            w_pastor "Я знаю, что среди присутствующих есть люди, которые прошли с Клиффордом долгий путь."
+            w_pastor "Есть и те, кто знает Лоран совсем недавно."
+            w_pastor "Но сегодня каждый из вас здесь по одной причине: вы стали свидетелями их решения быть вместе."
+            hide w_pastor with dissolve1
+            "Кто-то в первом ряду тихо кашляет."
+            "Массино складывает руки на коленях."
+            "Вито Риццуто перестает поправлять манжет."
+            show w_pastor at size, right with dissolve1
+            w_pastor "Прежде чем мы перейдем к обещаниям, я хочу спросить вас обоих: пришли ли вы сюда по собственной воле, с намерением вступить в этот брак?"
+            hide w_pastor with dissolve1
+            show gr_1 at size, right with dissolve1
+            gr "Да."
+            hide gr_1 with dissolve1
+            show loran_1 at size, left with dissolve1
+            l "Да."
+            hide loran_1 with dissolve1
+            "Слова звучат почти одновременно."
+            "Пастор кивает."
+            show w_pastor at size, right with dissolve1
+            w_pastor "Тогда давайте продолжим."
+            hide w_pastor with dissolve1
+            "Он делает короткую паузу."
+            show w_pastor at size, right with dissolve1
+            w_pastor "В традиции, которую многие из вас знают, супруги произносят обещания друг другу не потому, что уже знают все ответы."
+            w_pastor "Они произносят их потому, что готовы искать ответы вместе."
+            hide w_pastor
+            show w_pastor at size, right
+            w_pastor "Клиффорд, вы можете начать."
+            hide w_pastor with dissolve1
+            "Грейв чуть поворачивается ко мне."
+            "Его ладонь по-прежнему держит мою."
+            "Он не смотрит на листок, который пастор положил на небольшую подставку."
+            "Кажется, он заранее решил не пользоваться никакими подсказками."
+            scene grave_wedding_vows_cg with dissolve
+            gr "Лоран."
+            "Он произносит мое имя так, будто обращается ко мне одной, а не к полной церкви."
+            gr "Я мог бы сказать, что с того дня, как встретил тебя, моя жизнь изменилась."
+            gr "Это было бы красивое начало, и, вероятно, все присутствующие сочли бы его уместным."
+            gr "Но я не люблю красивые фразы, которые ничего не объясняют."
+            gr "Моя жизнь менялась много раз."
+            gr "Некоторые перемены я выбирал сам."
+            gr "Некоторые начинались раньше, чем я успевал понять, что именно произошло."
+            gr "Я привык считать, что все, что имеет значение, можно удержать, если достаточно внимательно следить за происходящим."
+            gr "Люди, деньги, обещания, время — у всего есть цена, срок и предел."
+            gr "И я потратил немало лет, чтобы научиться не позволять другим определять эти условия за меня."
+            "Он на секунду опускает глаза на наши руки."
+            gr "С тобой это правило перестало работать так, как я рассчитывал."
+            gr "Ты можешь быть упрямой до абсурда."
+            gr "Можешь задать вопрос, на который я не собирался отвечать."
+            gr "Можешь рассердиться в самый неподходящий момент и заставить меня пересмотреть решение, которое я уже считал окончательным."
+            gr "Иногда я нахожу это невыносимым."
+            gr "Но я бы не хотел, чтобы ты стала удобнее."
+            "По залу проходит едва заметное движение."
+            "Кто-то улыбается."
+            "Массино смотрит на Грейва с выражением, которое трудно назвать одобрением."
+            gr "Я не обещаю, что всегда буду прав."
+            gr "Это было бы неискренне и, вероятно, слишком самонадеянно даже для меня."
+            gr "Я обещаю, что не стану изображать правоту только ради того, чтобы разговор закончился."
+            gr "Я не обещаю, что буду всегда спокойным."
+            gr "Я слишком хорошо знаю себя, чтобы предлагать тебе такую выдумку."
+            gr "Но я обещаю не превращать каждое несогласие в войну, которую кто-то должен проиграть."
+            gr "Я не обещаю, что у нас никогда не будет тяжелых дней."
+            gr "Я обещаю не делать вид, будто они ничего не значат."
+            gr "Я не стану требовать от тебя улыбки, когда тебе больно."
+            gr "И не стану принимать молчание за согласие только потому, что оно удобно мне."
+            "Он говорит медленно, выдерживая паузы между фразами."
+            "Его голос остается ровным, но каждое слово звучит отчетливо."
+            gr "Я видел людей, которые клялись в верности, пока им было выгодно."
+            gr "Видел тех, кто называл зависимость преданностью, а страх — уважением."
+            gr "Видел, как обещания превращаются в долговые расписки, а близость — в способ управлять другим человеком."
+            gr "Я не буду утверждать, что никогда не делал ничего подобного."
+            gr "Я не настолько глуп, чтобы просить тебя поверить в человека, которого не существует."
+            gr "Но я хочу, чтобы рядом со мной ты могла оставаться собой."
+            gr "Не отражением, не продолжением и не доказательством того, что я прожил жизнь правильно."
+            gr "Ты не обязана соглашаться со мной, чтобы я видел в тебе равного человека."
+            gr "И ты не обязана становиться слабее, чтобы я мог чувствовать себя сильнее."
+            "Я слышу, как кто-то в первом ряду меняет положение на скамье."
+            "Грейв не отводит от меня взгляда."
+            gr "Есть вещи, о которых я привык молчать."
+            gr "Есть решения, которые я не собираюсь оправдывать перед всем миром."
+            gr "И есть прошлое, которое не исчезнет оттого, что сегодня здесь стоят цветы."
+            gr "Я предлагаю тебе место рядом со мной в настоящем."
+            gr "Не позади меня и не в тени."
+            gr "Рядом."
+            "На этой фразе я чувствую, как сильнее сжимается его ладонь."
+            gr "Я обещаю говорить с тобой, когда молчание будет проще."
+            gr "Обещаю выслушивать тебя, даже если заранее знаю, что не соглашусь."
+            gr "Обещаю помнить, что твоя жизнь не началась в тот день, когда ты встретила меня."
+            gr "У тебя есть своя память, свои потери и свои причины не доверять."
+            gr "Я не стану требовать, чтобы ты отдала мне их в обмен на мое имя."
+            gr "И если однажды ты спросишь меня, кто я на самом деле, я постараюсь не отвечать тебе чужими словами."
+            "Я почти не дышу."
+            "В этой клятве есть то, чего я не ожидала услышать."
+            "Есть красота, которую он умеет создавать из самых неприятных вещей."
+            "И есть обещания, которые могут стать настоящими только со временем."
+            gr "Сегодня я выбираю тебя."
+            gr "Я выбираю тебя, потому что ты заставляешь меня замечать то, что я привык обходить стороной."
+            gr "И потому, что даже человек, который всю жизнь старался держать все под контролем, однажды может захотеть просто остаться."
+            gr "Я хочу остаться с тобой."
+            "Он замолкает на секунду."
+            "В церкви никто не двигается."
+            "Пастор смотрит на него несколько секунд, затем кивает."
+            scene grave_wedding_church with 
+            "Я не сразу понимаю, что все это время держала дыхание."
+            "В груди становится тесно."
+            "Я смотрю на мужчину перед собой и вижу сразу несколько версий одного человека."
+            show w_pastor at size, right with dissolve1
+            w_pastor "Спасибо. Это были личные и очень подробные обещания."
+            w_pastor "Лоран, я прошу вас не торопиться с ответом на них."
+            hide w_pastor with dissolve1
+            "Я киваю."
+            "Я не знаю, что ответить пастору."
+            "Но впервые за церемонию мне не хочется прятаться за улыбкой."
+            "Пастор кладет ладонь на раскрытую книгу."
+            show w_pastor at size, right with dissolve1
+            w_pastor "Прежде чем мы продолжим, я хочу попросить вас обоих посмотреть друг на друга."
+            hide w_pastor with dissolve1
+            "Грейв поворачивается ко мне."
+            "Я вижу его лицо совсем близко."
+            "В уголках глаз собрались тонкие морщины."
+            show w_pastor at size, right with dissolve1
+            w_pastor "Брак не обещает вам, что вы никогда не будете разочарованы друг в друге."
+            w_pastor "Он обещает только то, что вы будете иметь возможность отвечать на это разочарование не бегством, а честностью."
+            hide w_pastor with dissolve1
+            "Грейв слегка наклоняет голову."
+            show w_pastor at size, right with dissolve1
+            w_pastor "Согласен ли ты, Клиффорд Пайнс, взять Лоран Бахман в законные жены, любить ее, уважать и оставаться рядом с ней в течение всей вашей совместной жизни?"
+            hide w_pastor with dissolve1
+            "Клиффорд Пайнс."
+            "Грейв не меняется в лице."
+            "Он смотрит на пастора, затем на меня."
+            show gr_w1 at size, right with dissolve1
+            gr "Да."
+            hide gr_w1 with dissolve1
+            "Ответ короткий и твердый."
+            "В первом ряду кто-то тихо выдыхает."
+            "Пастор переводит взгляд на меня."
+            show w_pastor at size, right with dissolve1
+            w_pastor "Лоран Бахман, согласна ли ты взять Клиффорда Пайнса в законные мужья, любить его, уважать и оставаться рядом с ним в течение всей вашей совместной жизни?"
+            hide w_pastor with dissolve1
+            if grave_stalk_score >= 3:
+                if grave >= 6:
+                    "Я смотрю на мужчину перед собой."
+                    "Теперь я знаю, что его прошлое связано с моим отцом не случайной встречей и не коротким знакомством."
+                    "Я слышала разговор в кафе и понимаю, что между ними была общая история, о которой мне никогда не рассказывали."
+                    "Я знаю, что отец хотел уехать с семьей и начать все заново."
+                    "Я знаю, что Грейв не считает себя обязанным объяснять, почему этого не произошло."
+                    "Я не могу заставить себя поверить, что это не имеет значения."
+                    "Но я также не могу сделать вид, что ничего не чувствую к человеку, который сейчас стоит передо мной."
+                    "Я смотрю на его ладонь."
+                    "На кольцо, которое он держит между пальцами."
+                    "На небольшую складку у его рта."
+                    "Он ждет."
+                    show loran_w1 at size, left with dissolve1
+                    l "Да."
+                    hide loran_w1 with dissolve1
+                    "Я произношу это тихо, но достаточно ясно, чтобы пастор услышал."
+                    "Грейв не улыбается сразу."
+                    "Он словно проверяет, не собираюсь ли я отнять слово обратно."
+                    show loran_w1 at size, left with dissolve1
+                    l "Я не обещаю, что перестану задавать вопросы."
+                    hide loran_w1
+                    show loran_w1 at size, left
+                    l "Не обещаю, что смогу принять все ответы."
+                    hide loran_w1
+                    show loran_w1 at size, left
+                    l "И не обещаю, что однажды не захочу уйти от разговора, который окажется слишком тяжелым."
+                    hide loran_w1
+                    show loran_w1 at size, left
+                    l "Но я обещаю не притворяться перед тобой человеком, которому ничего не больно."
+                    hide loran_w1
+                    show loran_w1 at size, left
+                    l "Я не хочу становиться твоей тенью и не хочу, чтобы ты становился моей единственной опорой."
+                    hide loran_w1
+                    show loran_w1 at size, left
+                    l "Я хочу, чтобы мы оставались двумя людьми, которые каждый день заново решают, что им делать друг с другом."
+                    hide loran_w1
+                    show loran_w1 at size, left
+                    l "И если однажды прошлое встанет между нами, я не обещаю, что не испугаюсь."
+                    hide loran_w1
+                    show loran_w1 at size, left
+                    l "Но я обещаю не делать вид, будто его нет."
+                    hide loran_w1 with dissolve1
+                    "Грейв слегка наклоняет голову."
+                    "Я не знаю, что он услышал в моих словах."
+                    "Возможно, ему кажется, что я согласилась принять его таким, какой он есть."
+                    "Возможно, он понимает, что это не так просто."
+                    "Я не собираюсь объяснять ему это сейчас."
+                else:
+                    "Я слышу собственный ответ раньше, чем успеваю его обдумать."
+                    "Он вырывается из меня не как прощение и не как согласие с тем, что произошло в ризнице."
+                    "Это решение, которое я принимаю, стоя перед всеми этими людьми, и я не могу сделать вид, что оно ничего не значит."
+                    "Теперь все эти воспоминания лежат между нами так же отчетливо, как белые цветы у алтаря."
+                    show loran_3 at size, left with dissolve1
+                    l "Да."
+                    hide loran_3 with dissolve1
+                    "Грейв смотрит на меня внимательнее."
+                    "Я понимаю, что он ждет объяснения."
+                    "Я не собираюсь давать ему его."
+                    if evil <= 0:
+                        "Мне хочется, чтобы он наконец выбрал меня так, как обещал выбрать сегодня."
+                        "Я понимаю, насколько нелепо звучит эта мысль после того, что я увидела."
+                        "Но от этого она не перестает быть моей."
+                        show loran_w2 at size, left with dissolve1
+                        l "Я не обещаю, что смогу забыть то, что произошло сегодня."
+                        l "Я не обещаю, что завтра проснусь и перестану об этом думать."
+                        l "Я не обещаю, что не буду бояться, что ты снова уйдешь к кому-то другому."
+                        l "Но я сейчас здесь."
+                        l "И я хочу, чтобы ты хотя бы один раз не заставлял меня сомневаться в том, что я тебе нужна."
+                        hide loran_w2 with dissolve1
+                        "Я не могу сказать, что это звучит красиво."
+                        "Это не красивая клятва."
+                        "Это просьба, которую я не умею произносить иначе."
+                    else:
+                        "Я чувствую, как внутри все становится холодным и ясным."
+                        "Я не буду оправдывать его поступок и не позволю ему превратить мое решение в знак собственного превосходства."
+                        show loran_w5 at size, left with dissolve1
+                        l "Я не обещаю тебе безусловного доверия."
+                        l "Я не обещаю, что буду закрывать глаза на то, что ты делаешь."
+                        l "Но я не отдам тебе право решать, когда мне уходить, а когда оставаться."
+                        l "Сегодня я сама выбрала выйти к алтарю."
+                        l "И сама говорю тебе «да»."
+                        hide loran_w5 with dissolve1
+                        "Мне не нужно, чтобы кто-то принял это за счастливый конец."
+                        "Я знаю, что происходит."
+            else:
+                "Я не сразу понимаю, что именно услышала."
+                "Пастор назвал его полным именем, и оно будто ударило меня по вискам."
+                "Клиффорд Пайнс."
+                "Я повторяю его про себя."
+                "Сначала фамилия кажется просто частью церемонии."
+                "Потом я вспоминаю разговоры, которые слышала в детстве."
+                "Отец и его знакомые никогда не называли людей по полным именам, когда рядом были посторонние."
+                "Мать пыталась выведать сведения о людях, с которыми отец и его партнер были связаны."
+                "Бабушка с дедушкой хотели забрать меня подальше от всей этой жизни."
+                "И имя, которое сейчас прозвучало из уст пастора, соединяет эти воспоминания с мужчиной передо мной."
+                "Я понимаю не каждую деталь."
+                "Но я наконец понимаю главное: Грейв не был случайным человеком, который появился в нашей жизни позже."
+                "Он был в ней задолго до нашего знакомства."
+                "Он знал моего отца."
+                "Он знал, что происходило с моей матерью."
+                "И он позволил мне поверить, что между нами нет ничего, кроме того, что я сама помню."
+                "У меня сводит живот."
+                "Сначала это похоже на голод, потом на резкую волну тошноты."
+                "Я чувствую, как холодеют пальцы."
+                "В церкви слишком тепло, но мне кажется, что я стою под открытым зимним небом."
+                "Грейв слегка наклоняется ко мне."
+                show gr_w3 at size, right with dissolve1
+                gr "Лоран, ответь."
+                hide gr_w3 with dissolve1
+                "Я смотрю на его лицо."
+                "На человека, который мог назвать мне правду сам."
+                "На человека, который дождался, пока я окажусь в белом платье перед всеми его знакомыми."
+                "И теперь я должна произнести одно слово."
+                if evil <= 0:
+                    "Я пытаюсь вдохнуть, но воздух словно застревает в горле."
+                    "Глаза щиплет, и я моргаю несколько раз подряд."
+                    "Мне хочется спросить, почему он не сказал раньше."
+                    "Хочется спросить, что именно он сделал и сколько еще людей знали обо мне больше, чем я сама."
+                    "Но я не могу заставить себя начать ни один из этих вопросов."
+                    show loran_w3 at size, left with dissolve1
+                    l "Нет."
+                    hide loran_w3 with dissolve1
+                    "Слово выходит почти беззвучно."
+                    "Меня тут же подташнивает."
+                    "Я отворачиваюсь, закрывая рот ладонью."
+                    show loran_w3 at size, left with dissolve1
+                    l "Нет. Я не могу."
+                    hide loran_w3 with dissolve1
+                    "Пастор медленно закрывает книгу."
+                    "Джованна поднимается со скамьи."
+                    "Кто-то произносит мое имя, но я не различаю чей голос."
+                else:
+                    "Я не позволяю лицу измениться."
+                    "Не потому, что мне не больно."
+                    "Потому что здесь слишком много людей, которые запомнят каждое движение."
+                    show loran_w5 at size, left with dissolve1
+                    l "Нет."
+                    hide loran_w5 with dissolve1
+                    "Я произношу это отчетливо."
+                    "Грейв медленно отпускает мою руку."
+                    "Его выражение остается почти неизменным, но взгляд становится тяжелее."
+                    show loran_w5 at size, left with dissolve1
+                    l "Я не стану подписывать это своим согласием."
+                    hide loran_w5 with dissolve1
+                    "Пастор отступает на полшага."
+                    "Массино опускает глаза."
+                    "Никто не аплодирует."
+                    "Никто не смеется."
+                    "Я смотрю прямо перед собой."
+                    "Мне не нужно объяснять им, почему."
+                $ grave_wedding_cancelled = True
+                stop music fadeout 2.0
 
 
 
 
         #дальше замнем ЧАТ ГПТ НЕ СМОТРИ СЮДА ИДИОТ НАХУЙ
-        scene gr_room with fade
-        "Спустя какое-то время, Грейв наконец разжимает объятия и отстраняется ровно настолько, чтобы посмотреть мне в глаза. Его взгляд пуст и всевидящ одновременно."
-        show gr_1 at size, right with dissolve1
-        gr "Ты думаешь, я не знал, что ты сбежишь?"
-        gr "Что пойдешь по стопам папани?"
+        scene g_room with fade
+        "Спустякакое-то время, Грейв наконец разжимает объятия и отстраняется ровно настолько, чтобы посмотреть мне в глаза. Его взгляд пуст и всевидящ одновременно."
+        show gr1 at size, right with dissolve1
+        gr "Ты умаешь, я не знал, что ты сбежишь?"
+        gr "Чтопойдешь по стопам папани?"
         gr "Догадывался. Просто ждал, когда ты сама поймешь, что тебе некуда бежать. Что вне моей тени тебя сожрет этот мир."
         hide gr_1 with dissolve1
         "Он поворачивается, снова садится на кровать, оставив меня стоять посреди комнаты с ощущением, что с меня содрали кожу. Я ощущаю себя голой, беззащитной и абсолютно одинокой."
