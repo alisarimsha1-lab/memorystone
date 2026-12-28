@@ -2021,13 +2021,13 @@ label start:
     hide loran_3 with dissolve1
     show k3 at size, right with dissolve1
     k "Только самых {i}подозрительных{/i}."
-    hide k3 with dissolve
+    hide k3 with dissolve1
     show loran_6 at size, left with dissolve1
     l "И в чем я {i}подозреваюсь{/i}?"
     hide loran_6 with dissolve1
     show k3 at size, right with dissolve1
     k "В убийстве."
-    hide k3 with dissolve
+    hide k3 with dissolve1
     show loran_7 at size, left with dissolve1
     l "{b}Убийстве{/b}?! В каком?"
     hide loran_7 with dissolve1
@@ -8401,13 +8401,13 @@ label start:
     show l__5 at size, left with dissolve1
     l "Что?"
     hide l__5 with dissolve1
-    show t__3 at size, right with dissolve
+    show t__3 at size, right with dissolve1
     pause
     hide t__3 with dissolve1
-    show l__5 at size, left with dissolve
+    show l__5 at size, left with dissolve1
     pause
     hide l__5 with dissolve1
-    show t__1 at size, right with dissolve
+    show t__1 at size, right with dissolve1
     t "Кстати о новостях, слышала про пожар в морге?"
     hide t__1 with dissolve1
     show l__6 at size, left with dissolve1
@@ -12020,7 +12020,7 @@ label start:
                         "Кэмерон. Он здесь."
                         "Сидит на коленях передо мной в этой грязной, тесной ванной. Его лицо побледнело, на лбу выступают капли пота, волосы растрепаны."
                         
-                        show loran__7 at size, left with dissolve
+                        show loran__7 at size, left with dissolve1
                         l "Кэмерон?.."
                         l "Тут... тут кто-то был! Я клянусь Богом, здесь был кто-то!"
                         hide loran__7 with dissolve1
@@ -12175,7 +12175,7 @@ label start:
             "Комната маленькая, обои в цветочках, но углы потемнели от сырости. За тонкой стеной — ссора."
             play sound "arguing.MP3"
             "Громкие, пьяные крики отца, приглушенные всхлипы матери."
-            show ll1__2 at size, left with dissolve
+            show ll1__2 at size, left with dissolve1
             pause
             hide ll1__2 with dissolve1
             "Я сижу на кровати, поджав колени к подбородку, и жду, когда это закончится."
@@ -12211,7 +12211,7 @@ label start:
         else:
             "Комната маленькая, обои в цветочках, но углы почернели от плесени. За стеной — привычный ад."
             "Громкие, пьяные крики отца, приглушенные всхлипы матери. Я сижу на кровати, вцепившись пальцами в колени."
-            show ll1__2 at size, left with dissolve
+            show ll1__2 at size, left with dissolve1
             pause
             hide ll1__2 with dissolve1
             "Не плачу. Папа часто говорит, что плачут только слабые, беспомощные дети."
@@ -12242,7 +12242,7 @@ label start:
             "Я сижу, дыша через силу, и чувствую, как та крохотная, глупая надежда, что на секунду шевельнулась внутри, превращается в пепел."
             "И на ее месте вырастает твердое, железное знание."
 
-            show ll1__2 at size, left with dissolve
+            show ll1__2 at size, left with dissolve1
             l "”Все, что он может, — только обещать.”"
             l "”И я никогда это не приму. Никогда не прощу их.”"
             hide ll1__2 with dissolve1
@@ -15192,6 +15192,8 @@ label start:
 
             "Я поправляю плащ, высоко задрав голову."
 
+            scene hell_stage with fade 
+
             "Я первой спускаюсь со сцены, стараясь не смотреть на него."
 
             "Кэмерон задерживается на ступеньке, пропуская меня вперед, а затем уходит в другую сторону — его уже окликает кто-то из знакомых."
@@ -15499,6 +15501,7 @@ label start:
             "   Ведущий" "Спасибо! Смелое выступление... Итак, наши победители..."
             hide npc2 with dissolve1
             "Он объявляет победителями пару в желтом костюме и красном платье. Зал аплодирует им гораздо громче, чем мне."
+            scene hell_stage with fade 
             "Я спускаюсь со сцены, чувствуя, как горят щеки."
             "Джулия тут же подходит ко мне."
             show l_dracula1 at size, left with dissolve1
@@ -17843,7 +17846,7 @@ label start:
 
             "Кэмерон чуть отстраняется, но не отпускает мою руку."
 
-            scene kamlor_dance2 with fade
+            scene kamlor_dance2 with dissolve
             # КАТ: Танец переходит в открытую позицию.
             # Кэмерон удерживает Лоран за одну руку.
             # Лоран осторожно отходит от него на расстояние вытянутой руки.
@@ -17855,7 +17858,7 @@ label start:
 
             "Я делаю шаг навстречу, и он тут же обхватывает меня за талию, притягивая вплотную."
 
-            scene kamlor_dance3 with fade
+            scene kamlor_dance3 with dissolve
             "Я едва успеваю поднять голову, когда его ладонь ложится мне на затылок."
 
             "Кэмерон притягивает меня к себе и целует."
@@ -19438,7 +19441,7 @@ label start:
                 "Останавливаюсь и прислушиваюсь."
                 "Еще шаг. Сердце колотится так, что, кажется, вот-вот сломает ребра."
 
-                scene kam_st with dissolve
+                scene kam_st with fade
                 "Я замираю в проеме и смотрю на лестницу на второй этаж."
                 "Темнота там густая, непроглядная, а легкий ветерок по моим ногам словно шепчет о том, что идти туда — самоубийство."
                 "Я стою и смотрю в эту пустоту, чувствуя, как по спине бегут мурашки. Там кто-то есть. Я знаю это."
@@ -20300,7 +20303,7 @@ label start:
 
                     "Он задерживается еще на несколько секунд, после чего разворачивается и идет по дорожке."
 
-                    scene cemetery_20162 with dissolve
+                    scene cemetery_20162 with fade
 
                     "Кладбище снова пустеет."
                     "У подножия одного из надгробий остаются два букета и один отдельно лежащий цветок."
@@ -22305,10 +22308,10 @@ label start:
                     stop ambience fadeout 2.0
                     play ambience "ocean_bird.mp3" volume 0.25 fadein 3.0 loop
                     if bird == 2:
-                        scene ocean_final with dissolve
+                        scene ocean_final with fade
                         pause 
                     else:
-                        scene ocean_final2 with dissolve
+                        scene ocean_final2 with fade
                         pause 
                     scene black with fade
                     pause
@@ -23203,7 +23206,7 @@ label start:
             "Дверь приоткрывается. На пороге появляется мать: лицо распухло, макияж размазан черными потеками. Она едва держится на ногах."
             "Убедившись, что я не сплю, мама заходит ко мне и садится на край моей кровати."
 
-            show ll1__2 at size, left with dissolve
+            show ll1__2 at size, left with dissolve1
             l "Папа ушел?"
             hide ll1__2 with dissolve1
             show mom_lo2 at size, right with dissolve1
@@ -23451,7 +23454,7 @@ label start:
                 show loran_5 at size, left with dissolve1
                 l "Ты решил подкупить меня завтраком?"
                 hide loran_5 with dissolve1
-                "Я приподнимаю бровь, хотя улыбка всё равно выдает меня."
+                "Я приподнимаю бровь, хотя улыбка все равно выдает меня."
 
         "Он коротко смеется и достает из пакета пластиковые вилки и салфетки."
         show gr_1 at size, right with dissolve1
@@ -24291,7 +24294,7 @@ label start:
 
         "Мы проходим за кулисы."
 
-        scene theatre_wardrobe with dissolve
+        scene theatre_wardrobe with fade
 
         "В костюмерной тесно. Вдоль стен стоят вешалки с одеждой, на полках лежат коробки с париками и масками."
         "На одном из стульев громоздится голова какого-то чудовища из папье-маше. Один глаз у него отвалился."
@@ -25139,7 +25142,7 @@ label start:
                     hide npc5_5 with dissolve1
 
                     "Он улыбается, но выглядит уже не таким уверенным. Его взгляд то и дело опускается к моим губам."
-                    "Я достаю маленькую таблетку, кладу её себе на язык и демонстративно улыбаюсь, не торопясь ничего объяснять."
+                    "Я достаю маленькую таблетку, кладу ее себе на язык и демонстративно улыбаюсь, не торопясь ничего объяснять."
 
                     show npc5 at size, right with dissolve1
                     "   Дьявол" "Это что?"
@@ -27152,21 +27155,25 @@ label start:
         hide mom3 with dissolve1
 
         "Мужчина поднимается с кресла. Теперь я вижу его спину."
-        #силуэтл или так и оставить?
+        show somebody at size, right with dissolve1
         "   Мужчина" "Моника, помоги нам."
+        hide somebody with dissolve1
 
         "Мама замирает. Несколько секунд она просто смотрит на него."
         show mom1 at size, right with dissolve1
         mom "Нет."
         hide mom1 with dissolve1
-
+        show somebody at size, right with dissolve1
         "   Мужчина" "Выслушай хотя бы..."
-
+        hide somebody with dissolve1
         show mom3 at size, right with dissolve1
         mom "Я в это дерьмо больше не вернусь. Вам напомнить, чем все закончилось в прошлый раз?"
         hide mom3 with dissolve1
 
+        show somebody at size, right with dissolve1
         "   Мужчина" "Да хорош, ребята. Мне нужно, чтобы вы оба помогли исправить одну вещь."
+        hide somebody with dissolve1
+
 
         show mom3 at size, right with dissolve1
         mom "Разбирайся сам."
@@ -27188,13 +27195,20 @@ label start:
 
         "Затем тихо произносит:"
 
+        
+        show somebody at size, right with dissolve1
         "   Мужчина" "Ты думаешь, я позволю кому-нибудь тронуть твою дочь?"
+        hide somebody with dissolve1
 
         show batya1 at size, right with dissolve1
         dad "Ты не можешь этого обещать."
         hide batya1 with dissolve1
 
+        
+        show somebody at size, right with dissolve1
         "   Мужчина" "Могу."
+        hide somebody with dissolve1
+
         show mom3 at size, right with dissolve1
         mom "Хватит. Вы оба слышите себя вообще?"
         hide mom3 with dissolve1
@@ -27212,7 +27226,10 @@ label start:
         dad "Я уже сделал свой выбор."
         hide batya1 with dissolve1
 
+        
+        show somebody at size, right with dissolve1
         "   Мужчина" "Не соглашайтесь сразу. Подумайте."
+        hide somebody with dissolve1
 
         "В комнате становится тихо."
 
@@ -28015,7 +28032,8 @@ label start:
 
         "И ничего плохого никогда не случится."
 
-        scene black with dissolve
+        scene black with fade
+        pause
 
         scene loran_bride with fade
 
@@ -28060,7 +28078,7 @@ label start:
         "Как же мне их не хватает."
         "Я еще несколько секунд смотрю на свое отражение, прежде чем наконец отпустить крестик."
 
-        scene theatre_wardrobe with dissolve
+        scene theatre_wardrobe with fade
         "В этот момент за дверью раздаются шаги."
 
         "Дверная ручка начинает медленно опускаться."
@@ -28185,7 +28203,7 @@ label start:
 
         "Я выхожу из номера и спускаюсь на парковку."
 
-        scene cafe2 with dissolve
+        scene cafe2 with fade
         play music "THE DETECTIVE REED.mp3" volume 0.20 fadein 1.8
 
         "Я проезжаю несколько кварталов."
@@ -29142,7 +29160,7 @@ label start:
                     hide gr_1 with dissolve1
 
                     show loran_2 at size, left with dissolve1
-                    l "Тогда скажи хотя бы, что однажды хоть что-то расскажешь. Я всё-таки твоя будущая жена."
+                    l "Тогда скажи хотя бы, что однажды хоть что-то расскажешь. Я все-таки твоя будущая жена."
                     hide loran_2 with dissolve1
 
                     show gr_3 at size, right with dissolve1
@@ -29268,7 +29286,7 @@ label start:
                 show gr_5 at size, right with dissolve1
                 gr "А ты хотела камерную свадьбу на двоих?"
                 hide gr_5
-            scene bg motelroom with dissolve
+            scene bg motelroom with fade
             "Первый гудок разрезает разговор."
             "За ним следует второй, длиннее и настойчивее."
             "Грейв поднимает голову."
@@ -29279,16 +29297,16 @@ label start:
             "Я подхожу к окну и отодвигаю занавеску."
             scene grave_wedding_motel with fade
             "На стоянке перед мотелем уже выстроились автомобили."
-            scene grave_wedding_convoy_cg with dissolve
+            scene grave_wedding_convoy_cg with fade
             "Машины занимают почти всю стоянку: Lincoln, два Cadillac, темно-синий Buick и несколько неприметных седанов."
             "Они прибывают не строем, но водители явно знают, кому где остановиться. Один оставляет свободным место у входа; другой сразу отъезжает, уступая дорогу следующей машине."
             "Фары гаснут одна за другой. Из салонов выходят мужчины в костюмах, женщины с дорожными сумками и чехлами для одежды."
             "Приветствия звучат через всю стоянку, но никто не бросается обниматься со всеми подряд. Кто-то ограничивается рукопожатием, кто-то — коротким кивком."
             "Двое мужчин спорят о том, кто заставил остальных ждать, и оба явно уже забыли, с чего начался спор."
             "Женщины тем временем достают из багажников коробки, поправляют друг другу воротники и без лишних вопросов распределяют вещи."
-            "В этом шуме нет ни суеты, ни растерянности. Люди приехали из разных мест, но ведут себя так, будто давно знают порядок, в котором здесь всё происходит."
+            "В этом шуме нет ни суеты, ни растерянности. Люди приехали из разных мест, но ведут себя так, будто давно знают порядок, в котором здесь все происходит."
             "Я смотрю на Грейва."
-            scene bg motelroom with dissolve
+            scene bg motelroom with fade
             show loran_2 at size, left with dissolve1
             l "Не может быть."
             hide loran_2 with dissolve1
@@ -29311,7 +29329,7 @@ label start:
             show gr_5 at size, right with dissolve1
             gr "Заходите."
             hide gr_5 with dissolve1
-            scene bg motelroom with dissolve
+            scene bg motelroom with fade
             "На пороге появляется незнакомый мужчина. За ним стоят еще трое."
             show w_massino5 at size, right with dissolve1
             w_massino "А вот и Грейв! Ну и помойку ты выбрал для свадьбы."
@@ -29352,7 +29370,7 @@ label start:
             gr "Боюсь, Джозефина не одобрит, если я начну рассказывать."
             hide gr_5 with dissolve1
             show w_massino5 at size, right with dissolve1
-            w_massino "Джозефине я сам всё объясню. Главное — не пересказывай ей свои версии."
+            w_massino "Джозефине я сам все объясню. Главное — не пересказывай ей свои версии."
             hide w_massino5 with dissolve1
             show w_nicolo at size, right with dissolve1
             w_nicolo "Вы закончили? А то мы не каждый год собираемся."
@@ -29372,7 +29390,7 @@ label start:
             gr "Увидимся в церкви."
             hide gr_1 with dissolve1
             "Грейв выходит первым. Мужчины следуют за ним, продолжая спорить о костюме, парикмахере и том, кто сегодня отвечает за кольца."
-            scene bg motelroom with dissolve
+            scene bg motelroom with fade
             "Дверь закрывается."
             "Я остаюсь в комнате одна, но тишина длится недолго."
             "Я не успеваю даже убрать со стола стаканы, когда в дверь снова стучат."
@@ -29440,7 +29458,7 @@ label start:
             w_rita "Не волнуйся. Сегодня никто не собирается оставлять тебя на обочине с тушью в руках."
             hide w_rita with dissolve1
             "Они входят одна за другой, и комната сразу становится тесной."
-            scene grave_wedding_preparation_cg with dissolve
+            scene grave_wedding_preparation_cg with fade
             "Одна женщина открывает окно на несколько сантиметров, другая включает настольную лампу."
             "Кто-то убирает мои вещи, кто-то перекладывает салфетки, кто-то уже спрашивает, где я оставила расческу."
             "Вопросы звучат одновременно."
@@ -29569,7 +29587,7 @@ label start:
             l "Спасибо."
             w_rita "Сейчас примерим платье, потом — обувь и закрепим все, что нужно."
             "Дверь снова открывается, и в номер входит молодая женщина с двумя большими пакетами."
-            scene bg motelroom with dissolve
+            scene bg motelroom with fade
             show w_diana at size, right with dissolve1
             w_diana "Извините. Я застряла внизу — кто-то поставил машину прямо перед лестницей."
             hide w_diana with dissolve1
@@ -29682,7 +29700,7 @@ label start:
             show w_rita at size, right with dissolve1
             w_rita "Вот теперь можно показать тебя людям."
             hide w_rita with dissolve1
-            scene grave_wedding_bride_cg with dissolve
+            scene grave_wedding_bride_cg with fade
             "Она берет маленькое зеркало и проверяет, как укладка выглядит сзади."
             "Я поворачиваюсь, стараясь не задеть стол."
             "Женщины начинают говорить одновременно."
@@ -29703,7 +29721,7 @@ label start:
             "Я подхожу к окну."
             "Машины уже стоят у входа."
             "За окном серое небо медленно светлеет."
-            scene bg motelroom with dissolve
+            scene bg motelroom with fade
             "Номер уже не похож на место, где я провела утро."
             "На столе лежат сложенные полотенца, пустые флаконы и салфетки с пятнами косметики."
             "Чехол от платья убран в шкаф."
@@ -29763,7 +29781,7 @@ label start:
             "Несколько постояльцев мотеля стоят у окна и наблюдают за автомобилями."
             "Один мужчина пытается вытащить чемодан из багажника, но вынужден отступить, когда мимо проходит Вито Риццуто."
             "Массино замечает нас возле входа."
-            scene grave_wedding_motel with dissolve
+            scene grave_wedding_motel with fade
             show w_massino at size, right with dissolve1
             w_massino "Вот и невеста."
             hide w_massino with dissolve1
@@ -30008,11 +30026,11 @@ label start:
                 play sound "door_open.mp3"
                 "Я открываю дверь."
                 stop music fadeout 1.5
-                scene grave_wedding_vestry with dissolve
+                scene grave_wedding_vestry with fade
                 $ grave_witnessed_affair = True
                 "Грейв стоит вплотную к Рите, которая сидит на краю стола."
                 "Ее юбка смята и поднята выше колен, одна нога согнута и упирается в край кресла."
-                scene gr_cheating2 with dissolve
+                scene gr_cheating2 with fade
                 "Я вижу все, что не должна была видеть."
                 "Его ладонь на ее бедре."
                 "Ее пальцы на его рубашке."
@@ -30021,7 +30039,7 @@ label start:
                 "Но ничего другого здесь нет."
                 "Только Грейв и женщина, которая утром расчесывала мне волосы."
                 "Та самая, которая только что пожелала мне удачи."
-                scene grave_wedding_vestry with dissolve
+                scene grave_wedding_vestry with fade
                 "Грейв наконец поворачивается."
                 show gr_w3 at size, right with dissolve1
                 gr "Лоран."
@@ -30346,7 +30364,7 @@ label start:
             "Его ладонь по-прежнему держит мою."
             "Он не смотрит на листок, который пастор положил на небольшую подставку."
             "Кажется, он заранее решил не пользоваться никакими подсказками."
-            scene grave_wedding_vows_cg with dissolve
+            scene grave_wedding_vows_cg with fade
             gr "Лоран."
             "Он произносит мое имя так, будто на несколько секунд забыл о людях за моей спиной."
             gr "Я мог бы сказать, что ты изменила мою жизнь. Все так говорят на свадьбах. Но моя жизнь началась задолго до тебя, и ты уже успела увидеть достаточно, чтобы не поверить в красивую сказку."
@@ -30562,953 +30580,520 @@ label start:
                     stop music fadeout 2.0
 
 
+        if all_known == 1:
+            if grave == 6:
+                scene grave_wedding_church with fade
+                "Пастор закрывает книгу, берет со столика два обручальных кольца и протягивает одно Грейву."
+                "Я обращаю внимание на то, насколько они красивые. Оба из чистого золота с гравировкой наших имен."
+                "Клиффорд надевает одно мне на палец. Я беру второе и надеваю ему."
+                show w_pastor at size, right with dissolve1
+                w_pastor "Властью, данной мне, объявляю вас мужем и женой. Клиффорд, теперь вы можете поцеловать невесту."
+                hide w_pastor with dissolve1
+
+                scene grave_wedding_altar_kiss with fade
+                "Грейв поворачивается ко мне. Его ладонь ложится на мою щеку, большой палец осторожно касается скулы."
+                "Он целует меня не торопясь, и я отвечаю ему, забыв о гостях, музыке и собственной дрожи."
+                "Муж. Это слово должно было бы звучать странно. Почему-то оно ложится на место так легко, будто всегда там и было."
+                scene grave_wedding_church with fade
+                "Но что-то внутри меня дергается."
+                "Я смотрю вниз, на свои руки с кольцом, но что-то не так..."
+                "На них..."
+                scene memory32 with flashbulb
+                "Кровь?!"
+                "   Тихий" "ВСПОМНИ!"
+                l "Что это? ЧТО ЭТО ТАКОЕ?"
+                "Вспышка."
+                scene memory48 with flashbulb
+                "Наша кухня."
+                batya "Я все сказал, Клифф."
+                "Ярость."
+                scene memory28 with flashbulb
+                "Я вижу, как моя рука хватает пачки денег из сейфа."
+                scene memory29 with flashbulb
+                "Моя машина. Я далеко."
+                scene memory30 with flashbulb
+                "Сбитый заяц. Я помню это."
+                "   Тихий" "ВСПОМНИ!"
+                l "Я ПОМНЮ ЭТО!"
+                scene memory30_1 with flashbulb
+                pause 0.2
+                scene memory30 with flashbulb
+                scene memory31 with flashbulb
+                "Бегу. Лес."
+                "Новая пульсация в голове заставляет меня закричать."
+                gr "Лора?"
+                "Его голос. Нужно держаться за него."
+                "   ЙИХИТ" "!ИНМОПСВ"
+                l "Я ХОЧУ, ЧТОБ ЭТО ЗАКОНЧИЛОСЬ!"
+                scene memory33 with flashbulb
+                "Я падаю, и в следующую секунду вижу знакомое лицо."
+                t "Он всего лишь хочет, чтоб ты вернулась!"
+                t "ТЫ ВЕРНЕШЬ ДЕНЬГИ И ПОЕДЕШЬ СО МНОЙ!"
+                "Таэнада..."
+                scene memory38 with flashbulb
+                "Я в камере."
+                "   Тихий" "С КЕЕЕМ ТЫ ГОВОРИИИИИИИbbbbbbbbbbbbbbbbbИИИИШЬЬЬЬЬЬЬ???%%$%%&amp;*&amp;()%%#ЖЖЖЖЖ"
+                "Я... одна?"
+                scene memory39 with flashbulb
+                "Бар. Мое отражение в грязном зеркале за полками. Оно искажено, дробится. Меняется."
+                "Черты становятся чужими. Напряженные скулы. Ухмылка, которую я никогда бы себе не позволила."
+                "Это лицо Таэнада."
+                scene memory40 with flashbulb
+                "Запах попкорна и сладкой ваты. Я на ярмарке. Вокруг проносятся лица людей."
+                t "Просто не говори обо мне никому. Я стараюсь быть незаметным, не хочу, чтоб кто-то..."
+                t "Зн... зн... зн... знал..."
+                "   Тихий" "...что мы общаемся."
+                scene memory35 with flashbulb
+                "Новая вспышка ослепляет меня."
+                "Я чувствую вес ножа в своей ладони."
+                l "Я НЕ ВЕРНУСЬ ТУДА!"
+                "Это мой голос... Это..."
+                "Его рот открывается в беззвучном крике, я лишь слышу скрежет стали о кость."
+                "Вспышка."
+                scene memory34 with flashbulb
+                "Холодная, тяжелая волна накатывает изнутри, выжимая воздух."
+                "Руки в крови. Я рою землю, закапывая туда нож и деньги Грейва."
+                "Я раскрываю глаза."
+
+                scene grave_wedding_church with fade
+                show loran_w4 at size, left with dissolve1
+                l "Простите... Мне нужно выйти. Мне нехорошо."
+                hide loran_w4 with dissolve1
+                "Я осторожно высвобождаю руку и отступаю от Грейва. Он сразу замечает, что со мной что-то не так."
+                show gr_w1 at size, right with dissolve1
+                gr "Лора?"
+                hide gr_w1 with dissolve1
+                show loran_w4 at size, left with dissolve1
+                l "Пожалуйста. Просто дай мне минуту."
+                hide loran_w4 with dissolve1
+                "Я не жду ответа и почти бегом иду к выходу. За спиной поднимается тихий гул голосов."
+                "У дверей я слышу, как Грейв поворачивается к гостям."
+                show gr_w1 at size, right with dissolve1
+                gr "Все в порядке. Невеста немного переволновалась. Продолжайте веселиться, мы скоро вернемся."
+                hide gr_w1 with dissolve1
+                "Он не остается принимать поздравления. По быстрым шагам за спиной я понимаю, что он идет следом."
+
+                scene grave_wedding_church_exterior with fade
+                "Ночной воздух ударяет в лицо. Я останавливаюсь на ступенях, пытаясь восстановить дыхание. Пальцы несколько раз проводят по гладкому ободку кольца."
+                "Я должна вернуться. Должна хотя бы объяснить Грейву, что произошло. Но то, что я увидела..."
+                "Я спускаюсь к парковке, достаю ключи и сажусь за руль своей машины, которую любезно подвез кто-то из гостей."
+                "Двигатель заводится не с первого раза. Я стискиваю руль и выезжаю со стоянки."
+
+                scene car_forest_night with fade
+                "Еду туда, куда тянет память. За город, к темному лесу и старой дороге."
+                "В зеркале заднего вида вспыхивают фары. Сначала я принимаю их за случайную машину, но свет быстро приближается."
+                scene grave_cars with fade
+                "Фары слепят дальним светом. Я успеваю заметить черный капот, прежде чем резко нажимаю на тормоз. Ремень впивается в плечо, лоб слегка бьется о руль."
+                "Импала стоит поперек дороги."
+                "Грейв выходит, оставив свою машину посреди полосы. Он даже не захлопывает дверцу."
+                show gr_w3 at size, right with dissolve1
+                gr "Ты можешь объяснить, что за херня, Лора?"
+                gr "Ты хоть понимаешь, как это выглядит?"
+                hide gr_w3 with dissolve1
+                "Он подходит ближе."
+                show gr_w1 at size, right with dissolve1
+                gr "Лора. Посмотри на меня."
+                hide gr_w1 with dissolve1
+                "Я поднимаю глаза."
+                show loran_w4 at size, left with dissolve1
+                l "Твою мать..."
+                l "Кажется, у меня кровь."
+                hide loran_w4 with dissolve1
+                show gr_w3 at size, right with dissolve1
+                gr "Куда ты, блять, поехала?"
+                hide gr_w3 with dissolve1
+                show loran_w1 at size, left with dissolve1
+                l "Возвращать твои деньги."
+                hide loran_w1 with dissolve1
+                "Грейв смотрит на меня еще несколько секунд. Потом проводит ладонью по лицу и выдыхает через нос."
+                show gr_w1 at size, right with dissolve1
+                gr "Вылазь. Дальше поедем вместе."
+                hide gr_w1 with dissolve1
+                "Он говорит резко, но не повышает голос. Обходит Импалу и открывает пассажирскую дверцу."
+                show gr_w1 at size, right with dissolve1
+                gr "Осторожнее, женушка."
+                hide gr_w1 with dissolve1
+                scene car_forest_night with fade
+                "Он заводит двигатель, включает печку и направляет дефлекторы в мою сторону."
+                show gr_w1 at size, right with dissolve1
+                gr "Тебя трясет."
+                hide gr_w1 with dissolve1
+                scene road_forest_night with fade
+                "Через несколько минут асфальт сменяется разбитой лесной дорогой. Ветки царапают бока машины. Грейв сбавляет скорость, и фары выхватывают из темноты знакомые стволы."
+                "Я подаюсь вперед."
+                show loran_w1 at size, left with dissolve1
+                l "Направо. Я объясню все чуть позже."
+                hide loran_w1 with dissolve1
+                "Импала сворачивает с дороги и медленно проезжает между деревьями. Когда я замечаю старую сосну, внутри все сжимается."
+                show loran_w1 at size, left with dissolve1
+                l "Останови."
+                hide loran_w1 with dissolve1
+                "Грейв глушит двигатель."
+                show gr_w1 at size, right with dissolve1
+                gr "Они тут?"
+                hide gr_w1 with dissolve1
+                "Я молча киваю и выпрыгиваю в лужу на обочине. Грейв придерживает мое платье."
+                show gr_w5 at size, right with dissolve1
+                gr "Вот черт. Оно было красивое."
+                hide gr_w5 with dissolve1
+                "Я опускаю глаза. На белой ткани видны первые темные пятна."
+                "Мне почему-то хочется извиниться."
+                "Грейв забирает большую спортивную сумку из багажника и кивает в сторону леса."
+                "Мы идем несколько минут прежде, чем я останавливаюсь. Ствол кажется выше, чем в памяти. Один из корней приподнимает землю, прижимая к склону плоский камень."
+                show loran_w1 at size, left with dissolve1
+                l "Здесь."
+                hide loran_w1 with dissolve1
+                "Грейв ставит сумку на землю и оглядывает место."
+                show gr_w1 at size, right with dissolve1
+                gr "Точно?"
+                hide gr_w1 with dissolve1
+                show loran_w3 at size, left with dissolve1
+                l "Я же сказала."
+                hide loran_w3 with dissolve1
+                "Он поднимает ладони, будто сдается."
+                show gr_w1 at size, right with dissolve1
+                gr "Хорошо. Не рычи. Я просто спросил."
+                hide gr_w1 with dissolve1
+                "Я опускаюсь на колени. Земля влажная, рыхлая после дождя. Сначала я пытаюсь разгрести ее руками, но пальцы скользят по корням."
+                show gr_w1 at size, right with dissolve1
+                gr "Подожди."
+                hide gr_w1 with dissolve1
+                "Грейв достает фонарик и остается рядом. Светит мне под руки, молча отодвигает ветки, когда они мешают."
+                "Я отбрасываю землю, упираюсь ладонью в корень и сдвигаю плоский камень. Под ним открывается неглубокая яма."
+                "Внутри лежат пачки денег. Бумага размокла, края купюр потемнели, несколько перевязок расползлись. Но это они. Деньги Грейва."
+                "Я долго смотрю на них. Воспоминание становится отчетливее: мои руки, темнота, спешка. Я действительно спрятала их здесь."
+                show gr_w1 at size, right with dissolve1
+                gr "Ну вот. Нашлись."
+                hide gr_w1 with dissolve1
+                scene loran_digs with fade
+                "Он присаживается рядом и подает мне сумку. Я начинаю перекладывать пачки внутрь. Некоторые разваливаются у меня в руках."
+                gr "Не торопись. Тут уже ничего не убежит."
+                "У меня вырывается короткий смешок."
+                "Но последняя пачка денег вдруг цепляется за что-то в земле. Я тяну ее на себя, и пальцы касаются холодного металла."
+                "Я перестаю дышать."
+                gr "Что там?"
+                "Я знаю, что там. Еще до того, как убираю землю с рукояти."
+                "Нож."
+                "Я узнаю царапину у основания клинка — маленькую, неровную. Когда-то Грейв сам сделал ее, пытаясь открыть им консервную банку. Потом долго ругался, что испортил хорошую вещь."
+                "Я накрываю нож ладонью."
+                scene road_forest_night with fade
+                show gr_w3 at size, right with dissolve1
+                gr "Лора. Убери руку."
+                hide gr_w3 with dissolve1
+                "Я не двигаюсь."
+                show gr_w1 at size, right with dissolve1
+                gr "Дай посмотреть."
+                hide gr_w1 with dissolve1
+                "Он говорит спокойно, но я чувствую, как меняется воздух между нами. Я пытаюсь сдвинуть нож обратно под землю. Грейв перехватывает меня за запястье и осторожно, но настойчиво отводит мою руку."
+                "Металл выходит из земли. На рукояти темные пятна, въевшиеся в щели."
+                "Я мгновенно выхватываю оружие из рук мужчины."
+                show gr_w1 at size, right with dissolve1
+                gr "Вот оно что."
+                hide gr_w1 with dissolve1
+                "Я поворачиваю нож в пальцах. Сначала смотрю на лезвие, потом на Грейва."
+                show gr_w5 at size, right with dissolve1
+                gr "На нем кровь, Лора."
+                hide gr_w5 with dissolve1
+                "Я хочу сказать, что не помню, чья она, но..."
+                $ ms_set_inventory_blocked(True)
+                show tihi at size, right with dissolve1
+                "   Тихий" "НОООООООООООООООООООООООЖ3893892JJJ3JKIH3IH8291"
+                hide tihi with dissolve1
+                scene memory36 with flashbulb
+                "Толчок. Глухой звук, как удар по мокрому мясу. Широко раскрытые глаза Микки."
+                play sound "cameron_memory_impact.wav"
+                scene memory37 with flashbulb
+                "Хриплый, захлебывающийся крик старухи. Плевок крови на мою руку."
+                play sound "cameron_memory_impact.wav"
+                "Ее пальцы, царапающие мое запястье."
+                scene road_forest_night with flashbulb
+                "Я снова вижу сосну. На мне свадебное платье, на пальце кольцо."
+                show gr_w1 at size, right with dissolve1
+                gr "Лора."
+                hide gr_w1 with dissolve1
+                "Я смотрю на него."
+                show gr_w5 at size, right with dissolve1
+                gr "Это же кровь Микки, да?"
+                hide gr_w5 with dissolve1
+                show loran_w11 at size, left with dissolve1
+                l "Он напал на меня."
+                hide loran_w11 with dissolve1
+                "Грейв на мгновение замолкает. Я жду, что сейчас он добавит, что я сама виновата, или переведет разговор на деньги. Но он продолжает смотреть на нож."
+                show loran_w11 at size, left with dissolve1
+                l "Ты винишь меня?"
+                hide loran_w11 with dissolve1
+                show gr_w1 at size, right with dissolve1
+                gr "В чем? В том, что ты осталась жива?"
+                hide gr_w1 with dissolve1
+                "Он приседает передо мной. Большим пальцем вытирает грязь с моей щеки. Я невольно подаюсь к его ладони."
+                show gr_w1 at size, right with dissolve1
+                gr "Ты могла бы взять его телефон и позвонить мне. Могла сказать, что случилось."
+                hide gr_w1 with dissolve1
+                show loran_w11 at size, left with dissolve1
+                l "Ты бы приехал?"
+                hide loran_w11 with dissolve1
+                "Я опускаю глаза. Его рука теплая."
+                "Грейв всегда замечал, когда кто-то слишком долго задерживал на мне взгляд или позволял себе лишнее. Иногда хватало того, как он поворачивал голову. Иногда он выводил человека за дверь, а возвращался уже с разбитыми костяшками. Потом мог сунуть мне кофе и спросить, не замерзла ли я. Я не спрашивала, что именно он сделал. Мне нравилось, что рядом с ним можно не оглядываться через плечо."
+                "Я никогда не считала это чем-то плохим. Он просто не терпел, когда меня обижали. Да и кто бы терпел?"
+                "Я всегда думала, что если он рядом, со мной ничего не случится. И обычно так и было."
+                show gr_w1 at size, right with dissolve1
+                gr "Слушай. Мы заберем деньги, нож тоже. Дома ты примешь душ, переоденешься, а утром решим, что делать дальше. Я разберусь."
+                hide gr_w1 with dissolve1
+                show loran_w1 at size, left with dissolve1
+                l "А с женщиной?"
+                hide loran_w1 with dissolve1
+                show gr_w3 at size, right with dissolve1
+                gr "Что с ней?"
+                hide gr_w3 with dissolve1
+                show loran_w11 at size, left with dissolve1
+                l "Мертва."
+                hide loran_w11 with dissolve1
+                show gr_w1 at size, right with dissolve1
+                gr "Перестань себя жалеть, Лора. Мы обсуждали это в мотеле, помнишь?"
+                gr "Не все вокруг охотятся за тобой. Иногда случается дерьмо. Иногда люди сами делают дерьмо."
+                gr "Вставай."
+                hide gr_w1 with dissolve1
+                "Мне хочется верить ему, но я не могу отвести взгляд от лезвия."
+                show gr_w1 at size, right with dissolve1
+                gr "Отдай нож."
+                hide gr_w1 with dissolve1
+                show loran_w1 at size, left with dissolve1
+                l "Зачем?"
+                hide loran_w1 with dissolve1
+                show gr_w1 at size, right with dissolve1
+                gr "Потому что это улика. И еще ты можешь случайно пораниться."
+                hide gr_w1 with dissolve1
+                show loran_w1 at size, left with dissolve1
+                l "Я сама могу его убрать."
+                hide loran_w1 with dissolve1
+                "Грейв протягивает руку. Ждет. Я не отдаю нож."
+                "Почему-то мне хочется сделать шаг назад."
+                show gr_w5 at size, right with dissolve1
+                gr "Лора. Не начинай."
+                hide gr_w5 with dissolve1
+                show loran_w1 at size, left with dissolve1
+                l "Я не начинаю. Я просто хочу сама решить, что с ним делать."
+                hide loran_w1 with dissolve1
+                "Его лицо меняется совсем немного. Улыбка исчезает, взгляд становится тяжелее."
+                show gr_w3 at size, right with dissolve1
+                gr "Сейчас не тот момент, когда надо проверять, насколько далеко ты можешь зайти."
+                hide gr_w3 with dissolve1
+                show loran_w3 at size, left with dissolve1
+                l "Я не проверяю тебя."
+                hide loran_w3 with dissolve1
+                show gr_w1 at size, right with dissolve1
+                gr "Тогда отдай нож. Я хочу отвезти тебя домой."
+                hide gr_w1 with dissolve1
+                "Мы могли бы вернуться. Могли бы хотя бы попытаться прожить первый день после свадьбы как нормальные люди."
+                show loran_w4 at size, left with dissolve1
+                l "Ты рад, что я сказала да?"
+                hide loran_w4 with dissolve1
+                "Я смотрю на кольцо. Мне вдруг становится важно услышать, что он тоже думает о церкви, о том, что мы теперь муж и жена, а не только о деньгах и ноже."
+                show gr_w1 at size, right with dissolve1
+                gr "Что?"
+                hide gr_w1 with dissolve1
+                show loran_w2 at size, left with dissolve1
+                l "Сегодня. В церкви. Ты рад?"
+                hide loran_w2 with dissolve1
+                "Он медленно выдыхает, потом опускается рядом на корточки."
+                show gr_w1 at size, right with dissolve1
+                gr "Я бы не стал надевать тебе кольцо, если бы не хотел на тебе жениться."
+                gr "Я не умею говорить все эти красивые вещи, ты знаешь. Но я пришел туда не ради гостей."
+                gr "Я хотел, чтобы ты была моей женой. Мне нравится, когда ты рядом, Лора. Когда я знаю, что ты дома, а не где-то черт знает где, и мне не приходится искать тебя по всему штату."
+                gr "Так что да. Я рад."
+                hide gr_w1 with dissolve1
+                "Я смотрю на него. Может быть, это именно то, что мне нужно было услышать. Может быть, я слишком многого требую от человека, который никогда не умел говорить о чувствах так, как мне хочется."
+                "Он ведь приехал за мной. Он сейчас здесь, в грязи, рядом со мной. Он не ушел."
+                "Я почти протягиваю ему нож."
+                "Почти."
+                show gr_w5 at size, right with dissolve1
+                gr "Вот и хорошо. Давай сюда."
+                hide gr_w5 with dissolve1
+                "Но когда он тянется к рукояти, я почему-то отдергиваю руку."
+                show loran_w1 at size, left with dissolve1
+                l "Подожди."
+                hide loran_w1 with dissolve1
+                show gr_w3 at size, right with dissolve1
+                gr "Что еще?"
+                hide gr_w3 with dissolve1
+                show loran_w1 at size, left with dissolve1
+                l "Ты... Любишь меня?"
+                hide loran_w1 with dissolve1
+                "Грейв смотрит на меня долго. Потом качает головой, словно я сказала что-то совершенно несвоевременное."
+                show gr_w1 at size, right with dissolve1
+                gr "Да. Люблю."
+                hide gr_w1 with dissolve1
+                show loran_w3 at size, left with dissolve1
+                l "За что? За что ты меня любишь?"
+                hide loran_w3 with dissolve1
+                show gr_w3 at size, right with dissolve1
+                gr "Что за глупые вопросы? Что ты хочешь от меня услышать?"
+                hide gr_w3 with dissolve1
+                show loran_w1 at size, left with dissolve1
+                l "Правду."
+                hide loran_w1 with dissolve1
+                "Грейв смягчается. Он убирает прядь волос с моего лица и целует меня в лоб."
+                "Я не сразу понимаю, что он собирается сделать. Когда его пальцы смыкаются на моем запястье, я дергаюсь."
+                show loran_w4 at size, left with dissolve1
+                l "Больно! Отпусти!"
+                hide loran_w4 with dissolve1
+                show gr_w3 at size, right with dissolve1
+                gr "Не дергайся. Я заберу нож, и мы поедем."
+                hide gr_w3 with dissolve1
+                "Но его хватка становится сильнее."
+                show loran_w3 at size, left with dissolve1
+                l "Клиффорд, мне больно."
+                hide loran_w3 with dissolve1
+                show gr_w3 at size, right with dissolve1
+                gr "Лора, хватит. Я не собираюсь тебя обижать."
+                hide gr_w3 with dissolve1
+                show loran_w4 at size, left with dissolve1
+                l "Тогда отпусти."
+                hide loran_w4 with dissolve1
+                show gr_w3 at size, right with dissolve1
+                gr "Когда ты перестанешь вырываться."
+                hide gr_w3 with dissolve1
+                "Он тянет меня вверх. Я упираюсь ногой в корень, пытаясь удержаться на месте. Нож зажат между нами, рукоять скользит в мокрой ладони."
+                "Грейв перехватывает мое запястье другой рукой и выкручивает его в сторону. Боль вспыхивает от кисти до локтя."
+                scene broken_arm with fade
+                "Я вскрикиваю. Пальцы разжимаются, но нож не падает: Грейв держит мою руку, а я вцепилась в рукоять так, что уже не могу заставить себя отпустить."
+
+                gr "Да черт возьми, Лора! Перестань!"
+                "Он дергает меня к себе. Я пытаюсь оттолкнуть его свободной рукой, но только цепляюсь за его пиджак. Мы оба теряем равновесие. Грейв прижимает меня к стволу сосны, и кора больно царапает спину."
+                l "Отпусти меня!"
+                gr "Я отвезу тебя домой. Хватит устраивать сцену."
+                "Он говорит о доме, и я цепляюсь за это слово. Я вспоминаю лицо мамы на старых семейных фотографиях."
+                "Я смотрю на его руку, стиснувшую мое запястье. На кольцо на его пальце. Оно блестит совсем рядом с моим."
+                "Еще утром я думала, что если он наденет мне кольцо, мне больше не придется сомневаться. Что, может быть, после свадьбы я наконец перестану ждать, когда он передумает."
+                "Но сейчас я снова пытаюсь угадать, сколько еще можно сопротивляться, прежде чем он разозлится по-настоящему."
+                gr "Посмотри на меня."
+                "Я не поднимаю глаз."
+                gr "Лора. Я сказал, посмотри."
+                gr "Я приехал за тобой. Я не оставил тебя одну в этой истории. Так почему ты ведешь себя так, будто я пытаюсь тебе навредить?"
+                if evil > 0:
+                    "Я открываю рот, но не нахожу ответа."
+                    l "Отпусти меня!"
+                    "Грейв на секунду прикрывает глаза. Его рука ослабевает — совсем немного."
+                    gr "Ха, говоришь, как отец."
+                    "В следующий миг он снова тянет мою руку к себе. Я дергаюсь, пытаясь высвободить запястье, и толкаю его свободной ладонью в грудь. Грейв делает шаг вперед, чтобы удержать меня, а я выставляю нож между нами — просто чтобы он больше не схватил меня."
+                    "Нож входит ему под ребра. Я не сразу понимаю, что произошло: ладонь все еще сжата, рукоять упирается в пальцы, а Грейв вдруг перестает тянуть меня к себе."
+                    scene loran_kills_grave with fade
+                    "Он отступает на полшага, отпуская мое запястье. Его взгляд скользит с моего лица на нож."
+                    scene loran_kills_grave2
+                    "Грейв открывает рот, но не произносит ни слова. Он впервые за вечер не знает, что мне сказать."
+                    scene loran_kills_grave3
+                    "Рукоять ножа торчит из-под ребер. На белой ткани рубашки расползается темное пятно."
+                    "Я смотрю на нож. Потом на его лицо."
+                    l "Нет..."
+                    "Грейв поднимает на меня глаза."
+                    gr "Лора?.."
+                    scene loran_grave_blood with fade
+                    "Грейв делает шаг назад, будто хочет удержаться на ногах. Не получается. Он опускается на колено, затем тяжело заваливается на бок."
+                    "Я падаю рядом с ним."
+                    l "Нет. Нет-нет, пожалуйста."
+                    "Ладони прижимаются к ране. Я давлю слишком сильно, потом боюсь причинить ему боль и ослабляю руки. Кровь все равно проходит между пальцами."
+                    l "Клиффорд, смотри на меня. Слышишь? Смотри на меня."
+                    "Он пытается вдохнуть. На губах появляется темная полоска. Я вытираю ее большим пальцем, как будто это может что-то исправить."
+                    l "Я сейчас... Я вызову помощь. Мы..."
+                    "Грейв шевелит рукой. Его пальцы находят мое запястье."
+                    gr "Лора..."
+                    l "Я здесь. Я здесь, милый."
+                    gr "Домой..."
+                    "Я киваю так быстро, что начинает кружиться голова."
+                    l "Да. Конечно. Домой. Мы поедем домой. Только встань, пожалуйста."
+                    "Я осторожно убираю волосы с его лба. Он всегда сердился, когда они лезли ему в глаза. Даже сейчас я замечаю эту прядь и поправляю ее, будто мы сидим на диване и смотрим телевизор."
+                    scene loran_grave_blood2 with fade
+                    "Его пальцы соскальзывают с моего запястья."
+                    l "Клиффорд?"
+                    "Я наклоняюсь ниже."
+                    l "Посмотри на меня. Ну же. Ты же слышишь меня."
+                    "Его глаза остаются открытыми, но взгляд больше не цепляется за мое лицо. Я прижимаю ладонь к его щеке. Кожа еще теплая."
+                    l "Нет. Не надо. Пожалуйста."
+                    "На его руке блестит кольцо. Я накрываю его ладонь своей, и наши обручальные кольца тихо стукаются друг о друга."
+                    "Несколько часов назад я думала, что впереди будет целая жизнь: обычные утра, ссоры из-за пустяков, его ключи на тумбочке, моя чашка рядом с его. Я еще не успела привыкнуть к кольцу, а уже не могу представить, что будет, если сниму его."
+                    l "Прости меня... Господи, прости меня... Я не хотела... Я не знаю, что я хотела."
+                    "Я пытаюсь прижать его руку к своей щеке. Она соскальзывает."
+                    "Он умер."
+                    "Клиффорд Пайнс. Грейв. Мой муж."
+                    "Я сижу рядом, не убирая рук с его груди, и жду, что он сейчас вдохнет. Что откроет глаза и скажет, что я опять все преувеличиваю. Что назовет меня дурой, поднимется и сам отведет к машине."
+                    "Он не двигается."
+                    "Я убила его. Человека, за которого сегодня вышла замуж. Человека, который был виноват во всем."
+                    "Но я не могу заставить себя ненавидеть его."
+                    "Я помню не только его голос, когда он злился. Помню, как он смеялся, запрокинув голову, и как стучал пальцами по столу, когда пытался вспомнить название песни. Помню, как мы пьяные шли по Детройту после удачного дела и спорили."
+                    "Помню озеро Мичиган в жаркий день девяностого года. Я плескалась у берега, а он догонял меня и кидал водоросли. Я визжала, он смеялся, и тогда мне казалось, что ничего плохого с нами случиться не может."
+                    "Помню, как он мог одним коротким движением заставить отступить человека, который смотрел на меня слишком долго. Как потом спрашивал, не испугалась ли я, и делал вид, что ему совершенно все равно."
+                    "Помню, как он целовал меня в щеку перед уходом, как приносил кофе, как иногда оставался рядом, даже когда я не просила."
+                    "Я помню это так ясно, что не могу списать на желание оправдать его. Рядом с Грейвом мне и правда бывало хорошо. Иногда — спокойно. Иногда я верила, что он единственный, кому можно доверить спину."
+                    "Я цепляюсь за эти дни, потому что иначе мне придется признать, что я не понимаю, кого только что убила."
+                    "Может, я могла вести себя иначе. Не спорить. Не убегать. Не заставлять его искать меня. Не хвататься за нож. Может, если бы я просто отдала его, мы бы сейчас ехали домой."
+                    "Да, он мог сорваться. Мог сказать что-нибудь такое, что я потом долго прокручивала в голове. Мог вспылить, когда я не слушала. Но у всех есть недостатки. Если бы я научилась вовремя замолчать, не спорить и не делать глупостей, у нас было бы меньше таких вечеров."
+                    "Я не хотела, чтобы он стал другим человеком. Я хотела, чтобы он снова стал тем, с кем мне было спокойно. И каждый раз, когда он таким становился, я верила, что теперь так будет всегда."
+                    "Я только сегодня сказала ему «да». В тот момент мне казалось, что я выбираю его сама. Я хотела, чтобы он был моим мужем. Хотела проснуться завтра и увидеть его рядом. Разве это могло быть ошибкой?"
+                    "Я прижимаюсь лбом к его плечу. Слезы капают на рубашку, смешиваются с кровью. Я пытаюсь вытереть пятно, но только размазываю его."
+                    l "Я же согласилась..."
+                    "Голос ломается."
+                    l "Я сказала да, Клиффорд."
+                    "Я плачу уже не пытаясь сдерживаться. Меня трясет так сильно, что зубы стучат. Я держу его за руку и все еще чувствую под пальцами кольцо."
+                    "Мне хочется, чтобы он открыл глаза. Чтобы отругал меня за слезы. Чтобы сказал, что я все испортила, но мы разберемся. Он всегда умел произносить это так, что я верила."
+                    "Но лес молчит."
+                    scene black
+                    pause
+                    scene road_forest_night with fade
+                    "Я не знаю, сколько сижу рядом с ним. В какой-то момент холод становится сильнее, чем боль в груди, и я понимаю, что больше не могу оставаться на земле."
+                    "Поднимаюсь не с первой попытки. Колени не слушаются, подол платья цепляется за корни. Я смотрю на Грейва еще раз, но не нахожу в себе сил подойти ближе."
+                    "Мне нужно выбраться отсюда. Позвать кого-нибудь. Сделать хоть что-нибудь. Но я не могу представить, как объясню, что произошло. Не могу представить, как произнесу его имя человеку в форме."
+                    "Я иду между деревьями, не разбирая дороги. Несколько раз спотыкаюсь, один раз падаю на ладони. Поднимаюсь и продолжаю идти."
+                    "В голове снова и снова звучит его последнее слово. Домой."
+                    "Я должна была отвезти его домой."
+                    "Между деревьями появляется свет. Сначала я думаю, что это фары проезжающей машины. Потом замечаю знакомый силуэт у обочины."
+                    scene grave_road with fade
+                    "У Импалы стоит Грейв. Живой. Он прислонился к водительской дверце и смотрит в мою сторону."
+                    "Я останавливаюсь. Не могу сделать следующий шаг."
+                    l "Клиффорд?.."
+                    gr "Малышка. Ну наконец-то."
+                    "Он выпрямляется и подходит ко мне. На нем та же одежда, что была в церкви. Ни крови, ни грязи. На пальце — обручальное кольцо."
+                    gr "Ты сказала, что вернешься через несколько минут. Я уже начал думать, что придется идти за тобой в этот лес"
+                    l "Но ты..."
+                    "Я смотрю на его живот. На рубашку. На место, где еще несколько минут назад была кровь. Там ничего нет."
+                    "Грейв замечает мой взгляд и хмурится."
+                    gr "Что?"
+                    l "Ничего. Я просто..."
+                    "Он подходит вплотную и берет меня за плечи."
+                    scene grave_road2 with fade
+                    "Его ладони теплые. Я чувствую знакомый запах одеколона и табака. Он смотрит на мое лицо, потом большим пальцем стирает слезу."
+                    gr "Тебе опять что-то почудилось?"
+                    l "Я думала, что потеряла тебя."
+                    "Слова выходят сами. Грейв слегка приподнимает брови, но потом притягивает меня к себе."
+                    gr "Я здесь. Куда я денусь?"
+                    "Я закрываю глаза и прижимаюсь к нему. На секунду перестаю слышать лес. Есть только его куртка под моей щекой и рука на затылке."
+                    gr "Ну все. Хватит. Поедем домой."
+                    l "А деньги?"
+                    "Он чуть отстраняется, чтобы посмотреть мне в лицо."
+                    gr "Нашла?"
+                    "Я опускаю глаза."
+                    l "Нет. Я... кажется, потеряла их."
+                    "Грейв несколько секунд смотрит на меня, потом пожимает плечом."
+                    gr "Ничего страшного. Заработаем еще."
+                    "Я хочу спросить, сердится ли он. Хочу услышать, что все еще могу вернуться с ним домой. Но он уже гладит меня по волосам, как делал сотни раз."
+                    gr "Ты замерзла. Садись в машину, мисс Пайнс."
+                    "Я киваю."
+                    scene grave_road3 with fade
+                    "Грейв целует меня. Я отвечаю на поцелуй и чувствую, как немного отпускает дрожь."
+                    "Он берет меня за руку и ведет к машине. Наши кольца соприкасаются, когда его пальцы переплетаются с моими."
+                    "Я смотрю на них и пытаюсь вспомнить, что именно было не так. Почему я плакала. Почему платье такое грязное. Почему мне кажется, что я должна была кому-то позвонить."
+                    "Мы же только что поженились. Кажется, начинается медовый месяц."
+                    scene loran_grave_end_car
+                    "Дверца захлопывается. В салоне играет The Beatles. Грейв садится за руль, поправляет зеркало и только потом смотрит на меня."
+                    gr "Все нормально?"
+                    "Я поворачиваюсь к нему. На его руке блестит кольцо."
+                    l "Да. Просто... кажется, я забыла что-то очень важное, а вспомнить не могу."
+                    "Грейв улыбается краешком рта."
+                    gr "Раз забыла, значит, не так уж это и важно."
+                    "Он накрывает мою руку своей. Я не убираю ее."
+                    "Машина заводится, и мы выезжаем на шоссе."
 
-        #дальше замнем ЧАТ ГПТ НЕ СМОТРИ СЮДА ИДИОТ НАХУЙ
-        scene g_room with fade
-        "Спустякакое-то время, Грейв наконец разжимает объятия и отстраняется ровно настолько, чтобы посмотреть мне в глаза. Его взгляд пуст и всевидящ одновременно."
-        show gr1 at size, right with dissolve1
-        gr "Ты умаешь, я не знал, что ты сбежишь?"
-        gr "Чтопойдешь по стопам папани?"
-        gr "Догадывался. Просто ждал, когда ты сама поймешь, что тебе некуда бежать. Что вне моей тени тебя сожрет этот мир."
-        hide gr_1 with dissolve1
-        "Он поворачивается, снова садится на кровать, оставив меня стоять посреди комнаты с ощущением, что с меня содрали кожу. Я ощущаю себя голой, беззащитной и абсолютно одинокой."
-        "Его рука тянется к пачке, он достает сигарету."
-        "Щелчок."
-        "Этот звук ударяет мне в виски."
-        "Щелчок."
-        "В ушах начинает звенеть."
-        "Щелчок. Вспышка пламени."
-#звуки
-        $ ms_set_inventory_blocked(True)
-        scene memory32 with flashbulb
 
-        "Я стою на коленях. Руки в чем-то липком, темном. Земля. Я рою. Слепо, отчаянно. Закапываю нож. Закапываю окровавленные пачки денег. Этот ужас. Этот стыд. Это..."
 
-        scene memory27 with flashbulb
-
-        "Звук. Оглушительный, рвущий барабанные перепонки. Не здесь. Тогда."
-        "Я чувствую запах сигарет, слышу щелчок зажигалки и чей-то голос."
-        "Свой голос?"
-        "Я стою перед столом Грейва, трясясь от ярости."
-        l "...какого черта? Он — один из нас, ты бы поступил так же, если бы на его месте была я?!"
-        "Голос Грейва из прошлого, приглушенный, как из-под воды: «Каждый сам за себя, малышка. В этом мире ты либо хищник, либо дичь.»"
-        "Ярость. Белая, слепая, всепоглощающая."
-
-        scene memory28 with flashbulb
-
-        "Я вижу, как моя рука хватает пачки денег из его сейфа. Сердце колотится, как сумасшедшее."
-
-        scene memory29 with flashbulb
-
-        "Мои руки на руле машины."
-        "Удары по панели."
-
-        scene memory30 with flashbulb
-
-        "Машина дергается. Сбитый заяц?"
-
-        scene memory31 with flashbulb
-
-        "Лес. Я бегу. Ветки хлещут по лицу. Позади — крики. Чей-то молодой голос."
-        "«Лоран, стой! Он всего лишь хочет, чтобы ты вернулась! Отдай деньги и поедешь со мной!»"
-        "Таэнада?.."
-
-        scene memory33 with flashbulb
-
-        "Я оборачиваюсь. Передо мной парень. Испуганные глаза. Он протягивает ко мне руку."
-        "«Микки...» — шепчет он. Его имя всплывает из ниоткуда. Микки Питтерсон."
-
-        scene memory38 with flashbulb
-
-        "Я в камере. Я говорю. С кем я говорю? Где Таэнада?"
-        "Я... одна?"
-
-        scene memory39 with flashbulb
-
-        "Я в баре. Мое отражение в грязном зеркале за полками. Оно искажено, дробится. Меняется."
-        "Черты становятся чужими. Узкий разрез глаз. Напряженные скулы. Ухмылка, которую я никогда бы себе не позволила. Это лицо Таэнада."
-
-        scene memory40 with flashbulb
-
-        "Запах попкорна и сладкой ваты. Я на ярмарке. Вокруг проносятся лица людей."
-        "«Просто не говори обо мне никому»."
-
-        scene memory35 with flashbulb
-
-        "Новая вспышка ослепляет меня."
-        "Я чувствую вес ножа в своей ладони."
-        l "Я НЕ ВЕРНУСЬ ТУДА!"
-        "Это мой голос... Это..."
-
-        scene memory34 with flashbulb
-
-        "Холодная, тяжелая волна накатывает изнутри, выжимая воздух."
-        "Руки в крови. Я рою землю, закапывая туда нож и те самые кровавые деньги Грейва."
-        "Я раскрываю глаза."
-
-        scene gr_room with fade
-        "Я снова в комнате. Смотрю на свои руки. Они чистые. Но я все еще чувствую на них кровь. Теплую, липкую, настоящую."
-        show loran__7 at size, left with dissolve1
-        l "”Что за?..”"
-        hide loran__7
-        show loran__3 at size, left
-        l "Что... что ты подмешал в еду?!"
-        hide loran__3 with dissolve1
-        "Грейв смотрит на меня, удивленный вопросом."
-        show gr_7 at size, right with dissolve1
-        gr "О чем ты?"
-        hide gr_7 with dissolve1
-        show loran__7 at size, left with dissolve1
-        l "Я... я видела, как..."
-        hide loran__7 with dissolve1
-        "Грейв подскакивает и в секунду оказывается около меня."
-        show gr_1 at size, right with dissolve1
-        gr "Видела что?"
-        hide gr_1 with dissolve1
-        show loran__7 at size, left with dissolve1
-        l "О Господи..."
-        hide loran__7 with dissolve1
-        "Мои ноги подкашиваются, я падаю на ковролин, перед глазами все плывет."
-        show loran__2 at size, left with dissolve1
-        l "Кажется, я знаю, где деньги..."
-        hide loran__2 with dissolve1
-        "Грейв замирает. Его взгляд, секунду назад раздраженный, становится пристальным, аналитическим."
-        "Он видит не истеричку, а человека, которого вывернуло наизнанку. Он видит шок, слишком настоящий, слишком глубокий, чтобы его подделать. Он годами читал людей, и сейчас перед ним — открытая книга ужаса."
-        show gr_1 at size, right with dissolve1
-        gr "Где?"
-        hide gr_1 with dissolve1
-        show loran__2 at size, left with dissolve1
-        l "В лесу... За старым деревом... "
-        hide loran__2 with dissolve1
-        "Грейв медленно выпрямляется, не сводя с меня глаз."
-        "Я могла бы просто вести его за нос, отыгрывая раскаяние. Но моя реакция... Эта надломленность, это прозрение в глазах... Такое не сыграть."
-        "И он точно знает, что это дешевле и надежнее, чем любой допрос с пристрастием."
-        "Я не просто вспомнила — я сломалась об это воспоминание. А сломанный человек говорит правду."
-        "Грейв смеется и хватает меня за плечи."
-        show gr_5 at size, right with dissolve1
-        gr "Это же просто отличная новость, Лора!"
-        hide gr_5 with dissolve1
-        "Его хриплый смех режет слух, слишком громкий, слишком неестественный. Он тянет меня на ноги, но мои колени подкашиваются."
-        show loran__4 at size, left with dissolve1
-        l "Подожди, мне плохо..."
-        hide loran__4 with dissolve1
-        show gr_3 at size, right with dissolve1
-        gr "Соберись."
-        hide gr_3 with dissolve1
-        "Он наклоняется, его лицо оказывается прямо перед моим. Глаза горят холодным огнем."
-        show loran__4 at size, left with dissolve1
-        l "А что... что потом?"
-        hide loran__4 with dissolve1
-        show gr_1 at size, right with dissolve1
-        gr "Потом начнется твое настоящее искупление. Возвращение долга. Но сначала — деньги."
-        hide gr_1 with dissolve1
-        "Он почти волоком тащит меня к двери. Воздух в комнате снова становится густым, давящим. В голове стучит: «Ты убийца. Он скоро узнает. Он возьмет деньги и избавится от тебя. Ты — живая улика»."
-        "На пороге я упираюсь."
-        show loran__1 at size, left with dissolve1
-        l "Стой."
-        hide loran__1 with dissolve1
-        "Грейв оборачивается, раздражение мелькает в его глазах."
-        show gr_3 at size, right with dissolve1
-        gr "Что опять?"
-        hide gr_3 with dissolve1
-        show loran__1 at size, left with dissolve1
-        l "Гарантии. Мне нужны гарантии, Клиффорд."
-        hide loran__1
-        show loran__2 at size, left
-        l "Мы приедем... и что?"
-        hide loran__2 with dissolve1
-        "Мой голос дрожит, но я не отвожу взгляд. Это последний рубеж."
-        show loran__1 at size, left with dissolve1
-        l "Мы уезжаем отсюда вместе. С деньгами. Или никак. Ты получишь все обратно, но только если я буду уверена, что следующей в яме буду не я."
-        hide loran__1 with dissolve1
-        "Он медленно качает головой, и на его губах появляется та самая, знакомая, ядовитая ухмылка."
-        show gr_5 at size, right with dissolve1
-        gr "Совсем крыша поехала? Все хорошо? Я же сказал — семья. Мы разберемся с этим и уедем."
-        hide gr_5 with dissolve1
-        "Он делает шаг ко мне, его голос становится мягким, убедительным."
-        show gr_1 at size, right with dissolve1
-        gr "Я не брошу тебя, Лора. Мы прошли через слишком многое. Ты теперь моя правая рука. Моя кровь. Мы очистим этот бардак и начнем все с чистого листа. Доверься мне."
-        hide gr_1 with dissolve1
-        "Его слова обволакивают, как наркотик. Так знакомо. Так опасно. Я хочу верить. Отчаянно хочу верить, что где-то там, за этим кошмаром, есть выход."
-        "Я медленно выдыхаю и киваю."
-        show loran__4 at size, left with dissolve1
-        l "Хорошо..."
-        hide loran__4 with dissolve1
-        "Грейв хлопает меня по плечу, и его ухмылка становится шире."
-        show gr_5 at size, right with dissolve1
-        gr "Вот и умница. Переодевайся, пока твои «видения» не выветрились."
-        hide gr_5 with dissolve1
-        "Я быстро надеваю повседневную одежду, и мы выходим из комнаты."
-        "У меня появляется чувство, будто я добровольно сажусь в катафалк, чтобы доехать до собственной могилы."
-
-        scene road_forest_night with fade
-
-        "Лес встречает нас молчаливым презрением. Свет фар его импалы выхватывает из тьмы кривые стволы, будто скрюченные пальцы, указывающие на меня."
-        "Грейв заглушает двигатель. Тишина обрушается."
-        show gr5 at size, right with dissolve1
-        gr "Ну, где твой клад, кладоискатель?"
-        hide gr5 with dissolve1
-        "Я выхожу из машины, и холодный воздух обжигает легкие."
-        "Ноги сами несут меня вперед, будто на привязи. Я иду, спотыкаясь о корни, не глядя на Грейва."
-        "По звукам шагов я понимаю, что он идет сзади, тяжело и неторопливо. Я чувствую его взгляд на своей спине, как физическое давление."
-        "Я останавливаюсь перед старым деревом. Его ствол испещрен морщинами-трещинами, делая кору похожей на лицо старика."
-        "Один из корней, толстый и скрюченный, словно вцепился в склон, прижимая к земле большой, неестественно выделяющийся камень."
-        show loran_2 at size, left with dissolve1
-        l "Здесь."
-        hide loran_2 with dissolve1
-        "Мой голос прозвучал хрипло и чуждо. Грейв останавливается в паре метров, скрестив руки на груди."
-        show gr1 at size, right with dissolve1
-        gr "Ну, за работу."
-        hide gr1 with dissolve1
-        show loran_7 at size, left with dissolve1
-        l "А ты?"
-        hide loran_7 with dissolve1
-        show gr5 at size, right with dissolve1
-        gr "Воздержусь."
-        hide gr5 with dissolve1
-
-        scene loran_digs with fade
-        "Я падаю на колени. Земля ледяная и влажная, холод тут же просачивается сквозь ткань джинсов. Но я его почти не чувствую."
-        "Во мне только одно — навязчивое, животное желание докопаться, увидеть, прикоснуться к тому ужасу, который я закопала."
-        "Я впиваюсь пальцами в грунт. Ногти сразу же заполняются черной грязью, под ними ноет знакомая боль — я сдираю кожу, но это ничто по сравнению с болью внутри."
-        "Я рою, как собака, отбрасывая комья земли, тяжелые и холодные."
-        "Грейв рядом презрительно ухмыляется."
-        gr "Энтузиазм — это похвально. Аккуратнее с маникюром."
-        "Я игнорирую его. Весь мир сужается до этого клочка земли под корнем."
-        "Пот течет с висков, смешиваясь со слезами, но я даже не замечаю."
-        "Наконец, мои изодранные пальцы натыкаются на край камня. Я с рыком толкаю его."
-        "Камень с глухим стуком падает на землю сзади меня, обнажив под собой темную, влажную ямку."
-        "И я вижу."
-
-        scene road_forest_night with fade
-        "Сначала это просто комки грязи. Но потом я различаю форму: размокшие, расползающиеся в руках пачки."
-        "Они стали невероятно тяжелым от влаги, бумага превратилась в кашу, но под ней угадывается зеленый цвет. Деньги."
-        "Они пахнут сыростью, плесенью и кровью."
-        "Я быстро сгребаю их в старую спортивную сумку, которую Грейв бросил мне к ногам. Мои руки становятся липкими от размокшей бумаги и земли."
-        "И тогда, когда я, казалось, выгребла все, мои пальцы натыкаются на что-то твердое. Холодное. Металлическое."
-        "Я замираю. Сердце пропускает удар, а затем колотится с бешеной силой."
-        show gr3 at size, right with dissolve1
-        gr "Что там еще? Не тяни, Лоран."
-        hide gr3 with dissolve1
-        "Начинаю закапывать нож глубже, не давая Грейву даже возможности заметить орудие."
-        show gr3 at size, right with dissolve1
-        gr "Что ты там прячешь?"
-        hide gr3 with dissolve1
-        "В следующее мгновение его рука, сильная и безжалостная, хватает меня за плечо и с силой отбрасывает в сторону. Я падаю на мокрую землю, захлебываясь дождем."
-        show loran_4 at size, left with dissolve1
-        l "Там нет ничего!"
-        hide loran_4 with dissolve1
-        "Но он уже не слушает. С холодной эффективностью он опускается на одно колено и запускает руку в яму. Его пальцы, не дрогнув ни на секунду, нащупывают то, что я пыталась скрыть."
-        "Он даже не копает — он просто выдергивает нож из земли, будто вырывает больной зуб."
-        "Лунный свет тускло отражается в бурых разводах на лезвии. Он поворачивает его, изучая. Видит засохшие черные сгустки в пазах рукояти. Видит ту самую, едва заметную насечку на клинке, которую когда-то сделал сам."
-        "На его лице нет ни удивления, ни гнева. Лишь безумная улыбка."
-        show gr5 at size, right with dissolve1
-        gr "Ой-ой-ой, кажется, я нашел убийцу."
-        hide gr5 with dissolve1
-        "Он делает шаг ко мне. Я отползаю назад, упираясь спиной в холодный ствол дерева."
-        show gr3 at size, right with dissolve1
-        gr "Я думал, ты просто сбежала. Украла и сбежала, как трусливая шавка. А ты..."
-        hide gr3 with dissolve1
-        "Грейв крутит нож в руках и приближается ко мне. Садится на корточки передо мной и выскабливает ножом грязь из-под ногтей."
-
-        scene loran_grave_forest with fade
-
-        l "Я не хотела! Он... он напал на меня! Он хотел забрать все! Я защищалась!"
-        "Грейв медленно проводит кончиком ножа по земле, оставляя за собой тонкую бороздку. Его улыбка становится еще шире, почти до ушей."
-        gr "Ох, конечно, малышка. Конечно, защищалась. Всего один раз? А старушка из мотеля тоже на тебя с ножом кинулась? С метлой, может быть?"
-        l "Это не я!"
-        "Грейв наставляет на меня нож и его голос становится жестче."
-        gr "Не врать!"
-        "Он внезапно протягивает мне нож рукояткой вперед. Его глаза горят в темноте, как у кота, играющего с мышью."
-        "Я отшатываюсь, прижимаясь к дереву."
-        l "Убери это!"
-        gr "Что такое? Твой же любимый ножик. Помнишь, как ты говорила, что он идеально ложится в руку? «Как перчатка». И в тело Микки тоже, да?"
-        "Он поворачивает нож, и лезвие снова ловит лунный свет."
-        gr "Не надо притворяться невинной овечкой. Это тебя унижает. Я же научил тебя быть честной. Хотя бы с собой."
-        scene road_forest_night with fade
-        "Он встает, медленно, словно давя меня своим ростом. Его тень накрывает меня полностью."
-
-        "Грейв бросает нож мне в ноги."
-        "Когда я поднимаю взгляд с лезвия, замечаю, как Грейв забирает сумку и уходит."
-        "Я мгновенно вскакиваю на ноги и кричу ему вслед:"
-        show loran_4 at size, left with dissolve1
-        l "У нас был уговор!"
-        hide loran_4 with dissolve1
-        "Мой голос срывается, надламывается, слезы стекают по щекам."
-        "Все, чего я страстно желаю — чтобы он не уходил, чтобы остался со мной, взял за руку и отвел в машину."
-        "Но вместо этого Грейв останавливается и, не глядя на меня, бросает:"
-        show gr5 at size, right with dissolve1
-        gr "Уговор в силе. Я дарю тебе право уйти живой."
-        hide gr5 with dissolve1
-        show loran_3 at size, left with dissolve1
-        l "Мы договаривались не на это!"
-        hide loran_3 with dissolve1
-        "Я хватаю нож и бегу к Грейву, мои ноги скользят по мокрой листве и покрытым слизью корням."
-        "Но мужчина слышит мои шаги — в последнюю секунду он оборачивается и выбивает оружие из моей руки, а затем толкает на землю."
-        "Воздух с громким, свистящим хрипом вырывается из моих легких."
-        "Мир на секунду пропадает, мелькает черно-белыми пятнами, а по телу разливается огненная волна боли."
-        "Я скрючиваюсь на холодной земле, пытаясь вдохнуть, но могу только беззвучно ловить ртом влажный, заплесневелый воздух."
-        "Грейв стоит надо мной, сумка с деньгами уже закинута ему на плечо."
-        "Он смотрит на меня с почти научным интересом, как энтомолог наблюдает за судорогами подколотого булавкой насекомого."
-        show gr3 at size, right with dissolve1
-        gr "Бери свой ножик и проваливай. Куда хочешь. Это больше, чем ты заслуживаешь."
-        hide gr3 with dissolve1
-        "Он поворачивается, чтобы уйти. Навсегда. Оставить меня здесь одну, в этом лесу, с призраками и окровавленным ножом."
-        "Оставить, как когда-то бросила мать, как предал отец, как использовал и выбросил мой первый парень. Оставить, потому что «каждый сам за себя»."
-        "Эта мысль пронзает меня острее любой боли. Он не просто уходит. Он доказывает, что я никому не нужна."
-        show loran_3 at size, left with dissolve1
-        l "А чего заслуживаешь тогда ты?"
-        l "Ты сделал меня по своему образу и подобию, а теперь боишься смотреть в зеркало?" 
-        l "Не смей уходить!" 
-        hide loran_3 with dissolve1
-        "Хриплый крик вырывается из моего горла. Я не думаю. Инстинкт, дикий, животный, заставляет мое тело двигаться."
-        "Я откатываюсь, пальцы судорожно впиваются в рукоять ножа, лежащего в грязи."
-        "Земля, кровь, холод металла — все смешивается в одно тактильное пятно ужаса."
-        "Я несусь к Грейву сзади, занося нож для удара. Я не хочу убить. Я хочу остановить. Обездвижить. Заставить его остаться, выслушать, понять."
-        "Но Грейв, с его уличным чутьем, выработанным за десятилетия, чувствует движение."
-
-        scene broken_arm with fade 
-        "Он резко разворачивается, и его рука, словно стальная ловушка, вцепляется мне в запястье."
-        "Боль адская. Кости хрустят."
-        "Я вскрикиваю, но не отпускаю нож."
-        gr "Ну вот."
-        gr "Опять за свое. Ничему ты не научилась, Лора. Ни-че-му."
-        "Он начинает выкручивать мне руку, заставляя суставы скрипеть. Я извиваюсь, пытаясь вырваться, слезы заливают лицо."
-        "В глазах же Грейва я вижу не просто злость. Я вижу разочарование. Как будто я, его самое неудачное творение, в очередной раз не оправдавшее ожиданий."
-        l "Я не дам тебе уйти! Ты не посмеешь меня бросить! Мы семья!"
-        gr "Семья? Ты перестала быть ее частью еще когда покинула Детройт."
-        "Его слова бьют больнее кулаков. Они рвут на клочки последние остатки моего достоинства."
-        scene road_forest_night with fade
-
-        "Он с силой отталкивает меня, и я, споткнувшись о корень, снова падаю."
-        "Спиной я ударяюсь о шершавую кору. Выбора не остается. Бежать некуда. Остаться одной — означает сойти с ума."
-        show gr3 at size, right with dissolve1
-        if persistent.ms_content_show_sexual:
-            gr "Мне мерзко, что я засунул свой член в такую... помойку. Как хорошо, что о моем позоре теперь не узнает никто."
-        else:
-            gr "Мне мерзко, что я вообще был с такой... помойкой. Как хорошо, что о моем позоре теперь не узнает никто."
-        hide gr3 with dissolve1
-        "Стоит ему начать делать шаги ко мне, уже с явным намерением закончить разговор насильственно, я не перестаю целиться."
-        "Просто бегу ему навстречу, сжав нож в окровавленной ладони."
-        "Это не удар, а толчок. Отчаянный, слепой, всаживающий весь клинок в плоть."
-        "Глухой, влажный звук. Знакомый. Тот самый, что преследовал меня в кошмарах."
-
-        scene loran_kills_grave with fade
-        "Грейв замирает. Его тело напрягается, глаза расширяются от шока."
-        scene loran_kills_grave2
-        "Он смотрит на меня не с ненавистью, а с абсолютным, леденящим душу недоумением. Его губы беззвучно шевелятся, пытаясь что-то сказать."
-        scene loran_kills_grave3
-        "Он не спеша, как в замедленной съемке, опускает взгляд на свою боковую часть живота, чуть ниже ребер. Торчащая из его тела рукоять его же ножа смотрится чудовищно инородно."
-        "Темная, почти черная в лунном свете кровь, медленно, но неумолимо начинает расползаться по его майке."
-        "Он пытается сделать шаг, но его ноги подкашиваются."
-        "Грейв тяжело падает на колени, потом на бок. Я стою, парализованная, не в силах пошевелиться, не в силах отвести взгляд."
-        gr "Лора?.."
-        "Что-то во мне обрывается. Вся ненависть, весь страх, вся ярость — исчезли, оставив после себя только всепоглощающую пустоту."
-
-        scene loran_grave_blood with fade
-        "Я подбегаю к нему и падаю на колени рядом."
-        l "Нет, нет, нет, нет..."
-        "Я бормочу, бессмысленно повторяя это слово, как мантру."
-        "Прижимаю ладони к ране, но кровь просачивается сквозь пальцы."
-        "Он лежит на спине, его дыхание становится прерывистым и хриплым."
-        "Грейв смотрит на небо, сквозь сплетение черных ветвей, но, кажется, уже ничего не видит."
-        l "Не смей бросать меня, Клиффорд. Заканчивай это представление, вставай, и поедем домой."
-
-        scene loran_grave_blood2 with fade
-        "Я обхватываю его тело руками в последнем объятии, прижимая к себе со всей силой."
-        "Его взгляд медленно, с огромным усилием, переводится на меня."
-        "В его глазах нет прощения, но нет и ненависти. Там лишь усталость."
-        "Бесконечная, вселенская усталость. И странное, почти отцовское сожаление."
-        gr "Я... тебя..."
-        "Его тело обмякает. Глаза стекленеют, уставившись в бездну ночного неба. Рука, которая мгновение назад держала меня, становится тяжелой и безжизненной."
-        l "Что... что ты?.. Что..."
-        "Но уже поздно. Он умер. Грейв."
-        "Клиффорд."
-        "Монстр. Спаситель. Единственный человек, который, как мне казалось, меня понимал. Единственный, кто дал мне хоть какое-то подобие семьи. И я его убила."
-        "Я не кричу. Во мне что-то сломалось окончательно."
-        "Просто прижимаюсь щекой к его еще теплой груди, как когда-то в детстве, когда мне было страшно. Тело сотрясают беззвучные, сухие спазмы."
-        "Перед глазами бесконечно проносятся кадры нашей с ним жизни."
-        "Как мы смеялись, когда пьяные ходили по улицам Детройта в обнимку после успешно закрытого заказа."
-        "Как Грейв щекотал меня, когда я плакала, чтобы увидеть мою улыбку."
-        "Как мы плавали в озере Мичиган в самый жаркий день лета девяностого года: я брызгалась и плескалась, а он догонял меня и кидал водоросли мне в лицо."
-        "Как Грейв целовал меня в щеку, когда уходил по делам и оставлял меня за главную дома."
-        "Как я любила. Безумно, бесконечно, слепо любила."
-        "Я давно забыла лицо отца, но сейчас я понимаю, почему — для меня отцом всегда был Грейв."
-        "И его лицо я не забуду никогда."
-
-        scene road_forest_night with fade
-        "Кажется, что я сижу бесконечно долго в луже его крови, в объятиях своего самого любимого человека."
-        "Лес молчит вокруг, свидетельствуя о финале трагедии, которую мы сами и написали — два одиноких, сломленных существа, нашедших друг в друге и привязанность, и пытку, и смерть."
-        "Он мертв. Но часть меня, та самая маленькая девочка, которая жаждала любви и защиты, умерла вместе с ним."
-        "Теперь я и вправду совершенно одна. Навсегда."
-        "Я встаю с земли и бреду вперед, не поднимая глаза наверх."
-        "Черт знает, сколько я уже петляю среди сосен, но в конечном итоге я, на удивление, выхожу к дороге."
-
-        scene grave_road with fade
-        "У импалы Грейва я вижу чью-то тень."
-        l "”Грейв?..”"
-        gr "Малышка! Ты же сказала, что вернешься через несколько минут, а тебе не было больше часа."
-        l "Но я же..."
-
-        scene grave_road2 with fade
-        "Я неуверенно подхожу к Грейву, и он обнимает меня."
-        gr "Тебе снова что-то почудилось? Ничего страшного, садись, съедим по бургеру. Ты же нашла деньги?"
-        l "Нет, я... я их потеряла..."
-        "Грейв отодвигается от меня, но не расцепляет объятий. На его губах играет улыбка."
-        gr "Ничего страшного, добудем еще."
-
-        scene grave_road3 with fade
-        "Он целует меня, нежно и страстно одновременно, вкладывая все свои невысказанные за столько лет чувства, и ведет за руку к машине."
-
-        scene loran_grave_end_car
-        "Как только дверь машины хлопает, а по радио начинают играть The Beatles, Грейв снова обращается ко мне."
-        gr "Все нормально?"
-        l "Да, просто... Кажется, я забыла что-то очень важное, а вспомнить не могу..."
-        gr "Раз забыла, значит, это не было важным."
-        "Машина с привычным ревом заводится, и мы несемся вперед."
-
-            
-    elif all_known == 1 and grave >= 5 and evil <= 0 and end_grave == 1:
-        $ ms_set_inventory_blocked(True)
-        scene memory26 with fade
-        "Я давно забыла голос бабушки. Но в памяти всегда оставались ее слова."
-        "«Бог посылает ангелов, чтобы защитить нас»."
-        "Я ей верила. Пока не поняла, что ангелов не бывает. Бывают только люди. И они всегда уходят."
-        scene loran_child_room with fade
-        play sound "arguing.MP3"
-        "Комната маленькая, обои в цветочках, но углы потемнели от сырости. За стеной — приглушенные, похожие на животный вой, рыдания матери."
-        "Я сижу на кровати, вжавшись в стену, и стараюсь дышать тише. Не существовать."
-        play sound "evil_door.mp3"
-        "Щель в дверях расширяется. Мать. Лицо распухшее, макияж размазан в черные подтеки. Она шатается на пороге."
-        "Убедившись, что я не сплю, мама заходит ко мне и садится на край моей кровати."
-
-        show ll1__1 at size, left with dissolve
-        l "Папа ушел?"
-        hide ll1__1 with dissolve1
-        show mom_lo1 at size, right with dissolve1
-        mom "Да, Ло, ушел..."
-        hide mom_lo1 with dissolve1
-
-        "Я закрываю глаза, и по моим щекам стекают слезы. Но лицо я стараюсь держать невозмутимым — не хочу быть слабой, когда маме нужна поддержка."
-
-        show mom_lo1 at size, right with dissolve1
-        mom "Не плачь, моя девочка, дело не в тебе."
-        mom "Мы с папой натворили много ошибок, но если мы смогли создать что-то настолько прекрасное, может, все это было не зря?"
-        hide mom_lo1 with dissolve1
-
-        "Мама приближается ко мне, обнимая, и я чувствую, как от нее пахнет перегаром и чем-то очень горьким."
-        show ll1__1 at size, left with dissolve
-        l "А он вернется?"
-        hide ll1__1 with dissolve1
-        show mom_lo1 at size, right with dissolve1
-        mom "Не знаю..."
-        mom "Понимаешь, Ло, все мужики — козлы. Я очень надеюсь, что ты не повторишь мою судьбу и найдешь себе достойного мужа..."
-        hide mom_lo1 with dissolve1
-        "Мама отстраняется от меня и выплывает из комнаты в коридор."
-        "Дверь закрывается."
-        "Я медленно ложусь на кровать и начинаю плакать."
-
-        show ll1__1 at size, left with dissolve
-        l "”Вот бы завтра проснуться, а мама с папой помирились, и мы будем жить дружно...”"
-        hide ll1__1 with dissolve1
-
-        scene gr_room with fade
-        "Сознание возвращается рывком. Я в мотеле."
-        "В номере Грейва по-прежнему пахнет алкоголем и табаком, а на тумбочке рядом с кроватью лежит пачка сигарет и пепельница."
-        "Я трогаю рукой место слева от меня. Пустое."
-        "Видимо, Грейв отошел в магазин, оставив меня одну."
-
-        scene loran_smoke with fade
-        "Недолго думая, я первым делом закуриваю сигарету, пытаясь понять, к чему приведет произошедшее, и не совершила ли я ошибку."
-        "Я нахожусь где-то на грани между «Моя жизнь испорчена навсегда» и «Теперь я абсолютно счастлива»."
-        "Но мысли об убийце не оставляют меня. Даже сейчас, в этом безвыходном с моральной точки зрения положении, все равно главным вопросом является его личность."
-        l "”Кто бы это мог быть? Кто-то из моих знакомых?..”"
-        l "”Точно не Грейв. Даже если бы он опустился до убийства, он скорее прибил бы меня, а не какую-то старуху.”"
-        l "”Тем более, он привык действовать силой, а не испещренными способами.”"
-        l "”Кэмерон Рид? Тут мотив есть — самому создать дело и распутать его, чтобы стать еще круче в чужих глазах.”"
-        l "”Но он просто сопляк. Мне его даже жаль. Вряд ли в его стерильной жизни есть хотя бы крошечное место деструктиву.”"
-        l "”Таэнада? Да я вообще не знаю, кто он такой, просто какой-то сумасшедший.”"
-        l "”Зачем ему подставлять едва знакомую девушку, расставляя улики так, чтобы ее посадили? Тем более, что на момент первого убийства мы даже не были знакомы.”"
-
-        scene gr_room with fade
-        "Понимая, что я в тупике, я тушу сигарету о стеклянную пепельницу, натягиваю свою пижаму и иду в ванную умываться и чистить зубы."
-
-        scene bathroom_grave with fade
-
-        show loran__1 at size, left with dissolve1
-        l "”Значит, либо эти убийства не связаны, а я схожу с ума, либо это кто-то, кого я не знаю.”"
-        l "”Но этот кто-то точно знает меня.”"
-        hide loran__1 with dissolve1
-        "Прохладная вода на моем лице ощущается спасением, словно я смываю весь негатив за последние дни."
-        "Я выдавливаю на палец едкую зубную пасту Грейва и размазываю по зубам." 
-        "Вдруг слышу, как дверь в номер открывается."
-        "Быстро выплевываю содержимое изо рта и выхожу в комнату."
-
-        scene gr_room with fade
-        "Грейв кладет свою кожаную куртку на тумбочку около входной двери и ставит пакеты с продуктами — вернее, с алкоголем и готовой едой — на пол."
-        show gr_1 at size, right with dissolve1
-        gr "Доброе утро, Лоран."
-        hide gr_1 with dissolve1
-        show loran__1 at size, left with dissolve1
-        l "Доброе."
-        hide loran__1 with dissolve1
-        "Мы обмениваемся короткими кивками, и Грейв кидает мне блистер с таблетками, который я ловлю на рефлексе."
-        show loran__7 at size, left with dissolve1
-        l "Где ты их достал?"
-        hide loran__7 with dissolve1
-        show gr_1 at size, right with dissolve1
-        gr "Бегал в аптеку. Проявил красноречие."
-        hide gr_1 with dissolve1
-        "Я делаю шаг к нему, инстинктивно потянувшись за поцелуем, за подтверждением, что прошлая ночь что-то значила."
-        "Но Грейв отстраняется, как от назойливой мухи, и убирает мои руки с себя, глядя на них с легким недоумением и брезгливостью."
-        show loran__3 at size, left with dissolve1
-        l "”Какого черта?”"
-        hide loran__3 with dissolve1
-        "Я не решаюсь задать этот вопрос вслух, так что просто направляюсь на кровать, но гнев стирает все рамки дозволенности."
-        "Игнорировать ситуацию не удается — я пинаю пакет с продуктами со всей силы. Стекло алкоголя не бьется, зато отдает мне в пальцы тупой болью."
-        show gr_3 at size, right with dissolve1
-        gr "Угомони свою истерику, пока я сам не помог."
-        hide gr_3 with dissolve1
-        "Грейв смотрит на меня с безразличием, но я вижу презрение и отвращение в его глазах."
-        "Я ложусь на кровать и включаю телевизор. Крутят «Молчание ягнят». Ирония судьбы."
-        show gr_1 at size, right with dissolve1
-        gr "Обожаю Джоди Фостер. Одна из красивейших актрис современности."
-        hide gr_1 with dissolve1
-        "Слова Грейва вызывают у меня желание кинуть в него пульт или свалить телевизор ему на голову. Но вместо этого я с силой удерживаю кнопку громкости, повышая ее до максимума, чтоб заглушить Грейва. Заглушить все."
-        "Мужчина быстро подходит ко мне, выхватывает пульт из моих рук и выключает говорящую коробку. Тишина ударяет по ушам."
-        show gr_3 at size, right with dissolve1
-        gr "Черт, да что с тобой?"
-        hide gr_3 with dissolve1
-        show loran__3 at size, left with dissolve1
-        l "А с тобой что? Вчера ты..." 
-        hide loran__3 with dissolve1
-        "Я не успеваю продолжить фразу, как голос Грейва обрывает меня на полуслове:"
-        show gr_1 at size, right with dissolve1
-        gr "То, что было вчера, было вчера. Не путай теплое с мягким. Ты все еще беглянка, которая украла мои деньги, попыталась наебать меня и устроила невероятную заварушку, которую мне придется расхлебывать."
-        if persistent.ms_content_show_sexual:
-            gr "Не думай, что что-то изменилось. Ты все еще должна мне, и если думаешь, что можешь расплатиться дыркой в теле, ошибаешься: она у тебя явно не золотая."
-        else:
-            gr "Не думай, что что-то изменилось. Ты все еще должна мне, и если думаешь, что можешь расплатиться близостью, ошибаешься: этого недостаточно."
-        hide gr_1 with dissolve1
-        "Он подходит ближе ко мне, склоняется над кроватью и шепчет на ухо:"
-        show gr_1 at size, right with dissolve1
-        gr "Твоих умений не хватит и на десятый процент от суммы, которую ты украла."
-        hide gr_1 with dissolve1
-        "Во мне все обрывается. Ярость сменяется леденящей пустотой. Я просто смотрю в стену, не в силах пошевелиться."
-        "Грейв наливает в бокал виски и достает две упаковки китайской еды в картонных упаковках."
-        "Он садится на кровать и протягивает одну мне."
-        show loran__1 at size, left with dissolve1
-        l "Не голодная."
-        hide loran__1 with dissolve1
-        show gr_1 at size, right with dissolve1
-        gr "Ешь."
-        hide gr_1 with dissolve1
-        "Поколебавшись, я все-таки беру коробку и начинаю жадно засовывать в себя холодные спагетти с курицей."
-        show gr_1 at size, right with dissolve1
-        gr "Клиффорд."
-        hide gr_1 with dissolve1
-        "Я непонимающе поднимаю взгляд на Грейва, замирая с палочкой у рта."
-        show gr_1 at size, right with dissolve1
-        gr "Мое имя."
-        hide gr_1 with dissolve1
-        "Моя рука опускается, вываливая еду обратно в упаковку."
-        "Я начинаю что-то вспоминать: обрывки маминых слов, папины звонки, самые старые воспоминания из детства. Имя, которое они ненавидели."
-        show loran__7 at size, left with dissolve1
-        l "Клиффорд? Тот самый Клиффорд?"
-        hide loran__7 with dissolve1
-        "Грейв хмыкает в ответ в знак согласия и продолжает есть."
-        "Мой мозг отказывается переваривать эту информацию, словно какая-то шестеренка моего мироустройства резко встала на место, заставив весь механизм крутится в другую сторону."
-        "Все то, что я знала эти годы, становится ничем перед этой информацией."
-        show loran__3 at size, left with dissolve1
-        l "Это ты... Это ты разрушил все! Это из-за тебя они... Из-за тебя я..."
-        hide loran__3 with dissolve1
-        "Грейв даже не смотрит на меня, просто ест."
-        "Я поднимаюсь с кровати, и мой голос срывается на крик."
-        show loran__3 at size, left with dissolve1
-        l "Это все из-за тебя! Господи, какая же я дура, я все это время думала, что ты спас меня из добрых побуждений, а у тебя просто голос совести проснулся?"
-        hide loran__3 with dissolve1
-        "Вот теперь взгляд дилера поднимается на меня, а его глаза закатываются."
-        show gr_3 at size, right with dissolve1
-        gr "Не я душил твою мамашу в ее блевотине. Если я где и ошибся, так это в выборе напарника. Слабак. Ссыкло."
-        hide gr_3 with dissolve1
-        show loran__3 at size, left with dissolve1
-        l "Как я раньше не догадалась! Все сходится — откуда тебе было знать, что произошло в моей семье, если ты не был частью всего этого!"
-        hide loran__3 with dissolve1
-        show gr_3 at size, right with dissolve1
-        gr "Успокойся."
-        hide gr_3 with dissolve1
-        show loran__3 at size, left with dissolve1
-        l "Успокоиться?! Если бы не ваша наркоимперия, у меня была бы семья — настоящая, живая, любящая семья!"
-        hide loran__3 with dissolve1
-        "Грейв резко встает с кровати и начинает кричать так яростно, что я роняю картонную коробку на кровать."
-        show gr_3 at size, right with dissolve1
-        gr "У тебя БЫЛА семья! Гораздо лучшая, чем та, в которой ты родилась."
-        gr "Я пытался говорить с твоим отцом много раз! Он пытался уйти из бизнеса, кинуть меня, оставить вас в нищете, боялся последствий!"
-        gr "Твоему непутевому папаше всегда было мало! У него была большая доля в бизнесе, Лоран, но он не давал ни копейки вам, тратил все на шлюх и крал хмурый, думая, что я не вижу!"
-        gr "Твоя мать много раз приходила ко мне в слезах, и я отстегивал вам солидную сумму, чтобы ТЕБЕ было, что есть! Не смей выставлять меня монстром только потому, что иная мысль не укладывается в твоем тупом мозге!"
-        hide gr_3 with dissolve1
-        "На моих глазах появляются слезы, а тело начинает дрожать. Увидев это, голос Грейва наконец становится тише."
-        show gr_2 at size, right with dissolve1
-        gr "У тебя хотя бы были отец и мать, хоть и самые дерьмовые, каких можно представить."
-        hide gr_2 with dissolve1
-        "Теперь мы оба стоим молча друг напротив друга, но в этом молчании гораздо больше эмоций, чем в криках секунду назад."
-        show gr_1 at size, right with dissolve1
-        gr "Иди сюда."
-        hide gr_1 with dissolve1
-
-        scene hugs_loran_grave with fade
-        "Грейв расставляет руки, готовясь к объятиям, а мои ноги сами одним движением приводят меня вплотную к нему." 
-        "Тепло его тела согревает меня, а крепкая хватка успокаивает. Мысли наконец упорядочиваются."
-
-        scene gr_room with fade
-        "Спустя какое-то время, Грейв наконец разжимает объятия и отстраняется ровно настолько, чтобы посмотреть мне в глаза. Его взгляд пуст и всевидящ одновременно."
-        show gr_1 at size, right with dissolve1
-        gr "Ты думаешь, я не знал, что ты сбежишь?"
-        gr "Что пойдешь по стопам папани?"
-        gr "Я всегда знал. Просто ждал, когда ты сама поймешь, что тебе некуда бежать. Что вне моей тени тебя сожрет этот мир."
-        hide gr_1 with dissolve1
-        "Он поворачивается, снова садится на кровать, оставив меня стоять посреди комнаты с ощущением, что с меня содрали кожу. Я ощущаю себя голой, беззащитной и абсолютно одинокой."
-        "Его рука тянется к пачке, он достает сигарету. Щелчок зажигалки режет тишину."
-        "Я смотрю на него и начинаю вспоминать..."
-        $ ms_set_inventory_blocked(True)
-        scene memory32 with flashbulb
-
-        "Я стою на коленях. Руки в чем-то липком, темном. Земля. Я рою. Слепо, отчаянно. Закапываю нож. Закапываю окровавленные пачки денег. Этот ужас. Этот стыд. Это..."
-
-        scene memory27 with flashbulb
-
-        "Звук. Оглушительный, рвущий барабанные перепонки. Не здесь. Тогда."
-        "Я чувствую запах сигарет, слышу щелчок зажигалки и чей-то голос."
-        "Свой голос?"
-        "Я стою перед столом Грейва, трясясь от ярости."
-        l "...какого черта? Он — один из нас, ты бы поступил так же, если бы на его месте была я?!"
-        "Голос Грейва из прошлого, приглушенный, как из-под воды: «Каждый сам за себя, малышка. В этом мире ты либо хищник, либо дичь.»"
-        "Ярость. Белая, слепая, всепоглощающая."
-
-        scene memory28 with flashbulb
-
-        "Я вижу, как моя рука хватает пачки денег из его сейфа. Сердце колотится, как сумасшедшее."
-
-        scene memory29 with flashbulb
-
-        "Мои руки на руле машины."
-        "Удары по панели."
-
-        scene memory30 with flashbulb
-
-        "Машина дергается. Сбитый заяц?"
-
-        scene memory31 with flashbulb
-
-        "Лес. Я бегу. Ветки хлещут по лицу. Позади — крики. Чей-то молодой голос."
-        "«Лоран, стой! Он всего лишь хочет, чтобы ты вернулась! Отдай деньги и поедешь со мной!»"
-        "Таэнада?.."
-
-        scene memory33 with flashbulb
-
-        "Я оборачиваюсь. Передо мной парень. Испуганные глаза. Он протягивает ко мне руку."
-        "«Микки...» — шепчет он. Его имя всплывает из ниоткуда. Микки Питтерсон."
-
-        scene memory38 with flashbulb
-
-        "Я в камере. Я говорю. С кем я говорю? Где Таэнада?"
-        "Я... одна?"
-
-        scene memory39 with flashbulb
-
-        "Я в баре. Мое отражение в грязном зеркале за полками. Оно искажено, дробится. Меняется."
-        "Черты становятся чужими. Узкий разрез глаз. Напряженные скулы. Ухмылка, которую я никогда бы себе не позволила. Это лицо Таэнада."
-
-        scene memory40 with flashbulb
-
-        "Запах попкорна и сладкой ваты. Я на ярмарке. Вокруг проносятся лица людей."
-        "«Просто не говори обо мне никому»."
-
-        scene memory35 with flashbulb
-
-        "Новая вспышка ослепляет меня."
-        "Я чувствую вес ножа в своей ладони."
-        l "Я НЕ ВЕРНУСЬ ТУДА!"
-        "Это мой голос... Это..."
-
-        scene memory34 with flashbulb
-
-        "Холодная, тяжелая волна накатывает изнутри, выжимая воздух."
-        "Руки в крови. Я рою землю, закапывая туда нож и те самые кровавые деньги Грейва."
-        "Я раскрываю глаза."
-
-        scene gr_room with fade
-        "Я снова в комнате. Смотрю на свои руки. Они чистые. Но я все еще чувствую на них кровь. Теплую, липкую, настоящую."
-        show loran__7 at size, left with dissolve1
-        l "”Что за?..”"
-        hide loran__7
-        show loran__3 at size, left
-        l "Что... что ты подмешал в еду?!"
-        hide loran__3 with dissolve1
-        "Грейв смотрит на меня, удивленный вопросом."
-        show gr_7 at size, right with dissolve1
-        gr "О чем ты?"
-        hide gr_7 with dissolve1
-        show loran__7 at size, left with dissolve1
-        l "Я... я видела, как..."
-        hide loran__7 with dissolve1
-        "Грейв подскакивает и в секунду оказывается около меня."
-        show gr_1 at size, right with dissolve1
-        gr "Видела что?"
-        hide gr_1 with dissolve1
-        show loran__7 at size, left with dissolve1
-        l "О Господи..."
-        hide loran__7 with dissolve1
-        "Мои ноги подкашиваются, я падаю на ковролин, перед глазами все плывет."
-        show loran__2 at size, left with dissolve1
-        l "Кажется, я знаю, где деньги..."
-        hide loran__2 with dissolve1
-        "Грейв замирает. Его взгляд, секунду назад раздраженный, становится пристальным, аналитическим."
-        "Он видит не истеричку, а человека, которого вывернуло наизнанку. Он видит шок, слишком настоящий, слишком глубокий, чтобы его подделать. Он годами читал людей, и сейчас перед ним — открытая книга ужаса."
-        show gr_1 at size, right with dissolve1
-        gr "Где?"
-        hide gr_1 with dissolve1
-        show loran__2 at size, left with dissolve1
-        l "В лесу... За старой сосной... "
-        hide loran__2 with dissolve1
-        "Грейв медленно выпрямляется, не сводя с меня глаз. Он взвешивает."
-        "Я могла бы просто вести его за нос, отыгрывая раскаяние. Но моя реакция... Эта надломленность, это прозрение в глазах... Такое не сыграть."
-        "И он точно знает, что это дешевле и надежнее, чем любой допрос с пристрастием."
-        "Я не просто вспомнила — я сломалась об это воспоминание. А сломанный человек говорит правду."
-        "Грейв смеется и хватает меня за плечи."
-        show gr_5 at size, right with dissolve1
-        gr "Это же просто отличная новость, Лора!"
-        hide gr_5 with dissolve1
-        "Его хриплый смех режет слух, слишком громкий, слишком неестественный. Он тянет меня на ноги, но мои колени подкашиваются."
-        show loran__4 at size, left with dissolve1
-        l "Подожди, мне плохо..."
-        hide loran__4 with dissolve1
-        show gr_3 at size, right with dissolve1
-        gr "Соберись."
-        hide gr_3 with dissolve1
-        "Он наклоняется, его лицо оказывается прямо перед моим. Глаза горят холодным огнем."
-        show loran__4 at size, left with dissolve1
-        l "А что... что потом?"
-        hide loran__4 with dissolve1
-        show gr_1 at size, right with dissolve1
-        gr "Потом начнется твое настоящее искупление. Возвращение долга. Но сначала — деньги."
-        hide gr_1 with dissolve1
-        "Он почти волоком тащит меня к двери. Воздух в комнате снова становится густым, давящим. В голове стучит: «Ты убийца. Он скоро узнает. Он возьмет деньги и избавится от тебя. Ты — живая улика»."
-        "На пороге я упираюсь."
-        show loran__1 at size, left with dissolve1
-        l "Стой."
-        hide loran__1 with dissolve1
-        "Грейв оборачивается, раздражение мелькает в его глазах."
-        show gr_3 at size, right with dissolve1
-        gr "Что опять?"
-        hide gr_3 with dissolve1
-        show loran__1 at size, left with dissolve1
-        l "Гарантии. Мне нужны гарантии, Клиффорд."
-        hide loran__1
-        show loran__2 at size, left
-        l "Мы приедем... и что?"
-        hide loran__2 with dissolve1
-        "Мой голос дрожит, но я не отвожу взгляд. Это последний рубеж."
-        show loran__1 at size, left with dissolve1
-        l "Мы уезжаем отсюда вместе. С деньгами. Или никак. Ты получишь все обратно, но только если я буду уверена, что следующей в яме буду не я."
-        hide loran__1 with dissolve1
-        "Он медленно качает головой, и на его губах появляется та самая, знакомая, ядовитая ухмылка."
-        show gr_5 at size, right with dissolve1
-        gr "Совсем крыша поехала? Все хорошо? Я же сказал — семья. Мы разберемся с этим и уедем."
-        hide gr_5 with dissolve1
-        "Он делает шаг ко мне, его голос становится мягким, убедительным."
-        show gr_1 at size, right with dissolve1
-        gr "Я не брошу тебя, Лора. Мы прошли через слишком многое. Ты теперь моя правая рука. Моя кровь. Мы очистим этот бардак и начнем все с чистого листа. Доверься мне."
-        hide gr_1 with dissolve1
-        "Его слова обволакивают, как наркотик. Так знакомо. Так опасно. Я хочу верить. Отчаянно хочу верить, что где-то там, за этим кошмаром, есть выход."
-        "Я медленно выдыхаю и киваю."
-        show loran__4 at size, left with dissolve1
-        l "Хорошо..."
-        hide loran__4 with dissolve1
-        "Грейв хлопает меня по плечу, и его ухмылка становится шире."
-        show gr_5 at size, right with dissolve1
-        gr "Вот и умница. Переодевайся, пока твои «видения» не выветрились."
-        hide gr_5 with dissolve1
-        "Я быстро надеваю повседневную одежду, и мы выходим из комнаты."
-        "У меня появляется чувство, будто я добровольно сажусь в катафалк, чтобы доехать до собственной могилы."
-
-        scene road_forest_night with fade
-
-        "Лес встречает нас молчаливым презрением. Свет фар его импалы выхватывает из тьмы кривые стволы, будто скрюченные пальцы, указывающие на меня."
-        "Грейв заглушает двигатель. Тишина обрушается."
-        show gr5 at size, right with dissolve1
-        gr "Ну, где твой клад, кладоискатель?"
-        hide gr5 with dissolve1
-        "Я выхожу из машины, и холодный воздух обжигает легкие."
-        "Ноги сами несут меня вперед, будто на привязи. Я иду, спотыкаясь о корни, не глядя на Грейва."
-        "По звукам шагов я понимаю, что он идет сзади, тяжело и неторопливо. Я чувствую его взгляд на своей спине, как физическое давление."
-        "Я останавливаюсь перед старой сосной. Ее ствол испещрен морщинами-трещинами, делая его похожим на лицо старика."
-        "Один из корней, толстый и скрюченный, словно вцепился в склон, прижимая к земле большой, неестественно выделяющийся камень."
-        show loran_4 at size, left with dissolve1
-        l "Здесь."
-        hide loran_4 with dissolve1
-        "Мой голос прозвучал хрипло и чуждо. Грейв останавливается в паре метров, скрестив руки на груди."
-        show gr1 at size, right with dissolve1
-        gr "Ну, за работу."
-        hide gr1 with dissolve1
-        show loran_7 at size, left with dissolve1
-        l "А ты?"
-        hide loran_7 with dissolve1
-        show gr5 at size, right with dissolve1
-        gr "Воздержусь."
-        hide gr5 with dissolve1
-
-        scene loran_digs with fade
-        "Я падаю на колени. Земля ледяная и влажная, холод тут же просачивается сквозь ткань джинсов. Но я его почти не чувствую."
-        "Во мне только одно — навязчивое, животное желание докопаться, увидеть, прикоснуться к тому ужасу, который я закопала."
-        "Я впиваюсь пальцами в грунт. Ногти сразу же заполняются черной грязью, под ними ноет знакомая боль — я сдираю кожу, но это ничто по сравнению с болью внутри."
-        "Я рою, как собака, отбрасывая комья земли, тяжелые и холодные."
-        "Грейв рядом презрительно ухмыляется."
-        gr "Энтузиазм — это похвально. Аккуратнее с маникюром."
-        "Я игнорирую его. Весь мир сужается до этого клочка земли под корнем."
-        "Пот течет с висков, смешиваясь со слезами, но я даже не замечаю."
-        "Наконец, мои изодранные пальцы натыкаются на край камня. Я с рыком толкаю его."
-        "Камень с глухим стуком падает на землю сзади меня, обнажив под собой темную, влажную ямку."
-        "И я вижу."
-
-        scene road_forest_night with fade
-        "Сначала это просто комки грязи. Но потом я различаю форму: размокшие, расползающиеся в руках пачки."
-        "Они стали невероятно тяжелым от влаги, бумага превратилась в кашу, но под ней угадывается зеленый цвет. Деньги."
-        "Они пахнут сыростью, плесенью и кровью."
-        "Я быстро сгребаю их в старую спортивную сумку, которую Грейв бросил мне к ногам. Мои руки становятся липкими от размокшей бумаги и земли."
-        "И тогда, когда я, казалось, выгребла все, мои пальцы натыкаются на что-то твердое. Холодное. Металлическое."
-        "Я замираю. Сердце пропускает удар, а затем колотится с бешеной силой."
-        show gr3 at size, right with dissolve1
-        gr "Что там еще? Не тяни, Лоран."
-        hide gr3 with dissolve1
-        "Начинаю закапывать нож глубже, не давая Грейву даже возможности заметить орудие."
-        show gr3 at size, right with dissolve1
-        gr "Что ты там прячешь?"
-        hide gr3 with dissolve1
-        "В следующее мгновение его рука, сильная и безжалостная, хватает меня за плечо и с силой отбрасывает в сторону. Я падаю на мокрую землю, захлебываясь дождем."
-        show loran_4 at size, left with dissolve1
-        l "Там нет ничего!"
-        hide loran_4 with dissolve1
-        "Но он уже не слушает. С холодной эффективностью он опускается на одно колено и запускает руку в яму. Его пальцы, не дрогнув ни на секунду, нащупывают то, что я пыталась скрыть."
-        "Он даже не копает — он просто выдергивает нож из земли, будто вырывает больной зуб."
-        "Лунный свет тускло отражается в бурых разводах на лезвии. Он поворачивает его, изучая. Видит засохшие черные сгустки в пазах рукояти. Видит ту самую, едва заметную насечку на клинке, которую когда-то сделал сам."
-        "На его лице нет ни удивления, ни гнева. Лишь безумная улыбка."
-        show gr5 at size, right with dissolve1
-        gr "Ой-ой-ой, кажется, я нашел убийцу."
-        hide gr5 with dissolve1
-        "Он делает шаг ко мне. Я отползаю назад, упираясь спиной в холодный ствол дерева."
-        show gr3 at size, right with dissolve1
-        gr "Я думал, ты просто сбежала. Украла и сбежала, как трусливая шавка. А ты..."
-        hide gr3 with dissolve1
-        "Грейв крутит нож в руках и приближается ко мне. Садится на корточки передо мной и выскабливает ножом грязь из-под ногтей."
-
-        scene loran_grave_forest with fade
-
-        l "Я не хотела! Он... он напал на меня! Он хотел забрать все! Я защищалась!"
-        "Грейв медленно проводит кончиком ножа по земле, оставляя за собой тонкую бороздку. Его улыбка становится еще шире, почти до ушей."
-        gr "Ох, конечно, малышка. Конечно, защищалась. Всего один раз? А старушка из мотеля тоже на тебя с ножом кинулась? С метлой, может быть?"
-        l "Это не я!"
-        "Грейв наставляет на меня нож и его голос становится жестче."
-        gr "Не врать!"
-        "Он внезапно протягивает мне нож рукояткой вперед. Его глаза горят в темноте, как у кота, играющего с мышью."
-        "Я отшатываюсь, прижимаясь к дереву."
-        l "Убери это!"
-        gr "Что такое? Твой же любимый ножик. Помнишь, как ты говорила, что он идеально ложится в руку? «Как перчатка». И в тело тоже, да?"
-        "Он поворачивает нож, и лезвие снова ловит лунный свет."
-        gr "Не надо притворяться невинной овечкой. Это тебя унижает. Я же научил тебя быть честной. Хотя бы с собой."
-        scene road_forest_night with fade
-        "Он встает, медленно, словно давя меня своим ростом. Его тень накрывает меня полностью."
-        "Грейв бросает нож мне в ноги."
-        "Когда я поднимаю взгляд с лезвия, замечаю, как Грейв забирает сумку и уходит."
-        "Я мгновенно вскакиваю на ноги и кричу ему вслед:"
-        show loran_4 at size, left with dissolve1
-        l "У нас был уговор!"
-        hide loran_4 with dissolve1
-        "Мой голос срывается, надламывается, слезы стекают по щекам."
-        "Все, чего я страстно желаю — чтобы он не уходил, чтобы остался со мной, взял за руку и отвел в машину."
-        "Но вместо этого Грейв останавливается и, не глядя на меня, бросает:"
-        show gr5 at size, right with dissolve1
-        gr "Уговор в силе. Я дарю тебе право уйти живой."
-        hide gr5 with dissolve1
-        show loran_3 at size, left with dissolve1
-        l "Мы договаривались не на это!"
-        hide loran_3 with dissolve1
-        "Я хватаю нож и бегу к Грейву, мои ноги скользят по мокрой листве и покрытым слизью корням."
-        "Но мужчина слышит мои шаги — в последнюю секунду он оборачивается и выбивает нож из моей руки, а затем толкает на землю."
-        "Воздух с громким, свистящим хрипом вырывается из моих легких."
-        "Мир на секунду пропадает, мелькает черно-белыми пятнами, а по телу разливается огненная волна боли."
-        "Я скрючиваюсь на холодной земле, пытаясь вдохнуть, но могу только беззвучно ловить ртом влажный, заплесневелый воздух."
-        "Грейв стоит надо мной, сумка с деньгами уже закинута ему на плечо."
-        "Он смотрит на меня с почти научным интересом, как энтомолог наблюдает за судорогами подколотого булавкой насекомого."
-        show gr3 at size, right with dissolve1
-        gr "Бери свой ножик и проваливай. Куда хочешь. Это больше, чем ты заслуживаешь."
-        hide gr3 with dissolve1
-        "Он поворачивается, чтобы уйти. Навсегда. Оставить меня здесь одну, в этом лесу, с призраками и окровавленным ножом."
-        "Оставить, как когда-то бросила мать, как предал отец, как использовал и выбросил тот парень. Оставить, потому что «каждый сам за себя»."
-        "Эта мысль пронзает меня острее любой боли. Он не просто уходит. Он доказывает, что я никому не нужна."
-        show loran_4 at size, left with dissolve1
-        l "Пожалуйста, не бросай меня!" 
-        hide loran_4 with dissolve1
-        "Хриплый крик вырывается из моего горла. Я не думаю. Инстинкт, дикий, животный, заставляет мое тело двигаться."
-        "Я бегу к Грейву и пытаюсь схватить, обнять, развернуть, сделать что угодно, лишь бы он посмотрел на меня."
-        "Но мужчина лишь с силой отталкивает, и я, споткнувшись о корень, снова падаю."
-        "Спиной я ударяюсь о шершавую кору. Выбора не остается. Бежать некуда. Остаться одной — означает сойти с ума."
-        show gr3 at size, right with dissolve1
-        gr "Ты заставляешь меня жалеть о своем выборе. Видимо, от таблеток ты растеряла всю свою гордость."
-        hide gr3 with dissolve1
-        "Его слова добивают меня. У меня нет сил ни встать, ни посмотреть на него."
-        show loran_4 at size, left with dissolve1
-        l "И что теперь? Убьешь меня?"
-        hide loran_4 with dissolve1
-        scene loran_grave_knee with fade
-        "Грейв опускается на корточки передо мной и приподнимает мое лицо своей ладонью."
-        gr "Я же говорил, что не убийца."
-        "Я усмехаюсь ему в лицо."
-        l "Сделаешь больно по-другому..."
-        "И теперь пазл окончательно встает на место. Все было очевидно с первой нашей встречи. Я гналась не за Грейвом, а за тем, каким хотела его видеть."
-        "Лес молчит вокруг, свидетельствуя о финале моей собственной трагедии. Грейв быстро исчезает среди стволов деревьев вместе с деньгами."
-        scene loran_alone with fade
-        "Теперь я и вправду совершенно одна во тьме загадочного городка Мемори Стоун."
-        "Отныне и навсегда одна."
-        "Перед глазами бесконечно проносятся кадры нашего с Грейвом утраченного будущего."
-        "Как мы курим дома, слушая пластинки с голосом Фредди Меркьюри."
-        "Как Грейв нежно касается моей щеки, а я смотрю на его, такую любимую мной, ямочку на щеке."
-        "Как мы набиваем парные дурацкие татуировки друг другу: получается криво, неумело и безумно уродливо, но зато идеально описывающе нас."
-        "Как Грейв встает на одно колено где-то в баре, достает старое фамильное кольцо с сапфиром и поднимает одну бровь, задавая немой вопрос."
-        "Как же я любила его. Безумно, бесконечно, слепо любила."
-        "Но сейчас я точно знаю, что у моих чувств не было и малейшего шанса на взаимность."
-        scene road_forest_night with fade
-        "Черт знает, сколько я уже сижу на мокрой листве и давлюсь собственными соплями."
-        "Я смотрю на нож, лежащий рядом со мной, и мысленно готовлюсь нанести последний удар, ставящий твердую точку в конце моей истории."
-        "Но вдруг кто-то протягивает мне руку."
-        show loran_7 at size, left with dissolve1
-        l "Грейв?.."
-        hide loran_7 with dissolve1
-        show t_1 at size, right with dissolve1
-        t "Грейв? Это еще кто?"
-        hide t_1 with dissolve1
-        "Я поднимаю глаза наверх и вижу знакомое лицо моего старого — нового? — товарища."
-
-        scene taenada_loran_forest with fade 
-        $ ms_add_journal("taenada_forest")
-        l "Таэнада?.. Я думала, ты... ну..."
-        t "Я что?"
-        "Его голос звучит так, словно он действительно не понимает, о чем я говорю."
-        l "”Неужели мне это все просто привиделось?”"
-        l "Ты настоящий? Не мираж?"
-        "Таэнада усмехается, коротко и сухо, и разводит руками в театральном жесте, будто демонстрируя себя."
-        t "Конечно, я настоящий. Разве смог бы мираж сделать это..."
-        "Мужчина резко хватает меня за руку и поднимает на ноги."
-        l "Следил за мной?"
-        "В ответ он протягивает сигарету и подмигивает."
-        t "Каюсь, виновен."
-        "Теперь и мои губы расплываются в улыбке."
-        l "Дурак."
-        "Мы идем вдвоем среди сосен, а мою голову пронзают тысячи мыслей."
-        l "”Таэнада действительно Таэнада... Господи, о чем я думала!”"
-        l "”Пыталась сама себя обвинить в безумии. Дикость.”"
-        "Голос мужчины отрывает меня от раздумий."
-        t "Поиграем в «Контакт»?"
 
 
 
