@@ -18,7 +18,7 @@ define mom = Character('   Мать', color="#ffffff")
 define fortune = Character('   Гадалка', color="#ffffff")
 define viki = Character('   Вики', color="#ffffff")
 define john = Character('   Джон', color="#ffffff")
-define kparty = Character('   Кэмерон', color="#ffffff")
+define kparty = Character('   Мистер Рид', color="#ffffff")
 define operator = Character('   Оператор 911', color="#ffffff")
 # Персонажи свадебной ветки. Исторические фигуры включены в вымышленную альтернативную сцену.
 define w_massino = Character('   Джозеф', color="#ffffff")
@@ -37,6 +37,14 @@ define w_rita = Character('   Рита', color="#ffffff")
 define w_pastor = Character('   Пастор', color="#ffffff")
 define w_nicolo = Character('   Николо', color="#ffffff")
 define w_libertina = Character('   Либертина', color="#ffffff")
+
+# [ПРОВЕРИТЬ РЕСУРСЫ ПРОЕКТА] Файлы фонов, портретов и звуков не приложены вместе с этим .rpy.
+# Сверьте все имена ресурсов с game/images и game/audio перед сборкой; show/hide-спрайты
+# могут подхватываться Ren'Py автоматически по именам файлов и потому не иметь image-деклараций здесь.
+# [ПРОВЕРИТЬ КАНАЛЫ] В options.rpy или init-блоке должны быть зарегистрированы нестандартные
+# аудиоканалы ambience, road и radio: в этом файле их регистраций нет.
+# [ПРОВЕРИТЬ ИМЯ] «Таэнада» оставлено несклоняемым, как в исходнике; подтвердите, что
+# такая форма соответствует авторской транскрипции и не требует согласованных падежных форм.
 
 image flashback5 = Transform("flashback5.jpg", size=(config.screen_width, config.screen_height))
 image flashback4 = Transform("flashback4.jpg", size=(config.screen_width, config.screen_height))
@@ -125,6 +133,18 @@ image police_cam = Transform("police_cam.png", size=(config.screen_width, config
 image road_end = Transform("road_end.png", size=(config.screen_width, config.screen_height))
 image taenada_loran_forest = Transform("taenada_loran_forest.png", size=(config.screen_width, config.screen_height))
 
+# [ПРОВЕРИТЬ РЕСУРС] Эти восемь фонов используются в scene, но в исходном
+# файле не имели явных image-объявлений. Расширение .png предполагается;
+# перед сборкой сверьте точные имена и расширения с каталогом game/images.
+image kam_broke_tv2 = Transform("kam_broke_tv2.png", size=(config.screen_width, config.screen_height))
+image grave_wedding_altar_kiss = Transform("grave_wedding_altar_kiss.png", size=(config.screen_width, config.screen_height))
+image memory48 = Transform("memory48.png", size=(config.screen_width, config.screen_height))
+image grave_wedding_church_exterior2 = Transform("grave_wedding_church_exterior2.png", size=(config.screen_width, config.screen_height))
+image car_lora = Transform("car_lora.png", size=(config.screen_width, config.screen_height))
+image grave_cars = Transform("grave_cars.png", size=(config.screen_width, config.screen_height))
+image grave_cars2 = Transform("grave_cars2.png", size=(config.screen_width, config.screen_height))
+image car_forest_night4 = Transform("car_forest_night4.png", size=(config.screen_width, config.screen_height))
+
 # Фоны, которые раньше подхватывались Ren'Py неявно: теперь все явно масштабируются под экран.
 image car_forest_night_sc = Transform("car_forest_night_sc.png", size=(config.screen_width, config.screen_height))
 image car_forest_night3 = Transform("car_forest_night3.png", size=(config.screen_width, config.screen_height))
@@ -165,190 +185,6 @@ image grave_legent2 = Transform("grave_legent2.png", size=(config.screen_width, 
 image grave_legent3 = Transform("grave_legent3.png", size=(config.screen_width, config.screen_height))
 image grave_legent4 = Transform("grave_legent4.png", size=(config.screen_width, config.screen_height))
 
-image bg car = "bg car.png"
-image bg car2 = "bg car2.png"
-image bg rabbit = "bg rabbit.png"
-image choice1 = "choice1.png"
-image bg motel1 = "bg motel1.png"
-image bathroom = "bathroom.png"
-image bathroom_loran = "bathroom_loran.png"
-image bathroom_makeup = "bathroom_makeup.PNG"
-image bathroom_mirror = "bathroom_mirror.png"
-image bg motel2 = "bg motel2.png"
-image bg motel3 = "bg motel3.JPG"
-image car_motel = "car_motel.png"
-image car_police = "car_police.png"
-image police1 = "police1.png"
-image police2 = "police2.jpg"
-image cameron1 = "cameron1.png"
-image kameron3 = "kameron3.jpg"
-image police4 = "police4.jpg"
-image memory1 = "memory1.png"
-image memory2 = "memory2.png"
-image memory3 = "memory3.png"
-image memory4 = "memory4.png"
-image memory5 = "memory5.png"
-image memory6 = "memory6.png"
-image memory7 = "memory7.png"
-image memory8 = "memory8.png"
-image memory9 = "memory9.png"
-image memory10 = "memory10.png"
-image memory11 = "memory11.png"
-image memory12 = "memory12.png"
-image memory13 = "memory13.png"
-image memory14 = "memory14.png"
-image memory15 = "memory15.png"
-image memory16 = "memory16.png"
-image memory17 = "memory17.png"
-image memory18 = "memory18.png"
-image memory19 = "memory19.png"
-image memory20 = "memory20.png"
-image memory21 = "memory21.png"
-image memory22 = "memory22.png"
-image memory23 = "memory23.png"
-image memory24 = "memory24.png"
-image memory25 = "memory25.png"
-image loran_hospital = "loran_hospital.png"
-image bg motelroom = "bg motelroom.png"
-image bg_motelroom = "bg_motelroom.png"
-image department1 = "department1.jpg"
-image camera_loran = "camera_loran.JPG"
-image kael1 = "kael1.jpg"
-image kael2 = "kael2.jpg"
-image kael3 = "kael3.jpg"
-image camera = "camera.jpg"
-image cityday = "cityday.JPG"
-image motel = "motel.png"
-image room = "room.JPG"
-image photo1 = "photo1.png"
-image photo2 = "photo2.JPG"
-image cameron = "cameron.png"
-image loran_bed = "loran_bed.png"
-image loran_bed1 = "loran_bed1.jpg"
-image loran_bed2 = "loran_bed2.jpg"
-image 1 = "1.png"
-image 2 = "2.png"
-image 3 = "3.png"
-image 4 = "4.png"
-image 5 = "5.png"
-image 6 = "6.png"
-image 7 = "7.png"
-image 8 = "8.png"
-image 9 = "9.png"
-image 10 = "10.png"
-image 11 = "11.png"
-image 12 = "12.png"
-image judge = "judge.png"
-image telephone1 = "telephone1.jpg"
-image telephone2 = "telephone2.jpg"
-image telephone3 = "telephone3.jpg"
-image telephone31 = "telephone31.jpg"
-image telephone32 = "telephone32.jpg"
-image telephone33 = "telephone33.jpg"
-image telephone34 = "telephone34.jpg"
-image telephone35 = "telephone35.jpg"
-image telephone36 = "telephone36.jpg"
-image telephone37 = "telephone37.jpg"
-image telephone38 = "telephone38.jpg"
-image telephone39 = "telephone39.jpg"
-image telephone310 = "telephone310.jpg"
-image telephone311 = "telephone311.jpg"
-image telephone312 = "telephone312.jpg"
-image telephone313 = "telephone313.jpg"
-image telephone314 = "telephone314.jpg"
-image telephone315 = "telephone315.jpg"
-image telephone316 = "telephone316.jpg"
-image telephone317 = "telephone317.jpg"
-image telephone318 = "telephone318.jpg"
-image telephone319 = "telephone319.jpg"
-image telephone320 = "telephone320.jpg"
-image telephone321 = "telephone321.jpg"
-image telephone322 = "telephone322.jpg"
-image telephone4 = "telephone4.png"
-image telephone41 = "telephone41.png"
-image telephone42 = "telephone42.png"
-image telephone43 = "telephone43.png"
-image telephone45 = "telephone45.png"
-image telephone44 = "telephone44.png"
-image telephone46 = "telephone46.png"
-image telephone47 = "telephone47.png"
-image telephone48 = "telephone48.png"
-image telephone49 = "telephone49.png"
-image telephone410 = "telephone410.png"
-image telephone411 = "telephone411.png"
-image telephone412 = "telephone412.png"
-image telephone413 = "telephone413.png"
-image telephone414 = "telephone414.png"
-image telephone415 = "telephone415.png"
-image telephone416 = "telephone416.png"
-image telephone417 = "telephone417.png"
-image telephone418 = "telephone418.png"
-image telephone419 = "telephone419.png"
-image telephone420 = "telephone420.png"
-image telephone421 = "telephone421.png"
-image telephone422 = "telephone422.png"
-image telephone423 = "telephone423.png"
-image telephone424 = "telephone424.png"
-image loran_backpack = "loran_backpack.png"
-image department2 = "department2.png"
-image grave1 = "grave1.jpg"
-image grave2 = "grave2.jpg"
-image cafe = "cafe.png"
-image toilet = "toilet.png"
-image bomzh1 = "bomzh1.png"
-image bomzh2 = "bomzh2.png"
-image hospital = "hospital.png"
-image kameron_coat = "kameron_coat.png"
-image kameron_coat2 = "kameron_coat2.JPEG"
-image kameron_coat3 = "kameron_coat3.JPEG"
-image motel4 = "motel4.png"
-image cameron_car = "cameron_car.png"
-image parking = "parking.png"
-image car_night = "car_night.png"
-image cameron_car1 = "cameron_car1.png"
-image grave3 = "grave3.jpg"
-image grave4 = "grave4.jpg"
-image bar = "bar.jpg"
-image grave5 = "grave5.png"
-image hospital_corr = "hospital_corr.png"
-image pereulok = "pereulok.png"
-image taenada1 = "taenada1.png"
-image bathroom_loran1 = "bathroom_loran1.png"
-image bathroom_loran2 = "bathroom_loran2.png"
-image bar2 = "bar2.jpg"
-image people_bar = "people_bar.jpg"
-image people_bar_horror = "people_bar_horror.jpg"
-image citynight = "citynight.JPG"
-image citynight2 = "citynight2.JPG"
-image citynightrun = "citynightrun.jpg"
-image cry = "cry.png"
-image crimson1 = "crimson1.jpg"
-image crimson2 = "crimson2.jpg"
-image crimson3 = "crimson3.jpg"
-image crimson4 = "crimson4.jpg"
-image crimson5 = "crimson5.jpg"
-image crimson6 = "crimson6.jpg"
-image crimson7 = "crimson7.jpg"
-image crimson8 = "crimson8.jpg"
-image crimson9 = "crimson9.jpg"
-image crimson10 = "crimson10.jpg"
-image crimson11 = "crimson11.jpg"
-image crimson12 = "crimson12.jpg"
-image crimson13 = "crimson13.jpg"
-image crimson14 = "crimson14.jpg"
-image crimson15 = "crimson15.jpg"
-image crimson16 = "crimson16.jpg"
-image crimson17 = "crimson17.jpg"
-image crimson18 = "crimson18.jpg"
-image loran_cutbathroom = "loran_cutbathroom.png"
-image loran_evil_smile2 = "loran_evil_smile2.png"
-image loran_evil_smile1 = "loran_evil_smile1.png"
-image utility_room = "utility_room.png"
-image loran_flowers2 = "loran_flowers2.png"
-image loran_flowers1 = "loran_flowers1.png"
-image tae_1 = "tae_1.png"
-image tae_2 = "tae_2.png"
-image tae_3 = "tae_3.png"
 
 image photo3 = Movie(play = "images/bg.webm", loop = False, size = (1920, 1080))
 
@@ -544,93 +380,55 @@ image 9 = Transform("9.png", size=(config.screen_width, config.screen_height))
 image 10 = Transform("10.png", size=(config.screen_width, config.screen_height))
 image 11 = Transform("11.png", size=(config.screen_width, config.screen_height))
 image 12 = Transform("12.png", size=(config.screen_width, config.screen_height))
-image loran_hands = "loran_hands.png"
 image loran_hands = Transform("loran_hands.png", size=(config.screen_width, config.screen_height))
 image loran_hands1 = Transform("loran_hands1.png", size=(config.screen_width, config.screen_height))
 image loran_hands2 = Transform("loran_hands2.png", size=(config.screen_width, config.screen_height))
-image gr_room = "gr_room.png"
 image gr_room = Transform("gr_room.png", size=(config.screen_width, config.screen_height))
-image morg1 = "morg1.png"
 image morg1 = Transform("morg1.png", size=(config.screen_width, config.screen_height))
-image grave_gun = "grave_gun.png"
 image grave_gun = Transform("grave_gun.png", size=(config.screen_width, config.screen_height))
-image morg2 = "morg2.png"
 image morg2 = Transform("morg2.png", size=(config.screen_width, config.screen_height))
 image morg3 = Transform("morg3.png", size=(config.screen_width, config.screen_height))
 image morg4 = Transform("morg4.png", size=(config.screen_width, config.screen_height))
-image babka_morg = "morbabka_morgg1.png"
+# [ПРОВЕРИТЬ РЕСУРС] Ранее это имя ссылалось на morbabka_morgg1.png; оставлена поздняя версия babka_morg.png.
 image babka_morg = Transform("babka_morg.png", size=(config.screen_width, config.screen_height))
-image hugs_gr = "hugs_gr.png"
 image hugs_gr = Transform("hugs_gr.png", size=(config.screen_width, config.screen_height))
-image fair1 = "fair1.png"
 image fair1 = Transform("fair1.png", size=(config.screen_width, config.screen_height))
-image toilet_fair = "toilet_fair.png"
 image toilet_fair = Transform("toilet_fair.png", size=(config.screen_width, config.screen_height))
 image toilet2 = Transform("toilet2.png", size=(config.screen_width, config.screen_height))
-image fair2 = "fair2.png"
 image fair2 = Transform("fair2.png", size=(config.screen_width, config.screen_height))
-image loran_fair = "loran_fair.png"
 image loran_fair = Transform("loran_fair.png", size=(config.screen_width, config.screen_height))
-image tonel_taenada = "tonel_taenada.png"
 image tonel_taenada = Transform("tonel_taenada.png", size=(config.screen_width, config.screen_height))
-image cut_tonel_taenada = "cut_tonel_taenada.png"
 image cut_tonel_taenada = Transform("cut_tonel_taenada.png", size=(config.screen_width, config.screen_height))
 image cut_tonel_taenada2 = Transform("cut_tonel_taenada2.png", size=(config.screen_width, config.screen_height))
-image roof_taenada = "roof_taenada.png"
 image roof_taenada = Transform("roof_taenada.png", size=(config.screen_width, config.screen_height))
-image cut_roof2 = "cut_roof2.png"
 image cut_roof2 = Transform("cut_roof2.png", size=(config.screen_width, config.screen_height))
-image cut_roof1 = "cut_roof1.png"
 image cut_roof1 = Transform("cut_roof1.png", size=(config.screen_width, config.screen_height))
-image cut_roof3 = "cut_roof3.png"
 image cut_roof3 = Transform("cut_roof3.png", size=(config.screen_width, config.screen_height))
-image loran_roof = "loran_roof.png"
 image loran_roof = Transform("loran_roof.png", size=(config.screen_width, config.screen_height))
-image grave_roof = "grave_roof.png"
 image grave_roof = Transform("grave_roof.png", size=(config.screen_width, config.screen_height))
 image grave_roof2 = Transform("grave_roof2.png", size=(config.screen_width, config.screen_height))
-image kameron_roof = "kameron_roof.png"
 image kameron_roof = Transform("kameron_roof.png", size=(config.screen_width, config.screen_height))
 image kameron_roof2 = Transform("kameron_roof2.png", size=(config.screen_width, config.screen_height))
-image fair4 = "fair4.png"
 image fair4 = Transform("fair4.png", size=(config.screen_width, config.screen_height))
-image ferris_wheel2 = "ferris_wheel2.png"
 image ferris_wheel2 = Transform("ferris_wheel2.png", size=(config.screen_width, config.screen_height))
 image ferris_wheel3 = Transform("ferris_wheel3.png", size=(config.screen_width, config.screen_height))
 image ferris_wheel4 = Transform("ferris_wheel4.png", size=(config.screen_width, config.screen_height))
-image fair3 = "fair3.png"
 image fair3 = Transform("fair3.png", size=(config.screen_width, config.screen_height))
-image fair5 = "fair5.png"
 image fair5 = Transform("fair5.png", size=(config.screen_width, config.screen_height))
-image gr_fair = "gr_fair.png"
 image gr_fair = Transform("gr_fair.png", size=(config.screen_width, config.screen_height))
-image fair6 = "fair6.png"
 image fair6 = Transform("fair6.png", size=(config.screen_width, config.screen_height))
-image loran_fall = "loran_fall.png"
 image loran_fall = Transform("loran_fall.png", size=(config.screen_width, config.screen_height))
-image cutgr_hands = "cutgr_hands.png"
 image cutgr_hands = Transform("cutgr_hands.png", size=(config.screen_width, config.screen_height))
-image cutgr_legs = "cutgr_legs.png"
 image cutgr_legs = Transform("cutgr_legs.png", size=(config.screen_width, config.screen_height))
-image cutgr_kiss = "cutgr_kiss.png"
 image cutgr_kiss = Transform("cutgr_kiss.png", size=(config.screen_width, config.screen_height))
-image cutgr_sex = "cutgr_sex.png"
 image cutgr_sex = Transform("cutgr_sex.png", size=(config.screen_width, config.screen_height))
-image gr_loran_bed = "gr_loran_bed.png"
 image gr_loran_bed = Transform("gr_loran_bed.png", size=(config.screen_width, config.screen_height))
-image cut_bird = "cut_bird.png"
 image cut_bird = Transform("cut_bird.png", size=(config.screen_width, config.screen_height))
-image ferris_wheel1 = "ferris_wheel1.png"
 image ferris_wheel1 = Transform("ferris_wheel1.png", size=(config.screen_width, config.screen_height))
-image cut_hugkam1 = "cut_hugkam1.png"
 image cut_hugkam1 = Transform("cut_hugkam1.png", size=(config.screen_width, config.screen_height))
-image cut_hugkam2 = "cut_hugkam2.png"
 image cut_hugkam2 = Transform("cut_hugkam2.png", size=(config.screen_width, config.screen_height))
-image cut_hugkam3 = "cut_hugkam3.png"
 image cut_hugkam3 = Transform("cut_hugkam3.png", size=(config.screen_width, config.screen_height))
-image gr_room1 = "gr_room1.png"
 image gr_room1 = Transform("gr_room1.png", size=(config.screen_width, config.screen_height))
-image cutgr_sex1 = "cutgr_sex1.png"
 image cutgr_sex1 = Transform("cutgr_sex1.png", size=(config.screen_width, config.screen_height))
 image memory26 = Transform("memory26.png", size=(config.screen_width, config.screen_height))
 image loran_child_room = Transform("loran_child_room.png", size=(config.screen_width, config.screen_height))
@@ -685,19 +483,12 @@ image judge = Transform("judge.png", size=(config.screen_width, config.screen_he
 image tae_1 = Transform("tae_1.png", size=(config.screen_width, config.screen_height))
 image tae_2 = Transform("tae_2.png", size=(config.screen_width, config.screen_height))
 image tae_3 = Transform("tae_3.png", size=(config.screen_width, config.screen_height))
-image welcome = "welcome.png"
 image welcome = Transform("welcome.png", size=(config.screen_width, config.screen_height))
-image eyes3 = "eyes3.png"
 image eyes3 = Transform("eyes3.png", size=(config.screen_width, config.screen_height))
-image eyes2 = "eyes2.png"
 image eyes2 = Transform("eyes2.png", size=(config.screen_width, config.screen_height))
-image eyes1 = "eyes1.png"
 image eyes1 = Transform("eyes1.png", size=(config.screen_width, config.screen_height))
-image bg car hands = "bg car hands.png"
 image bg car hands = Transform("bg car hands.png", size=(config.screen_width, config.screen_height))
-image bg car cross = "bg car cross.png"
 image bg car cross = Transform("bg car cross.png", size=(config.screen_width, config.screen_height))
-image bg car backpack = "bg car backpack.png"
 image bg car backpack = Transform("bg car backpack.png", size=(config.screen_width, config.screen_height))
 image bg car hands1 = Transform("bg car hands1.png", size=(config.screen_width, config.screen_height))
 image painting = Transform("painting.png", size=(config.screen_width, config.screen_height))
@@ -1004,6 +795,7 @@ default took_pills = 0
 default dream_kam = 0
 default cops = 0
 default tae_friend = 0
+default tae_final_choice = None  # Выбор в финальной сцене с Таэнадой; не меняет отношения и мораль.
 
 transform hard_hit:
     xalign 0.5 yalign 0.5
@@ -1302,10 +1094,12 @@ screen grave_stalk_qte(prompt, choices, qte_time=2.2):
 
 label start:
     $ ms_set_inventory_blocked(True)
-    $ persistent.ms_content_setup_done = False
-
+    # Флаг сохраняется между запусками: повторно показываем настройку только тем, кто её ещё не завершил.
     if not persistent.ms_content_setup_done:
+        # [ПРОВЕРИТЬ ЗАВИСИМОСТЬ] Экран ms_first_content_settings не объявлен в этом файле;
+        # он должен быть определён в другом .rpy-файле проекта.
         call screen ms_first_content_settings
+        $ persistent.ms_content_setup_done = True
     $ evil = 0
     $ flashbulb = Fade(0.2, 0.0, 0.8, color='#fff')
     $ kamer = 0
@@ -3905,7 +3699,7 @@ label start:
             
             stop ambience fadeout 1.0
             scene department2 with fade
-            "Догнав детектива, я хватаю его за рукав пальто чуть ниже локтя."
+            "Догнав детектива, я хватаю его за рукав чуть ниже локтя."
             
             scene kameron_coat with fade
             pause
@@ -7488,7 +7282,7 @@ label start:
     show loran_2 at size, left
     l "”Он всегда найдет способ.”"
     l "”Но поможет ли?..”"
-    hide loran_6 with dissolve1
+    hide loran_2 with dissolve1
 
     "Цена его помощи всегда высока, а долги перед Грейвом — самые опасные."
     "Он упоминал, что остановился в этом мотеле, нужно только найти его номер."
@@ -8040,7 +7834,7 @@ label start:
         l "И судя по анализу, она отбивалась. Под ногтями нашли чужую кровь и кожу."
         hide loran_2 with dissolve1
 
-        "Грейв недолго молчит, переваривая информацию"
+        "Грейв недолго молчит, переваривая информацию."
         gr "Ого. Наш тихий маньяк оказался настоящим буйным малым. И химик, и качок. Универсальный солдат."
 
         show loran_6 at size, left with dissolve1
@@ -8071,7 +7865,8 @@ label start:
 
     gr "Бери, что нужно, и вали оттуда."
 
-    play ambience "alarm.mp3"
+    # [ЗВУК] Сигнализация звучит непрерывно до выезда; канал останавливается ниже.
+    play ambience "alarm.mp3" loop
     "Я не успеваю даже выйти из помещения, когда над головой оглушительно начинают реветь динамики."
     "Дергаюсь от неожиданности."
 
@@ -8079,7 +7874,7 @@ label start:
     l "Сигнализация? Это твоих рук дело?"
     hide loran_7 with dissolve1
 
-    gr "Это мой план «Б», чтобы у местных чтителей порядка было, чем заняться, кроме как искать любопытную мышь в морге."
+    gr "Это мой план «Б», чтобы местным стражам порядка было чем заняться, кроме как искать любопытную мышь в морге."
     gr "Уходи."
 
     "Запах гари, едкий и настоящий, уже врывается в помещение."
@@ -8503,7 +8298,7 @@ label start:
     show l__5 at size, left with dissolve1
     pause
     hide l__5 with dissolve1
-    "Он берет дротик. Не целясь, швыряет его. Раздается громкий хлопок. Шарик лопает."
+    "Он берет дротик. Не целясь, швыряет его. Раздается громкий хлопок. Шарик лопается."
     play sound "sharik.mp3"
     show t__1 at size, right with dissolve1
     t "Вот и все. Главное — не думать."
@@ -8514,7 +8309,7 @@ label start:
     show t__4 at size, right with dissolve1
     t "Э-эй, ну хватит!"
     hide t__4 with dissolve1
-    "Нам дают приз — брелоки с названием города."
+    "Нам дают призы — брелоки с названием города."
 
     show t__5 at size, right with dissolve1
     t "Повесишь на ключи машины?"
@@ -8616,7 +8411,7 @@ label start:
 
                 "Его голос становится тише, почти шепотом, полным стыда."
 
-                t "Я ненавижу себя за это, но я просто ждал. Ждал пока это все закончится."
+                t "Я ненавижу себя за это, но я просто ждал. Ждал, пока все это закончится."
                 t "И верил, что родители любят меня. В своей извращенной манере, но любят. Иначе было совсем невыносимо."
 
             scene tonel_taenada with fade
@@ -8859,11 +8654,12 @@ label start:
                 if (taenada == kamer) or (taenada >=4 and kamer >= 4):
                     t "Знаешь, а ведь наш змей внизу."
                     t "Стоит у ларька с кофе в руке, и... смотрит прямо на этот склад."
-                    t "Интересно, он считает насеки?"
+                    # [ПРОВЕРИТЬ СМЫСЛ] «Насечки» оставлены как наиболее вероятное исправление; убедитесь, что речь именно о следах на складе.
+                    t "Интересно, он считает насечки?"
                 else: 
                     t "Я заметил твоего «папашу» еще в мотеле."
                     t "И он здесь."
-                    t "Уверена, что хочешь проверить не окажемся ли мы после этого в больничке?"
+                    t "Уверена, что хочешь проверить, не окажемся ли мы после этого в больничке?"
 
                 "Он отпускает меня."
                 "Его глаза снова становятся насмешливыми, в них читается издевка."
@@ -8929,7 +8725,7 @@ label start:
                 "Пожалуй, не стоит каждый раз искать подвох там, где его пока нет."
 
             "Я хочу побыть одна.":
-                "Я поднимаюсь с пола, снова усевшись на край крыши."
+                "Я поднимаюсь с пола и пересаживаюсь на край крыши."
                 "Взгляд непроизвольно скользит по толпе внизу, выхватывая фрагменты чужой жизни."
                 "И среди этого безликого потока вижу парочку."
                 "Идут в обнимку, раскачиваясь на шагу."
@@ -8941,7 +8737,7 @@ label start:
 
                 if kamer > grave and kamer > taenada:
                     
-                    "Я закрываю глаза, чувствуя, как прохладный ветер трепещет мои волосы."
+                    "Я закрываю глаза, чувствуя, как прохладный ветер треплет мои волосы."
                     "Его образ сразу пронзает мой мозг."
                     scene kameron_roof with fade
                     "Я представляю его руку, наконец свободную от рукояти пистолета. Просто лежащую рядом с моей." 
@@ -9007,7 +8803,7 @@ label start:
                     l "Чтоб ты сдох, ублюдок."
                     hide l__3 with dissolve1
 
-                    "Образ выкидываю из головы и швыряю прочь. Стиснутые кулаки сами разжимаются."
+                    "Я отгоняю этот образ. Стиснутые кулаки сами разжимаются."
                     "Мы с Таэнада сидим еще несколько минут, но настроение безвозвратно испорчено."
                     "Да и крыша перестала быть убежищем."
                     show l__2 at size, left with dissolve1
@@ -9016,7 +8812,7 @@ label start:
 
 
     else:
-        "Я поднимаюсь с пола, снова усевшись на край крыши."
+        "Я поднимаюсь с пола и пересаживаюсь на край крыши."
         "Взгляд непроизвольно скользит по толпе внизу, выхватывая фрагменты чужой жизни."
         "И среди этого безликого потока вижу парочку."
         "Идут в обнимку, раскачиваясь на шагу."
@@ -9028,7 +8824,7 @@ label start:
 
         if kamer > grave and kamer > taenada:
             
-            "Я закрываю глаза, чувствуя, как прохладный ветер трепещет мои волосы."
+            "Я закрываю глаза, чувствуя, как прохладный ветер треплет мои волосы."
             "Его образ сразу пронзает мой мозг."
             scene kameron_roof with fade
             "Я представляю его руку, наконец свободную от рукояти пистолета. Просто лежащую рядом с моей." 
@@ -9069,7 +8865,7 @@ label start:
             "И все равно я продолжаю прокручивать в голове всякую чушь, как будто от этого что-нибудь изменится."
             l "”Наверное, поэтому я до сих пор не могу выбросить его из головы.”"
             l "Я ненавижу его. Эти надменные, пустые глаза..."
-            l "”...”"
+            l "..."
             l "”Хотя нет. Черт. Иногда я готова на все, лишь бы он посмотрел на меня так же, как смотрит на других.”"
             "От этой мысли сводит живот."
             "Я часто представляю, что было бы, останься я тогда дома. Не уезжай, не устраивай из всего этого чертов побег."
@@ -9094,7 +8890,7 @@ label start:
             l "Чтоб ты сдох, ублюдок."
             hide l__3 with dissolve1
 
-            "Образ выкидываю из головы и швыряю прочь. Стиснутые кулаки сами разжимаются."
+            "Я отгоняю этот образ. Стиснутые кулаки сами разжимаются."
             "Мы с Таэнада сидим еще несколько минут, но настроение безвозвратно испорчено."
             "Да и крыша перестала быть убежищем."
             show l__2 at size, left with dissolve1
@@ -9112,7 +8908,7 @@ label start:
     show l__6 at size, left with dissolve1
     l "Ладно, не скучай."
     hide l__6 with dissolve1
-    "Не оглядываясь, просто начинаю спуск по темной лестнице вниз."
+    "Не оглядываясь, я начинаю спускаться по тёмной лестнице."
 
     scene fair3 with fade
     "Я ускоряю шаг, почти бегу, пробиваюсь сквозь толпу."
@@ -9122,7 +8918,7 @@ label start:
     hide k__1 with dissolve1
     "Я узнаю его только по прическе и ровной спине."
     show l__5 at size, left with dissolve1
-    l "”Даже и подумать не могла, что он когда-то снимает свое пальто.”"
+    l "”И подумать не могла, что он когда-нибудь снимет пальто.”"
     hide l__5 with dissolve1
     
     "И на поводке у его ног сидит тот самый пес — золотистый ретривер, серьезный и невозмутимый, как его хозяин."
@@ -9280,7 +9076,7 @@ label start:
                 show l__3 at size, left
                 l "”Извини?!”"
                 l "”Они настолько близки, что он называет ее по имени?..”"
-                hide l__6 with dissolve1
+                hide l__3 with dissolve1
                 show ulia at size, right with dissolve1
                 "   Джулия" "Конечно. Пока-пока, Кэм."
                 hide ulia with dissolve1
@@ -12498,9 +12294,9 @@ label start:
             k "Лоран."
             hide kam_work6 with dissolve1
         else:
-            show k3 at size, right with dissolve1
+            show kam_work2 at size, right with dissolve1
             k "Мисс Бахман."
-            hide k3 with dissolve1
+            hide kam_work2 with dissolve1
     
         show loran_black7 at size, left with dissolve1
         l "Что?"
@@ -13987,7 +13783,7 @@ label start:
         hide ulia_hell5 with dissolve1
         "Я бросаю последний взгляд на зеркало."
     
-        "Со стороны это выглядит здорово, но я в этом вообще не узнаю себя"
+        "Со стороны это выглядит здорово, но я в этом вообще не узнаю себя."
     
         show l_dracula1 at size, left with dissolve1
         l "”Работа. Новые знакомые. Хэллоуин.”"
@@ -14145,75 +13941,78 @@ label start:
         "Она слегка касается моего плеча и уходит в сторону беседки."
 
         "Я остаюсь одна посреди двора, оглядывая толпу."
-        "Уже собираюсь отвернуться, когда замечаю знакомый профиль у дальнего стола."
+        if kamer == 7:
+            "Уже собираюсь отвернуться, когда замечаю знакомый профиль у дальнего стола."
 
-        show k_hell_fr at size, right with dissolve1
-        pause
-        hide k_hell_fr with dissolve1
+            show k_hell_fr at size, right with dissolve1
+            pause
+            hide k_hell_fr with dissolve1
 
-        "Я невольно опускаю взгляд на собственный костюм."
+            "Я невольно опускаю взгляд на собственный костюм."
 
-        show l_dracula6 at size, left with dissolve1
-        l "”Дракула и Ван Хельсинг. Очень смешно.”"
-        hide l_dracula6 with dissolve1
+            show l_dracula6 at size, left with dissolve1
+            l "”Дракула и Ван Хельсинг. Очень смешно.”"
+            hide l_dracula6 with dissolve1
 
-        "Он стоит в небольшой компании мужчин и о чем-то разговаривает с ними. Один из собеседников оживленно рассказывает какую-то историю, размахивая руками. Кэмерон слушает, изредка кивая."
+            "Он стоит в небольшой компании мужчин и о чем-то разговаривает с ними. Один из собеседников оживленно рассказывает какую-то историю, размахивая руками. Кэмерон слушает, изредка кивая."
 
-        "В какой-то момент мужчина заканчивает особенно выразительным жестом, и Кэмерон усмехается. Коротко, но вполне искренне."
+            "В какой-то момент мужчина заканчивает особенно выразительным жестом, и Кэмерон усмехается. Коротко, но вполне искренне."
 
-        "Следом к ним присоединяется женщина. Она что-то спрашивает, и Кэмерон поворачивается к ней, давая договорить."
-        "Отвечает спокойно, без своей привычной сухости, даже слегка наклоняет голову, чтобы расслышать ее сквозь музыку."
-        show l_dracula6 at size, left with dissolve1
-        l "”Ах ты ж тварь.”"
-        hide l_dracula6 with dissolve1
+            "Следом к ним присоединяется женщина. Она что-то спрашивает, и Кэмерон поворачивается к ней, давая договорить."
+            "Отвечает спокойно, без своей привычной сухости, даже слегка наклоняет голову, чтобы расслышать ее сквозь музыку."
+            show l_dracula6 at size, left with dissolve1
+            l "”Ах ты ж тварь.”"
+            hide l_dracula6 with dissolve1
 
-        "Я задерживаю на нем взгляд чуть дольше, чем собиралась."
-        show k_hell_fr2 at size, right with dissolve1
-        pause
-        hide k_hell_fr2 with dissolve1
+            "Я задерживаю на нем взгляд чуть дольше, чем собиралась."
+            show k_hell_fr2 at size, right with dissolve1
+            pause
+            hide k_hell_fr2 with dissolve1
 
-        show l_dracula3 at size, left with dissolve1
-        pause
-        hide l_dracula3 with dissolve1
+            show l_dracula3 at size, left with dissolve1
+            pause
+            hide l_dracula3 with dissolve1
 
-        "Он выглядит вполне непринужденно. Прямо душа компании."
+            "Он выглядит вполне непринужденно. Прямо душа компании."
 
-        "Тварь. А со мной он язык из жопы достать не может."
+            "Тварь. А со мной он язык из жопы достать не может."
 
-        "Я даже не скрываю, что смотрю на него, когда Кэмерон поднимает глаза."
-        show k_hell_fr3 at size, right with dissolve1
-        pause
-        hide k_hell_fr3 with dissolve1
-        show l_dracula3 at size, left with dissolve1
-        pause
-        hide l_dracula3 with dissolve1
+            "Я даже не скрываю, что смотрю на него, когда Кэмерон поднимает глаза."
+            show k_hell_fr3 at size, right with dissolve1
+            pause
+            hide k_hell_fr3 with dissolve1
+            show l_dracula3 at size, left with dissolve1
+            pause
+            hide l_dracula3 with dissolve1
 
-        "Он на мгновение замолкает. Выражение его лица слегка меняется, и он поворачивается в мою сторону."
-        show k_hell7 at size, right with dissolve1
-        pause
-        hide k_hell7 with dissolve1
-        show l_dracula3 at size, left with dissolve1
-        pause
-        hide l_dracula3 with dissolve1
+            "Он на мгновение замолкает. Выражение его лица слегка меняется, и он поворачивается в мою сторону."
+            show k_hell7 at size, right with dissolve1
+            pause
+            hide k_hell7 with dissolve1
+            show l_dracula3 at size, left with dissolve1
+            pause
+            hide l_dracula3 with dissolve1
 
-        "Узнал."
+            "Узнал."
 
-        "Кэмерон что-то коротко говорит мужчине рядом и делает шаг в мою сторону. Я же остаюсь на месте."
-        "Но со стороны крыльца его окликают. Какой-то мужчина машет ему рукой, указывая куда-то за спину."
-        "Кэмерон оборачивается."
-        show k_hell2 at size, right with dissolve1
-        pause
-        hide k_hell2 with dissolve1
-        "На секунду задерживает взгляд на мне, но затем все-таки поворачивается к окликнувшему."
-        show l_dracula6 at size, left with dissolve1
-        l "”Ну и иди нахуй.”"
-        hide l_dracula6 with dissolve1
+            "Кэмерон что-то коротко говорит мужчине рядом и делает шаг в мою сторону. Я же остаюсь на месте."
+            "Но со стороны крыльца его окликают. Какой-то мужчина машет ему рукой, указывая куда-то за спину."
+            "Кэмерон оборачивается."
+            show k_hell2 at size, right with dissolve1
+            pause
+            hide k_hell2 with dissolve1
+            "На секунду задерживает взгляд на мне, но затем все-таки поворачивается к окликнувшему."
+            show l_dracula6 at size, left with dissolve1
+            l "”Ну и иди нахуй.”"
+            hide l_dracula6 with dissolve1
 
-        "Я отворачиваюсь, стараясь больше не искать его глазами."
+            "Я отворачиваюсь, стараясь больше не искать его глазами."
 
-        "В конце концов, на вечеринке есть чем заняться и с кем познакомиться."
+            "В конце концов, на вечеринке есть чем заняться и с кем познакомиться."
         
         call halloween_event_menu from _call_halloween_event_menu
+        # Возвращаем единый фон двора: подменю могло оставить Лоран в другой части площадки.
+        scene hell_house_yard with fade
 
         "Меня прерывает чужой голос сзади."
         if kamer == 7:
@@ -14273,8 +14072,9 @@ label start:
             doc "Познакомьтесь, кстати. Это моя жена, Элизабет."
             hide doc1_hell with dissolve1
             show docwife_hell at size, right with dissolve1
-            "Элизабет протягивает мне руку."
+            pause 
             hide docwife_hell with dissolve1
+            "Элизабет протягивает мне руку."
             show l_dracula1 at size, left with dissolve1
             l "Приятно познакомиться."
             hide l_dracula1 with dissolve1
@@ -14346,8 +14146,9 @@ label start:
             doc "Познакомьтесь, кстати. Это моя жена, Элизабет."
             hide doc1_hell with dissolve1
             show docwife_hell at size, right with dissolve1
-            "Элизабет протягивает мне руку."
+            pause 
             hide docwife_hell with dissolve1
+            "Элизабет протягивает мне руку."
             show l_dracula1 at size, left with dissolve1
             l "Приятно познакомиться."
             hide l_dracula1 with dissolve1
@@ -14379,26 +14180,20 @@ label start:
 
         if kamer == 7:
             "Я оглядываю двор и снова замечаю Кэмерона."
-
             "Он стоит в компании тех же людей."
-
             show l_dracula3 at size, left with dissolve1
             l "”Да что с тобой вообще не так?”"
             hide l_dracula3 with dissolve1
-
             "Я направляюсь в его сторону."
 
             if evil > 0:
 
                 "С каждым шагом раздражение только нарастает."
-
                 "Я даже не пытаюсь дождаться, пока он закончит разговор."
-
                 show l_dracula1 at size, left with dissolve1
                 l "Кэмерон!"
                 hide l_dracula1 with dissolve1
                 "Все мужчины оборачиваются."
-
                 show k_hell7 at size, right with dissolve1
                 k "Лоран?"
                 hide k_hell7 with dissolve1
@@ -14769,7 +14564,7 @@ label start:
 
             show ulia_hell_ at size, right with dissolve1
             "   Джулия" "Так, стой здесь. Сейчас тебя зарегистрируют."
-            hide ulia_hell_ with dissolve1
+            hide ulia_hell_ with dissolve1 
 
             "Джулия подталкивает меня к девушке за столиком. Та записывает мое имя и прикалывает к плащу маленькую карточку с номером."
 
@@ -15131,7 +14926,7 @@ label start:
 
             k "А ты бы предпочла упасть со сцены?"
 
-            l "Лишь бы, чтоб ты меня не трогал."
+            l "Лишь бы ты меня не трогал."
 
             "Кэмерон вдруг меняет движение и слегка опускает меня назад, придерживая за талию."
             scene dance_kamlor3 with fade
@@ -15513,9 +15308,12 @@ label start:
             show l_dracula5 at size, left with dissolve1
             l "Это было самое унизительное выступление в моей жизни."
             hide l_dracula5 with dissolve1
-            show ulia_hell5 at size, right with dissolve1
+            show ulia_hell_5 at size, right with dissolve1
             "   Джулия" "А мне про грудь понравилось."
-            hide ulia_hell5 with dissolve1
+            hide ulia_hell_5 with dissolve1
+            show l_dracula5 at size, left with dissolve1
+            pause
+            hide l_dracula5 with dissolve1
 
         show ulia_hell_5 at size, right with dissolve1
         "   Джулия" "А теперь я предлагаю напиться!"
@@ -15592,7 +15390,7 @@ label start:
 
         show l_dracula1 at size, left with dissolve1
         l "Расскажи все-таки, как ты здесь оказалась?"
-        l "Ну, в Мемори Стоун"
+        l "Ну, в Мемори Стоун?"
         hide l_dracula1 with dissolve1
         
         stop music fadeout 2.0
@@ -15671,12 +15469,11 @@ label start:
         "   Джулия" "Но местные рассказывали другое. В тот вечер управляющий компании собрал рабочих и их семьи в большом здании."
         "   Джулия" "Там, где сейчас стоит церковь."
         scene legent3 with fade
-        #люди в панике
+
         "   Джулия" "Пообещал выдать задержанные деньги и решить вопрос с увольнениями."
         "   Джулия" "Говорят, когда все разгорелось, двери здания оказались заперты."
         scene legent4 with fade
-        # КАТ-СЦЕНА: legent3 — Рисованная иллюстрация. Горящее деревянное поселение в ночи. Черные силуэты людей на фоне огня, густой дым закрывает небо. Не показывать подробности гибели людей, акцент на масштабе пожара и невозможности выбраться.
-
+   
         "   Джулия" "Никто толком не знает, сколько человек погибло."
         "   Джулия" "Одни говорили о тридцати, другие — о пятидесяти. Тела многих так и не нашли."
 
@@ -15699,10 +15496,6 @@ label start:
         l "И что, люди решили оставить его посреди улицы?"
       
         "   Джулия" "Не совсем. Слушай."
-
-
-        # КАТ-СЦЕНА: legent4 — Рисованная иллюстрация. Уцелевшие жители стоят вокруг высокой черной каменной плиты среди выгоревших руин. На земле лежат небольшие камни, цветы, детская игрушка. На поверхности большой плиты видны неглубокие символы, похожие на стертые буквы. Серое дождливое небо.
-
         scene legent5 with fade
 
         "   Джулия" "Выжившие начали приносить к камню маленькие камешки. По одному за каждого человека, которого не удалось найти."
@@ -15730,14 +15523,11 @@ label start:
         "   Джулия" "Кто-то пытался. Но компания была влиятельная, а у многих из тех, кто мог что-то доказать, уже не осталось ни документов, ни родственников."
 
         scene legent6 with fade
-        # КАТ-СЦЕНА: legent5 — Рисованная иллюстрация. Старая карта округа на столе, название Cedar Flats перечеркнуто чернилами. Рядом лежит обгоревший лист с неразборчивыми именами. На заднем плане виден силуэт мужчины, который закрывает старую папку.
 
         "   Джулия" "Говорят, карты переписывали несколько раз."
         "   Джулия" "Сначала исчезло название поселения, потом и сама дорога к нему. Остались только лесные участки и какие-то безымянные просеки."
 
         "   Джулия" "Но на некоторых старых картах можно найти это место, если знать, где искать."
-
-        # КАТ-СЦЕНА: legent6 — Рисованная иллюстрация. Современный вид Мемори Стоун с высоты холма, но с наложением старого поселения: под современными дорогами и домами проступают очертания сгоревших деревянных строений. В центре — та самая черная каменная плита. Осенний туман, темные хвойные деревья.
 
         scene legent7 with fade
 
@@ -15746,7 +15536,6 @@ label start:
         "   Джулия" "Так и появилось название Мемори Стоун."
 
         "   Джулия" "Поэтому старики и говорят, что мы живем на костях и пепле."
-
 
         scene jullor_hell with fade
 
@@ -15775,9 +15564,6 @@ label start:
         "   Джулия" "Есть еще одна часть легенды. Самая неприятная."
     
         l "Давай. После крышки меня уже сложно чем-то удивить."
-
-        # КАТ-СЦЕНА: legent7 — Рисованная иллюстрация. Черная каменная плита в тумане ночью. Влажная поверхность блестит, на ней проступают тонкие символы, похожие на имена. В глубине леса едва заметна старая колокольня без колокола. Никаких людей в кадре.
-
         scene legent8 with fade
 
         "   Джулия" "В ночь пожара, говорят, колокол на лесопилке звонил до самого утра. Хотя сама вышка рухнула еще в первые часы."
@@ -15948,7 +15734,6 @@ label start:
             pause 0.2
             hide tae_scrim1
 
-
             "Я поднимаюсь с места и делаю несколько шагов в его сторону."
 
             "Не знаю, зачем иду. Может, хочу убедиться, что не ошиблась. Может, мне просто необходимо понять, что я вижу."
@@ -15957,22 +15742,19 @@ label start:
 
             play sound "kam_hit_chest.mp3"
             "И вдруг чья-то рука резко хватает меня за запястье и тянет назад."
+            play sound "gruz.mp3"
+            "В ту же секунду мимо проносится машина."
             scene hell_house_night with flashbulb
-            "В ту же секунду мимо проносится машина. Свет фар на мгновение заливает улицу, а шум двигателя быстро растворяется за поворотом."
-            play sound "engine.mp3"
+            "Свет фар на мгновение заливает улицу, а шум двигателя быстро растворяется за поворотом."
 
             show k_hell3 at size, right with dissolve1
             kparty "Ты совсем уже обезумела?"
             hide k_hell3 with dissolve1
 
             "Я резко оборачиваюсь."
-
             "Кэмерон стоит совсем рядом. Его пальцы все еще крепко сжимают мою руку."
-
             "Я перевожу взгляд обратно на соседний дом."
-
             "Пусто."
-
             "Я несколько секунд смотрю в ту сторону, пытаясь понять, что только что произошло."
 
             show l_dracula3 at size, left with dissolve1
@@ -16849,13 +16631,13 @@ label start:
             "Делаю еще один шаг."
 
             "И вдруг чья-то рука резко хватает меня за запястье и тянет назад."
-            #звук 
-            
+            play sound "gruz.mp3"
+            "В ту же секунду мимо проносится машина."
             scene hell_house_night with flashbulb
-            "В ту же секунду мимо проносится машина. Свет фар на мгновение заливает улицу, а шум двигателя быстро растворяется за поворотом."
+            "Свет фар на мгновение заливает улицу, а шум двигателя быстро растворяется за поворотом."
 
             show m1_hell4 at size, right with dissolve1
-            viki "Лоран? Ты что творишь!"
+            viki "Лоран! Ты что творишь!?"
             hide m1_hell4 with dissolve1
             "Я оглядываюсь назад."
             "У дома никого."
@@ -17049,10 +16831,14 @@ label start:
         show l_dracula1 at size, left with dissolve1
         l "А я трезвая."
         hide l_dracula1 with dissolve1
-
-        show k_hell5 at size, right with dissolve1
-        kparty "Ты тоже пила."
-        hide k_hell5 with dissolve1
+        if kamer == 7:
+            show k_hell5 at size, right with dissolve1
+            kparty "Ты тоже пила."
+            hide k_hell5 with dissolve1
+        else: 
+            show k_hell3 at size, right with dissolve1
+            kparty "Я видел, как вы пили."
+            hide k_hell3 with dissolve1
 
         show l_dracula5 at size, left with dissolve1
         l "По сравнению с прошлым, считай, чисто сок попила."
@@ -18102,7 +17888,7 @@ label start:
             "Последнее, что я помню, — его голос и легкое прикосновение к моим волосам."
 
         else:
-            "Я провожаю Джулию взглядом, пока она не скрывается за дверью."
+            "Джулия скрывается за дверью."
             "Детектив закрывает заднюю дверь машины и поворачивается ко мне."
             show k_hell1 at size, right with dissolve1
             kparty "Могу отвезти вас до мотеля. Мои люди уже все проверили. Там безопасно."
@@ -18148,7 +17934,7 @@ label start:
             queue sound "steps.mp3"
             queue sound "door_open.mp3"
             scene bg motelroom with fade
-            "В номере тихо. Я снимаю пальто, оставляю туфли у кровати и наконец позволяю себе выдохнуть."
+            "В номере тихо. Я снимаю плащ, оставляю туфли у кровати и наконец позволяю себе выдохнуть."
             "День оказался слишком длинным."
             "Я ложусь, не включая свет, и почти сразу закрываю глаза."
 
@@ -19106,7 +18892,7 @@ label start:
             "Я аккуратно приподнимаю ее, медленно освобождаюсь и встаю с кровати."
             "На полу нахожу свое нижнее белье, джинсы и натягиваю их. Кофты нигде нет."
         
-            scene kam_living_room_night with fade
+            scene kam_broke_tv2 with fade
             "Нахожу ее у ножки стола и надеваю."
             "Подхожу к вешалке у двери и снимаю кожаную куртку."
             show k_naked at size, right with dissolve1
@@ -19173,7 +18959,7 @@ label start:
             "Он спускается с лестницы, и я, оставив кружку рядом с его, следую за ним."
             scene road_forest_day with fade
             "Мы идем по тропе, углубляющейся в лес, в полном молчании, нарушаемом лишь хрустом веток под ногами и пением птиц."
-            "Он лишь изредка, на особенно крутых спусках, подает мне руку"
+            "Он лишь изредка, на особенно крутых спусках, подает мне руку."
             show loran_1 at size, left with dissolve1
             l "Далеко еще?"
             hide loran_1 with dissolve1
@@ -19267,7 +19053,7 @@ label start:
             stop ambience fadeout 2.0
             
             scene forest_kacheli_rain with fade
-            play ambience "cameron_rain_ambience.wav" volume 0.1 fadein 2.0 loop
+            play ambience "cameron_rain_ambience.mp3" volume 0.1 fadein 2.0 loop
             "В этот момент с неба падает первая, тяжелая капля дождя."
             "Еще одна."
             "Я слышу резкий раскат грома."
@@ -19407,7 +19193,7 @@ label start:
                 show loran_black2 at size, left with dissolve1
                 l "”Чертов ветер.”"
                 hide loran_black2 with dissolve1
-                
+            
                 "Продолжаю читать."
                 "Слово. Еще слово. Фраза. Абзац."
                 "Теперь я слышу шорох. На этот раз тише. Как будто кто-то осторожно проводит рукой по стене. Или по шерсти ковра. Снова сверху. Прямо над гостиной."
@@ -19415,8 +19201,6 @@ label start:
                 l "”Ебаный старый дом стариков.”"
                 hide loran_black6 with dissolve1
                 "Я заставляю себя перевернуть страницу и целиком погружаюсь в текст."
-
-                # [ЗВУК] Первый стук лучше оставить тихим и сухим, без музыкального акцента.
                 
                 play sound "knock.mp3"
                 "Сильный стук."
@@ -19457,12 +19241,13 @@ label start:
                 "И когда он возвращается, мерцая, паранойя окутывает меня с большей силой."
                 "Из темноты на втором этаже доносится новый звук."
                 play sound "steps.mp3"
-                play sound "screamer.mp3"
+                # [ЗВУК] Скример ставится в очередь, чтобы не обрезать шаги на канале sound.
+                queue sound "screamer.mp3"
                 "Тяжелые, быстрые шаги по деревянным ступеням."
                 "Крик застревает в горле."
                 "Я разворачиваюсь и несусь в сторону кухни."
                 play sound "door_hlop.mp3"
-                scene kam_kitchen_night with hpunch
+                scene kam_kitchen with fade
                 "Скользнув по паркету, влетаю на кухню и с размаху захлопываю дверь."
                 "Подставляю стул под ручку двери, хотя это вряд ли поможет."
                 "Дыхание рвется из груди."
@@ -19471,7 +19256,6 @@ label start:
                 hide loran_black7 with dissolve1
                 "Я хватаю записку. Цифры расплываются перед глазами, и мне приходится перечитать их дважды."
                 "Пальцы дрожат, я с силой вдавливаю указательный в отверстие диска, вращаю его."
-                # [ЗВУК] Короткие гудки телефона; музыку в этот момент лучше убрать почти полностью.
                 play sound "phone.mp3"
                 scene phone_lk with fade
                 kparty "Лоран?"
@@ -19480,24 +19264,21 @@ label start:
                 kparty "Не паникуй. Подопри дверь и не поднимайся наверх."
                 l "Да, н-но я слышу его... Он совсем рядом."
                 kparty "Я сейчас приеду обратно. Оставайся на линии. Не делай ничего, пока я не приеду, слышишь?"
-
-                # [ЗВУК] Второй стук должен быть ближе и громче первого — без резкого музыкального удара.
                 play sound "knock.mp3"
-                play sound "screamer.mp3"
+                # [ЗВУК] Сначала должен прозвучать стук, затем — скример.
+                queue sound "screamer.mp3"
                 kparty "Лоран? Что там? Ответь мне."
                 "Я хочу сказать, но слова застревают в горле."
-                scene kam_kitchen_night with hpunch
+                scene kam_kitchen_night with fade
                 "Я оставляю трубку болтаться на шнуре. Мой взгляд падает на деревянный блок для ножей."
                 "Выдергиваю самый длинный, с широким лезвием. Холодная рукоять в ладони успокаивает."
-                # [МОЖНО УБРАТЬ] Если три стука подряд покажутся избыточными, убрать этот повтор и оставить предыдущий как последний.
                 play sound "knock.mp3"
                 "Я отскакиваю от двери кухни, не в силах больше выносить эти звуки."
                 l "”Задний двор.”"
                 "Я дергаю за ручку — она поддается, и на меня обрушивается шквал ледяного ветра и дождя."
 
-                stop music fadeout 1.0
                 scene kameron_house_night with fade
-                play ambience "cameron_rain_ambience.wav" volume 0.18 fadein 1.5 loop
+                play ambience "cameron_rain_ambience.mp3" volume 0.18 fadein 1.5 loop
                 "Я выскальзываю наружу, прихватив куртку."
                 "Промокшая трава хлещет по лодыжкам."
                 "Бегу в сторону леса."
@@ -19582,7 +19363,7 @@ label start:
                 t "Думаешь, у меня в кармане лежит оправдание, свернутое в аккуратный листок?"
                 "Он тихо смеется, что заставляет меня вжать голову в плечи."
                 t "Разве Альфреду Фишу нужен был мотив, когда он писал родителям, что съел их дочь?"
-                t "Или Эдмунду Кемперу для того, чтоб зарезать собственных бабушку и дедушку?"
+                t "Или Эдмунду Кемперу для того, чтобы зарезать собственных бабушку и дедушку?"
                 "Таэнада делает паузу."
                 t "Эта старуха раздражала меня. У нее был слишком длинный язык, который стоило отрезать еще в нашу первую встречу."
                 t "Я проявил милосердие, что сразу не накинулся на нее."
@@ -19600,7 +19381,7 @@ label start:
                 "Мир замирает."
                 l "Ты не можешь этого знать."
                 if evil > 0:
-                    t "Лоран, посмотри на меня. Приди в себя"
+                    t "Лоран, посмотри на меня. Приди в себя."
                 t "Я знаю о тебе больше, чем ты можешь себе представить."
                 "Он медленно обходит меня по кругу."
                 scene taelor_forest3 with fade
@@ -19664,7 +19445,24 @@ label start:
                 t "Ты такая смешная."
                 t "Тебе не нужно было подбрасывать много — только напомнить о прошлом, о таблетках, и ты уже чуть ли не бежишь сознаваться в убийстве."
 
+                # [РАЗВИЛКА БЕЗ ИЗМЕНЕНИЯ КОНЦОВКИ] Выбор показывает намерение Лоран,
+                # но не меняет evil, kamer, отношения или последующий исход сцены.
+                menu:
+                    "Убить его.":
+                        $ tae_final_choice = "kill"
+                    "Пощадить.":
+                        $ tae_final_choice = "spare"
+
                 if evil > 0:
+                    if tae_final_choice == "spare":
+                        l "Да пошел ты нахуй. Я даже руки марать об тебя не хочу."
+                        "Я чуть опускаю нож, пытаясь отступить."
+                        t "Мамочка и папочка так старались огородить от всего этого?"
+                        l "Не смей говорить о них."
+                        t "Так старались, что не заметили, как вырастили собственную убийцу?"
+                        t "Хотя, везде есть свои плюсы."
+                        t "Черви давно сожрали жир с боков матери, она может вернуться торговать пиздой."
+                        "Я не выдерживаю его улыбки и резко бросаюсь вперед."
                     stop music fadeout 1.0
                     scene tae_death with fade
                     "Я с диким воплем вонзаю нож ему в горло."
@@ -19677,14 +19475,12 @@ label start:
                     "Я тяжело дышу, отстраняюсь, чтобы увидеть результат..."
                     # [КАТ] На слове «вижу» можно дать очень короткий черный кадр, затем резко открыть лицо Кэмерона.
                     "...И вижу."
-                    # [СКРИМЕР] Резкий звуковой акцент именно на узнавании лица; не затягивать.
-                    play sound "cameron_memory_impact.wav"
                     scene loran_kills_kam2
                     play sound "screamer.mp3"
                     "Его широко открытые глаза смотрят в никуда. Из разреза на горле обильно течет кровь, заливая воротник его рубашки."
                     "Мое лицо вытягивается от ужаса. Я выпускаю нож, пытаясь ладонями зажать рану."
                     l "НЕТ!"
-                    "Тело начинает бить дрожь."
+                    "Меня начинает бить дрожь."
                     l "Нет, нет, нет..."
                     "Руки сами сжимаются сильнее на его окровавленной груди, впитывая тепло, которое еще не успело уйти."
                     "Голова кружится, в висках стучит."
@@ -19702,6 +19498,7 @@ label start:
                     "К единственному, кто имел значение."
                     "И теперь его нет."
                     stop music fadeout 2.0
+                    stop ambience fadeout 2.0
                     scene black with fade
                     pause
                     scene jail1 with fade
@@ -19852,9 +19649,14 @@ label start:
 
                 else:
                     scene taelor_forest5 with fade
-                    "Но что-то останавливает меня."
-                    "Может, это усталость, которая тяжелее любого ножа."
-                    "Или крошечная, еще живая часть меня, которая помнит слова бабушки и не хочет становиться монстром, каким является он."
+                    if tae_final_choice == "kill":
+                        "Я делаю шаг к нему и поднимаю нож, собираясь ударить."
+                        "Но в последний момент рука замирает."
+                        l "Нет... Я не убийца."
+                    else:
+                        "Что-то останавливает меня."
+                        "Может, это усталость, которая тяжелее любого ножа."
+                        "Или крошечная, еще живая часть меня, которая помнит слова бабушки и не хочет становиться монстром, каким является он."
                     "Я медленно опускаю дрожащую, влажную руку с ножом."
                     l "Я не убью тебя. Но это не значит, что ты уйдешь."
                     "Я выдыхаю, и мой голос дрожит от напряжения, от сдерживаемой ярости, от отвращения к тому, что он заставил меня почти переступить черту."
@@ -19992,7 +19794,7 @@ label start:
 
                     "Женщина оборачивается."
 
-                    "По дорожке приближается мужчина в темном пальто. В одной руке у него небольшой букет."
+                    "По дорожке приближается мужчина в черной кожанке. В одной руке у него небольшой букет."
 
                     "Он немного поседел. На лице появились морщины, но походка и осанка остались прежними."
 
@@ -20308,7 +20110,7 @@ label start:
                     "Кладбище снова пустеет."
                     "У подножия одного из надгробий остаются два букета и один отдельно лежащий цветок."
                     "Дождь постепенно начинается снова."
-                    play ambience "cameron_rain_ambience.wav" volume 0.14 fadein 1.5 loop
+                    play ambience "cameron_rain_ambience.mp3" volume 0.14 fadein 1.5 loop
                     stop music fadeout 2.0
 
                     scene black with fade
@@ -20946,7 +20748,7 @@ label start:
                 else:
 
                     "Во мне пустота. Звенящая пустота."
-                    play ambience "cameron_rain_ambience.wav" volume 0.28 fadein 1.5 loop
+                    play ambience "cameron_rain_ambience.mp3" volume 0.28 fadein 1.5 loop
                     "Я буду гнить в камере. Кэмерон запрет меня."
 
                     show loran_blackr11 at size, left with dissolve1
@@ -21236,12 +21038,11 @@ label start:
             hide l_seattle_p1 with dissolve1
 
             "Я перевожу взгляд на небо."
-
+            scene seattle2 with fade
             stop ambience fadeout 2.0
             stop music fadeout 2.0
             play music "SOMETHING IS WRONG WITH ME.mp3" volume 0.32 fadein 2.0
             "Еще недавно солнце заливало всю набережную. Теперь его почти не видно. Над водой собираются тяжелые тучи, заслоняя свет."
-            scene seattle2 with fade
             show l_seattle_p1 at size, left with dissolve1
             l "Что-то не так..."
             hide l_seattle_p1 with dissolve1
@@ -21275,9 +21076,6 @@ label start:
             "Кажется, за это время я успела задремать."
             "Голова все еще ватная после вчерашней попойки, а мышцы побаливают от пройденных километров."
             "Детектив сказал, что есть важная информация по делу, и попросил подъехать."
-            "В кармане пальто нащупываю сложенный листок с номером Джулии. Бумага уже успела смяться по краям."
-            "Я могла бы позвонить ей вчера. Или хотя бы после той вечеринки. Но каждый раз находилась причина отложить это на потом."
-            "Сейчас я тоже не достаю листок. Не представляю, что могла бы ей сказать."
             show loran_5 at size, left with dissolve1
             l "”Соскучился?”"
             hide loran_5 with dissolve1
@@ -21319,7 +21117,7 @@ label start:
             k "Стучали сразу громко? Или звук нарастал?"
             l "Нет. Сразу. Словно... словно не стучали, а пытались выломать дверь с разбега."
             l "Вся дверь ходуном ходила. Я... я застыла. А потом отскочила к стене, споткнулась о ковер."
-            l "Кажется, чашка упала"
+            l "Кажется, чашка упала."
             k "..."
             l "Я побежала в ванную."
             l "Села на пол... в угол. Меня трясло. А он... он продолжал бить в дверь."
@@ -21350,7 +21148,7 @@ label start:
             show k_1 at size, right with dissolve1
             k "На этом все. Если желаете, вас отвезут обратно в мотель."
             hide k_1 with dissolve1
-            "Диалог кажется законченным, но детектив не двигается"
+            "Диалог кажется законченным, но детектив не двигается."
             "Его пальцы отбивают неторопливый ритм по полированной поверхности стола."
             show k_2 at size, right with dissolve1
             k "А прежде... Я проверил морг. И нашел кое-что интересное, как вы и говорили."
@@ -21917,7 +21715,7 @@ label start:
                 "За окнами мелькают последние огни города. Я не смотрю в зеркало заднего вида."
                 scene road_forest_night with fade
                 play music "anxiety.mp3" volume 0.38 fadein 1.5
-                play ambience "cameron_rain_ambience.wav" volume 0.28 fadein 1.5 loop
+                play ambience "cameron_rain_ambience.mp3" volume 0.28 fadein 1.5 loop
                 "Я бросаю машину у обочины и бегу в лес. Он будто оживает, становясь соучастником моего кошмара. Корни, словно костлявые пальцы мертвецов, цепляются за щиколотки, пытаясь удержать меня."
                 play sound "run.mp3"
                 "Ветви хлещут по лицу, цепляются за кожу."
@@ -22127,16 +21925,13 @@ label start:
                     "Он медленно тянется к кобуре на бедре. Я вижу, как его рука ложится на рукоять."
                     "Раздается щелчок предохранителя."
 
+                    # [ЗВУК] Один щелчок предохранителя; повторный gun.mp3 дублировал эффект.
                     play sound "gun.mp3"
 
                     scene kam_gun_loran with fade
 
                     "Я невольно задерживаю дыхание."
                     "Звук получается совсем негромким, почти теряется среди дождя, но я слышу его так отчетливо, словно он прозвучал прямо у моего уха."
-
-                    play sound "gun.mp3"
-
-                    scene kam_gun_loran with fade
 
                     "Рид направляет на меня пистолет."
                     "Вот и все. Наверное, именно так все и заканчивается."
@@ -22375,7 +22170,7 @@ label start:
 
                 scene car_night with fade
                 play road "road.mp3" fadein 1.0
-                play ambience "cameron_rain_ambience.wav" volume 0.22 fadein 1.0 loop
+                play ambience "cameron_rain_ambience.mp3" volume 0.22 fadein 1.0 loop
                 "Дождь барабанит по крыше. Дворники едва успевают очищать стекло."
                 "Я несколько раз чуть не проезжаю нужный поворот. Дорогу к дому Джулии помню хуже, чем думала."
                 "На светофоре мои пальцы сами собой сжимают руль. Я могла бы развернуться. Еще не поздно."
@@ -22872,7 +22667,6 @@ label start:
                 stop music fadeout 1.5
                 scene car_forest_night with fade
                 play road "road.mp3" fadein 1.0
-                play ambience "cameron_rain_ambience.wav" volume 0.22 fadein 1.0 loop
                 play music "SOMETHING IS WRONG WITH ME.mp3" volume 0.32 fadein 1.5
                 "Педаль газа упирается в пол. Адреналин снова отдает горечью на языке."
                 "Я не знаю, куда именно еду. Просто держу курс туда, где городские огни постепенно исчезают за спиной."
@@ -22883,24 +22677,26 @@ label start:
                 l "”Все будет хорошо.”"
                 
                 "За окном темнеет лес. Дождь застилает лобовое стекло, заставляя щуриться, чтобы увидеть дорогу впереди."
+                stop music fadeout 0.2
                 "Внезапно — тень. Резкое движение на обочине."
                 scene car_forest_night_sc with hard_hit
-                #тень 
                 play sound "screamer.mp3"
                 "Я резко жму на тормоз, машину заносит на мокром асфальте. Шины визжат, меня бросает вперед, ремень безопасности впивается в плечо."
+                play ambience "avariika.mp3" volume 0.22 fadein 1.0 loop
                 play sound "stop.mp3"
                 scene car_forest_night2 with fade
-                #просто сидит в машине
                 stop road fadeout 0.5
+                play sound "heart.mp3"
                 "Сердце колотится в горле."
                 "Я пристально вглядываюсь в темноту за стеклом. Ничего. Только шевелящиеся от ветра ветки."
                 l "”Паранойя. Довели до паранойи, черт возьми...”"
                 "Но нужно проверить. Делаю глубокий вдох и открываю дверь."
                 scene car_forest_night3 with fade
-                #вышла из тачки
+                play ambience "cameron_rain_ambience.mp3" volume 0.22 fadein 1.0 loop
                 "Холодный воздух бьет в лицо. Легкие обжигает."
                 "Никого. Абсолютно."
                 "С облегчением возвращаюсь в машину и захлопываю дверь."
+                stop ambience fadeout 2.0
                 scene car_forest_night2 with fade
                 "Поворачиваю ключ зажигания."
                 "И в этот момент в зеркале заднего вида вижу темную фигуру."
@@ -22911,6 +22707,7 @@ label start:
                 scene car_forest_night3 with fade
                 "Я кричу, дергаю ручку двери и падаю на асфальт. Колени и ладони встречаются с мокрой землей."
                 "Отползаю, цепляясь руками за дорогу."
+                play music "THE WALLS ARE LISTENING.mp3" volume 0.32 fadein 1.5
                 "Фигура медленно выходит из машины."
                 "Я не пытаюсь рассмотреть его лицо. В голове крутится лишь два варианта: бежать или защищаться."
                 "Инстинкт срабатывает быстрее мысли. Я вскакиваю, рука сама тянется к щели между сиденьями — там всегда лежит ножик."
@@ -22929,7 +22726,6 @@ label start:
                 "Открываю глаза, готовая закричать, и..."
                 "Волна облегчения смывает весь ужас."
                 "Я готова выть от радости."
-
                 show t_7 at size, right with dissolve1
                 t "Лоран? Ты куда так мчишься?"
                 hide t_7 with dissolve1
@@ -23001,7 +22797,7 @@ label start:
                 t "Думаешь, у меня в кармане лежит оправдание, свернутое в аккуратный листок?"
                 "Он тихо смеется, что заставляет меня вжать голову в плечи."
                 t "Разве Альфреду Фишу нужен был мотив, когда он писал родителям, что съел их дочь?"
-                t "Или Эдмунду Кемперу для того, чтоб зарезать собственных бабушку и дедушку?"
+                t "Или Эдмунду Кемперу для того, чтобы зарезать собственных бабушку и дедушку?"
                 "Таэнада делает паузу."
                 t "Эта старуха раздражала меня. У нее был слишком длинный язык, который стоило отрезать еще в нашу первую встречу."
                 t "Я проявил милосердие, что сразу не накинулся на нее."
@@ -23038,7 +22834,7 @@ label start:
                     l "Ты ничего о них не знаешь."
 
                 t "Даже Джулия отвернулась от тебя."
-                "Мое сердце кольнуло."
+                "У меня кольнуло сердце."
                 t "Ты ведь думала, что стоит только уехать — и все останется здесь."
                 t "Но куда ты поедешь? К кому?"
                 t "Ты сама не знаешь."
@@ -23083,7 +22879,24 @@ label start:
                 "Этот урод терроризировал меня все это время, втирался в доверие."
                 "Я ненавижу его."
 
+                # [РАЗВИЛКА БЕЗ ИЗМЕНЕНИЯ КОНЦОВКИ] Здесь выбор также не меняет
+                # моральный флаг и не влияет на существующий финальный исход.
+                menu:
+                    "Убить его.":
+                        $ tae_final_choice = "kill"
+                    "Пощадить.":
+                        $ tae_final_choice = "spare"
+
                 if evil > 0:
+                    if tae_final_choice == "spare":
+                        l "Да пошел ты нахуй. Я даже руки марать об тебя не хочу."
+                        "Я чуть опускаю нож, пытаясь отступить."
+                        t "Мамочка и папочка так старались огородить от всего этого?"
+                        l "Не смей говорить о них."
+                        t "Так старались, что не заметили, как вырастили собственную убийцу?"
+                        t "Хотя, везде есть свои плюсы."
+                        t "Черви давно сожрали жир с боков матери, она может вернуться торговать пиздой."
+                        "Я не выдерживаю его улыбки и резко бросаюсь вперед."
                     stop music fadeout 1.0
                     scene road_forest_night with fade
                     "Я с диким воплем вонзаю нож ему в горло. Таэнада падает, и я падаю вместе с ним, прижимая его к земле."
@@ -23103,14 +22916,17 @@ label start:
                     "Он снова здесь. Тот самый глаз."
                     "Огромный, бездонный."
                     scene crimson6 with flashbulb
-                    play sound "voices.mp3" fadein 1.0 fadeout 2.0
+                    # [ЗВУК] Голоса идут по отдельному каналу ambience, чтобы треск стекла
+                    # не обрывал их на канале sound; ambience гасится ниже.
+                    play ambience "voices.mp3" fadein 1.0 fadeout 2.0
                     "Снова эти голоса..."
                     "Вспомнить..."
                     scene crimson6_1 with hard_hit
                     play sound "glass4.mp3"
                     "В этот миг глаз начинает трескаться. Тонкие, черные линии бегут по его склере, по радужке, рассекая ее на фрагменты."
-                    play sound "voices.mp3" fadein 1.0 fadeout 2.0
-                    play sound "glass4.mp3"
+                    play ambience "voices.mp3" fadein 1.0 fadeout 2.0
+                    # [ЗВУК] Повторный треск не должен мгновенно обрывать первый.
+                    queue sound "glass4.mp3"
                     "Треск и голоса становятся громче."
                     stop ambience fadeout 1.0
                     scene road_forest_night with fade
@@ -23137,9 +22953,14 @@ label start:
                     pause
                 else:
                     scene taelor_forest5 with fade
-                    "Но что-то останавливает меня."
-                    "Может, это усталость, которая тяжелее любого ножа."
-                    "Или крошечная, еще живая часть меня, которая помнит слова бабушки и не хочет становиться монстром, каким является он."
+                    if tae_final_choice == "kill":
+                        "Я делаю шаг к нему и поднимаю нож, собираясь ударить."
+                        "Но в последний момент рука замирает."
+                        l "Нет... Я не убийца."
+                    else:
+                        "Но что-то останавливает меня."
+                        "Может, это усталость, которая тяжелее любого ножа."
+                        "Или крошечная, еще живая часть меня, которая помнит слова бабушки и не хочет становиться монстром, каким является он."
                     "Я медленно опускаю дрожащую, влажную руку с ножом."
                     l "Я не убью тебя. Но это не значит, что ты уйдешь."
                     "Я выдыхаю, и мой голос дрожит от напряжения, от сдерживаемой ярости, от отвращения к тому, что он заставил меня почти переступить черту."
@@ -23154,8 +22975,7 @@ label start:
                     scene knife_eye3 with fade
                     "Мы падаем на землю."
                     "Я заношу нож, но его руки обхватывают мои с нечеловеческой силой, заставляя лезвие медленно разворачиваться в мою сторону."
-                    # [КАТ] Перед сценой нападения резко оборвать фоновую музыку на долю секунды.
-                    # [ЗВУК] Использовать существующий heart.mp3 как глухой, замедленный пульс; голос Таэнады оставить почти сухим.
+                  
                     play sound "heart.mp3"
                     play music "LIBERA ME.MP3" volume 0.24 fadein 0.1
                     t "Если соблазняет тебя рука твоя, отсеки ее."
@@ -24926,7 +24746,7 @@ label start:
 
 
         "Я не сразу двигаюсь с места. После темной костюмерной и пустого театра гостиная кажется слишком яркой."
-        "Ненавижу людные места, наполненные серой массой. Почему-то вспоминаются утренние цитаты из книги Грейва"
+        "Ненавижу людные места, наполненные серой массой. Почему-то вспоминаются утренние цитаты из книги Грейва."
         "Парень в костюме скелета замечает меня еще до того, как я успеваю подойти. Он поправляет маску, откашливается и расправляет плечи."
         "Я понимаю, что он ужасно нервничает, и я готовлюсь вцепиться в легкую добычу."
 
@@ -28949,8 +28769,6 @@ label start:
             "   Фрэнк" "Я уже подумал."
             "   Фрэнк" "Рад был тебя увидеть. Правда."
             hide mafia with dissolve1
-
-            "Фрэнк поднимается, застегивает пальто и протягивает Грейву руку."
             show gr_1 at size, right with dissolve1
             gr "Взаимно."
             hide gr_1 with dissolve1
@@ -29440,7 +29258,6 @@ label start:
             show loran_1 at size, left with dissolve1
             l "Для чего?.."
             hide loran_1 with dissolve1
-            "Женщина снимает пальто и аккуратно складывает его на спинку кресла."
             
             show w_lucy at size, right with dissolve1
             w_lucy "Сколько у нас времени?"
@@ -30673,19 +30490,28 @@ label start:
                 hide gr_w1 with dissolve1
                 "Он не остается принимать поздравления. По быстрым шагам за спиной я понимаю, что он идет следом."
 
-                scene grave_wedding_church_exterior with fade
-                "Ночной воздух ударяет в лицо. Я останавливаюсь на ступенях, пытаясь восстановить дыхание. Пальцы несколько раз проводят по гладкому ободку кольца."
-                "Я должна вернуться. Должна хотя бы объяснить Грейву, что произошло. Но то, что я увидела..."
+                scene grave_wedding_church_exterior2 with fade
+                "Вечерний воздух ударяет в лицо."
+                "Я останавливаюсь на ступенях, пытаясь восстановить дыхание. Пальцы несколько раз проводят по гладкому ободку кольца."
+                "Я должна вернуться. Должна хотя бы объяснить Грейву, что произошло."
+                "Но то, что я увидела..."
                 "Я спускаюсь к парковке, достаю ключи и сажусь за руль своей машины, которую любезно подвез кто-то из гостей."
-                "Двигатель заводится не с первого раза. Я стискиваю руль и выезжаю со стоянки."
-
-                scene car_forest_night with fade
+                "Двигатель заводится не с первого раза."
+                "Я стискиваю руль и выезжаю со стоянки."
+                
+                scene car_lora with fade
+                "Дождь начинает идти сильнее, я слышу раскат грома."
+                "Мокрое лобовое стекло заставляет меня щуриться."
                 "Еду туда, куда тянет память. За город, к темному лесу и старой дороге."
+                "Главное не проехать поворот."
                 "В зеркале заднего вида вспыхивают фары. Сначала я принимаю их за случайную машину, но свет быстро приближается."
                 scene grave_cars with fade
-                "Фары слепят дальним светом. Я успеваю заметить черный капот, прежде чем резко нажимаю на тормоз. Ремень впивается в плечо, лоб слегка бьется о руль."
-                "Импала стоит поперек дороги."
-                "Грейв выходит, оставив свою машину посреди полосы. Он даже не захлопывает дверцу."
+                "Я успеваю заметить черный капот, прежде чем резко нажимаю на тормоз. Ремень впивается в плечо, лоб слегка бьется о руль."
+                "Пару раз моргаю."
+                l "”Только не это...”"
+                "Грейв выходит, оставив свою машину посреди полосы."
+                scene grave_cars2 with fade
+                "Он открывает мою дверь и почти силком вытягивает меня из машины."
                 show gr_w3 at size, right with dissolve1
                 gr "Ты можешь объяснить, что за херня, Лора?"
                 gr "Ты хоть понимаешь, как это выглядит?"
@@ -30695,17 +30521,25 @@ label start:
                 gr "Лора. Посмотри на меня."
                 hide gr_w1 with dissolve1
                 "Я поднимаю глаза."
-                show loran_w4 at size, left with dissolve1
-                l "Твою мать..."
-                l "Кажется, у меня кровь."
-                hide loran_w4 with dissolve1
                 show gr_w3 at size, right with dissolve1
                 gr "Куда ты, блять, поехала?"
                 hide gr_w3 with dissolve1
                 show loran_w1 at size, left with dissolve1
                 l "Возвращать твои деньги."
                 hide loran_w1 with dissolve1
-                "Грейв смотрит на меня еще несколько секунд. Потом проводит ладонью по лицу и выдыхает через нос."
+                "Грейв смотрит на меня еще несколько секунд."
+                "Потом проводит ладонью по лицу и выдыхает через нос."
+                show gr_w3 at size, right with dissolve1
+                gr "Чего, блять?"
+                hide gr_w3 with dissolve1
+                "Я не отвечаю."
+                "Не знаю."
+                "Не могу же я ему сказать, что ко мне снизошло."
+                show loran_w1 at size, left with dissolve1
+                l "Я знаю где они. Нужно только..."
+                l "Быстрее."
+                hide loran_w1 with dissolve1
+                "Грейв еще раз смотрит на меня, на машину и тяжело вздыхает."
                 show gr_w1 at size, right with dissolve1
                 gr "Вылазь. Дальше поедем вместе."
                 hide gr_w1 with dissolve1
@@ -30713,58 +30547,54 @@ label start:
                 show gr_w1 at size, right with dissolve1
                 gr "Осторожнее, женушка."
                 hide gr_w1 with dissolve1
-                scene car_forest_night with fade
+                scene car_forest_night4 with fade
                 "Он заводит двигатель, включает печку и направляет дефлекторы в мою сторону."
-                show gr_w1 at size, right with dissolve1
-                gr "Тебя трясет."
-                hide gr_w1 with dissolve1
+            
                 scene road_forest_night with fade
-                "Через несколько минут асфальт сменяется разбитой лесной дорогой. Ветки царапают бока машины. Грейв сбавляет скорость, и фары выхватывают из темноты знакомые стволы."
-                "Я подаюсь вперед."
-                show loran_w1 at size, left with dissolve1
-                l "Направо. Я объясню все чуть позже."
-                hide loran_w1 with dissolve1
-                "Импала сворачивает с дороги и медленно проезжает между деревьями. Когда я замечаю старую сосну, внутри все сжимается."
-                show loran_w1 at size, left with dissolve1
-                l "Останови."
-                hide loran_w1 with dissolve1
-                "Грейв глушит двигатель."
-                show gr_w1 at size, right with dissolve1
-                gr "Они тут?"
-                hide gr_w1 with dissolve1
-                "Я молча киваю и выпрыгиваю в лужу на обочине. Грейв придерживает мое платье."
-                show gr_w5 at size, right with dissolve1
-                gr "Вот черт. Оно было красивое."
-                hide gr_w5 with dissolve1
-                "Я опускаю глаза. На белой ткани видны первые темные пятна."
-                "Мне почему-то хочется извиниться."
-                "Грейв забирает большую спортивную сумку из багажника и кивает в сторону леса."
-                "Мы идем несколько минут прежде, чем я останавливаюсь. Ствол кажется выше, чем в памяти. Один из корней приподнимает землю, прижимая к склону плоский камень."
-                show loran_w1 at size, left with dissolve1
+                "Мы проезжаем еще некоторое время и Грейв останавливается."
+                "Забирает большую спортивную сумку из багажника и кивает в сторону леса."
+                "Дальше машина идти не может."
+                "Ветки царапают лицо."
+                "Я почти бегу."
+                show loran_wr1 at size, left with dissolve1
+                l "Сюда."
+                hide loran_wr1 with dissolve1
+                "Я прохожу между деревьями. Когда я замечаю старую сосну, внутри все сжимается."
+                show loran_wr1 at size, left with dissolve1
                 l "Здесь."
-                hide loran_w1 with dissolve1
+                hide loran_wr1 with dissolve1
+                "Каблуки тонут в грязи. Грейв придерживает мое платье."
+                show gr_wr5 at size, right with dissolve1
+                gr "Вот черт. Оно было красивое."
+                hide gr_wr5 with dissolve1
+                "Я опускаю глаза. Подол платья полностью в грязи."
+                "Мне почему-то хочется извиниться."
+                "Мы идем несколько минут прежде, чем я останавливаюсь. Ствол кажется выше, чем в памяти. Один из корней приподнимает землю, прижимая к склону плоский камень."
+                show loran_wr1 at size, left with dissolve1
+                l "Здесь."
+                hide loran_wr1 with dissolve1
                 "Грейв ставит сумку на землю и оглядывает место."
-                show gr_w1 at size, right with dissolve1
+                show gr_wr1 at size, right with dissolve1
                 gr "Точно?"
-                hide gr_w1 with dissolve1
-                show loran_w3 at size, left with dissolve1
+                hide gr_wr1 with dissolve1
+                show loran_wr3 at size, left with dissolve1
                 l "Я же сказала."
-                hide loran_w3 with dissolve1
-                "Он поднимает ладони, будто сдается."
-                show gr_w1 at size, right with dissolve1
+                hide loran_wr3 with dissolve1
+                "Он поднимает ладони."
+                show gr_wr1 at size, right with dissolve1
                 gr "Хорошо. Не рычи. Я просто спросил."
-                hide gr_w1 with dissolve1
+                hide gr_wr1 with dissolve1
                 "Я опускаюсь на колени. Земля влажная, рыхлая после дождя. Сначала я пытаюсь разгрести ее руками, но пальцы скользят по корням."
-                show gr_w1 at size, right with dissolve1
+                show gr_wr1 at size, right with dissolve1
                 gr "Подожди."
-                hide gr_w1 with dissolve1
+                hide gr_wr1 with dissolve1
                 "Грейв достает фонарик и остается рядом. Светит мне под руки, молча отодвигает ветки, когда они мешают."
                 "Я отбрасываю землю, упираюсь ладонью в корень и сдвигаю плоский камень. Под ним открывается неглубокая яма."
-                "Внутри лежат пачки денег. Бумага размокла, края купюр потемнели, несколько перевязок расползлись. Но это они. Деньги Грейва."
-                "Я долго смотрю на них. Воспоминание становится отчетливее: мои руки, темнота, спешка. Я действительно спрятала их здесь."
-                show gr_w1 at size, right with dissolve1
+                "Внутри лежат пачки денег. Бумага размокла, края купюр потемнели, несколько перевязок расползлись."
+                "Я долго смотрю на них. Воспоминание становится отчетливее: мои руки, темнота, спешка."
+                show gr_wr1 at size, right with dissolve1
                 gr "Ну вот. Нашлись."
-                hide gr_w1 with dissolve1
+                hide gr_wr1 with dissolve1
                 scene loran_digs with fade
                 "Он присаживается рядом и подает мне сумку. Я начинаю перекладывать пачки внутрь. Некоторые разваливаются у меня в руках."
                 gr "Не торопись. Тут уже ничего не убежит."
@@ -30773,32 +30603,30 @@ label start:
                 "Я перестаю дышать."
                 gr "Что там?"
                 "Я знаю, что там. Еще до того, как убираю землю с рукояти."
-                "Нож."
+                "   Тихий" "НОООООООООООООООООООООООЖ3893892JJJ3JKIH3IH8291"
                 "Я узнаю царапину у основания клинка — маленькую, неровную. Когда-то Грейв сам сделал ее, пытаясь открыть им консервную банку. Потом долго ругался, что испортил хорошую вещь."
                 "Я накрываю нож ладонью."
                 scene road_forest_night with fade
-                show gr_w3 at size, right with dissolve1
+                show gr_wr3 at size, right with dissolve1
                 gr "Лора. Убери руку."
-                hide gr_w3 with dissolve1
+                hide gr_wr3 with dissolve1
                 "Я не двигаюсь."
-                show gr_w1 at size, right with dissolve1
+                show gr_wr1 at size, right with dissolve1
                 gr "Дай посмотреть."
-                hide gr_w1 with dissolve1
-                "Он говорит спокойно, но я чувствую, как меняется воздух между нами. Я пытаюсь сдвинуть нож обратно под землю. Грейв перехватывает меня за запястье и осторожно, но настойчиво отводит мою руку."
+                hide gr_wr1 with dissolve1
+                "Он говорит спокойно, но я чувствую, как меняется воздух между нами. Я пытаюсь затолкнуть нож обратно под землю."
+                "Грейв перехватывает меня за запястье и осторожно, но настойчиво отводит мою руку."
                 "Металл выходит из земли. На рукояти темные пятна, въевшиеся в щели."
                 "Я мгновенно выхватываю оружие из рук мужчины."
-                show gr_w1 at size, right with dissolve1
+                show gr_wr1 at size, right with dissolve1
                 gr "Вот оно что."
-                hide gr_w1 with dissolve1
+                hide gr_wr1 with dissolve1
                 "Я поворачиваю нож в пальцах. Сначала смотрю на лезвие, потом на Грейва."
-                show gr_w5 at size, right with dissolve1
+                show gr_wr5 at size, right with dissolve1
                 gr "На нем кровь, Лора."
-                hide gr_w5 with dissolve1
+                hide gr_wr5 with dissolve1
                 "Я хочу сказать, что не помню, чья она, но..."
                 $ ms_set_inventory_blocked(True)
-                show tihi at size, right with dissolve1
-                "   Тихий" "НОООООООООООООООООООООООЖ3893892JJJ3JKIH3IH8291"
-                hide tihi with dissolve1
                 scene memory36 with flashbulb
                 "Толчок. Глухой звук, как удар по мокрому мясу. Широко раскрытые глаза Микки."
                 play sound "cameron_memory_impact.wav"
@@ -30808,156 +30636,165 @@ label start:
                 "Ее пальцы, царапающие мое запястье."
                 scene road_forest_night with flashbulb
                 "Я снова вижу сосну. На мне свадебное платье, на пальце кольцо."
-                show gr_w1 at size, right with dissolve1
+                show gr_wr1 at size, right with dissolve1
                 gr "Лора."
-                hide gr_w1 with dissolve1
+                hide gr_wr1 with dissolve1
                 "Я смотрю на него."
-                show gr_w5 at size, right with dissolve1
-                gr "Это же кровь Микки, да?"
-                hide gr_w5 with dissolve1
-                show loran_w11 at size, left with dissolve1
+                show gr_wr5 at size, right with dissolve1
+                gr "И чья же это кровь, родная?"
+                hide gr_wr5 with dissolve1
+                show loran_wr11 at size, left with dissolve1
                 l "Он напал на меня."
-                hide loran_w11 with dissolve1
+                hide loran_wr11 with dissolve1
                 "Грейв на мгновение замолкает. Я жду, что сейчас он добавит, что я сама виновата, или переведет разговор на деньги. Но он продолжает смотреть на нож."
-                show loran_w11 at size, left with dissolve1
+                show loran_wr11 at size, left with dissolve1
                 l "Ты винишь меня?"
-                hide loran_w11 with dissolve1
-                show gr_w1 at size, right with dissolve1
+                hide loran_wr11 with dissolve1
+                show gr_wr1 at size, right with dissolve1
                 gr "В чем? В том, что ты осталась жива?"
-                hide gr_w1 with dissolve1
+                hide gr_wr1 with dissolve1
                 "Он приседает передо мной. Большим пальцем вытирает грязь с моей щеки. Я невольно подаюсь к его ладони."
-                show gr_w1 at size, right with dissolve1
+                show gr_wr1 at size, right with dissolve1
                 gr "Ты могла бы взять его телефон и позвонить мне. Могла сказать, что случилось."
-                hide gr_w1 with dissolve1
-                show loran_w11 at size, left with dissolve1
+                hide gr_wr1 with dissolve1
+                show loran_wr11 at size, left with dissolve1
                 l "Ты бы приехал?"
-                hide loran_w11 with dissolve1
+                hide loran_wr11 with dissolve1
                 "Я опускаю глаза. Его рука теплая."
-                "Грейв всегда замечал, когда кто-то слишком долго задерживал на мне взгляд или позволял себе лишнее. Иногда хватало того, как он поворачивал голову. Иногда он выводил человека за дверь, а возвращался уже с разбитыми костяшками. Потом мог сунуть мне кофе и спросить, не замерзла ли я. Я не спрашивала, что именно он сделал. Мне нравилось, что рядом с ним можно не оглядываться через плечо."
-                "Я никогда не считала это чем-то плохим. Он просто не терпел, когда меня обижали. Да и кто бы терпел?"
+                "Грейв всегда замечал, когда кто-то слишком долго задерживал на мне взгляд или позволял себе лишнее."
+                "Иногда он выводил человека за дверь, а возвращался уже с разбитыми костяшками."
+                "Потом мог сунуть мне кофе и спросить, не замерзла ли я. Я не спрашивала, что именно он сделал. Мне нравилось, что рядом с ним можно не оглядываться через плечо."
+                "Я никогда не считала это чем-то плохим. Он просто не терпел, когда меня обижали."
                 "Я всегда думала, что если он рядом, со мной ничего не случится. И обычно так и было."
-                show gr_w1 at size, right with dissolve1
-                gr "Слушай. Мы заберем деньги, нож тоже. Дома ты примешь душ, переоденешься, а утром решим, что делать дальше. Я разберусь."
-                hide gr_w1 with dissolve1
-                show loran_w1 at size, left with dissolve1
+                show gr_wr1 at size, right with dissolve1
+                gr "Слушай. Мы заберем деньги. Нож отдашь мне."
+                gr "Дома ты примешь душ, переоденешься, а утром решим, что делать дальше. Я разберусь."
+                hide gr_wr1 with dissolve1
+                show loran_wr1 at size, left with dissolve1
                 l "А с женщиной?"
-                hide loran_w1 with dissolve1
-                show gr_w3 at size, right with dissolve1
-                gr "Что с ней?"
-                hide gr_w3 with dissolve1
-                show loran_w11 at size, left with dissolve1
-                l "Мертва."
-                hide loran_w11 with dissolve1
-                show gr_w1 at size, right with dissolve1
+                hide loran_wr1 with dissolve1
+                show gr_wr3 at size, right with dissolve1
+                gr "С какой?"
+                hide gr_wr3 with dissolve1
+                show loran_wr11 at size, left with dissolve1
+                l "Мертвой."
+                hide loran_wr11 with dissolve1
+                show gr_wr3 at size, right with dissolve1
+                gr "Прийди в себя. Какая женщина?"
+                hide gr_wr3 with dissolve1
+                show loran_wr11 at size, left with dissolve1
+                l "Старуха с мотеля."
+                hide loran_wr11 with dissolve1
+                show gr_wr1 at size, right with dissolve1
                 gr "Перестань себя жалеть, Лора. Мы обсуждали это в мотеле, помнишь?"
                 gr "Не все вокруг охотятся за тобой. Иногда случается дерьмо. Иногда люди сами делают дерьмо."
                 gr "Вставай."
-                hide gr_w1 with dissolve1
+                hide gr_wr1 with dissolve1
                 "Мне хочется верить ему, но я не могу отвести взгляд от лезвия."
-                show gr_w1 at size, right with dissolve1
+                show gr_wr5 at size, right with dissolve1
                 gr "Отдай нож."
-                hide gr_w1 with dissolve1
-                show loran_w1 at size, left with dissolve1
+                hide gr_wr5 with dissolve1
+                show loran_wr1 at size, left with dissolve1
                 l "Зачем?"
-                hide loran_w1 with dissolve1
-                show gr_w1 at size, right with dissolve1
+                hide loran_wr1 with dissolve1
+                show gr_wr1 at size, right with dissolve1
                 gr "Потому что это улика. И еще ты можешь случайно пораниться."
-                hide gr_w1 with dissolve1
-                show loran_w1 at size, left with dissolve1
+                hide gr_wr1 with dissolve1
+                show loran_wr1 at size, left with dissolve1
                 l "Я сама могу его убрать."
-                hide loran_w1 with dissolve1
-                "Грейв протягивает руку. Ждет. Я не отдаю нож."
+                hide loran_wr1 with dissolve1
+                "Грейв протягивает руку. Ждет."
+                "Я не отдаю."
                 "Почему-то мне хочется сделать шаг назад."
-                show gr_w5 at size, right with dissolve1
+                show gr_wr5 at size, right with dissolve1
                 gr "Лора. Не начинай."
-                hide gr_w5 with dissolve1
-                show loran_w1 at size, left with dissolve1
+                hide gr_wr5 with dissolve1
+                show loran_wr1 at size, left with dissolve1
                 l "Я не начинаю. Я просто хочу сама решить, что с ним делать."
-                hide loran_w1 with dissolve1
+                hide loran_wr1 with dissolve1
                 "Его лицо меняется совсем немного. Улыбка исчезает, взгляд становится тяжелее."
-                show gr_w3 at size, right with dissolve1
+                show gr_wr3 at size, right with dissolve1
                 gr "Сейчас не тот момент, когда надо проверять, насколько далеко ты можешь зайти."
-                hide gr_w3 with dissolve1
-                show loran_w3 at size, left with dissolve1
+                hide gr_wr3 with dissolve1
+                show loran_wr3 at size, left with dissolve1
                 l "Я не проверяю тебя."
-                hide loran_w3 with dissolve1
-                show gr_w1 at size, right with dissolve1
+                hide loran_wr3 with dissolve1
+                show gr_wr1 at size, right with dissolve1
                 gr "Тогда отдай нож. Я хочу отвезти тебя домой."
-                hide gr_w1 with dissolve1
+                hide gr_wr1 with dissolve1
                 "Мы могли бы вернуться. Могли бы хотя бы попытаться прожить первый день после свадьбы как нормальные люди."
-                show loran_w4 at size, left with dissolve1
+                show loran_wr11 at size, left with dissolve1
                 l "Ты рад, что я сказала да?"
-                hide loran_w4 with dissolve1
+                hide loran_wr11 with dissolve1
                 "Я смотрю на кольцо. Мне вдруг становится важно услышать, что он тоже думает о церкви, о том, что мы теперь муж и жена, а не только о деньгах и ноже."
-                show gr_w1 at size, right with dissolve1
+                show gr_wr1 at size, right with dissolve1
                 gr "Что?"
-                hide gr_w1 with dissolve1
-                show loran_w2 at size, left with dissolve1
+                hide gr_wr1 with dissolve1
+                show loran_wr5 at size, left with dissolve1
                 l "Сегодня. В церкви. Ты рад?"
-                hide loran_w2 with dissolve1
-                "Он медленно выдыхает, потом опускается рядом на корточки."
-                show gr_w1 at size, right with dissolve1
+                hide loran_wr5 with dissolve1
+                "Он медленно выдыхает."
+                show gr_wr5 at size, right with dissolve1
                 gr "Я бы не стал надевать тебе кольцо, если бы не хотел на тебе жениться."
-                gr "Я не умею говорить все эти красивые вещи, ты знаешь. Но я пришел туда не ради гостей."
+                gr "Не умею говорить все эти красивые вещи, ты знаешь. Но я пришел туда не ради гостей."
                 gr "Я хотел, чтобы ты была моей женой. Мне нравится, когда ты рядом, Лора. Когда я знаю, что ты дома, а не где-то черт знает где, и мне не приходится искать тебя по всему штату."
                 gr "Так что да. Я рад."
-                hide gr_w1 with dissolve1
+                hide gr_wr5 with dissolve1
                 "Я смотрю на него. Может быть, это именно то, что мне нужно было услышать. Может быть, я слишком многого требую от человека, который никогда не умел говорить о чувствах так, как мне хочется."
                 "Он ведь приехал за мной. Он сейчас здесь, в грязи, рядом со мной. Он не ушел."
-                "Я почти протягиваю ему нож."
-                "Почти."
-                show gr_w5 at size, right with dissolve1
+                "Я протягиваю ему нож."
+                show gr_wr5 at size, right with dissolve1
                 gr "Вот и хорошо. Давай сюда."
-                hide gr_w5 with dissolve1
+                hide gr_wr5 with dissolve1
                 "Но когда он тянется к рукояти, я почему-то отдергиваю руку."
-                show loran_w1 at size, left with dissolve1
+                show loran_wr1 at size, left with dissolve1
                 l "Подожди."
-                hide loran_w1 with dissolve1
-                show gr_w3 at size, right with dissolve1
+                hide loran_wr1 with dissolve1
+                "Прижимаю нож к груди. На секунду мне кажется, что у Грейва дернулась рука."
+                show gr_wr3 at size, right with dissolve1
                 gr "Что еще?"
-                hide gr_w3 with dissolve1
-                show loran_w1 at size, left with dissolve1
+                hide gr_wr3 with dissolve1
+                show loran_wr1 at size, left with dissolve1
                 l "Ты... Любишь меня?"
-                hide loran_w1 with dissolve1
+                hide loran_wr1 with dissolve1
                 "Грейв смотрит на меня долго. Потом качает головой, словно я сказала что-то совершенно несвоевременное."
-                show gr_w1 at size, right with dissolve1
+                show gr_wr1 at size, right with dissolve1
                 gr "Да. Люблю."
-                hide gr_w1 with dissolve1
-                show loran_w3 at size, left with dissolve1
+                hide gr_wr1 with dissolve1
+                show loran_wr3 at size, left with dissolve1
                 l "За что? За что ты меня любишь?"
-                hide loran_w3 with dissolve1
-                show gr_w3 at size, right with dissolve1
+                hide loran_wr3 with dissolve1
+                show gr_wr3 at size, right with dissolve1
                 gr "Что за глупые вопросы? Что ты хочешь от меня услышать?"
-                hide gr_w3 with dissolve1
-                show loran_w1 at size, left with dissolve1
+                hide gr_wr3 with dissolve1
+                show loran_wr1 at size, left with dissolve1
                 l "Правду."
-                hide loran_w1 with dissolve1
+                hide loran_wr1 with dissolve1
                 "Грейв смягчается. Он убирает прядь волос с моего лица и целует меня в лоб."
                 "Я не сразу понимаю, что он собирается сделать. Когда его пальцы смыкаются на моем запястье, я дергаюсь."
-                show loran_w4 at size, left with dissolve1
+                show loran_wr3 at size, left with dissolve1
                 l "Больно! Отпусти!"
-                hide loran_w4 with dissolve1
-                show gr_w3 at size, right with dissolve1
+                hide loran_wr3 with dissolve1
+                show gr_wr3 at size, right with dissolve1
                 gr "Не дергайся. Я заберу нож, и мы поедем."
-                hide gr_w3 with dissolve1
+                hide gr_wr3 with dissolve1
                 "Но его хватка становится сильнее."
-                show loran_w3 at size, left with dissolve1
+                show loran_wr3 at size, left with dissolve1
                 l "Клиффорд, мне больно."
-                hide loran_w3 with dissolve1
-                show gr_w3 at size, right with dissolve1
+                hide loran_wr3 with dissolve1
+                show gr_wr3 at size, right with dissolve1
                 gr "Лора, хватит. Я не собираюсь тебя обижать."
-                hide gr_w3 with dissolve1
-                show loran_w4 at size, left with dissolve1
+                hide gr_wr3 with dissolve1
+                show loran_wr3 at size, left with dissolve1
                 l "Тогда отпусти."
-                hide loran_w4 with dissolve1
-                show gr_w3 at size, right with dissolve1
+                hide loran_wr3 with dissolve1
+                show gr_wr3 at size, right with dissolve1
                 gr "Когда ты перестанешь вырываться."
-                hide gr_w3 with dissolve1
-                "Он тянет меня вверх. Я упираюсь ногой в корень, пытаясь удержаться на месте. Нож зажат между нами, рукоять скользит в мокрой ладони."
+                hide gr_wr3 with dissolve1
+                "Он тянет меня на себя. Я упираюсь ногой в корень, пытаясь удержаться на месте. Нож зажат между нами, рукоять скользит в мокрой ладони."
                 "Грейв перехватывает мое запястье другой рукой и выкручивает его в сторону. Боль вспыхивает от кисти до локтя."
                 scene broken_arm with fade
                 "Я вскрикиваю. Пальцы разжимаются, но нож не падает: Грейв держит мою руку, а я вцепилась в рукоять так, что уже не могу заставить себя отпустить."
-
                 gr "Да черт возьми, Лора! Перестань!"
                 "Он дергает меня к себе. Я пытаюсь оттолкнуть его свободной рукой, но только цепляюсь за его пиджак. Мы оба теряем равновесие. Грейв прижимает меня к стволу сосны, и кора больно царапает спину."
                 l "Отпусти меня!"
@@ -30974,8 +30811,9 @@ label start:
                     "Я открываю рот, но не нахожу ответа."
                     l "Отпусти меня!"
                     "Грейв на секунду прикрывает глаза. Его рука ослабевает — совсем немного."
-                    gr "Ха, говоришь, как отец."
-                    "В следующий миг он снова тянет мою руку к себе. Я дергаюсь, пытаясь высвободить запястье, и толкаю его свободной ладонью в грудь. Грейв делает шаг вперед, чтобы удержать меня, а я выставляю нож между нами — просто чтобы он больше не схватил меня."
+                    gr "Ха, ты действительно дочь своего отца."
+                    "В следующий миг он снова тянет мою руку к себе. Я дергаюсь, пытаясь высвободить запястье, и толкаю его свободной ладонью в грудь."
+                    "Грейв делает шаг вперед, чтобы удержать меня, а я выставляю нож между нами — просто чтобы он больше не схватил меня."
                     "Нож входит ему под ребра. Я не сразу понимаю, что произошло: ладонь все еще сжата, рукоять упирается в пальцы, а Грейв вдруг перестает тянуть меня к себе."
                     scene loran_kills_grave with fade
                     "Он отступает на полшага, отпуская мое запястье. Его взгляд скользит с моего лица на нож."
@@ -31010,15 +30848,19 @@ label start:
                     "Его глаза остаются открытыми, но взгляд больше не цепляется за мое лицо. Я прижимаю ладонь к его щеке. Кожа еще теплая."
                     l "Нет. Не надо. Пожалуйста."
                     "На его руке блестит кольцо. Я накрываю его ладонь своей, и наши обручальные кольца тихо стукаются друг о друга."
-                    "Несколько часов назад я думала, что впереди будет целая жизнь: обычные утра, ссоры из-за пустяков, его ключи на тумбочке, моя чашка рядом с его. Я еще не успела привыкнуть к кольцу, а уже не могу представить, что будет, если сниму его."
-                    l "Прости меня... Господи, прости меня... Я не хотела... Я не знаю, что я хотела."
+                    "Несколько часов назад я думала, что впереди будет целая жизнь: обычные утра, ссоры из-за пустяков, его ключи на тумбочке, моя чашка рядом с его."
+                    "Я еще не успела привыкнуть к кольцу, а уже не могу представить, что будет, если сниму его."
+                    l "Прости меня... Господи, прости меня..."
+                    l "Я не хотела..."
+                    l "Я не знаю, что я хотела."
                     "Я пытаюсь прижать его руку к своей щеке. Она соскальзывает."
-                    "Он умер."
+                    "Он... умер."
                     "Клиффорд Пайнс. Грейв. Мой муж."
                     "Я сижу рядом, не убирая рук с его груди, и жду, что он сейчас вдохнет. Что откроет глаза и скажет, что я опять все преувеличиваю. Что назовет меня дурой, поднимется и сам отведет к машине."
                     "Он не двигается."
                     "Я убила его. Человека, за которого сегодня вышла замуж. Человека, который был виноват во всем."
                     "Но я не могу заставить себя ненавидеть его."
+                    #каты
                     "Я помню не только его голос, когда он злился. Помню, как он смеялся, запрокинув голову, и как стучал пальцами по столу, когда пытался вспомнить название песни. Помню, как мы пьяные шли по Детройту после удачного дела и спорили."
                     "Помню озеро Мичиган в жаркий день девяностого года. Я плескалась у берега, а он догонял меня и кидал водоросли. Я визжала, он смеялся, и тогда мне казалось, что ничего плохого с нами случиться не может."
                     "Помню, как он мог одним коротким движением заставить отступить человека, который смотрел на меня слишком долго. Как потом спрашивал, не испугалась ли я, и делал вид, что ему совершенно все равно."
@@ -31052,7 +30894,7 @@ label start:
                     l "Клиффорд?.."
                     gr "Малышка. Ну наконец-то."
                     "Он выпрямляется и подходит ко мне. На нем та же одежда, что была в церкви. Ни крови, ни грязи. На пальце — обручальное кольцо."
-                    gr "Ты сказала, что вернешься через несколько минут. Я уже начал думать, что придется идти за тобой в этот лес"
+                    gr "Ты сказала, что вернёшься через несколько минут. Я уже начал думать, что придётся идти за тобой в этот лес."
                     l "Но ты..."
                     "Я смотрю на его живот. На рубашку. На место, где еще несколько минут назад была кровь. Там ничего нет."
                     "Грейв замечает мой взгляд и хмурится."
@@ -31075,23 +30917,24 @@ label start:
                     "Грейв несколько секунд смотрит на меня, потом пожимает плечом."
                     gr "Ничего страшного. Заработаем еще."
                     "Я хочу спросить, сердится ли он. Хочу услышать, что все еще могу вернуться с ним домой. Но он уже гладит меня по волосам, как делал сотни раз."
-                    gr "Ты замерзла. Садись в машину, мисс Пайнс."
+                    gr "Ты замерзла. Садись в машину, миссис Пайнс."
                     "Я киваю."
                     scene grave_road3 with fade
                     "Грейв целует меня. Я отвечаю на поцелуй и чувствую, как немного отпускает дрожь."
-                    "Он берет меня за руку и ведет к машине. Наши кольца соприкасаются, когда его пальцы переплетаются с моими."
+                    "Он берет меня за руку и ведет к машине."
                     "Я смотрю на них и пытаюсь вспомнить, что именно было не так. Почему я плакала. Почему платье такое грязное. Почему мне кажется, что я должна была кому-то позвонить."
-                    "Мы же только что поженились. Кажется, начинается медовый месяц."
+                    "Мы же только что поженились. Кажется, скоро начнется медовый месяц."
+                    gr "Хочешь порулить?"
+                    l "Серьезно?"
+                    "Он кидает ключи в мою сторону."
                     scene loran_grave_end_car
-                    "Дверца захлопывается. В салоне играет The Beatles. Грейв садится за руль, поправляет зеркало и только потом смотрит на меня."
+                    "Дверца захлопывается. В салоне играет The Beatles. Я сажусь за руль, поправляю зеркало и только потом смотрит на Грейва."
                     gr "Все нормально?"
-                    "Я поворачиваюсь к нему. На его руке блестит кольцо."
                     l "Да. Просто... кажется, я забыла что-то очень важное, а вспомнить не могу."
                     "Грейв улыбается краешком рта."
                     gr "Раз забыла, значит, не так уж это и важно."
                     "Он накрывает мою руку своей. Я не убираю ее."
                     "Машина заводится, и мы выезжаем на шоссе."
-
 
 
 
@@ -31935,7 +31778,7 @@ screen ringzero_fight_arena(mode, loran_hp, julia_hp, match_no, left_image, righ
             color "#fff8f2"
 
         # Заголовок — центральная секция.
-        text "ЕЩе РАЗ?":
+        text "ЕЩЁ РАЗ?":
             xalign 0.5
             ypos 510
             size 48
@@ -31948,7 +31791,7 @@ screen ringzero_fight_arena(mode, loran_hp, julia_hp, match_no, left_image, righ
             ypos 637
             spacing 100
 
-            textbutton "ЕЩе!":
+            textbutton "ЕЩЁ!":
                 xsize 300
                 ysize 88
                 padding (0, 0)
@@ -31984,7 +31827,7 @@ screen ringzero_fight_arena(mode, loran_hp, julia_hp, match_no, left_image, righ
             font "fonts/EpilepsySans.ttf"
             color "#bfc5c9"
 
-    timer 3.0 action Return("again")
+        timer 3.0 action Return("again")
 
 screen grave_whack_round(mole_index, qte_step, qte_total, qte_time):
     modal True
@@ -32208,7 +32051,7 @@ label julia_ringzero_game:
                     $ ringzero_exit = True
                 else:
                     # Отдельное окно после победы/поражения.
-                    # ЕЩе! запускает реванш сразу, ВЫЙТИ завершает мини-игру.
+                    # ЕЩЁ! запускает реванш сразу, ВЫЙТИ завершает мини-игру.
                     # Без нажатий реванш начнется автоматически через 3 секунды.
                     call screen ringzero_fight_arena(
                         mode="result",
@@ -32227,6 +32070,7 @@ label julia_ringzero_game:
                         $ ringzero_julia_hp = 100
                         $ ringzero_match += 1
                         $ ringzero_streak = 0
+                        $ ringzero_loran_won = False
 
     if ringzero_loran_won:
         show ulia_1 at size, right with dissolve1
@@ -32256,13 +32100,15 @@ label julia_park_decoration_game:
 
     $ park_decoration_steps = [
         {
-            "title": "Водоем",
-            "dialogue": "Начнем с речки. Ночью в воде очень красиво отражаются звезды, главное не слишком перегрузить.",
+            "title": "Водоём",
+            "dialogue": "Начнём с речки. Ночью в воде красиво отражаются звёзды — главное не перегрузить оформление.",
             "hint": "Ни одна рыба не пострадала.",
             "options": [
                 {
+                    # [ПРОВЕРИТЬ СООТВЕТСТВИЕ] Название и реплика про резинового утёнка
+                    # могут не соответствовать ресурсу park_gazebo_scarecrow.png.
                     "name": "Великий Тыквенный",
-                    "description": "Резиной утенок, ты мой единственный...",
+                    "description": "Резиновый утёнок, ты мой единственный...",
                     "image": "park_gazebo_scarecrow.png",
                     "reaction": "Вот! Детям точно понравится."
                 },
@@ -32295,7 +32141,7 @@ label julia_park_decoration_game:
                     "name": "Город-призрак",
                     "description": "Не такие привлекательные, как Патрик Суэйзи.",
                     "image": "park_garland_paper_lanterns.png",
-                    "reaction": "Симпатично. В темноте, наверняка, заставят куда-то попугаться."
+                    "reaction": "Симпатично. В темноте они наверняка кого-нибудь напугают."
                 },
                 {
                     "name": "Арахниды в Штатах",
@@ -32349,7 +32195,7 @@ label julia_park_decoration_game:
                 },
                 {
                     "name": "Друзья Каспера",
-                    "description": "Главное — не произносить их имена три раза подряд",
+                    "description": "Главное — не произносить их имена три раза подряд.",
                     "image": "park_path_lanterns.png",
                     "reaction": "Красиво. Когда стемнеет, они обозначат беседку и добавят света у самой травы."
                 }
@@ -32374,7 +32220,7 @@ label julia_park_decoration_game:
                 },
                 {
                     "name": "Бедный Йорик",
-                    "description": "Не хватает только пары скрещенных сабель — и можно поднимать пиратский флаг",
+                    "description": "Не хватает только пары скрещённых сабель — и можно поднимать пиратский флаг.",
                     "image": "park_entrance_pumpkin_crates.png",
                     "reaction": "Просто и по делу. Мне нравится."
                 }
@@ -32390,6 +32236,8 @@ label julia_park_decoration_game:
         "   Джулия" "[park_step['dialogue']]"
         hide ulia_1 with dissolve1
 
+        # [ПРОВЕРИТЬ ЗАВИСИМОСТЬ] Экран park_decoration_picker не объявлен в этом файле;
+        # он должен быть определён в другом .rpy-файле проекта.
         call screen park_decoration_picker(
             park_step["title"],
             park_step["hint"],
@@ -32411,6 +32259,8 @@ label julia_park_decoration_game:
 
         $ park_step_index += 1
 
+    # [ПРОВЕРИТЬ ЗАВИСИМОСТЬ] Экран park_decoration_finished не объявлен в этом файле;
+    # он должен быть определён в другом .rpy-файле проекта.
     call screen park_decoration_finished(park_decoration_layers)
 
     show ulia_1 at size, right with dissolve1
@@ -32577,15 +32427,15 @@ label halloween_people_menu:
 
             show m21_hell5 at size, right with dissolve1
             m2 "Рад видеть, что вы уже можете шутить."
-            m2 "Надеюсь, по дороге назад, не увижу обескровленных зайцев."
+            m2 "Надеюсь, по дороге назад не увижу обескровленных зайцев."
             hide m21_hell5 with dissolve1
 
             show l_dracula2 at size, left with dissolve1
-            l "Почем знать."
+            l "Кто знает."
             hide l_dracula2 with dissolve1
 
             show m21_hell5 at size, right with dissolve1
-            m2 "Ладно, Мисс Бахман, хорошего вечера."
+            m2 "Ладно, мисс Бахман, хорошего вечера."
             hide m21_hell5 with dissolve1
             return
 
@@ -32816,9 +32666,9 @@ label hell_truth_or_drink:
     show ulia_hell at size, right with dissolve1
     "   Джулия" "Кэм, теперь ты. Есть какой-нибудь фетиш, о котором ты не рассказываешь на первом свидании? Или что-то, что тебе нравится в постели, но ты предпочитаешь не афишировать?"
     hide ulia_hell with dissolve1
-
-    "Я невольно напрягаюсь. Мой взгляд сам собой перемещается на Кэмерона."
-    "Уголок его рта медленно приподнимается."
+    if kamer == 7:
+        "Я невольно напрягаюсь. Мой взгляд сам собой перемещается на Кэмерона."
+        "Уголок его рта медленно приподнимается."
 
     show k_hell5 at size, right with dissolve1
     kparty "Джулия-Джулия..."
@@ -32839,10 +32689,14 @@ label hell_truth_or_drink:
     hide k_hell5 with dissolve1
 
     "Компания смеется. Я тоже улыбаюсь, хотя внутри неприятно тянет."
-
-    show k_hell1 at size, right with dissolve1
-    kparty "Лоран. Какая у тебя любимая книга?"
-    hide k_hell1 with dissolve1
+    if kamer == 7:
+        show k_hell1 at size, right with dissolve1
+        kparty "Лоран. Какая у тебя любимая книга?"
+        hide k_hell1 with dissolve1
+    else:
+        show k_hell1 at size, right with dissolve1
+        kparty "Мисс Бахман. Любимая книга?"
+        hide k_hell1 with dissolve1
 
     "Я замираю. В голове абсолютно пусто."
 
@@ -32930,7 +32784,7 @@ label hell_truth_or_drink:
     hide k_hell5 with dissolve1
 
     show m1_hell5 at size, right with dissolve1
-    viki "Мне нравятся руки. По жестикуляциям многое понятно. Как человек держит чашку, поправляет рукав, касается чужого плеча."
+    viki "Мне нравятся руки. По жестам многое понятно: как человек держит чашку, поправляет рукав, касается чужого плеча."
     hide m1_hell5 with dissolve1
 
     show npc15 at size, right with dissolve1
@@ -33005,7 +32859,7 @@ label hell_truth_or_drink:
     hide l_dracula5 with dissolve1
 
     show ulia_hell5 at size, right with dissolve1
-    "   Джулия" "Мемори Стоун пока не готов к тому, что позволяется в Сиэтле."
+    "   Джулия" "Мемори Стоун пока не готов к тому, что в Сиэтле себе позволяют."
     hide ulia_hell5 with dissolve1
 
     "Она поворачивается к Кэмерону."
@@ -33019,14 +32873,14 @@ label hell_truth_or_drink:
     kparty "Не обязательно красивые по каким-то общим меркам, просто смотришь и понимаешь, что она знает, как хочет выглядеть..."
     kparty "...и как хочет себя вести."
     hide k_hell1 with dissolve1
+    if kamer == 7:
+        show l_dracula5 at size, left with dissolve1
+        l "А мне показалось, что вы сажаете подобных."
+        hide l_dracula5 with dissolve1
 
-    show l_dracula5 at size, left with dissolve1
-    l "А мне показалось, что вы сажаете подобных."
-    hide l_dracula5 with dissolve1
-
-    show k_hell5 at size, right with dissolve1
-    kparty "Только если они сами просятся."
-    hide k_hell5 with dissolve1
+        show k_hell5 at size, right with dissolve1
+        kparty "Только если они сами просятся."
+        hide k_hell5 with dissolve1
 
     "Джулия тихо фыркает."
 
@@ -33035,38 +32889,38 @@ label hell_truth_or_drink:
     hide ulia_hell5 with dissolve1
 
     show l_dracula1 at size, left with dissolve1
-    l "У меня нет какого-то типажа. Мне нравится, когда человек надежный, и когда не приходится гадать, интересна я ему или нет."
+    l "У меня нет какого-то типажа. Мне нравится, когда человек надёжен и когда не приходится гадать, интересна я ему или нет."
     hide l_dracula1 with dissolve1
+    if kamer == 7:
+        show k_hell2 at size, right with dissolve1
+        kparty "Открытый интерес иногда легко спутать с желанием произвести впечатление."
+        hide k_hell2 with dissolve1
 
-    show k_hell2 at size, right with dissolve1
-    kparty "Открытый интерес иногда легко спутать с желанием произвести впечатление."
-    hide k_hell2 with dissolve1
+        show l_dracula5 at size, left with dissolve1
+        l "Возможно. Но это все равно лучше, чем гадать."
+        hide l_dracula5 with dissolve1
+        scene truth_or_drink2 with fade
+        "Кэмерон чуть сдвигает руку по дивану."
+        scene truth_or_drink3 with fade
+        "Его мизинец легко касается моего."
+        "Я замираю."
+        "Он едва заметно наклоняется к моему уху."
 
-    show l_dracula5 at size, left with dissolve1
-    l "Возможно. Но это все равно лучше, чем гадать."
-    hide l_dracula5 with dissolve1
-    scene truth_or_drink2 with fade
-    "Кэмерон чуть сдвигает руку по дивану."
-    scene truth_or_drink3 with fade
-    "Его мизинец легко касается моего."
-    "Я замираю."
-    "Он едва заметно наклоняется к моему уху."
+        kparty "Интересна."
 
-    kparty "Интересна."
+        l "”Он просто пьян.”"
 
-    l "”Он просто пьян.”"
-
-    "Мы уже держались за руки на сцене, но почему-то это мимолетное касание мурашит до дрожи."
-    "И вдруг я чувствую, как он начинает поглаживать мой палец своим."
-    l "”Господи, убей меня. Что он творит...”"
-    "Я оглядываюсь: все увлечены разговором и, кажется, не замечают этой шалости."
-    "Я не убираю руку."
-    "Не хочу."
-    l "”Он просто пьян...”"
-    
-    "   Джулия" "Хорошо. А теперь вопрос на засыпку."
-    scene hell_house_living2 with fade
-    "Я резко одергиваю руку."
+        "Мы уже держались за руки на сцене, но почему-то от этого мимолётного касания по коже бегут мурашки."
+        "И вдруг я чувствую, как он начинает поглаживать мой палец своим."
+        l "”Господи, убей меня. Что он творит...”"
+        "Я оглядываюсь: все увлечены разговором и, кажется, не замечают этой шалости."
+        "Я не убираю руку."
+        "Не хочу."
+        l "”Он просто пьян...”"
+        
+        "   Джулия" "Хорошо. А теперь вопрос на засыпку."
+        scene hell_house_living2 with fade
+        "Я резко одергиваю руку."
     show ulia_hell at size, right with dissolve1
     "   Джулия" "Кто-нибудь из присутствующих вообще подходит под ваш тип?"
     hide ulia_hell with dissolve1
@@ -33108,32 +32962,32 @@ label hell_truth_or_drink:
     hide ulia_hell5 with dissolve1
 
     "Все взгляды постепенно переходят к Кэмерону."
+    if kamer == 7:
+        show k_hell2 at size, right with dissolve1
+        kparty "Да."
+        hide k_hell2 with dissolve1
+        show npc15 at size, right with dissolve1
+        john "Что значит «да»?"
+        hide npc15 with dissolve1
+        show k_hell5 at size, right with dissolve1
+        kparty "Кто-то из присутствующих подходит под мой типаж."
+        hide k_hell5 with dissolve1
+        show ulia_hell at size, right with dissolve1
+        "   Джулия" "Кэм! Ну хоть намекни."
+        hide ulia_hell with dissolve1
+        show l_dracula5 at size, left with dissolve1
+        l "Пейте, мистер Рид."
+        hide l_dracula5 with dissolve1
+        "Кэмерон усмехается и послушно отпивает. Джулия хлопает ладонью по колену."
+        show ulia_hell5 at size, right with dissolve1
+        "   Джулия" "Какой послушный сегодня."
+        hide ulia_hell5 with dissolve1
+        "Я отвожу взгляд. Кажется, щеки до сих пор горят."
 
-    show k_hell2 at size, right with dissolve1
-    kparty "Да."
-    hide k_hell2 with dissolve1
-
-    show npc15 at size, right with dissolve1
-    john "Что значит «да»?"
-    hide npc15 with dissolve1
-    show k_hell5 at size, right with dissolve1
-    kparty "Кто-то из присутствующих подходит под мой типаж."
-    hide k_hell5 with dissolve1
-    show ulia_hell at size, right with dissolve1
-    "   Джулия" "Кэм! Ну хоть намекни."
-    hide ulia_hell with dissolve1
-
-    show l_dracula5 at size, left with dissolve1
-    l "Пейте, мистер Рид."
-    hide l_dracula5 with dissolve1
-
-    "Кэмерон усмехается и послушно отпивает. Джулия хлопает ладонью по колену."
-
-    show ulia_hell5 at size, right with dissolve1
-    "   Джулия" "Какой послушный сегодня."
-    hide ulia_hell5 with dissolve1
-
-    "Я отвожу взгляд. Кажется, щеки до сих пор горят."
+    else: 
+        show k_hell1 at size, right with dissolve1
+        kparty "Нет."
+        hide k_hell1 with dissolve1
 
     show ulia_hell at size, right with dissolve1
     "   Джулия" "Лоран? А ты?"
@@ -33204,21 +33058,24 @@ label hell_truth_or_drink:
     show k_hell2 at size, right with dissolve1
     kparty "Нет. У каждого должно быть что-то свое. Но одно дело — не рассказывать, другое — заставлять человека верить в то, чего на самом деле нет."
     hide k_hell2 with dissolve1
+    if kamer == 7:
+        show ulia_hell at size, right with dissolve1
+        "   Джулия" "Вы двое когда-нибудь разговариваете прямо?"
+        hide ulia_hell with dissolve1
 
-    show ulia_hell at size, right with dissolve1
-    "   Джулия" "Вы двое когда-нибудь разговариваете прямо?"
-    hide ulia_hell with dissolve1
+        show l_dracula5 at size, left with dissolve1
+        l "Мы едва знакомы."
+        hide l_dracula5 with dissolve1
 
-    show l_dracula5 at size, left with dissolve1
-    l "Мы едва знакомы."
-    hide l_dracula5 with dissolve1
+        show k_hell5 at size, right with dissolve1
+        kparty "Именно. Представьте, что будет, когда познакомимся."
+        hide k_hell5 with dissolve1
 
-    show k_hell5 at size, right with dissolve1
-    kparty "Именно. Представьте, что будет, когда познакомимся."
-    hide k_hell5 with dissolve1
+        "Смех вокруг стола возвращается. На этот раз я тоже не прячу улыбку."
 
-    "Смех вокруг стола возвращается. На этот раз я тоже не прячу улыбку."
-
+    else: 
+        "Я лишь пожимаю плечами."
+        
     show m1_hell4 at size, right with dissolve1
     viki "Кэмерон, можно спросить?.. Про Роберта."
     hide m1_hell4 with dissolve1
@@ -33228,11 +33085,11 @@ label hell_truth_or_drink:
     show k_hell2 at size, right with dissolve1
     kparty "Нельзя."
     hide k_hell2 with dissolve1
-
-    "Наступает такая тишина, что, кажется, я слышу стук своего сердца."
-    show l_dracula7 at size, left with dissolve1
-    l "”Кто такой Роберт?..”"
-    hide l_dracula7 with dissolve1
+    if kamer == 7:
+        "Наступает такая тишина, что, кажется, я слышу стук своего сердца."
+        show l_dracula7 at size, left with dissolve1
+        l "”Кто такой Роберт?..”"
+        hide l_dracula7 with dissolve1
 
     "Кэмерон коротко делает глоток."
 
@@ -33260,12 +33117,12 @@ label hell_truth_or_drink:
     show m21_hell5 at size, right with dissolve1
     m2 "Вот так и умерла романтика. Ее убила пицца."
     hide m21_hell5 with dissolve1
+    if kamer == 7:
+        show l_dracula5 at size, left with dissolve1
+        l "А вы что думаете, мистер Рид?"
+        hide l_dracula5 with dissolve1
 
-    show l_dracula5 at size, left with dissolve1
-    l "А вы что думаете, мистер Рид?"
-    hide l_dracula5 with dissolve1
-
-    "Кэмерон чуть поворачивается ко мне."
+        "Кэмерон чуть поворачивается ко мне."
 
     show k_hell5 at size, right with dissolve1
     kparty "Мне сложно представить, что меня потянет к человеку, с которым не о чем поговорить."
@@ -33278,35 +33135,39 @@ label hell_truth_or_drink:
     show k_hell1 at size, right with dissolve1
     kparty "Я не отказывался, просто не собирался обсуждать это со всем отделом сразу."
     hide k_hell1 with dissolve1
+    if kamer == 7:
+        show l_dracula5 at size, left with dissolve1
+        l "Угу."
+        hide l_dracula5 with dissolve1
 
-    show l_dracula5 at size, left with dissolve1
-    l "Угу."
-    hide l_dracula5 with dissolve1
+        show k_hell5 at size, right with dissolve1
+        kparty "Вы ведь не хотите, чтобы я начал отвечать?"
+        hide k_hell5 with dissolve1
 
-    show k_hell5 at size, right with dissolve1
-    kparty "Вы ведь не хотите, чтобы я начал отвечать?"
-    hide k_hell5 with dissolve1
+        show l_dracula5 at size, left with dissolve1
+        l "Похоже, вы сами рветесь высказаться."
+        hide l_dracula5 with dissolve1
 
-    show l_dracula5 at size, left with dissolve1
-    l "Похоже, вы сами рветесь высказаться."
-    hide l_dracula5 with dissolve1
+        show k_hell5 at size, right with dissolve1
+        kparty "Пока держусь."
+        hide k_hell5 with dissolve1
 
-    show k_hell5 at size, right with dissolve1
-    kparty "Пока держусь."
-    hide k_hell5 with dissolve1
+        "Джон протяжно присвистывает."
 
-    "Джон протяжно присвистывает."
+        show ulia_hell5 at size, right with dissolve1
+        "   Джулия" "Так, сейчас искры полетят. Я вас предупредила."
+        hide ulia_hell5 with dissolve1
 
-    show ulia_hell5 at size, right with dissolve1
-    "   Джулия" "Так, сейчас искры полетят. Я вас предупредила."
-    hide ulia_hell5 with dissolve1
+        "Кэмерон качает головой, но улыбку не скрывает. Выпитое явно сделало его чуть свободнее."
+        "Я замечаю, что наши мизинцы всё ещё касаются друг друга, и спешно одёргиваю руку."
 
-    "Кэмерон качает головой, но улыбку не скрывает. Выпитое явно сделало его чуть свободнее."
-    "Я обращаю внимание на то, что наши мизинцы все еще касаются друг друга, и спешно одергиваю руку."
-
-    show k_hell2 at size, right with dissolve1
-    kparty "Ладно, мой вопрос. Лоран, что для тебя хуже: когда человек уходит или когда остается, но смотрит уже по-другому?"
-    hide k_hell2 with dissolve1
+        show k_hell2 at size, right with dissolve1
+        kparty "Ладно, мой вопрос. Лоран, что для тебя хуже: когда человек уходит или когда остается, но смотрит уже по-другому?"
+        hide k_hell2 with dissolve1
+    else:
+        show k_hell2 at size, right with dissolve1
+        kparty "Ладно, мой вопрос. Мисс Бахман, что для вас хуже: когда человек уходит или когда остается, но смотрит уже по-другому?"
+        hide k_hell2 with dissolve1
 
     show l_dracula1 at size, left with dissolve1
     l "А вам что труднее — попросить о помощи или признать, что она вам нужна?"
@@ -33329,7 +33190,7 @@ label hell_truth_or_drink:
     hide l_dracula1 with dissolve1
 
     show ulia_hell at size, right with dissolve1
-    "   Джулия" "Все, передаю слово Джону."
+    "   Джулия" "Всё, передаю слово Джону."
     hide ulia_hell with dissolve1
 
     show npc1 at size, right with dissolve1
@@ -33400,7 +33261,7 @@ label hell_truth_or_drink:
     l "Иногда я чувствую, что какие-то вещи получаются слишком удачно для меня, хоть я прилагаю минимум усилий."
     hide l_dracula1 with dissolve1
 
-    "Я смотрю на Джулию с улыбкой и та, краснея, улыбается мне в ответ."
+    "Я смотрю на Джулию с улыбкой, и та, краснея, улыбается мне в ответ."
 
     show m21_hell5 at size, right with dissolve1
     m2 "Удобно. Если все хорошо — помог Бог. Если плохо — значит, таков был план."
