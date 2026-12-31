@@ -21194,7 +21194,6 @@ label start:
                 "Я резко захлопываю папку."
                 play sound "folder.mp3"
                 scene police_cam with fade
-                scene police_cam with fade
                 "В горле пересыхает. Хочется немедленно выйти на улицу, вдохнуть воздух и сделать вид, что я ничего не видела."
                 stop music fadeout 0.8
                 play music "THE DETECTIVE REED.mp3" volume 0.25 fadein 1.0
@@ -26913,11 +26912,17 @@ label start:
 
 
         #5 ГЛАВА ГРЕЙВ
-        if all_known == true and evil > 0 and grave >= 6:
+        if all_known == 1 and evil > 0 and grave >= 6:
             scene 19 with fade
             pause
-        elif all_known == true and evil > 0 and grave < 6:
+        elif all_known == 1 and evil <= 0 and grave >= 6:
             scene 20 with fade
+            pause
+        elif all_known == 1 and evil > 0 and grave < 6:
+            scene 22 with fade
+            pause
+        elif all_known == 1 and evil <= 0 and grave < 6:
+            scene 21 with fade
             pause
 
         scene black with fade
@@ -31395,12 +31400,11 @@ label start:
                     k "Посмотрим."
                     k "Благодарю за службу на благо Америки."
                     hide k_1 with dissolve1
+                    stop music fadeout 1.5
                     show loran_5 at size, left with dissolve1
                     l "На Бога уповаем."
                     hide loran_5 with dissolve1
                     if grave_knows_father_mafia:
-                        stop music fadeout 1.5
-                        scene road_end with fade
                         play music "SOMETHING IS WRONG WITH ME.mp3" volume 0.32 fadein 1.5
                         scene loran_frank with fade
                         play ambience "cafe.mp3" volume 0.12 fadein 1.2 loop
@@ -31426,7 +31430,6 @@ label start:
                         scene black with fade
                         pause
                     else:
-                        stop music fadeout 1.5
                         scene road_end with fade
                         play music "SOMETHING IS WRONG WITH ME.mp3" volume 0.32 fadein 1.5
                         "Холодный ветер поздней осени развевает мои волосы, пока я еду по улицам Мемори Стоун и улыбаюсь тому, как сложилась жизнь."
@@ -31711,6 +31714,10 @@ label start:
                     stop ambience fadeout 2.0
                     scene black with fade
                     pause
+
+        else:
+            if grave >= 6:
+
 
                 
     elif all_known == 1 and taenada >= 6 and evil > 0 and end_tae == 1:
