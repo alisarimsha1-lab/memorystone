@@ -31062,7 +31062,7 @@ label start:
                     "Я пытаюсь открыть глаза."
                     "Шлепок сильнее."
                     "Я раскрываю глаза."
-                    scene road_forest_night with fade
+                    scene road_forest_night2 with fade
                     show loran_11 at size, left with dissolve1
                     l "Грейв?.."
                     hide loran_11 with dissolve1
@@ -31389,14 +31389,14 @@ label start:
                     hide k_1 with dissolve1
                     "На мгновение мне становится не по себе. Кажется, он все еще не до конца мне доверяет."
                     show loran_4 at size, left with dissolve1
-                    l "Я ничего не приукрашивала, мистер Рид."
+                    l "Разумеется. Мне нечего скрывать."
                     hide loran_4 with dissolve1
                     show k_1 at size, right with dissolve1
                     k "Посмотрим."
-                    k "Я обещаю проверить все, о чем вы сегодня рассказали. Не более того."
+                    k "Благодарю за службу на благо Америки."
                     hide k_1 with dissolve1
                     show loran_5 at size, left with dissolve1
-                    l "На данный момент этого достаточно."
+                    l "На Бога уповаем."
                     hide loran_5 with dissolve1
 
                     stop music fadeout 1.5
@@ -31469,14 +31469,15 @@ label start:
                     play ambience "cameron_rain_ambience.mp3" volume 0.28 fadein 1.0 loop
                     "Он выходит под дождь и захлопывает дверь."
                     show gr_w3 at size, right with dissolve1
-                    gr "Ты что вообще хочешь от меня?"
+                    gr "Что ты вообще хочешь от меня?"
                     hide gr_w3 with dissolve1
                     show loran_w3 at size, left with dissolve1
                     l "Почему? Почему ты меня не любишь?"
                     l "Что мне надо сделать, чтобы ты хоть раз сказал мне правду?!"
                     hide loran_w3 with dissolve1
                     show gr_w3 at size, right with dissolve1
-                    gr "Да ты заебала, Лора."
+                    gr "Как же ты мне надоела, Лора."
+                    gr "С чего ты вообще взяла, что я тебе что-либо должен?!"
                     gr "Я тебя никогда не любил."
                     hide gr_w3 with dissolve1
                     "Он произносит это без паузы, без попытки смягчить слова."
@@ -31487,20 +31488,16 @@ label start:
                     "Я достаю его и направляю лезвие на Грейва."
                     gr "Ну давай. Убей меня."
                     "Он даже не отступает."
+                    l "Ха, так и думала."
                     l "Ты не боишься ножа."
                     l "Но боишься моей любви."
-                    "Грейв смотрит на меня так, словно я сказала нечто настолько нелепое, что у него закончились силы злиться."
-                    "Он делает шаг вперед и перехватывает мою руку."
+                    "Грейв делает шаг вперед и перехватывает мою руку."
                     "Я пытаюсь удержать нож, но его пальцы сжимают мое запястье. Одним резким движением он забирает оружие."
                     scene harley_joker_fon with fade
                     show gr_wr3 at size, right with dissolve1
-                    gr "Да как ты не поймешь?"
-                    gr "Ты и твои родители всегда были занозой в заднице."
-                    gr "Я обещал твоему отцу, что с тобой все будет хорошо. Это был долг перед ним. Не любовь."
+                    gr "Убирайся."
+                    gr "Я исполнил свой долг перед твоим отцом."
                     hide gr_wr3 with dissolve1
-                    "Долг."
-                    "Перед ним."
-                    "Отцом."
                     "Слово ударяет в голову и продолжает звучать, даже когда Грейв замолкает."
                     "Отцом. Отцом. Отцом."
                     "Дождь исчезает. Шум дороги проваливается куда-то далеко."
@@ -31540,10 +31537,9 @@ label start:
                     "Дождь снова обрушивается на меня. Я стою перед Грейвом, промокшая до нитки."
                     "Он держит меня за плечи. Я не сразу понимаю, когда он успел подойти так близко."
                     show gr_wr1 at size, right with dissolve1
-                    gr "Лора? Очнись."
+                    gr "Лора?"
                     hide gr_wr1 with dissolve1
                     "Я моргаю. Его лицо постепенно становится четким."
-                    "Теперь я понимаю, что он держит меня не потому, что хочет утешить. Он удерживает меня на месте."
                     show loran_wr2 at size, left with dissolve1
                     l "Я отдам тебе деньги."
                     hide loran_wr2 with dissolve1
@@ -31555,11 +31551,11 @@ label start:
                     l "Твои. Я знаю, где они."
                     l "Поехали."
                     hide loran_wr1 with dissolve1
-                    "Он не спрашивает, откуда я вспомнила. Только смотрит на меня так, будто пытается решить, можно ли мне верить."
+                    "Его нос слегка дергается, и взгляд на секунду обращается куда-то позади меня."
                     show gr_wr1 at size, right with dissolve1
                     gr "Ладно. Показывай."
                     hide gr_wr1 with dissolve1
-                    "Он убирает нож подальше от меня и возвращается к машине."
+                    "Грейв убирает нож и возвращается к машине."
                     scene road_forest_night with fade
                     "У старой дороги он останавливается, достает из багажника спортивную сумку и фонарь."
                     "Дальше мы идем пешком."
@@ -31610,22 +31606,20 @@ label start:
                     show gr_wr1 at size, right with dissolve1
                     gr "Отдай его."
                     hide gr_wr1 with dissolve1
-                    show loran_wr3 at size, left with dissolve1
-                    l "Ты знал?"
-                    l "Ты знал, что я сделала?"
-                    hide loran_wr3 with dissolve1
-                    "Грейв молчит. И этого молчания достаточно."
-                    show gr_wr3 at size, right with dissolve1
-                    gr "Я знаю, что ты сейчас не в себе. Отдай нож, и мы уедем."
-                    hide gr_wr3 with dissolve1
+                    show loran_wr1 at size, left with dissolve1
+                    l "Я... Я..."
+                    hide loran_wr1 with dissolve1
+                    show gr_wr1 at size, right with dissolve1
+                    gr "Отдай нож, и я расскажу тебе про отца, клянусь."
+                    hide gr_wr1 with dissolve1
                     "Он делает шаг ко мне."
                     "Я отступаю, но за спиной только ствол сосны."
                     show loran_wr3 at size, left with dissolve1
-                    l "Ты ведь с самого начала послал этого ублюдка убить меня!"
+                    l "Не подходи!"
                     hide loran_wr3 with dissolve1
-                    show gr_wr3 at size, right with dissolve1
-                    gr "Я собирался вернуть тебя домой."
-                    hide gr_wr3 with dissolve1
+                    show gr_wr1 at size, right with dissolve1
+                    gr "Тише-тише. Я собираюсь вернуть тебя домой."
+                    hide gr_wr1 with dissolve1
                     show loran_wr13 at size, left with dissolve1
                     l "НЕ-Е-ЕТ!"
                     hide loran_wr13 with dissolve1
@@ -31648,9 +31642,9 @@ label start:
                     l "Правда?"
                     hide loran_wr11 with dissolve1
                     "Еще шаг ко мне."
-                    show loran_wr5 at size, left with dissolve1
-                    l "Мы же поедем домой?"
-                    hide loran_wr5 with dissolve1
+                    show loran_wr2 at size, left with dissolve1
+                    l "Ты расскажешь все об отце?"
+                    hide loran_wr2 with dissolve1
                     show gr_wr5 at size, right with dissolve1
                     gr "Конечно."
                     hide gr_wr5 with dissolve1
@@ -31662,7 +31656,7 @@ label start:
                     gr "Обещаю."
                     hide gr_wr1 with dissolve1
                     show loran_wr5 at size, left with dissolve1
-                    l "И мы поженимся? В этот раз по-настоящему. Без истерик..."
+                    l "И ты сделаешь мне предложение еще раз, да?"
                     hide loran_wr5 with dissolve1
                     scene gr_kill_lo with fade
                     "И в этот момент Грейв обнимает меня."
