@@ -31224,7 +31224,7 @@ label start:
                     "Под ними обнаруживается нож."
                     "Я узнаю маленькую неровную засечку у основания клинка. Грейв сам оставил ее когда-то, пытаясь открыть им консервную банку."
                     "На секунду мне становится трудно дышать."
-                        "   Тихий" "НОООООООООООООООООООООООЖ3893892JJJ3JKIH3IH8291"
+                    "   Тихий" "НОООООООООООООООООООООООЖ3893892JJJ3JKIH3IH8291"
                     scene memory36 with flashbulb
 
                     "Толчок. Глухой звук, как удар по мокрому мясу. Широко раскрытые глаза Микки."
@@ -31825,463 +31825,1303 @@ label start:
                 hide gr_d1 with dissolve1
 
                 scene grave_detroit_living with fade
-                "Дверь закрывается за нами, и я не сразу понимаю, почему в доме так тихо."
-                "Стол в гостиной накрыт и слегка украшен, но никто не говорит ни слова."
-                "Грейв не торопится снимать куртку."
-                "Прежде, обходя комнату по периметру, заглядывает в каждую из комнат на этаже и кидает быстрый взгляд."
-                "Держа его руку, я делаю обход вместе с ним."
-                "На кухне лежат раскрытые конверты, толстая записная книжка, несколько пачек денег и ключи от машин."
-                "Рядом стоит пепельница, в которой тлеют сразу три сигареты."
-                "На подоконнике кто-то оставил маленький пакет, завернутый в коричневую бумагу."
-                "В моей жизни много что произошло за последнее время, но все осталось таким же."
-                "Только теперь на моей руке кольцо."
-                show gr_d1 at size, right with dissolve1
-                gr "Сидите."
-                hide gr_d1 with dissolve1
-                "Стулья начинают двигаться практически одновременно."
-                "Никто не садится раньше Грейва."
-                "Я занимаю место рядом с ним, привычно отодвигая стул ногой."
-                "Мара замечает это и едва заметно улыбается."
-                "Грейв снимает часы, кладет их возле тарелки и оглядывает присутствующих."
-                show gr_d1 at size, right with dissolve1
-                gr "Ну?"
-                gr "Кто-нибудь собирается поздравить нас или мне придется самому произнести тост?"
-                hide gr_d1 with dissolve1
 
-                show fm_mara1 at size, right with dissolve1
-                fm_mara "Поздравляю, Лора."
-                hide fm_mara1 with dissolve1
-                "Мара поднимает бокал."
-                show fm_mara1 at size, right with dissolve1
-                fm_mara "Это огромная честь, и я надеюсь, что ты будешь достойной женой Грейву."
-                hide fm_mara1 with dissolve1
-
-                show gr_d5 at size, right with dissolve1
-                gr "Вы слишком много внимания уделяете мне."
-                gr "Лучше скажите что-то невесту."
-                hide gr_d5 with dissolve1
-
-                "Томми громко усмехается."
-                show fm_tommy1 at size, right with dissolve1
-                fm_tommy "Ну, вообще-то, босс, сегодня {i}твой{/i} день."
-                fm_tommy "Мы даже приготовили кое-что."
-                hide fm_tommy1 with dissolve1
-
-                show gr_d5 at size, right with dissolve1
-                gr "Уже боюсь."
-                hide gr_d5 with dissolve1
-
-                "Томми наклоняется под стол и достает бутылку шампанского."
-                "На горлышке болтается красная лента, завязанная настолько криво, что я начинаю смеяться."
-
-                show loran__d5 at size, left with dissolve1
-                l "Томми, ты сам это делал?"
-                hide loran__d5 with dissolve1
-
-                show fm_tommy2 at size, right with dissolve1
-                fm_tommy "А что? Красиво."
-                hide fm_tommy2 with dissolve1
-
-                show fm_june1 at size, right with dissolve1
-                fm_june "Он три раза пытался ее завязать."
-                hide fm_june1 with dissolve1
-
-                show fm_tommy1 at size, right with dissolve1
-                fm_tommy "Д-Джун..."
-                hide fm_tommy1 with dissolve1
-
-                show gr_d1 at size, right with dissolve1
-                gr "Открывай."
-                hide gr_d1 with dissolve1
-
-                "Томми тут же принимается за пробку."
-                "Его руки слегка трясутся, а сам он нервно дергает головой пару раз."
-                "Наконец хлопок разносится по комнате, заставляя Эли вздрогнуть."
-
-                show fm_eli1 at size, right with dissolve1
-                fm_eli "Черт!"
-                hide fm_eli1 with dissolve1
-
-                "Грейв берет бутылку и сам разливает шампанское."
-                "Сначала себе, затем мне."
-                "Остальные бокалы он оставляет стоять пустыми."
-                #до сюда
-                gr "Мара."
-
-                show fm_mara1 at size, right with dissolve1
-                fm_mara "Да?"
-                hide fm_mara1 with dissolve1
-
-                gr "Ты ведь помнишь, кто сегодня празднует?"
-
-                show fm_mara2 at size, right with dissolve1
-                fm_mara "Разумеется."
-                "Она берет бутылку из его рук и начинает наполнять бокалы."
-                fm_mara "Не каждый день наша Лора выходит замуж."
-                hide fm_mara2 with dissolve1
-
-                show gr_w5 at size, right with dissolve1
-                gr "Вот именно."
-                hide gr_w5 with dissolve1
-
-                "Я смотрю на кольцо."
-                "Оно выглядит непривычно на моей руке."
-                "Не то чтобы я не привыкла к мысли о свадьбе."
-                "Но видеть его здесь, за этим столом, среди этих людей — совсем другое дело."
-
-                show fm_june1 at size, right with dissolve1
-                fm_june "Я, кстати, сохранила твою старую фотографию."
-                hide fm_june1 with dissolve1
-
-                show loran_w1 at size, left with dissolve1
-                l "Какую еще фотографию?"
-                hide loran_w1 with dissolve1
-
-                show fm_june2 at size, right with dissolve1
-                fm_june "Ту, где ты обрезала себе челку."
-                hide fm_june2 with dissolve1
-
-                "Я медленно поворачиваюсь к ней."
-
-                show loran_w1 at size, left with dissolve1
-                l "Джун."
-                hide loran_w1 with dissolve1
-
-                show fm_june1 at size, right with dissolve1
-                fm_june "Что?"
-                hide fm_june1 with dissolve1
-
-                l "Скажи, что ты ее уничтожила."
-
-                show fm_june2 at size, right with dissolve1
-                fm_june "Зачем? Ты там прекрасна."
-                hide fm_june2 with dissolve1
-
-                show fm_tommy1 at size, right with dissolve1
-                fm_tommy "А что за фотография? Я тоже хочу."
-                hide fm_tommy1 with dissolve1
-
-                show fm_june1 at size, right with dissolve1
-                fm_june "Могу показать после ужина."
-                hide fm_june1 with dissolve1
-
-                show loran_w5 at size, left with dissolve1
-                l "Вы оба можете идти к черту."
-                hide loran_w5 with dissolve1
-
-                "Томми смеется, а Джун лишь невинно пожимает плечами."
-                "Я скучала по этому."
-
-                "Уолт, сидевший до этого практически безучастно, поднимает бокал."
-
-                show fm_walt1 at size, right with dissolve1
-                fm_walt "За молодоженов."
-                fm_walt "Пусть в этом доме станет на одну причину меньше для ссор."
-                hide fm_walt1 with dissolve1
-
-                show gr_w5 at size, right with dissolve1
-                gr "Ты слишком многого хочешь, Уолт."
-                hide gr_w5 with dissolve1
-
-                show fm_walt2 at size, right with dissolve1
-                fm_walt "Я старый человек. Мне положено."
-                hide fm_walt2 with dissolve1
-
-                "Грейв слегка улыбается и поднимает бокал."
-                "Остальные делают то же самое."
-
-                show gr_w1 at size, right with dissolve1
-                gr "За семью."
-                hide gr_w1 with dissolve1
-
-                "Я повторяю за ним."
-
-                show loran_w5 at size, left with dissolve1
-                l "За семью."
-                hide loran_w5 with dissolve1
-
-                "Бокалы соприкасаются."
-                "На несколько мгновений комната наполняется голосами."
-
-                "Рут сидит напротив меня, медленно перекатывая сигарету между пальцами."
-                "Она рассматривает мое лицо, будто пытается сопоставить нынешнюю меня с той пятнадцатилетней девчонкой, которую когда-то застала спящей на лестнице."
-
-                show fm_ruth1 at size, right with dissolve1
-                fm_ruth "А ты, Лора, совсем не изменилась."
-                hide fm_ruth1 with dissolve1
-
-                show loran_w5 at size, left with dissolve1
-                l "Это комплимент?"
-                hide loran_w5 with dissolve1
-
-                show fm_ruth2 at size, right with dissolve1
-                fm_ruth "Пока не решила."
-                fm_ruth "Все такая же тощая. И глаза все такие же беспокойные."
-                hide fm_ruth2 with dissolve1
-
-                show fm_ruth1 at size, right with dissolve1
-                fm_ruth "Сколько лет тебе было, когда ты впервые появилась здесь? Пятнадцать?"
-                hide fm_ruth1 with dissolve1
-
-                show loran_w1 at size, left with dissolve1
-                l "Почти."
-                hide loran_w1 with dissolve1
-
-                show fm_ruth2 at size, right with dissolve1
-                fm_ruth "Шестнадцать, кажется."
-                hide fm_ruth2 with dissolve1
-
-                show fm_mara1 at size, right with dissolve1
-                fm_mara "Пятнадцать. Она еще школьный рюкзак таскала."
-                hide fm_mara1 with dissolve1
-
-                show fm_ruth1 at size, right with dissolve1
-                fm_ruth "А теперь сиди тут. Жена самого Грейва."
-                hide fm_ruth1 with dissolve1
-
-                "Рут тихо хмыкает."
-
-                show fm_ruth2 at size, right with dissolve1
-                fm_ruth "Жизнь, конечно, любит пошутить."
-                hide fm_ruth2 with dissolve1
-
-                show gr_w1 at size, right with dissolve1
-                gr "Осторожнее, Рут."
-                hide gr_w1 with dissolve1
-
-                show fm_ruth1 at size, right with dissolve1
-                fm_ruth "Да я ничего, Клиффорд."
-                hide fm_ruth1 with dissolve1
-
-                "Она тушит сигарету и больше не продолжает."
-
-                "Дэррел сидит ближе всех к двери."
-                "За весь вечер он почти не произнес ни слова."
-                "Его взгляд несколько раз скользил по окнам, потом возвращался к Грейву."
+                "Дверь закрывается за нами."
+                "В гостиной накрыт стол. Не по-домашнему уютно, а старательно: чистая скатерть, приборы, бутылки, тяжелые блюда под крышками. Все приготовлено заранее."
+                "Но в самой комнате никого нет."
+                "Ни голосов, ни шагов. Только негромко работает холодильник где-то за стеной."
+                "Грейв отпускает мою руку не сразу. Он осматривает стол, затем проход в глубину дома."
+                "Из глубины гостиной доносится голос Дэррела."
+                "Он говорит негромко, но отчетливо. Следом отвечает Мара."
+                "Грейв чуть поворачивает голову в сторону звука."
+                "Мы идем дальше, не торопясь."
 
                 show fm_darnell1 at size, right with dissolve1
-                fm_darnell "Босс, две машины уже на месте."
+                fm_darnell "Я уже сказал: южная сторона не закрыла остаток за прошлую партию. На нескольких точках ждут следующую поставку, а посредники снова просят отсрочку по деньгам. Они обещали рассчитаться еще до выходных."
                 hide fm_darnell1 with dissolve1
 
+                show fm_mara1 at size, right with dissolve1
+                fm_mara "Не смешивай их обещания с тем, что действительно поступило. Я свела отдельно деньги с точек, выручку клубов и то, что нам должны за партию. В общей ведомости остатка нет, потому что подтверждения до сих пор не было."
+                hide fm_mara1 with dissolve1
+
+                show fm_hank1 at size, right with dissolve1
+                fm_hank "Им плевать на наши ведомости. Они уже дважды переносили встречу. В третий раз я туда поеду сам."
+                hide fm_hank1 with dissolve1
+
+                show fm_darnell2 at size, right with dissolve1
+                fm_darnell "Ты поедешь туда и начнешь разговор с угроз. Потом они позвонят мне, и мне придется объяснять, почему ты снова решил заменить переговоры своим характером."
+                hide fm_darnell2 with dissolve1
+
+                show fm_hank2 at size, right with dissolve1
+                fm_hank "А ты попробуй объяснить им что-нибудь сам. Посмотрим, насколько далеко заведут твои чистые ботинки."
+                hide fm_hank2 with dissolve1
+
+                "Уолт сидит чуть в стороне от остальных. Он не вмешивается в спор, только перекатывает между пальцами связку ключей."
+                show fm_walt1 at size, right with dissolve1
+                fm_walt "С южной стороны не одна проблема. Вчера у ворот крутилась чужая машина. Дважды проехала мимо, потом остановилась напротив."
+                hide fm_walt1 with dissolve1
+
+                show fm_mara2 at size, right with dissolve1
+                fm_mara "Ты сказал, что разобрался."
+                hide fm_mara2 with dissolve1
+
+                show fm_walt2 at size, right with dissolve1
+                fm_walt "Разобрался. Просто говорю, что это не совпадение."
+                hide fm_walt2 with dissolve1
+
+                show fm_june1 at size, right with dissolve1
+                fm_june "Номер я записала. Машина была зарегистрирована на человека, который уже звонил сюда в прошлом месяце."
+                hide fm_june1 with dissolve1
+
+                show fm_hank1 at size, right with dissolve1
+                fm_hank "И почему мы до сих пор обсуждаем это за столом?"
+                hide fm_hank1 with dissolve1
+
+                show fm_june2 at size, right with dissolve1
+                fm_june "Потому что ты спросил."
+                hide fm_june2 with dissolve1
+
+                "Томми коротко хмыкает. Мара бросает на него взгляд, и он тут же перестает улыбаться."
+                show fm_tommy1 at size, right with dissolve1
+                fm_tommy "Я ничего не сказал."
+                hide fm_tommy1 with dissolve1
+
+                show fm_darnell1 at size, right with dissolve1
+                fm_darnell "По стрип-клубам тоже есть вопросы. На одном месте сменился управляющий, на другом задержали выплату. Я не стал менять график и трогать людей без подтверждения."
+                hide fm_darnell1 with dissolve1
+
+                show fm_mara1 at size, right with dissolve1
+                fm_mara "Правильно сделал. Пока Клиффорд не вернулся, никто не меняет условия и не обещает того, чего мы не можем выполнить."
+                hide fm_mara1 with dissolve1
+
+                show fm_eli1 at size, right with dissolve1
+                fm_eli "Я отвез бумаги, которые просила Мара. И забрал конверт из офиса. Там все, что было в списке. Я ничего не перепутал."
+                hide fm_eli1 with dissolve1
+
+                show fm_hank2 at size, right with dissolve1
+                fm_hank "Тебя никто не спрашивал."
+                hide fm_hank2 with dissolve1
+
+                "Грейв проходит еще несколько шагов и повышает голос. Не кричит. Просто говорит так, чтобы его услышали в каждом углу комнаты."
+
+                show gr_d1 at size, right with dissolve1
+                gr "Эй!"
+                hide gr_d1 
+                show gr_d5 at size, right
+                gr "Принимаем поздравления. Или мне самому начать за себя тосты говорить?"
+                hide gr_d5 with dissolve1
+
+                "Голоса обрываются."
+                "На секунду все застывают, будто им понадобилось время, чтобы понять, что он уже здесь. Потом стулья отодвигаются, кто-то закрывает папку, кто-то вскакивает слишком резко."
+
+                show fm_mara1 at size, right with dissolve1
+                fm_mara "Грейв. Вы уже приехали."
+                hide fm_mara1 with dissolve1
+
+                show fm_walt1 at size, right with dissolve1
+                fm_walt "С возвращением."
+                hide fm_walt1 with dissolve1
+
+                show fm_darnell1 at size, right with dissolve1
+                fm_darnell "Мы не услышали, как вы вошли. Рад видеть вас дома."
+                hide fm_darnell1 with dissolve1
+
+                show fm_eli1 at size, right with dissolve1
+                fm_eli "Босс. Поздравляю. То есть... со свадьбой. Поздравляю вас."
+                hide fm_eli1 with dissolve1
+
+                show fm_tommy2 at size, right with dissolve1
+                fm_tommy "А мы уже думали, поздравлять вас по телефону."
+                hide fm_tommy2 with dissolve1
+
+                "Мара улыбается первой. Уолт кивает. Дэррел слегка склоняет голову, словно приветствует делового партнера. Эли пытается улыбнуться шире, чем у него получается."
+                "Никто не подходит ко мне."
+                "Некоторые смотрят на кольцо, но почти сразу переводят взгляд на Грейва. Другие даже не пытаются скрыть, что смотрят только на него."
+                "Грейв не замечает — или не считает нужным замечать — что меня словно нет рядом. Он принимает их внимание так, будто именно этого и ожидал."
+                show gr_d1 at size, right with dissolve1
+                gr "Вот. Уже лучше."
+                hide gr_d1 with dissolve1
+
+                "Уолт делает шаг ближе. Его взгляд задерживается на Грейве, потом на мне. Он коротко кивает, но ничего не говорит."
+                show fm_walt2 at size, right with dissolve1
+                fm_walt "Да, кстати, поздравляю, Грейв. Только тут такая херня с южной стороны..."
+                hide fm_walt2 with dissolve1
+
+                show gr_d1 at size, right with dissolve1
+                gr "Уолт."
+                hide gr_d1 with dissolve1
+
+                "Он замолкает."
+                show gr_d5 at size, right with dissolve1
+                gr "Работа потом. Сейчас праздник. Я две недели слушал про цифры, долги, встречи и чужие проблемы. Сегодня я хочу выпить, поесть и услышать, что вы умеете говорить не только о дерьме."
+                hide gr_d5 with dissolve1
+
+                show fm_walt1 at size, right with dissolve1
+                fm_walt "Понял."
+                hide fm_walt1 with dissolve1
+
+                show fm_mara1 at size, right with dissolve1
+                fm_mara "Конечно."
+                hide fm_mara1 with dissolve1
+
+                show fm_darnell2 at size, right with dissolve1
+                fm_darnell "Разумеется."
+                hide fm_darnell2 with dissolve1
+
+                "Мара закрывает папку. Дэррел убирает телефон. Хэнк отодвигает бумаги на край стола. Джун складывает листы в ровную стопку."
+                "Эли торопливо собирает несколько стаканов, будто ему нужно немедленно занять руки."
+                show fm_eli1 at size, right with dissolve1
+                fm_eli "Я могу... то есть, я сейчас уберу это."
+                hide fm_eli1 with dissolve1
+
+                show gr_d1 at size, right with dissolve1
+                gr "Оставь. Сядь, Эли."
+                hide gr_d1 with dissolve1
+
+                show fm_eli1 at size, right with dissolve1
+                fm_eli "Да. Конечно."
+                hide fm_eli1 with dissolve1
+
+                "Грейв смотрит на накрытый стол, затем на людей."
+                show gr_d5 at size, right with dissolve1
+                gr "Все сюда."
+                hide gr_d5 with dissolve1
+
+                "Никто не спорит."
+                "Грейв отодвигает для меня стул рядом со своим. Делает это спокойно, не глядя на остальных."
+                "Мара замечает движение. Ее пальцы на секунду замирают на спинке соседнего стула. Потом она отходит и садится с другой стороны от Грейва."
+                "Уолт занимает место ближе к двери. Хэнк садится напротив, тяжело опускаясь на стул. Дэррел выбирает место рядом с ним. Джун садится так, чтобы видеть всех. Эли устраивается на краю, оставляя между собой и Хэнком лишнее пространство."
+                "Томми садится рядом с Джун. Рут занимает место вбоку и пододвигает пепельницу к себе."
+                "Грейв садится последним."
+                "Только после этого остальные перестают двигаться."
+                "Перед каждым стоит тарелка, бокалы наполнены, еда еще горячая."
+                "Но никто не начинает есть."
+                "Тишина растягивается."
+                "Я смотрю на людей, с которыми когда-то делила этот дом."
+                "Все ждут, пока Грейв решит, что можно делать дальше."
+                "Он медленно оглядывает стол. Кажется, ему нравится, что даже пауза принадлежит ему."
+
+                show gr_w5 at size, right with dissolve1
+                gr "Ну и что?"
+                hide gr_w5 with dissolve1
+
+                "Никто не отвечает."
                 show gr_w1 at size, right with dissolve1
-                gr "Хорошо."
-                gr "Остальное завтра."
+                gr "Где тосты? Где поздравления? Я, между прочим, женился. Или это у нас теперь настолько будничное событие, что можно даже бокал не поднять?"
+                hide gr_w1 with dissolve1
+
+                "Мара первой берет бокал. Она поднимает его не слишком высоко."
+                show fm_mara1 at size, right with dissolve1
+                fm_mara "За тебя, Грейв. За то, что ты вернулся домой и все снова на своих местах."
+                hide fm_mara1 with dissolve1
+                "Она делает маленькую паузу."
+                show fm_mara2 at size, right with dissolve1
+                fm_mara "И за ваш брак. Пусть он будет таким, каким ты хочешь его видеть."
+                hide fm_mara2 with dissolve1
+                "Последнюю фразу Мара произносит, глядя на Грейва. На меня она смотрит лишь в конце, коротко и аккуратно."
+
+                show gr_w5 at size, right with dissolve1
+                gr "Продолжайте."
+                hide gr_w5 with dissolve1
+
+                show fm_walt1 at size, right with dissolve1
+                fm_walt "За то, чтобы дорога домой всегда оставалась короткой. И чтобы за воротами не появлялось лишних людей."
+                hide fm_walt1 with dissolve1
+                "Он поднимает бокал чуть выше, чем Мара."
+                show fm_walt2 at size, right with dissolve1
+                fm_walt "За вас двоих."
+                hide fm_walt2 with dissolve1
+
+                show fm_darnell1 at size, right with dissolve1
+                fm_darnell "За союз, который, без сомнения, укрепит положение Грейва и... ваше общее будущее. Пусть ни один из партнеров не усомнится в его прочности."
+                hide fm_darnell1 with dissolve1
+                "Дэррел произносит тост, будто представляет условия нового соглашения. Он чуть наклоняет бокал в мою сторону, но не задерживает на мне взгляд."
+
+                show gr_w1 at size, right with dissolve1
+                gr "Ты даже свадьбу умудрился превратить в деловую встречу."
                 hide gr_w1 with dissolve1
 
                 show fm_darnell2 at size, right with dissolve1
-                fm_darnell "Понял."
+                fm_darnell "Профессиональная привычка. Поздравляю, Грейв."
                 hide fm_darnell2 with dissolve1
 
-                "Дэррел снова замолкает."
-                "Он не поздравляет меня и не задает вопросов."
-                "Только слегка кивает, когда наши взгляды пересекаются."
+                show fm_june1 at size, right with dissolve1
+                fm_june "За то, чтобы каждый помнил, что обещал. И чтобы никто не делал вид, будто не слышал, когда ему напоминали."
+                hide fm_june1 with dissolve1
+                "Джун поднимает бокал почти незаметно. Ее голос ровный. Она не пытается сделать тост красивее, чем он есть."
 
-                show fm_darnell1 at size, right with dissolve1
-                fm_darnell "Поздравляю, миссис Пайнс."
-                hide fm_darnell1 with dissolve1
-
-                show loran_w5 at size, left with dissolve1
-                l "Спасибо, Дэррел."
-                hide loran_w5 with dissolve1
-
-                "Я замечаю, что он впервые за вечер слегка улыбается."
-
-                "Хэнк, до этого молча сидевший в кресле, наконец подается вперед."
-                "Он смотрит на мое кольцо, потом на Грейва."
+                show fm_eli1 at size, right with dissolve1
+                fm_eli "Я... за вас. За то, чтобы вы были счастливы. И чтобы все получилось. Ну, у вас. Я имею в виду, вместе."
+                hide fm_eli1 with dissolve1
+                "Эли торопливо пьет, будто ему стыдно за собственные слова."
 
                 show fm_hank1 at size, right with dissolve1
-                fm_hank "Ну что, выходит, теперь нам придется обращаться к ней на «вы»?"
+                fm_hank "За крепкий брак."
                 hide fm_hank1 with dissolve1
-
-                show fm_tommy2 at size, right with dissolve1
-                fm_tommy "Тебе и раньше стоило научиться манерам."
-                hide fm_tommy2 with dissolve1
-
-                "Хэнк медленно поворачивает голову к Томми."
-
+                "Хэнк делает паузу, смотрит на Грейва и добавляет:"
                 show fm_hank2 at size, right with dissolve1
-                fm_hank "Я с тобой разговаривал?"
+                fm_hank "И за то, чтобы никто не пытался его проверить."
                 hide fm_hank2 with dissolve1
+                "Это ближе к предупреждению, чем к пожеланию."
+
+                show fm_ruth1 at size, right with dissolve1
+                fm_ruth "За то, чтобы вы оба понимали, во что ввязались. А если не понимаете — чтобы хотя бы не жаловались потом на последствия."
+                hide fm_ruth1 with dissolve1
+                "Рут стряхивает пепел в пепельницу и выпивает небольшой глоток."
 
                 show fm_tommy1 at size, right with dissolve1
-                fm_tommy "Нет. Но ты так громко думаешь, что трудно не услышать."
+                fm_tommy "За молодоженов. И за то, чтобы Грейв не решил, что теперь ему положено выбирать за двоих вообще все."
                 hide fm_tommy1 with dissolve1
+                "Томми усмехается, но в ту же секунду переводит взгляд на Грейва, проверяя, не перегнул ли."
 
-                "Я опускаю глаза, скрывая улыбку."
-                "Хэнк переводит взгляд на меня."
+                show gr_w5 at size, right with dissolve1
+                gr "А ты боишься, что я начну выбирать тебе носки?"
+                hide gr_w5 with dissolve1
+
+                show fm_tommy2 at size, right with dissolve1
+                fm_tommy "Я боюсь, что вы выберете скучные."
+                hide fm_tommy2 with dissolve1
+
+                "Грейв коротко смеется. Несколько человек позволяют себе улыбнуться, но никто не подхватывает шутку."
+                show gr_w1 at size, right with dissolve1
+                gr "Вот теперь уже можно выпить."
+                hide gr_w1 with dissolve1
+
+                "Бокалы встречаются негромко. Я делаю глоток и чувствую, как терпкий вкус вина остается на языке."
+                "Ни один тост не был адресован мне по-настоящему. Даже там, где прозвучало мое имя, оно было частью фразы о Грейве."
+                "Впрочем, я не ожидала ничего другого."
+                "Когда-то они могли пройти мимо меня, не поздоровавшись. Могли оборвать на полуслове, если я задавала вопрос. Могли говорить обо мне так, будто меня нет рядом."
+                "Кому-то я мешала. Кому-то была удобна только тогда, когда нужно было передать что-нибудь, сходить за чем-нибудь или не задавать вопросов. Кому-то просто нравилось напоминать, что я здесь не хозяйка."
+                "Я слишком хорошо помню, как звучал этот дом, когда Грейва не было поблизости."
+                "Теперь они поднимают бокалы, потому что я сижу рядом с ним. Не потому, что вдруг передумали насчет меня."
+                "Я провожу большим пальцем по обручальному кольцу."
+
+                show gr_w1 at size, right with dissolve1
+                gr "Мара. Что у нас осталось незакрытым, кроме южной стороны?"
+                hide gr_w1 with dissolve1
+
+                show fm_mara1 at size, right with dissolve1
+                fm_mara "По внутренним расходам все сведено. Два перевода задерживаются, но я оставила их отдельно. С управляющими клубов договорились не менять график до твоего возвращения."
+                hide fm_mara1 with dissolve1
+
+                show gr_w5 at size, right with dissolve1
+                gr "Ты сама с ними говорила?"
+                hide gr_w5 with dissolve1
+
+                show fm_mara2 at size, right with dissolve1
+                fm_mara "С теми, с кем имело смысл говорить. Остальным передала, что ты вернешься и сам решишь."
+                hide fm_mara2 with dissolve1
+
+                show gr_w1 at size, right with dissolve1
+                gr "Хорошо. Не надо было обещать за меня больше."
+                hide gr_w1 with dissolve1
+
+                show fm_mara1 at size, right with dissolve1
+                fm_mara "Я и не обещала."
+                hide fm_mara1 with dissolve1
+
+                "Мара держит спину прямо. Она говорит спокойно, но я замечаю, как быстро она принимает каждое его слово и как тщательно выбирает ответ."
+                "Она привыкла управлять этим домом, пока Грейва нет. Но последнее слово все равно остается за ним."
+
+                show gr_w1 at size, right with dissolve1
+                gr "Уолт. С воротами разобрался?"
+                hide gr_w1 with dissolve1
+
+                show fm_walt1 at size, right with dissolve1
+                fm_walt "Да. Машину больше не видели. Парни знают, на что смотреть."
+                hide fm_walt1 with dissolve1
+
+                show gr_w5 at size, right with dissolve1
+                gr "Парни знают или ты им объяснил?"
+                hide gr_w5 with dissolve1
+
+                show fm_walt2 at size, right with dissolve1
+                fm_walt "Объяснил. Один раз."
+                hide fm_walt2 with dissolve1
+
+                show gr_w1 at size, right with dissolve1
+                gr "Тогда хватит. Не хочу, чтобы из-за одной машины весь дом ходил с пальцем на спуске."
+                hide gr_w1 with dissolve1
+
+                show fm_walt1 at size, right with dissolve1
+                fm_walt "Понял."
+                hide fm_walt1 with dissolve1
+
+                "Уолт отвечает без подобострастия. Он старше многих в этой комнате, видел Грейва в разные годы и не суетится, чтобы доказать свою полезность. Но он не спорит с ним без причины."
+
+                show gr_w1 at size, right with dissolve1
+                gr "Дэррел. Клубы."
+                hide gr_w1 with dissolve1
+
+                show fm_darnell1 at size, right with dissolve1
+                fm_darnell "В одном сменился управляющий. Новый человек пока не понимает, как устроена отчетность, но я уже объяснил. Второй задержал выплату. Я не стал давить до твоего возвращения."
+                hide fm_darnell1 with dissolve1
+
+                show gr_w5 at size, right with dissolve1
+                gr "Почему?"
+                hide gr_w5 with dissolve1
+
+                show fm_darnell2 at size, right with dissolve1
+                fm_darnell "Потому что там еще можно договориться без лишнего шума."
+                hide fm_darnell2 with dissolve1
+
+                show gr_w1 at size, right with dissolve1
+                gr "Завтра решишь. Если начнут юлить — не трать на них неделю."
+                hide gr_w1 with dissolve1
+
+                show fm_darnell1 at size, right with dissolve1
+                fm_darnell "Понял."
+                hide fm_darnell1 with dissolve1
+
+                "Дэррел не спорит. Его гладкая манера держаться и безупречный вид не делают его мягким. Он просто предпочитает решать вопросы так, чтобы потом никто не вспоминал его имя вслух."
+
+                show gr_w1 at size, right with dissolve1
+                gr "Хэнк. Южная сторона. Что там за люди решили, что у них вдруг появились свои правила?"
+                hide gr_w1 with dissolve1
 
                 show fm_hank1 at size, right with dissolve1
-                fm_hank "Ты довольна собой, принцесса?"
+                fm_hank "Двое. Один решил, что может задержать деньги. Второй начал разговаривать с теми, с кем ему не положено."
                 hide fm_hank1 with dissolve1
 
-                "Улыбка исчезает с моего лица."
-
-                show loran_w1 at size, left with dissolve1
-                l "А ты все еще не научился разговаривать с женщинами?"
-                hide loran_w1 with dissolve1
-
-                "Хэнк усмехается."
+                show gr_w5 at size, right with dissolve1
+                gr "И ты ждал меня, чтобы сказать?"
+                hide gr_w5 with dissolve1
 
                 show fm_hank2 at size, right with dissolve1
-                fm_hank "Я разговариваю вполне нормально."
+                fm_hank "Мара сказала не трогать, пока не вернешься."
                 hide fm_hank2 with dissolve1
+
+                show fm_mara1 at size, right with dissolve1
+                fm_mara "Я сказала не создавать еще одну проблему, пока не будет понятно, что именно произошло."
+                hide fm_mara1 with dissolve1
+
+                "Хэнк смотрит на Мару. Его тяжелая челюсть напрягается, но он не отвечает ей."
+                show gr_w1 at size, right with dissolve1
+                gr "Завтра разберемся. И постарайся хотя бы до завтра не решать все кулаками."
+                hide gr_w1 with dissolve1
+
+                show fm_hank1 at size, right with dissolve1
+                fm_hank "Постараюсь."
+                hide fm_hank1 with dissolve1
+
+                "По его лицу не понять, насколько искренне он это обещает."
+
+                show gr_w1 at size, right with dissolve1
+                gr "Джун. Что у нас по спискам?"
+                hide gr_w1 with dissolve1
+
+                show fm_june1 at size, right with dissolve1
+                fm_june "Все, что просила Мара, разложено отдельно. По двум людям нет подтверждения. По одному есть новая информация, но я не стала вносить ее в общий список, пока не проверила."
+                hide fm_june1 with dissolve1
+
+                show gr_w5 at size, right with dissolve1
+                gr "Ты уже проверила?"
+                hide gr_w5 with dissolve1
+
+                show fm_june2 at size, right with dissolve1
+                fm_june "Да."
+                hide fm_june2 with dissolve1
+
+                show gr_w1 at size, right with dissolve1
+                gr "И?"
+                hide gr_w1 with dissolve1
+
+                show fm_june1 at size, right with dissolve1
+                fm_june "Завтра покажу. Не хочу говорить об этом при всех."
+                hide fm_june1 with dissolve1
+
+                "Грейв несколько секунд смотрит на нее, затем кивает. Джун всегда знала, когда говорить, а когда лучше сохранить информацию до нужного момента."
+
+                show gr_w1 at size, right with dissolve1
+                gr "Эли. Ты что делал?"
+                hide gr_w1 with dissolve1
+
+                show fm_eli1 at size, right with dissolve1
+                fm_eli "Что просили. Бумаги отвез, конверт забрал, потом Уолту помог. Еще я... я проверил машины, которые Мара указала. Все на месте."
+                hide fm_eli1 with dissolve1
+
+                show gr_w5 at size, right with dissolve1
+                gr "Ты можешь отвечать без отчета на пять страниц. Я спросил, как ты."
+                hide gr_w5 with dissolve1
+
+                show fm_eli1 at size, right with dissolve1
+                fm_eli "Нормально. Все нормально."
+                hide fm_eli1 with dissolve1
+
+                show gr_w1 at size, right with dissolve1
+                gr "Хорошо. Ешь."
+                hide gr_w1 with dissolve1
+
+                "Эли кивает и опускает глаза. Ему двадцать, но рядом с Грейвом он выглядит еще младше. Он очень старается казаться опасным, взрослым и нужным. Стоит Грейву обратиться к нему напрямую — и от этой бравады почти ничего не остается."
+
+                show gr_w5 at size, right with dissolve1
+                gr "Томми. Ты ничего не взорвал, не потерял и не продал из того, что тебе не принадлежит?"
+                hide gr_w5 with dissolve1
+
+                show fm_tommy1 at size, right with dissolve1
+                fm_tommy "Смотря как ты определяешь слово «потерял»."
+                hide fm_tommy1 with dissolve1
+
+                show fm_mara1 at size, right with dissolve1
+                fm_mara "Томми."
+                hide fm_mara1 with dissolve1
+
+                show fm_tommy2 at size, right with dissolve1
+                fm_tommy "Ничего не взорвал. Ничего не продал. Потерял только один ключ, но потом нашел."
+                hide fm_tommy2 with dissolve1
+
+                show gr_w1 at size, right with dissolve1
+                gr "Где нашел?"
+                hide gr_w1 with dissolve1
+
+                show fm_tommy1 at size, right with dissolve1
+                fm_tommy "В кармане."
+                hide fm_tommy1 with dissolve1
+
+                "Рут тихо фыркает. Томми делает вид, что не слышит."
+                show gr_w5 at size, right with dissolve1
+                gr "Удивительно."
+                hide gr_w5 with dissolve1
+
+                show fm_tommy2 at size, right with dissolve1
+                fm_tommy "Я тоже впечатлен."
+                hide fm_tommy2 with dissolve1
+
+                "На столе наконец появляется какое-то движение. Кто-то берет вилку, кто-то наливает себе еще вина. Но никто не начинает разговор сам."
+                "Грейв берет нож и отрезает кусок мяса. Только после этого к еде тянутся остальные."
+                "Он накладывает мне немного на тарелку, будто это совершенно естественно. Я не благодарю вслух, только слегка поворачиваю к нему голову."
+                "Мара замечает это. Ее взгляд задерживается на моей тарелке, затем на руке Грейва."
+
+                show gr_w1 at size, right with dissolve1
+                gr "Лора, ешь. Ты почти ничего не ела в дороге."
+                hide gr_w1 with dissolve1
+
+                show loran_d1 at size, left with dissolve1
+                l "Я не голодная."
+                hide loran_d1 with dissolve1
+
+                show gr_w5 at size, right with dissolve1
+                gr "Это не вопрос."
+                hide gr_w5 with dissolve1
+
+                "Я закатываю глаза, но все-таки беру вилку."
+                "Мара тут же придвигает к Грейву блюдо с гарниром."
+                show fm_mara1 at size, right with dissolve1
+                fm_mara "Тебе еще положить?"
+                hide fm_mara1 with dissolve1
+
+                show gr_w1 at size, right with dissolve1
+                gr "Пока нет."
+                hide gr_w1 with dissolve1
+
+                "Она кивает. Вопрос был адресован ему, хотя блюдо стояло ближе ко мне."
+                "Я смотрю на нее поверх бокала. Мара не замечает моего взгляда или делает вид, что не замечает."
+
+                show gr_w5 at size, right with dissolve1
+                gr "Рут. Ты опять куришь за столом?"
+                hide gr_w5 with dissolve1
+
+                show fm_ruth2 at size, right with dissolve1
+                fm_ruth "А ты опять женился и решил, что можешь переписывать правила?"
+                hide fm_ruth2 with dissolve1
+
+                show gr_w1 at size, right with dissolve1
+                gr "Я могу переписывать любые правила в этом доме."
+                hide gr_w1 with dissolve1
+
+                show fm_ruth1 at size, right with dissolve1
+                fm_ruth "Тогда начни с правила, по которому мне нельзя курить. Не выйдет."
+                hide fm_ruth1 with dissolve1
+
+                "Рут держит его взгляд без суеты. Она не боится его так, как Эли или Хэнк, и давно привыкла огрызаться. Но даже она не продолжает спор, когда Грейв просто перестает отвечать."
+
+                show gr_w5 at size, right with dissolve1
+                gr "Старуха как была вредной, так и осталась."
+                hide gr_w5 with dissolve1
+
+                show fm_ruth2 at size, right with dissolve1
+                fm_ruth "А ты как был самодовольным, так и остался. Пей уже."
+                hide fm_ruth2 with dissolve1
+
+                "Томми опускает голову, пряча улыбку. На этот раз Грейв позволяет ей остаться."
+
+                show loran_w1 at size, left with dissolve1
+                l "Уолт, ты все еще занимаешься двором и машинами?"
+                hide loran_w1 with dissolve1
+
+                show fm_walt1 at size, right with dissolve1
+                fm_walt "Да."
+                hide fm_walt1 with dissolve1
+
+                show loran_w5 at size, left with dissolve1
+                l "И все еще ругаешься, если кто-то оставляет машину у ворот?"
+                hide loran_w5 with dissolve1
+
+                show fm_walt2 at size, right with dissolve1
+                fm_walt "Особенно если кто-то оставляет машину у ворот."
+                hide fm_walt2 with dissolve1
+
+                "Он произносит это без улыбки, но я вижу, как на секунду дергается уголок его рта."
+                "Уолт никогда не был самым неприятным человеком в доме. Но и другом мне не был. Иногда он просто не участвовал в том, как остальные делали мое пребывание здесь невыносимым."
+
+                show loran_w1 at size, left with dissolve1
+                l "А гитара? Ты еще играешь?"
+                hide loran_w1 with dissolve1
+
+                show fm_walt1 at size, right with dissolve1
+                fm_walt "Когда получается."
+                hide fm_walt1 with dissolve1
+
+                show fm_tommy1 at size, right with dissolve1
+                fm_tommy "Вчера вечером играл. До двух."
+                hide fm_tommy1 with dissolve1
+
+                show fm_walt2 at size, right with dissolve1
+                fm_walt "Тебя никто не спрашивал."
+                hide fm_walt2 with dissolve1
+
+                show fm_tommy2 at size, right with dissolve1
+                fm_tommy "Я просто подтверждаю факт."
+                hide fm_tommy2 with dissolve1
+
+                "Разговор получается почти обычным. Почти. Но стоит Грейву поставить бокал на стол, как Томми перестает улыбаться и остальные тоже возвращаются к еде."
+
+                show loran_w1 at size, left with dissolve1
+                l "Джун, ты все еще ведешь записи за всех?"
+                hide loran_w1 with dissolve1
+
+                show fm_june1 at size, right with dissolve1
+                fm_june "Кто-то должен помнить, что остальные обещали."
+                hide fm_june1 with dissolve1
+
+                show loran_w5 at size, left with dissolve1
+                l "Ничего не поменялось."
+                hide loran_w5 with dissolve1
+
+                show fm_june2 at size, right with dissolve1
+                fm_june "Поменялось. Бумаг стало больше."
+                hide fm_june2 with dissolve1
+
+                "Джун не улыбается и не пытается поддержать разговор. Она просто отвечает на вопрос."
+                "Я помню ее такой: тихой, почти незаметной, но способной вспомнить каждое сказанное слово. Раньше я иногда думала, что она не обращает на меня внимания. Теперь понимаю, что она замечала гораздо больше, чем показывала."
+
+                show loran_w1 at size, left with dissolve1
+                l "Ты помнишь, кто в какой комнате жил?"
+                hide loran_w1 with dissolve1
+
+                show fm_june1 at size, right with dissolve1
+                fm_june "Да."
+                hide fm_june1 with dissolve1
+
+                show loran_w5 at size, left with dissolve1
+                l "Конечно, помнишь."
+                hide loran_w5 with dissolve1
+
+                show fm_june2 at size, right with dissolve1
+                fm_june "Твоя комната тоже осталась на месте."
+                hide fm_june2 with dissolve1
+
+                "Мара слегка поворачивает голову."
+                show fm_mara2 at size, right with dissolve1
+                fm_mara "Я проследила, чтобы ее не занимали."
+                hide fm_mara2 with dissolve1
+
+                "Она говорит это так, словно сообщает о сохранности шкафа или запасного комплекта белья. Никакой особой теплоты в ее голосе нет."
+                show loran_w1 at size, left with dissolve1
+                l "Зачем?"
+                hide loran_w1 with dissolve1
+
+                show fm_mara1 at size, right with dissolve1
+                fm_mara "Так распорядился Грейв."
+                hide fm_mara1 with dissolve1
+
+                "И вот все становится на свои места. Не из-за меня. Не потому, что кто-то скучал. Потому что он сказал оставить комнату."
+                "Мара никогда не делала ничего просто так. Даже сейчас она умеет представить чужое распоряжение как собственную заботу."
+
+                show gr_w5 at size, right with dissolve1
+                gr "А что, ты хотела, чтобы я поселил кого-нибудь в твоей комнате?"
+                hide gr_w5 with dissolve1
+
+                show loran_w5 at size, left with dissolve1
+                l "Мне все равно."
+                hide loran_w5 with dissolve1
+
+                show gr_w1 at size, right with dissolve1
+                gr "Врешь."
+                hide gr_w1 with dissolve1
+
+                "Я поднимаю бокал, чтобы не отвечать. Он знает меня слишком хорошо, чтобы принять это за настоящий ответ."
+
+                show fm_hank1 at size, right with dissolve1
+                fm_hank "Если бы кто-то другой занял эту комнату, пришлось бы объяснять, почему ее надо освободить."
+                hide fm_hank1 with dissolve1
+
+                "Хэнк говорит это, не глядя на меня. В его голосе нет ни приветствия, ни извинения."
+                show loran_w1 at size, left with dissolve1
+                l "А ты бы объяснил?"
+                hide loran_w1 with dissolve1
+
+                show fm_hank2 at size, right with dissolve1
+                fm_hank "Мне бы не пришлось."
+                hide fm_hank2 with dissolve1
+
+                "Он наконец смотрит прямо на меня."
+                "Вот он. Старый Хэнк. Все тот же тяжелый взгляд, та же привычка говорить так, будто любая фраза — проверка на слабость."
+                "Только теперь он выбирает слова осторожнее."
 
                 show gr_w1 at size, right with dissolve1
                 gr "Хэнк."
                 hide gr_w1 with dissolve1
 
-                "Он произносит его имя негромко."
-                "Хэнк сразу откидывается на спинку кресла."
-
                 show fm_hank1 at size, right with dissolve1
-                fm_hank "Да, босс."
+                fm_hank "Что?"
                 hide fm_hank1 with dissolve1
 
                 show gr_w5 at size, right with dissolve1
-                gr "Сегодня мы празднуем."
+                gr "Не порти ужин."
                 hide gr_w5 with dissolve1
 
-                "Грейв берет мою руку и целует костяшки пальцев, на которых поблескивает кольцо."
+                show fm_hank2 at size, right with dissolve1
+                fm_hank "Я не порчу."
+                hide fm_hank2 with dissolve1
 
-                gr "И я не собираюсь портить вечер из-за того, что кто-то не умеет держать язык за зубами."
+                "Хэнк отводит глаза первым."
+                "Я едва заметно усмехаюсь. Не ему. Себе. Еще несколько недель назад он бы не подумал, что ему придется следить за тоном, когда я рядом."
 
-                "Хэнк опускает глаза."
+                show fm_ruth1 at size, right with dissolve1
+                fm_ruth "Ты слишком внимательно смотришь на всех, Лора. Еда остынет."
+                hide fm_ruth1 with dissolve1
 
-                "Я смотрю на Грейва."
-                "Он даже не пытался повысить голос."
-                "И все же разговор закончился."
+                show loran_w1 at size, left with dissolve1
+                l "Я просто пытаюсь понять, что здесь изменилось."
+                hide loran_w1 with dissolve1
 
-                "Валери до сих пор не притронулась к шампанскому."
-                "Она сидит напротив меня, вращая бокал между пальцами."
+                show fm_ruth2 at size, right with dissolve1
+                fm_ruth "Ничего такого, что тебе нужно было бы понимать за один вечер."
+                hide fm_ruth2 with dissolve1
 
-                show fm_val1 at size, right with dissolve1
-                fm_val "А Микки где?"
-                hide fm_val1 with dissolve1
+                "Рут затягивается сигаретой и смотрит на Грейва."
+                "Она не стала мягче. Не стала приветливее. И, кажется, не собирается делать вид, что свадьба изменила ее отношение ко мне."
+                "В этом есть почти освежающая честность."
 
-                "Вопрос повисает над столом."
+                show loran_w1 at size, left with dissolve1
+                l "Мара, а ты теперь решаешь вообще все?"
+                hide loran_w1 with dissolve1
 
-                "Я перевожу взгляд на Грейва."
-                "Он медленно откладывает вилку."
-
-                show gr_w1 at size, right with dissolve1
-                gr "Валери."
-                hide gr_w1 with dissolve1
-
-                show fm_val2 at size, right with dissolve1
-                fm_val "Что?"
-                fm_val "Я просто спрашиваю."
-                hide fm_val2 with dissolve1
-
-                show gr_w1 at size, right with dissolve1
-                gr "Ты прекрасно знаешь, что сейчас не время."
-                hide gr_w1 with dissolve1
-
-                show fm_val1 at size, right with dissolve1
-                fm_val "А когда будет?"
-                hide fm_val1 with dissolve1
-
-                "Мара перестает улыбаться."
-                "Томми смотрит в сторону."
-                "Джун опускает глаза на свою тарелку."
-
-                show fm_val2 at size, right with dissolve1
-                fm_val "Вы ведь вместе уезжали."
-                fm_val "Я ждала его."
-                hide fm_val2 with dissolve1
-
-                "Я чувствую неприятное напряжение в животе."
-                "Валери не просто интересуется."
-                "Она боится."
+                show fm_mara1 at size, right with dissolve1
+                fm_mara "Не все. Только то, что должно быть решено до того, как об этом узнает Клиффорд."
+                hide fm_mara1 with dissolve1
 
                 show gr_w5 at size, right with dissolve1
-                gr "Микки занимался своими делами."
+                gr "Она преувеличивает."
                 hide gr_w5 with dissolve1
 
-                show fm_val1 at size, right with dissolve1
-                fm_val "И почему тогда он не вернулся?"
-                hide fm_val1 with dissolve1
+                show fm_mara2 at size, right with dissolve1
+                fm_mara "Немного."
+                hide fm_mara2 with dissolve1
 
-                "Грейв поворачивает к ней голову."
-                "Его лицо остается совершенно спокойным."
+                "Мара улыбается ему. Улыбка появляется мгновенно и держится на лице чуть дольше, чем нужно."
+                "Она влюблена в него. Это заметно даже тогда, когда она старается не показывать."
+                "Я не знаю, сколько лет она надеялась получить от него хоть что-то, что можно было бы назвать взаимностью. Но теперь рядом с ним сижу я."
+                "Ей приходится смотреть на это и продолжать улыбаться."
 
                 show gr_w1 at size, right with dissolve1
-                gr "Потому что я еще не закончил разговор."
+                gr "Лора, тебе что-нибудь нужно?"
                 hide gr_w1 with dissolve1
 
-                "Валери замолкает."
-
-                "Рут достает новую сигарету."
-                "Дэррел смотрит на часы."
-                "Уолт делает вид, что занят бокалом."
-
-                "Я слишком хорошо знаю эту тишину."
-                "Она не означает, что все успокоились."
-                "Она означает, что каждый вспомнил свое место."
-
-                show fm_val2 at size, right with dissolve1
-                fm_val "Хорошо."
-                hide fm_val2 with dissolve1
-
-                "Она опускает взгляд."
-
-                "Грейв снова поворачивается ко мне и поправляет выбившуюся прядь волос."
+                show loran_w1 at size, left with dissolve1
+                l "Нет."
+                hide loran_w1 with dissolve1
 
                 show gr_w5 at size, right with dissolve1
-                gr "Ты почти ничего не ела."
+                gr "Не верю."
                 hide gr_w5 with dissolve1
 
                 show loran_w5 at size, left with dissolve1
-                l "Я слушала."
+                l "Тогда можешь сам угадать."
                 hide loran_w5 with dissolve1
 
+                "Он улыбается, а потом переводит взгляд на остальных."
+                "И снова все внимание возвращается к нему."
+
+                show gr_w1 at size, right with dissolve1
+                gr "Вы все так смотрите, будто я привел сюда незнакомого человека."
+                hide gr_w1 with dissolve1
+
+                "Мара первой опускает глаза."
+                show gr_w1 at size, right with dissolve1
+                gr "Я не спрашиваю, кто с кем дружит. Мне плевать. Но если я сажаю человека рядом с собой, значит, ему здесь есть место. Это понятно?"
+                hide gr_w1 with dissolve1
+
+                show fm_darnell1 at size, right with dissolve1
+                fm_darnell "Абсолютно."
+                hide fm_darnell1 with dissolve1
+
+                show fm_mara1 at size, right with dissolve1
+                fm_mara "Конечно, Грейв."
+                hide fm_mara1 with dissolve1
+
+                show fm_hank2 at size, right with dissolve1
+                fm_hank "Понятно."
+                hide fm_hank2 with dissolve1
+
+                "Грейв смотрит на них еще мгновение. Он не требует, чтобы они полюбили меня. Ему достаточно, чтобы никто не перепутал его решение с предложением для обсуждения."
+                "В этом весь он."
+                "Он может быть жестоким, беспощадным и абсолютно уверенным, что имеет право распоряжаться чужими жизнями. И при этом искренне считать, что создал для этих людей семью."
+                "Может быть, потому, что сам никогда не знал, что делать с пустотой, в которой вырос. Он собрал вокруг себя тех, кому тоже было некуда идти, дал им место, работу, защиту и правила."
+                "А потом потребовал, чтобы все это называли семьей."
+                "Они смотрят на него так, будто он действительно может дать им все, чего им не хватало. И будто без него у них ничего не останется."
+                "Грейв не просто хозяин этого дома. Для некоторых он человек, которому они обязаны жизнью. Для других — тот, кто держит их на поводке. Но в обоих случаях от него зависит слишком многое."
+                "И сейчас он хочет, чтобы я стала частью этой конструкции."
+
+                show gr_w1 at size, right with dissolve1
+                gr "Знаете, что я понял за эти недели?"
+                hide gr_w1 with dissolve1
+
+                "Он говорит уже не как человек, который проверяет отчеты. Его голос становится чуть тише."
                 show gr_w5 at size, right with dissolve1
-                gr "Это необязательно делать с таким серьезным лицом."
+                gr "Вы все умеете работать. Умеете зарабатывать. Умеете держать рот на замке, когда нужно. Но стоит мне уехать, и каждый начинает думать, что должен справиться в одиночку."
                 hide gr_w5 with dissolve1
 
-                "Я улыбаюсь."
-                "Он кладет ладонь мне на колено и возвращается к разговору с Уолтом."
+                show fm_walt1 at size, right with dissolve1
+                fm_walt "Мы справились."
+                hide fm_walt1 with dissolve1
 
-                "Я смотрю на людей вокруг стола."
-                "Мара, Джун, Томми, Уолт, Эли, Валери, Хэнк, Рут и Дэррел."
-                "Ни одного незнакомого лица."
-                "Все они были частью моей жизни задолго до сегодняшнего дня."
+                show gr_w1 at size, right with dissolve1
+                gr "Я знаю."
+                hide gr_w1 with dissolve1
 
-                "И теперь, когда я смотрю на кольцо, мне кажется почти странным, что для остальных оно что-то изменило."
-                "Я ведь и раньше была здесь."
-                "Просто теперь Грейв сделал это официальным."
+                show gr_w5 at size, right with dissolve1
+                gr "Но мне не нужна куча людей, которые просто выполняют мои поручения и исчезают, когда работа закончена. Я не собирал этот дом ради этого."
+                hide gr_w5 with dissolve1
 
-                scene loran_room2 with fade
-                "В тот вечер мы больше никуда не выходим."
-                show gr__d1 at size, right with dissolve1
-                gr "Ложись спать."
-                hide gr__d1 with dissolve1
-                show loran__d1 at size, left with dissolve1
-                l "Ты куда-то собираешься?"
-                hide loran__d1 with dissolve1
-                show gr__d5 at size, right with dissolve1
-                gr "Мне нужно отъехать по делам на пару часов."
-                hide gr__d5 with dissolve1
-                show loran__d1 at size, left with dissolve1
-                l "Я поеду с тобой."
-                hide loran__d1 with dissolve1
-                show gr__d1 at size, right with dissolve1
-                gr "Нет."
-                hide gr__d1 with dissolve1
-                show loran__d3 at size, left with dissolve1
-                l "Почему?"
-                hide loran__d3 with dissolve1
-                show gr__d1 at size, right with dissolve1
-                gr "Потому что я так сказал."
-                hide gr__d1 with dissolve1
-                "Он подходит ко мне, поправляет выбившуюся прядь и целует в губы."
-                show gr__d1 at size, right with dissolve1
-                gr "Будь хорошей женой, и заставь Хэнка прибраться на первом этаже."
-                gr "Когда я приеду, должен быть идеальный порядок."
-                hide gr__d1 with dissolve1
-                "Грейв выходит из моей спальни, оставив дверь приоткрытой."
+                "Мара внимательно слушает. Джун не отрывает глаз от бокала. Уолт смотрит на Грейва прямо."
+                show gr_w1 at size, right with dissolve1
+                gr "Я хотел, чтобы у каждого здесь было место. Чтобы было куда вернуться. Чтобы никто не просыпался в пустой комнате и не делал вид, что ему так удобнее."
+                hide gr_w1 with dissolve1
 
+                show fm_ruth2 at size, right with dissolve1
+                fm_ruth "И поэтому ты заставляешь нас сидеть за одним столом."
+                hide fm_ruth2 with dissolve1
 
+                show gr_w5 at size, right with dissolve1
+                gr "Да. Именно поэтому."
+                hide gr_w5 with dissolve1
 
+                "Он произносит это без улыбки. Для него это не шутка."
+                "Он действительно считает, что дал им семью. И, возможно, по-своему не лжет. Только семья у него устроена так, что выйти из нее гораздо труднее, чем войти."
+                "Я смотрю на его руку рядом со своей."
+                "В пятнадцать лет он вытащил меня из ситуации, в которой со мной могло случиться то, чего я не смогла бы забыть. Я помню, что он сделал. Помню, что тогда он оказался рядом, когда никто другой не успел."
+                "Но это не отменяет того, что было потом. Не отменяет людей в этом доме. Не отменяет того, почему в семнадцать я сбежала отсюда и почему не оглянулась."
+                "Он спас меня тогда. Он не сделал этот дом безопасным навсегда."
+                "Я не собираюсь делать вид, будто благодарность за один поступок обязывает меня забыть все остальное."
+
+                show loran_w1 at size, left with dissolve1
+                l "А если кто-то не хочет возвращаться?"
+                hide loran_w1 with dissolve1
+
+                "Вопрос получается тише, чем я ожидала."
+                show gr_w1 at size, right with dissolve1
+                gr "Тогда он хотя бы должен знать, что дверь открыта."
+                hide gr_w1 with dissolve1
+
+                show loran_w5 at size, left with dissolve1
+                l "А если он сам ее закрыл?"
+                hide loran_w5 with dissolve1
+
+                "Грейв поворачивается ко мне. На секунду в его взгляде появляется что-то тяжелое."
+                show gr_w5 at size, right with dissolve1
+                gr "Тогда это уже другой разговор."
+                hide gr_w5 with dissolve1
+
+                "Я опускаю глаза к тарелке."
+                "Никто за столом не спрашивает, о ком мы говорим. Все достаточно хорошо знают, что я имею в виду."
+
+                show fm_tommy1 at size, right with dissolve1
+                fm_tommy "Я, например, считаю, что дверь лучше не закрывать. Особенно если снаружи холодно."
+                hide fm_tommy1 with dissolve1
+
+                show fm_ruth2 at size, right with dissolve1
+                fm_ruth "Ты бы и в окно полез, лишь бы не идти через вход."
+                hide fm_ruth2 with dissolve1
+
+                show fm_tommy2 at size, right with dissolve1
+                fm_tommy "Зато я не теряю ключи. Почти."
+                hide fm_tommy2 with dissolve1
+
+                "Рут закатывает глаза. Уолт коротко фыркает. Даже Джун позволяет себе едва заметную улыбку."
+                "Выпитое постепенно делает их чуть менее скованными. Не расслабленными — до этого далеко. Просто теперь они иногда позволяют себе отвечать не одним словом."
+                "Я тоже делаю еще один глоток."
+
+                show gr_w1 at size, right with dissolve1
+                gr "Рут, ты еще помнишь, как Лора вечно таскала еду наверх?"
+                hide gr_w1 with dissolve1
+
+                show fm_ruth1 at size, right with dissolve1
+                fm_ruth "Помню. И как потом делала вид, что ничего не брала."
+                hide fm_ruth1 with dissolve1
+
+                show loran_w5 at size, left with dissolve1
+                l "Я не делала вид. Я не хотела, чтобы ты увидела."
+                hide loran_w5 with dissolve1
+
+                show fm_ruth2 at size, right with dissolve1
+                fm_ruth "Это одно и то же."
+                hide fm_ruth2 with dissolve1
+
+                show fm_tommy1 at size, right with dissolve1
+                fm_tommy "Она однажды спрятала коробку печенья за книгами."
+                hide fm_tommy1 with dissolve1
+
+                show loran_w1 at size, left with dissolve1
+                l "Ты откуда знаешь?"
+                hide loran_w1 with dissolve1
+
+                show fm_tommy2 at size, right with dissolve1
+                fm_tommy "Потому что нашел."
+                hide fm_tommy2 with dissolve1
+
+                show fm_ruth1 at size, right with dissolve1
+                fm_ruth "И съел половину."
+                hide fm_ruth1 with dissolve1
+
+                show fm_tommy1 at size, right with dissolve1
+                fm_tommy "Я проверил, не испортились ли."
+                hide fm_tommy1 with dissolve1
+
+                "Я невольно улыбаюсь. Не потому, что мне стало приятно вспоминать. Просто это одна из немногих историй, где никто не пытался сделать из меня виноватую."
+                "Томми всегда умел превратить чужую мелочь в повод для собственной выходки."
+
+                show fm_june2 at size, right with dissolve1
+                fm_june "Ты тогда оставила одну упаковку в верхнем ящике. Я ее не трогала."
+                hide fm_june2 with dissolve1
+
+                show loran_w1 at size, left with dissolve1
+                l "Ты знала?"
+                hide loran_w1 with dissolve1
+
+                show fm_june1 at size, right with dissolve1
+                fm_june "Да."
+                hide fm_june1 with dissolve1
+
+                show loran_w5 at size, left with dissolve1
+                l "И ничего не сказала?"
+                hide loran_w5 with dissolve1
+
+                show fm_june2 at size, right with dissolve1
+                fm_june "Ты не спрашивала."
+                hide fm_june2 with dissolve1
+
+                "Это очень похоже на Джун. Она замечала все, но не вмешивалась, если не считала это необходимым."
+                "Я не могу сказать, что она была ко мне жестока. Но и человеком, к которому можно было прийти за поддержкой, она тогда не была."
+
+                show gr_w5 at size, right with dissolve1
+                gr "Видишь? Даже Джун умела хранить твои тайны."
+                hide gr_w5 with dissolve1
+
+                show loran_w1 at size, left with dissolve1
+                l "Это была коробка печенья, Клиффорд. Не государственная тайна."
+                hide loran_w1 with dissolve1
+
+                show gr_w1 at size, right with dissolve1
+                gr "Все равно."
+                hide gr_w1 with dissolve1
+
+                "Он касается моих пальцев под столом. Я не убираю руку."
+                "Мара замечает и на этот раз не успевает спрятать выражение лица. Оно меняется всего на миг, но я вижу."
+
+                show fm_mara1 at size, right with dissolve1
+                fm_mara "Грейв, ты, наверное, устал с дороги. Я могу попросить приготовить кофе."
+                hide fm_mara1 with dissolve1
+
+                show gr_w5 at size, right with dissolve1
+                gr "Я не устал настолько, чтобы отказаться от ужина."
+                hide gr_w5 with dissolve1
+
+                show fm_mara2 at size, right with dissolve1
+                fm_mara "Я имела в виду позже."
+                hide fm_mara2 with dissolve1
+
+                show gr_w1 at size, right with dissolve1
+                gr "Потом посмотрим."
+                hide gr_w1 with dissolve1
+
+                "Мара кивает. Она не спорит."
+                "За столом снова становится тише. В бокалах остается меньше вина."
+
+                show fm_mara2 at size, right with dissolve1
+                fm_mara "Валери должна была приехать."
+                fm_mara "Она звонила днем. Спрашивала, когда ты вернешься."
+                hide fm_mara2 with dissolve1
+
+                show gr_w5 at size, right with dissolve1
+                gr "И что ты сказала?"
+                hide gr_w5 with dissolve1
+
+                show fm_june2 at size, right with dissolve1
+                fm_june "Что не знаю."
+                hide fm_june2 with dissolve1
+
+                show gr_w1 at size, right with dissolve1
+                gr "Правильно."
+                hide gr_w1 with dissolve1
+
+                "Джун снова опускает глаза к тарелке."
+
+                show gr_w5 at size, right with dissolve1
+                gr "Мара, ты что-нибудь еще приготовила или мы будем до ночи вспоминать, кто где сидел десять лет назад?"
+                hide gr_w5 with dissolve1
+
+                show fm_mara1 at size, right with dissolve1
+                fm_mara "Есть еще горячее. И десерт."
+                hide fm_mara1 with dissolve1
+
+                show gr_w1 at size, right with dissolve1
+                gr "Тогда подавай."
+                hide gr_w1 with dissolve1
+
+                "Мара встает. Эли поднимается следом, но она останавливает его одним взглядом."
+                show fm_mara2 at size, right with dissolve1
+                fm_mara "Я сама. Сиди."
+                hide fm_mara2 with dissolve1
+
+                "Эли послушно садится обратно. Уолт протягивает Маре блюдо, чтобы она не несла его через весь стол."
+                show fm_walt1 at size, right with dissolve1
+                fm_walt "Осторожно. Горячее."
+                hide fm_walt1 with dissolve1
+
+                show fm_mara1 at size, right with dissolve1
+                fm_mara "Я вижу."
+                hide fm_mara1 with dissolve1
+
+                "На несколько минут разговор затихает. Люди едят, пьют, обмениваются короткими фразами. Никто не смеется громко. Никто не забывает, кто сидит во главе стола."
+                "Грейв иногда касается моей руки или спрашивает, достаточно ли мне еды. Эти небольшие жесты замечают все."
+                "Я начинаю понимать, что для них это и есть главное поздравление: не слова, а новый порядок, который им придется принять."
+                "Я не стала им ближе. Я стала опаснее для их привычного равновесия."
+
+                show gr_w1 at size, right with dissolve1
+                gr "Уолт, ты помнишь, как в первый год Томми чуть не сжег кухню?"
+                hide gr_w1 with dissolve1
+
+                show fm_walt2 at size, right with dissolve1
+                fm_walt "Помню."
+                hide fm_walt2 with dissolve1
+
+                show fm_tommy1 at size, right with dissolve1
+                fm_tommy "Это была неисправная плита."
+                hide fm_tommy1 with dissolve1
+
+                show fm_walt1 at size, right with dissolve1
+                fm_walt "Плита была выключена."
+                hide fm_walt1 with dissolve1
+
+                show fm_tommy2 at size, right with dissolve1
+                fm_tommy "Тогда неисправной была моя память."
+                hide fm_tommy2 with dissolve1
+
+                show fm_ruth1 at size, right with dissolve1
+                fm_ruth "Не удивительно. Она у тебя с рождения неисправная."
+                hide fm_ruth1 with dissolve1
+
+                "На этот раз смеются чуть свободнее. Даже Хэнк выдыхает что-то похожее на смешок, хотя тут же делает вид, что просто кашлянул."
+                "Я невольно присоединяюсь."
+
+                show gr_w5 at size, right with dissolve1
+                gr "Вот. Можете же разговаривать как люди."
+                hide gr_w5 with dissolve1
+
+                "Он поднимает бокал. Остальные повторяют движение."
+                "И в этот момент входная дверь открывается так резко, что разговор обрывается сам собой."
+
+                "На пороге появляется женщина. Она не снимает куртку и не пытается улыбнуться."
+                "Я замечаю, что некоторые за столом сразу отводят взгляд. Другие, наоборот, замирают, ожидая, что произойдет."
+                "Женщина смотрит поверх всех, прямо на Грейва."
+                show fm_val1 at size, right with dissolve1
+                fm_val "Где Микки?"
+                hide fm_val1 with dissolve1
+
+                "Грейв даже не сразу поворачивает голову. Он спокойно ставит бокал на стол."
+                show gr_w1 at size, right with dissolve1
+                gr "Валери. Не сейчас. Я занят."
+                hide gr_w1 with dissolve1
+
+                show fm_val2 at size, right with dissolve1
+                fm_val "Я задала вопрос."
+                hide fm_val2 with dissolve1
+
+                "Грейв наконец смотрит на нее. На лице нет ни удивления, ни беспокойства."
+                show gr_w5 at size, right with dissolve1
+                gr "А я сказал — не сейчас."
+                hide gr_w5 with dissolve1
+
+                "Он берет со стола бокал и протягивает его в ее сторону."
+                show gr_w1 at size, right with dissolve1
+                gr "Сядь. Выпей с нами за мою свадебку."
+                hide gr_w1 with dissolve1
+
+                "Валери смотрит на протянутый бокал. Потом на Грейва."
+                show fm_val1 at size, right with dissolve1
+                fm_val "Нихуя."
+                hide fm_val1 with dissolve1
+
+                "Она резко забирает бокал и с силой швыряет его в стену."
+                "Стекло разлетается на мелкие осколки. Вино темным пятном растекается по стене и падает на пол."
+                "Все замолкают."
+                "Даже Рут перестает тянуться к сигарете. Томми замирает с вилкой в руке. Эли вжимает плечи в шею."
+                "Я сама непроизвольно втягиваю голову в плечи."
+                show fm_val1 at size, right with dissolve1
+                fm_val "Я спросила, почему Микки не с тобой? Где он?! Если с ним что-то случилось, я убью вас всех."
+                hide fm_val1 with dissolve1
+                "Грейв медленно встает."
+                "Он не торопится. Не кричит. Просто отодвигает стул и обходит стол."
+                show gr_w3 at size, right with dissolve1
+                gr "Повтори."
+                hide gr_w3 with dissolve1
+
+                "Валери не успевает ответить. Грейв с размаху бьет ее по лицу."
+                "Она теряет равновесие и падает на пол рядом с осколками."
+                "Кто-то едва слышно втягивает воздух. Никто не двигается."
+                "Грейв делает шаг и резко бьет ее ногой по лицу."
+            
+                "Валери отворачивает голову. Ее косы разлетаются по полу."
+                "Грейв опускается на корточки, хватает ее за волосы и тянет голову вверх, заставляя посмотреть на него."
+                show gr_w3 at size, right with dissolve1
+                gr "Ты что, вообще забылась, контрабандистская шлюха?"
+                hide gr_w3
+                show gr_w5 at size, right 
+                gr "Вы совсем забыли, что такое уважение? Решили, что если меня нет пару недель, то здесь можно делать все, что в голову взбредет?"
+                hide gr_w5 with dissolve1
+
+                "Он держит ее за волосы еще секунду, не сводя с нее глаз."
+                show gr_w3 at size, right with dissolve1
+                gr "Я захожу в собственный дом, а тут бардак. Люди спорят о том, что я уже должен был решить. Деньги висят. Сроки сорваны. Каждый второй решил, что у него теперь отдельное мнение и отдельные правила."
+                hide gr_w3 with dissolve1
+
+                "Он грубо отпускает Валери. Ее голова дергается в сторону, после чего она отползает, держась за кровоточащий нос."
+                "Грейв выпрямляется и медленно обводит взглядом всех за столом."
+                show gr_w3 at size, right with dissolve1
+                gr "Меня не было две недели. Две. И за это время вы умудрились забыть, кто здесь за все отвечает. Я должен вернуться и сам разбираться с каждым мелким дерьмом?"
+                hide gr_w3
+                show gr_w5 at size, right 
+                gr "Вы здесь не для того, чтобы ждать, пока я буду за вами подтирать. Я дал вам работу, место, деньги и крышу над головой. А вы даже элементарно удержать все в порядке не можете."
+                hide gr_w5 with dissolve1
+
+                "Мара поднимается первой, но не делает ни шага вперед."
+                show fm_mara1 at size, right with dissolve1
+                fm_mara "Грейв, мы держали все под контролем. По счетам я..."
+                hide fm_mara1 with dissolve1
+
+                show gr_w3 at size, right with dissolve1
+                gr "Заткнулись."
+                hide gr_w3 with dissolve1
+
+                "Рут поджимает губы. Даже она не находит, что добавить."
+                "Мара смотрит на Грейва, явно пытаясь поймать его взгляд. Дэррел выпрямляется, но молчит. Эли становится еще меньше на своем стуле."
+                show gr_w3 at size, right with dissolve1
+                gr "Разошлись работать. Прямо сейчас."
+                hide gr_w3 with dissolve1
+
+                "Никто не задает вопросов. Стулья отодвигаются почти одновременно."
+                "Мара опускает глаза и начинает собирать бумаги. Дэррел уже проверяет телефон. Хэнк встает так резко, что стул скребет по полу. Уолт задерживается на секунду, глядя на Валери, но не подходит к ней."
+                "Джун закрывает папку. Томми отводит взгляд. Эли почти роняет салфетку, когда поднимается."
+                "Грейв поворачивается к Валери."
+                show gr_w3 at size, right with dissolve1
+                gr "А ты. Пошла вон из моего дома."
+                hide gr_w3 with dissolve1
+
+                "Валери медленно поднимается. Одной рукой она держится за край стола, другой убирает волосы с лица. Она не смотрит ни на кого из остальных."
+                "Ее взгляд на секунду встречается с моим. В нем нет просьбы о помощи. Только злость."
+                "Я не двигаюсь."
+                "Валери отворачивается и идет к выходу. Дверь захлопывается за ней."
+
+                "Грейв провожает ее взглядом, потом поворачивается ко мне так, будто ничего особенного не произошло."
+                show gr_w1 at size, right with dissolve1
+                gr "Лоран, я пошел. Убери все со стола."
+                hide gr_w1 with dissolve1
+
+                "Я смотрю на него. На стену, по которой стекает вино. На осколки у ножки стола. На пустое место, где только что стояла Валери."
+                show loran_d1 at size, left with dissolve1
+                l "Хорошо."
+                hide loran_d1 with dissolve1
+
+                "Грейв коротко кивает и уходит, даже не проверяя, начну ли я сразу."
+                "Остальные тоже не задерживаются. Они расходятся по своим делам так быстро, что через несколько секунд в гостиной остаются только накрытый стол и я."
+                "Я смотрю на входную дверь. Валери уже ушла."
+                "Ее вопрос все еще звучит в голове."
+                "Кто такой Микки?"
+                "И почему Грейв не захотел отвечать?"
+
+                menu:
+                    "Пойти за Валери.":
+                        "Я не могу просто сделать вид, что ничего не произошло."
+                        "Валери явно знает что-то, чего не знают остальные. И, судя по ее лицу, это не та информация, которую она собиралась спокойно обсуждать за столом."
+                        "Грейв сказал убрать со стола. Не сказал, что мне запрещено выйти за дверь."
+                        "Я убеждаю себя, что успею вернуться до того, как он заметит."
+                        scene grave_detroit_hall with fade
+                        "Я быстро прохожу через коридор."
+                        "У входной двери на секунду останавливаюсь, прислушиваясь. Снаружи слышны шаги по крыльцу."
+                        "Я открываю дверь и выхожу следом."
+                        scene grave_detroit_exterior with fade
+                        "Валери уже спускается по дорожке. Я ускоряю шаг."
+                        show loran_d1 at size, left with dissolve1
+                        l "Эй! Валери! Подожди!"
+                        hide loran_d1 with dissolve1
+                        "Она не останавливается сразу. Только возле калитки резко оборачивается."
+                        show fm_val1 at size, right with dissolve1
+                        fm_val "Чего тебе?"
+                        hide fm_val1 with dissolve1
+                        show loran_d5 at size, left with dissolve1
+                        l "Я хочу понять, что сейчас произошло."
+                        hide loran_d5 with dissolve1
+                        show fm_val2 at size, right with dissolve1
+                        fm_val "А я хочу знать, где Микки. Но, как видишь, сегодня никто не отвечает на мои вопросы."
+                        hide fm_val2 with dissolve1
+                        show loran_d1 at size, left with dissolve1
+                        l "Кто он?"
+                        hide loran_d1 with dissolve1
+                        "Валери смотрит на меня так, будто не верит, что я действительно задаю этот вопрос."
+                        show fm_val1 at size, right with dissolve1
+                        fm_val "Ты серьезно?"
+                        hide fm_val1 with dissolve1
+                        show loran_d5 at size, left with dissolve1
+                        l "Я не знаю тебя. И не знаю, о ком ты говоришь."
+                        hide loran_d5 with dissolve1
+                        show fm_val2 at size, right with dissolve1
+                        fm_val "Зато знаешь своего мужа. Спроси у него."
+                        hide fm_val2 with dissolve1
+                        show loran_d1 at size, left with dissolve1
+                        l "Я спрашиваю тебя. Почему ты пришла и начала орать на него?"
+                        hide loran_d1 with dissolve1
+                        show fm_val1 at size, right with dissolve1
+                        fm_val "Потому что Микки уехал за тобой и не вернулся."
+                        hide fm_val1 with dissolve1
+                        "Я перестаю двигаться."
+                        show loran_d1 at size, left with dissolve1
+                        l "За мной?"
+                        hide loran_d1 with dissolve1
+                        show fm_val2 at size, right with dissolve1
+                        fm_val "Да. Грейв отправил его за тобой. Сказал, чтобы он нашел тебя и забрал деньги."
+                        hide fm_val2 with dissolve1
+                        "Я смотрю на нее, пытаясь понять, правильно ли услышала."
+                        show loran_d5 at size, left with dissolve1
+                        l "Какие еще деньги?"
+                        hide loran_d5 with dissolve1
+                        show fm_val1 at size, right with dissolve1
+                        fm_val "Те, которые, по мнению твоего мужа, ты должна была отдать. Не делай такое лицо. Он отправил Микки не цветы тебе вручать."
+                        hide fm_val1 with dissolve1
+                        show loran_d1 at size, left with dissolve1
+                        l "Грейв ничего мне об этом не говорил."
+                        hide loran_d1 with dissolve1
+                        show fm_val2 at size, right with dissolve1
+                        fm_val "Вот именно."
+                        hide fm_val2 with dissolve1
+                        "Валери делает шаг ближе. Ее голос становится ниже, но от этого не мягче."
+                        show fm_val1 at size, right with dissolve1
+                        fm_val "Ты думаешь, раз он надел тебе кольцо, то теперь все будет честно? Думаешь, он вдруг начал тебе доверять?"
+                        fm_val "Он послал человека за тобой, чтобы забрать деньги. А теперь этот человек пропал. И ты стоишь здесь и спрашиваешь меня, кто он такой."
+                        hide fm_val2 with dissolve1
+                        show loran_d5 at size, left with dissolve1
+                        l "Я не знала, что он приезжал."
+                        hide loran_d5 with dissolve1
+                        show fm_val1 at size, right with dissolve1
+                        fm_val "Может, потому что он не успел до тебя добраться. Может, потому что твой муж решил не рассказывать тебе, что именно ему поручил."
+                        hide fm_val1 with dissolve1
+                        "Я сглатываю. В голове вертится слишком много вопросов, но ни один не складывается в нормальную фразу."
+                        show loran_d1 at size, left with dissolve1
+                        l "Я все понимаю. Ты злишься. Но Грейв не такой плохой, как тебе кажется. Ты просто пришла сюда с негативом, бросила ему вызов при всех, и..."
+                        hide loran_d1 with dissolve1
+                        show fm_val2 at size, right with dissolve1
+                        fm_val "Ты че, ебанутая совсем?"
+                        hide fm_val2 with dissolve1
+                        show fm_val1 at size, right with dissolve1
+                        fm_val "Ты только что видела, как он меня избил за один разбитый бокал, и теперь объясняешь мне, какой он хороший?"
+                        hide fm_val1 with dissolve1
+                        show fm_val2 at size, right with dissolve1
+                        fm_val "Микки уехал за тобой по его приказу. Не вернулся. А ты стоишь тут и защищаешь его."
+                        hide fm_val2 with dissolve1
+                        "Я открываю рот, но слова застревают."
+                        if evil > 0:
+                            "Ее тон задевает меня сильнее, чем сами обвинения. Я не хочу слушать, как она говорит о Грейве. Не хочу, чтобы какая-то женщина, которую я впервые вижу, объясняла мне, что происходит в моем браке."
+                            "Я делаю шаг вперед и резко бью ее по щеке."
+                            with hpunch
+                            "Голова Валери поворачивается в сторону. Она медленно возвращает взгляд ко мне."
+                            show loran_d5 at size, left with dissolve1
+                            l "Пошла нахуй отсюда, пока я снова не позвала мужа."
+                            hide loran_d5 with dissolve1
+                            
+                        else:
+                            "Я не верю Валери. Вернее, не хочу верить. В ее словах слишком много злости, слишком много желания задеть меня."
+                            show loran_d5 at size, left with dissolve1
+                            l "Это неправда. Ты ничего не знаешь о нас с Грейвом. И ты просто дура, если решила, что можешь прийти сюда и рассказать мне, что мой муж думает обо мне."
+                            hide loran_d5 with dissolve1
+                            show fm_val1 at size, right with dissolve1
+                            fm_val "Пошла ты нахуй."
+                            hide fm_val1 with dissolve1
+                            "Она смотрит на меня еще секунду, затем отворачивается и уходит по улице."
+                        "Я разворачиваюсь и иду обратно к дому."
+                        "Но, сделав несколько шагов, замечаю движение за стеклом."
+                        "В окне гостиной стоит Мара. Она смотрит прямо на меня. Не прячется, не отворачивается, когда наши взгляды встречаются."
+                    
+                        "Ее лицо невозможно прочитать. Но я прекрасно понимаю, что она видела, как я вышла за Валери, хотя Грейв приказал мне остаться и убрать стол."
+               
+                        "Черт."
+                        "Мне пизда."
+                        "Я не должна была выходить. И теперь Мара знает, что я ослушалась Грейва."
+                      
+                        scene grave_detroit_hall with fade
+                        "В коридоре тихо. Из дальней комнаты доносится приглушенный разговор, но слов не разобрать."
+                        "Я закрываю за собой дверь и на мгновение прислоняюсь к ней спиной."
+                        "В гостиную сейчас лучше не возвращаться."
+                        scene loran_room2 with fade
+                        "Я поднимаюсь наверх и захожу в свою комнату. Прикрываю за собой дверь."
+
+                    "Остаться и убрать со стола.":
+                        "Я смотрю на дверь, за которой исчезла Валери."
+                        "Вопрос о Микки крутится в голове, но Грейв ясно сказал, что мне делать."
+                        "Я не собираюсь проверять, насколько далеко он готов зайти сегодня."
+                        "Лучше не буду действовать ему на нервы."
+                        "Я глубоко вдыхаю и принимаюсь за уборку."
+                        "Сначала собираю тарелки. Потом убираю приборы и бокалы, которые остались целыми."
+                        "Осколки стекла лежат возле стены. Я беру плотную салфетку и аккуратно собираю крупные куски, стараясь не порезать пальцы."
+                        "Темное пятно вина остается на стене. Его не стереть одной салфеткой."
+                        "Я приношу из кухни ведро и тряпку."
+                        "Работа занимает больше времени, чем я ожидала."
+                        "Дом постепенно пустеет. Где-то в глубине хлопает дверь. Потом слышны шаги Уолта, тяжелые и неспешные. Он проходит мимо гостиной, замечает меня, но не останавливается."
+                        "Джун забирает со стола папку, которую кто-то забыл. Ее взгляд на секунду скользит по осколкам."
+                        show fm_june1 at size, right with dissolve1
+                        fm_june "Осторожнее с мелкими. Они остаются в щелях."
+                        hide fm_june1 with dissolve1
+                        show loran_w1 at size, left with dissolve1
+                        l "Я вижу."
+                        hide loran_w1 with dissolve1
+                        "Джун кивает и уходит. Она не предлагает помочь. Я и не прошу."
+                        "Мара появляется в дверном проеме, когда я уже заканчиваю протирать пол."
+                        show fm_mara1 at size, right with dissolve1
+                        fm_mara "Грейв попросил убрать все?"
+                        hide fm_mara1 with dissolve1
+                        show loran_w5 at size, left with dissolve1
+                        l "Да."
+                        hide loran_w5 with dissolve1
+                        show fm_mara2 at size, right with dissolve1
+                        fm_mara "Ясно."
+                        hide fm_mara2 with dissolve1
+                        "Она смотрит на пятно на стене, затем на тряпку в моих руках."
+                        show fm_mara1 at size, right with dissolve1
+                        fm_mara "Для стены понадобится другое средство. Я оставлю его на кухне."
+                        hide fm_mara1 with dissolve1
+                        show loran_w1 at size, left with dissolve1
+                        l "Хорошо."
+                        hide loran_w1 with dissolve1
+                        "Мара не спрашивает, почему я не пошла за Валери. Не предлагает объяснений. Просто уходит, оставив после себя слабый запах духов."
+                        "Я заканчиваю уборку одна."
+                        "Когда стол наконец становится чистым, я поправляю стулья и убираю последнюю салфетку. Праздничный ужин будто и не происходил."
+                        "Только разбитого бокала больше нет, а на стене осталось небольшое темное пятно."
+                        "Я мою руки, выключаю свет в гостиной и поднимаюсь наверх."
+                        scene grave_detroit_hall with fade
+                        "Коридор встречает меня тишиной. Из кабинета Грейва доносится приглушенный голос."
+                        "Я не останавливаюсь."
+                        scene loran_room2 with fade
+                        "Я захожу в комнату и прикрываю за собой дверь."
 
                 "Но в дальнем конце, возле двери в спальню, стоит темная фигура."
                 play sound "screamer.mp3"
