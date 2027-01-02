@@ -32239,9 +32239,9 @@ label start:
                 gr "Лора, ешь. Ты почти ничего не ела в дороге."
                 hide gr_d1 with dissolve1
 
-                show loran_d1 at size, left with dissolve1
+                show loran__d1 at size, left with dissolve1
                 l "Я не голодная."
-                hide loran_d1 with dissolve1
+                hide loran__d1 with dissolve1
 
                 show gr_d1 at size, right with dissolve1
                 gr "Это не вопрос."
@@ -32296,13 +32296,13 @@ label start:
                 fm_walt "Лоран. Расскажи хоть, как тебе Сиэтл?"
                 hide fm_walt1 with dissolve1
 
-                show loran_d1 at size, left with dissolve1
+                show loran__d1 at size, left with dissolve1
                 l "”Откуда они...”"
                 l "”Ладно. Это было ожидаемо.”"
-                hide loran_d1 
-                show loran_d5 at size, left 
+                hide loran__d1 
+                show loran__d5 at size, left 
                 l "Не добралась."
-                hide loran_d5 with dissolve1
+                hide loran__d5 with dissolve1
 
                 show fm_walt5 at size, right with dissolve1
                 fm_walt "Как же так."
@@ -32310,22 +32310,22 @@ label start:
 
                 "Уолт никогда не был самым неприятным человеком в доме, но и другом мне не был."
 
-                show loran_d2 at size, left with dissolve1
+                show loran__d2 at size, left with dissolve1
                 l "Стечение обстоятельств."
-                hide loran_d2 with dissolve1
+                hide loran__d2 with dissolve1
 
                 show fm_tommy1 at size, right with dissolve1
                 fm_tommy "В любом случае, мы рады, что ты вернулась."
                 hide fm_tommy1 with dissolve1
                 "Наверное, Томми действительно мог говорить это искренне. В конце концов, среди бесчисленных ублюдков, он ненавидел меня меньше всех. "
 
-                show loran_d1 at size, left with dissolve1
+                show loran__d1 at size, left with dissolve1
                 l "”Эх, Томми-Томми...”"
                 l "”Уверена, остальные стервятники молились Богу, что слухи о свадьбе оказались лишь слухами.”"
-                hide loran_d1 
-                show loran_d5 at size, left 
+                hide loran__d1 
+                show loran__d5 at size, left 
                 l "А я то как рада."
-                hide loran_d5 with dissolve1
+                hide loran__d5 with dissolve1
                 
                 "Впрочем, перед Грейвом мы всегда старались не показывать своей ненависти друг к другу."
                 "Хоть и не всегда получалось хорошо."
@@ -32334,9 +32334,9 @@ label start:
                 fm_tommy "А этот городок... как его там. Как тебе?"
                 hide fm_tommy1 with dissolve1
 
-                show loran_d1 at size, left with dissolve1
+                show loran__d1 at size, left with dissolve1
                 l "Мемори Стоун. Не скажу, что хотела бы приезжать туда на Рождество."
-                hide loran_d1 with dissolve1
+                hide loran__d1 with dissolve1
 
                 show fm_june1 at size, right with dissolve1
                 fm_june "Кстати, о Рождестве."
@@ -32377,18 +32377,18 @@ label start:
                 "Джун заметно расслабилась, но выпитый залпом бокал алкоголя явно выдает в ней нервозность."
                 "На некоторое время все снова замолкают."
 
-                show loran_d5 at size, left with dissolve1
+                show loran__d5 at size, left with dissolve1
                 l "Итак... Признавайтесь, пока меня не было, кто забрал мою комнату?"
-                hide loran_d5 with dissolve1
+                hide loran__d5 with dissolve1
 
                 "Мара слегка поворачивает голову."
                 show fm_mara2 at size, right with dissolve1
                 fm_mara "Я проследила, чтобы ее не занимали."
                 hide fm_mara2 with dissolve1
 
-                show loran_d1 at size, left with dissolve1
+                show loran__d1 at size, left with dissolve1
                 l "Зачем?"
-                hide loran_d1 with dissolve1
+                hide loran__d1 with dissolve1
 
                 show fm_mara1 at size, right with dissolve1
                 fm_mara "Так распорядился Грейв."
@@ -32400,9 +32400,9 @@ label start:
                 gr "А что, ты хотела, чтобы я поселил кого-нибудь в твоей комнате?"
                 hide gr_d5 with dissolve1
 
-                show loran_d2 at size, left with dissolve1
+                show loran__d2 at size, left with dissolve1
                 l "Мне все равно."
-                hide loran_d2 with dissolve1
+                hide loran__d2 with dissolve1
 
                 show gr_d1 at size, right with dissolve1
                 gr "Врешь."
@@ -32412,9 +32412,9 @@ label start:
                 fm_hank "А я подумывал занять ту комнату. Она же больше наших раза в два."
                 hide fm_hank1 with dissolve1
 
-                show loran_d1 at size, left with dissolve1
+                show loran__d1 at size, left with dissolve1
                 l "И почему не занял?"
-                hide loran_d1 with dissolve1
+                hide loran__d1 with dissolve1
 
                 show fm_hank2 at size, right with dissolve1
                 fm_hank "Пришлось бы каждое утро твои волосы из жопы доставать."
@@ -32448,9 +32448,9 @@ label start:
                 fm_ruth "Ешь, Лора. Еда остынет."
                 hide fm_ruth1 with dissolve1
 
-                show loran_d1 at size, left with dissolve1
+                show loran__d1 at size, left with dissolve1
                 l "Я пытаюсь понять, что здесь изменилось."
-                hide loran_d1 with dissolve1
+                hide loran__d1 with dissolve1
 
                 show fm_ruth2 at size, right with dissolve1
                 fm_ruth "Для нас — ничего."
@@ -32460,9 +32460,9 @@ label start:
                 "Она слишком стара и упряма, чтобы свадьба изменила отношение ко мне."
                 "Я даже уважаю ее за эту честность."
 
-                show loran_d1 at size, left with dissolve1
+                show loran__d1 at size, left with dissolve1
                 l "Грейв, расскажи, пожалуйста, какие обязанности Мары теперь перейдут ко мне?"
-                hide loran_d1 with dissolve1
+                hide loran__d1 with dissolve1
 
                 "Старуха слегка бледнеет и откладывает нож в сторону."
 
@@ -32523,9 +32523,9 @@ label start:
                 gr "Сборище полхалимов и фанатиков."
                 hide gr_d1 with dissolve1
                 if grave_knows_father_mafia:
-                    show loran_d5 at size, left with dissolve1
+                    show loran__d5 at size, left with dissolve1
                     l "”Неужели слова Фрэнка подействовали?”"
-                    hide loran_d5 with dissolve1
+                    hide loran__d5 with dissolve1
                 "Все за столом опускают голову."
                 "Кроме Рут, чей смех резко нарушает тишину и привлекает всеобщее внимание."
                 show fm_ruth2 at size, right with dissolve1
@@ -32538,9 +32538,9 @@ label start:
                 
                 "Я смотрю на его руку рядом со своей."
 
-                show loran_d1 at size, left with dissolve1
+                show loran__d1 at size, left with dissolve1
                 l "И что теперь?"
-                hide loran_d1 with dissolve1
+                hide loran__d1 with dissolve1
 
                 "Вопрос получается тише, чем я ожидала."
                 show gr_d1 at size, right with dissolve1
@@ -32548,9 +32548,9 @@ label start:
                 gr "Чтобы когда я умру, вы продолжали дело, а не терлись яйцами друг о друга."
                 hide gr_d1 with dissolve1
 
-                show loran_d2 at size, left with dissolve1
+                show loran__d2 at size, left with dissolve1
                 l "”И какой же вклад должна приносить я?”"
-                hide loran_d2 with dissolve1
+                hide loran__d2 with dissolve1
 
                 "Грейв поворачивается ко мне. На секунду в его взгляде появляется что-то тяжелое, из-за чего становится не по себе."
                 "Но, впрочем, я усвоила урок. Все равно никуда не денусь."
@@ -32682,9 +32682,9 @@ label start:
                 hide gr_d1 with dissolve1
 
                 "Я смотрю на него."
-                show loran_d1 at size, left with dissolve1
+                show loran__d1 at size, left with dissolve1
                 l "Хорошо."
-                hide loran_d1 with dissolve1
+                hide loran__d1 with dissolve1
 
                 "Грейв коротко кивает и сразу уходит."
                 "Остальные тоже не задерживаются. Они расходятся по своим делам так быстро, что через несколько секунд в гостиной остаются только накрытый стол и я."
@@ -32701,55 +32701,55 @@ label start:
                         "Я убеждаю себя, что успею вернуться до того, как он заметит."
                         scene grave_house with fade
                         "Валери уже спускается по дорожке. Я ускоряю шаг."
-                        show loran_d1 at size, left with dissolve1
+                        show loran__d1 at size, left with dissolve1
                         l "Эй! Валери! Подожди!"
-                        hide loran_d1 with dissolve1
+                        hide loran__d1 with dissolve1
                         "Она не останавливается сразу."
                         show fm_val_1 at size, right with dissolve1
                         fm_val "Чего тебе?"
                         hide fm_val_1 with dissolve1
-                        show loran_d2 at size, left with dissolve1
+                        show loran__d2 at size, left with dissolve1
                         l "Я хочу понять, что сейчас произошло."
-                        hide loran_d2 with dissolve1
+                        hide loran__d2 with dissolve1
                         show fm_val_2 at size, right with dissolve1
                         fm_val "А я хочу знать, где Микки."
                         hide fm_val_2 with dissolve1
-                        show loran_d1 at size, left with dissolve1
+                        show loran__d1 at size, left with dissolve1
                         l "Кто такой Микки?"
-                        hide loran_d1 with dissolve1
+                        hide loran__d1 with dissolve1
                         "Валери смотрит на меня так, будто не верит, что я действительно задаю этот вопрос."
                         show fm_val_1 at size, right with dissolve1
                         fm_val "Ты серьезно?"
                         hide fm_val_1 with dissolve1
-                        show loran_d2 at size, left with dissolve1
+                        show loran__d2 at size, left with dissolve1
                         l "Я действительно понятия не имею, о ком ты."
-                        hide loran_d2 with dissolve1
+                        hide loran__d2 with dissolve1
                         show fm_val_2 at size, right with dissolve1
                         fm_val "Спроси у своего мужа."
                         hide fm_val_2 with dissolve1
-                        show loran_d1 at size, left with dissolve1
+                        show loran__d1 at size, left with dissolve1
                         l "Я спрашиваю тебя. Почему ты пришла и начала орать на него?"
-                        hide loran_d1 with dissolve1
+                        hide loran__d1 with dissolve1
                         show fm_val_1 at size, right with dissolve1
                         fm_val "Это ты мне скажи."
                         hide fm_val_1 with dissolve1
                         "Я перестаю двигаться."
-                        show loran_d1 at size, left with dissolve1
+                        show loran__d1 at size, left with dissolve1
                         l "А я тут при чем?"
-                        hide loran_d1 with dissolve1
+                        hide loran__d1 with dissolve1
                         show fm_val_1 at size, right with dissolve1
                         fm_val "При том, что он должен был привести тебя за шкирку вместе с деньгами."
                         hide fm_val_ with dissolve1
                         "Я смотрю на нее, пытаясь понять, правильно ли услышала."
-                        show loran_d7 at size, left with dissolve1
+                        show loran__d7 at size, left with dissolve1
                         pause
-                        hide loran_d7 with dissolve1
+                        hide loran__d7 with dissolve1
                         show fm_val_1 at size, right with dissolve1
                         fm_val "Не делай такое лицо."
                         hide fm_val_1 with dissolve1
-                        show loran_d1 at size, left with dissolve1
+                        show loran__d1 at size, left with dissolve1
                         l "Грейв ничего мне об этом не говорил."
-                        hide loran_d1 with dissolve1
+                        hide loran__d1 with dissolve1
                         show fm_val_1 at size, right with dissolve1
                         fm_val "Вот именно."
                         hide fm_val_1 with dissolve1
@@ -32758,16 +32758,16 @@ label start:
                         fm_val "Ты думаешь, раз он надел тебе кольцо, то теперь все будет честно? Думаешь, он вдруг начал тебе доверять?"
                         fm_val "Он послал человека за тобой, чтобы забрать деньги. А теперь этот человек пропал, и всем похуй. Подумай на досуге."
                         hide fm_val_1 with dissolve1
-                        show loran_d1 at size, left with dissolve1
+                        show loran__d1 at size, left with dissolve1
                         l "Я не видела за собой хвост."
-                        hide loran_d1 with dissolve1
+                        hide loran__d1 with dissolve1
                         show fm_val_1 at size, right with dissolve1
                         fm_val "Может, потому что он не успел до тебя добраться."
                         hide fm_val_1 with dissolve1
                         "Я сглатываю. В голове вертится слишком много вопросов, но ни один не складывается в нормальную фразу."
-                        show loran_d1 at size, left with dissolve1
+                        show loran__d1 at size, left with dissolve1
                         l "Я все понимаю. Ты злишься. Но Грейв не такой плохой, как тебе кажется. Ты просто пришла сюда с негативом, бросила ему вызов при всех, и..."
-                        hide loran_d1 with dissolve1
+                        hide loran__d1 with dissolve1
                         show fm_val_1 at size, right with dissolve1
                         fm_val "Ты что, ебанутая совсем?"
                         fm_val "Ты только что видела, как он меня избил за один разбитый бокал, и теперь объясняешь мне, какой он хороший?"
@@ -32780,15 +32780,15 @@ label start:
                             "Я не хочу слушать, как она говорит о Грейве. Не хочу, чтобы какая-то женщина, которую я впервые вижу, объясняла мне, что происходит в моем браке."
                             "Я делаю шаг вперед и резко бью ее по щеке."
                             "Голова Валери поворачивается в сторону. Она медленно возвращает взгляд ко мне."
-                            show loran_d1 at size, left with dissolve1
+                            show loran__d1 at size, left with dissolve1
                             l "Пошла нахуй отсюда, пока я снова не позвала мужа."
-                            hide loran_d1 with dissolve1
+                            hide loran__d1 with dissolve1
                             
                         else:
                             "Я не верю Валери. В ее словах слишком много злости, слишком много желания задеть меня."
-                            show loran_d1 at size, left with dissolve1
+                            show loran__d1 at size, left with dissolve1
                             l "Это неправда. Ты ничего не знаешь о нас с Грейвом. И ты просто дура, если решила, что можешь прийти сюда и рассказать мне, что мой муж думает обо мне."
-                            hide loran_d1 with dissolve1
+                            hide loran__d1 with dissolve1
                             show fm_val_1 at size, right with dissolve1
                             fm_val "Да пошла ты нахуй."
                             hide fm_val_1 with dissolve1
@@ -32798,9 +32798,9 @@ label start:
                         "В окне гостиной стоит Мара. Она смотрит прямо на меня и не отворачивается, когда наши взгляды встречаются."
                         "Ее лицо невозможно прочитать. Но я прекрасно понимаю, что она видела, как я вышла за Валери, хотя Грейв приказал мне остаться и убрать стол."
     
-                        show loran_d1 at size, left with dissolve1
+                        show loran__d1 at size, left with dissolve1
                         l "”Блять.”"
-                        hide loran_d1 with dissolve1
+                        hide loran__d1 with dissolve1
                         "Я не должна была выходить. И теперь Мара знает, что я ослушалась Грейва."
                       
                         scene gr_coridor with fade
@@ -32814,9 +32814,9 @@ label start:
                         "Я смотрю на дверь, за которой исчезла Валери."
                         "Вопрос о Микки крутится в голове, но Грейв ясно сказал, что мне делать."
                         "Я не собираюсь проверять, насколько далеко он готов зайти сегодня."
-                        show loran_d2 at size, left with dissolve1
+                        show loran__d2 at size, left with dissolve1
                         l "”Лучше не буду действовать ему на нервы.”"
-                        hide loran_d2 with dissolve1
+                        hide loran__d2 with dissolve1
                         "Я глубоко вдыхаю и принимаюсь за уборку."
                         "Сначала собираю тарелки. Потом убираю приборы и бокалы, которые остались целыми."
                         "Осколки стекла лежат возле стены. Я беру плотную салфетку и аккуратно собираю крупные куски, стараясь не порезать пальцы."
@@ -32828,18 +32828,18 @@ label start:
                         show fm_june1 at size, right with dissolve1
                         fm_june "Осторожнее с мелкими. Они остаются в щелях."
                         hide fm_june1 with dissolve1
-                        show loran_d1 at size, left with dissolve1
+                        show loran__d1 at size, left with dissolve1
                         l "Я вижу."
-                        hide loran_d1 with dissolve1
+                        hide loran__d1 with dissolve1
                         "Джун кивает и уходит. Она не предлагает помочь, а я и не прошу."
                         "Мара появляется в дверном проеме, когда я уже заканчиваю протирать пол."
                         "Она смотрит на пятно на стене, затем на тряпку в моих руках."
                         show fm_mara1 at size, right with dissolve1
                         fm_mara "Для стены понадобится другое средство. Я оставлю его на кухне."
                         hide fm_mara1 with dissolve1
-                        show loran_d1 at size, left with dissolve1
+                        show loran__d1 at size, left with dissolve1
                         l "Хорошо."
-                        hide loran_d1 with dissolve1
+                        hide loran__d1 with dissolve1
                         "Когда стол наконец становится чистым, я поправляю стулья и убираю последнюю салфетку. Праздничный ужин будто и не происходил."
                         "Только на стене осталось небольшое темное пятно."
                         "Я мою руки, выключаю свет в гостиной и поднимаюсь наверх."
@@ -33350,6 +33350,7 @@ label start:
                     scene black with fade
                     "Последнее, что я чувствую, — его ладонь на моей щеке и холод обручального кольца."
                     stop music fadeout 2.0
+                    scene black with fade
                     pause
 
     elif all_known == 1 and taenada >= 6 and evil > 0 and end_tae == 1:
