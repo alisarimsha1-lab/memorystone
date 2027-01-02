@@ -31923,15 +31923,15 @@ label start:
                 hide fm_walt1 with dissolve1
 
                 show fm_darnell1 at size, right with dissolve1
-                fm_darnell "Мы не услышали, как вы вошли. Рад видеть вас дома."
+                fm_darnell "Мы не услышали, как вы вошли. Рад видеть Вас дома."
                 hide fm_darnell1 with dissolve1
 
                 show fm_eli1 at size, right with dissolve1
-                fm_eli "Босс. Поздравляю. То есть... со свадьбой. Поздравляю вас."
+                fm_eli "Босс. Поздравляю. То есть... со свадьбой. Поздравляю Вас."
                 hide fm_eli1 with dissolve1
 
                 show fm_tommy2 at size, right with dissolve1
-                fm_tommy "А мы уже думали, поздравлять вас по телефону."
+                fm_tommy "А мы уже думали, поздравлять Вас по телефону."
                 hide fm_tommy2 with dissolve1
 
                 "Мара улыбается первой. Уолт кивает. Дэррел слегка склоняет голову, словно приветствует делового партнера. Эли пытается улыбнуться шире, чем у него получается."
@@ -32001,14 +32001,14 @@ label start:
                 "Все ждут, пока Грейв решит, что можно делать дальше."
                 "Он медленно оглядывает стол. Кажется, ему нравится, что даже пауза принадлежит ему."
 
-                show gr_w5 at size, right with dissolve1
+                show gr_d5 at size, right with dissolve1
                 gr "Ну и что?"
-                hide gr_w5 with dissolve1
+                hide gr_d5 with dissolve1
 
                 "Никто не отвечает."
-                show gr_w1 at size, right with dissolve1
+                show gr_d1 at size, right with dissolve1
                 gr "Где тосты? Где поздравления? Я, между прочим, женился. Или это у нас теперь настолько будничное событие, что можно даже бокал не поднять?"
-                hide gr_w1 with dissolve1
+                hide gr_d1 with dissolve1
 
                 "Мара первой берет бокал. Она поднимает его не слишком высоко."
                 show fm_mara1 at size, right with dissolve1
@@ -32020,9 +32020,9 @@ label start:
                 hide fm_mara2 with dissolve1
                 "Последнюю фразу Мара произносит, глядя на Грейва. На меня она смотрит лишь в конце, коротко и аккуратно."
 
-                show gr_w5 at size, right with dissolve1
+                show gr_d5 at size, right with dissolve1
                 gr "Продолжайте."
-                hide gr_w5 with dissolve1
+                hide gr_d5 with dissolve1
 
                 show fm_walt1 at size, right with dissolve1
                 fm_walt "За то, чтобы дорога домой всегда оставалась короткой. И чтобы за воротами не появлялось лишних людей."
@@ -32037,9 +32037,9 @@ label start:
                 hide fm_darnell1 with dissolve1
                 "Дэррел произносит тост, будто представляет условия нового соглашения. Он чуть наклоняет бокал в мою сторону, но не задерживает на мне взгляд."
 
-                show gr_w1 at size, right with dissolve1
+                show gr_d1 at size, right with dissolve1
                 gr "Ты даже свадьбу умудрился превратить в деловую встречу."
-                hide gr_w1 with dissolve1
+                hide gr_d1 with dissolve1
 
                 show fm_darnell2 at size, right with dissolve1
                 fm_darnell "Профессиональная привычка. Поздравляю, Грейв."
@@ -32074,18 +32074,18 @@ label start:
                 hide fm_tommy1 with dissolve1
                 "Томми усмехается, но в ту же секунду переводит взгляд на Грейва, проверяя, не перегнул ли."
 
-                show gr_w5 at size, right with dissolve1
+                show gr_d5 at size, right with dissolve1
                 gr "А ты боишься, что я начну выбирать тебе носки?"
-                hide gr_w5 with dissolve1
+                hide gr_d5 with dissolve1
 
                 show fm_tommy2 at size, right with dissolve1
-                fm_tommy "Я боюсь, что вы выберете скучные."
+                fm_tommy "Я боюсь, что Вы выберете скучные."
                 hide fm_tommy2 with dissolve1
 
                 "Грейв коротко смеется. Несколько человек позволяют себе улыбнуться, но никто не подхватывает шутку."
-                show gr_w1 at size, right with dissolve1
+                show gr_d1 at size, right with dissolve1
                 gr "Вот теперь уже можно выпить."
-                hide gr_w1 with dissolve1
+                hide gr_d1 with dissolve1
 
                 "Бокалы встречаются негромко. Я делаю глоток и чувствую, как терпкий вкус вина остается на языке."
                 "Ни один тост не был адресован мне по-настоящему. Даже там, где прозвучало мое имя, оно было частью фразы о Грейве."
@@ -32096,25 +32096,25 @@ label start:
                 "Теперь они поднимают бокалы, потому что я сижу рядом с ним. Не потому, что вдруг передумали насчет меня."
                 "Я провожу большим пальцем по обручальному кольцу."
 
-                show gr_w1 at size, right with dissolve1
+                show gr_d1 at size, right with dissolve1
                 gr "Мара. Что у нас осталось незакрытым, кроме южной стороны?"
-                hide gr_w1 with dissolve1
+                hide gr_d1 with dissolve1
 
                 show fm_mara1 at size, right with dissolve1
                 fm_mara "По внутренним расходам все сведено. Два перевода задерживаются, но я оставила их отдельно. С управляющими клубов договорились не менять график до твоего возвращения."
                 hide fm_mara1 with dissolve1
 
-                show gr_w5 at size, right with dissolve1
+                show gr_d5 at size, right with dissolve1
                 gr "Ты сама с ними говорила?"
-                hide gr_w5 with dissolve1
+                hide gr_d5 with dissolve1
 
                 show fm_mara2 at size, right with dissolve1
                 fm_mara "С теми, с кем имело смысл говорить. Остальным передала, что ты вернешься и сам решишь."
                 hide fm_mara2 with dissolve1
 
-                show gr_w1 at size, right with dissolve1
+                show gr_d1 at size, right with dissolve1
                 gr "Хорошо. Не надо было обещать за меня больше."
-                hide gr_w1 with dissolve1
+                hide gr_d1 with dissolve1
 
                 show fm_mara1 at size, right with dissolve1
                 fm_mara "Я и не обещала."
@@ -32123,25 +32123,25 @@ label start:
                 "Мара держит спину прямо. Она говорит спокойно, но я замечаю, как быстро она принимает каждое его слово и как тщательно выбирает ответ."
                 "Она привыкла управлять этим домом, пока Грейва нет. Но последнее слово все равно остается за ним."
 
-                show gr_w1 at size, right with dissolve1
+                show gr_d1 at size, right with dissolve1
                 gr "Уолт. С воротами разобрался?"
-                hide gr_w1 with dissolve1
+                hide gr_d1 with dissolve1
 
                 show fm_walt1 at size, right with dissolve1
                 fm_walt "Да. Машину больше не видели. Парни знают, на что смотреть."
                 hide fm_walt1 with dissolve1
 
-                show gr_w5 at size, right with dissolve1
+                show gr_d5 at size, right with dissolve1
                 gr "Парни знают или ты им объяснил?"
-                hide gr_w5 with dissolve1
+                hide gr_d5 with dissolve1
 
                 show fm_walt2 at size, right with dissolve1
                 fm_walt "Объяснил. Один раз."
                 hide fm_walt2 with dissolve1
 
-                show gr_w1 at size, right with dissolve1
+                show gr_d1 at size, right with dissolve1
                 gr "Тогда хватит. Не хочу, чтобы из-за одной машины весь дом ходил с пальцем на спуске."
-                hide gr_w1 with dissolve1
+                hide gr_d1 with dissolve1
 
                 show fm_walt1 at size, right with dissolve1
                 fm_walt "Понял."
@@ -32149,25 +32149,25 @@ label start:
 
                 "Уолт отвечает без подобострастия. Он старше многих в этой комнате, видел Грейва в разные годы и не суетится, чтобы доказать свою полезность. Но он не спорит с ним без причины."
 
-                show gr_w1 at size, right with dissolve1
+                show gr_d1 at size, right with dissolve1
                 gr "Дэррел. Клубы."
-                hide gr_w1 with dissolve1
+                hide gr_d1 with dissolve1
 
                 show fm_darnell1 at size, right with dissolve1
                 fm_darnell "В одном сменился управляющий. Новый человек пока не понимает, как устроена отчетность, но я уже объяснил. Второй задержал выплату. Я не стал давить до твоего возвращения."
                 hide fm_darnell1 with dissolve1
 
-                show gr_w5 at size, right with dissolve1
+                show gr_d5 at size, right with dissolve1
                 gr "Почему?"
-                hide gr_w5 with dissolve1
+                hide gr_d5 with dissolve1
 
                 show fm_darnell2 at size, right with dissolve1
                 fm_darnell "Потому что там еще можно договориться без лишнего шума."
                 hide fm_darnell2 with dissolve1
 
-                show gr_w1 at size, right with dissolve1
+                show gr_d1 at size, right with dissolve1
                 gr "Завтра решишь. Если начнут юлить — не трать на них неделю."
-                hide gr_w1 with dissolve1
+                hide gr_d1 with dissolve1
 
                 show fm_darnell1 at size, right with dissolve1
                 fm_darnell "Понял."
@@ -32175,17 +32175,17 @@ label start:
 
                 "Дэррел не спорит. Его гладкая манера держаться и безупречный вид не делают его мягким. Он просто предпочитает решать вопросы так, чтобы потом никто не вспоминал его имя вслух."
 
-                show gr_w1 at size, right with dissolve1
+                show gr_d1 at size, right with dissolve1
                 gr "Хэнк. Южная сторона. Что там за люди решили, что у них вдруг появились свои правила?"
-                hide gr_w1 with dissolve1
+                hide gr_d1 with dissolve1
 
                 show fm_hank1 at size, right with dissolve1
                 fm_hank "Двое. Один решил, что может задержать деньги. Второй начал разговаривать с теми, с кем ему не положено."
                 hide fm_hank1 with dissolve1
 
-                show gr_w5 at size, right with dissolve1
+                show gr_d5 at size, right with dissolve1
                 gr "И ты ждал меня, чтобы сказать?"
-                hide gr_w5 with dissolve1
+                hide gr_d5 with dissolve1
 
                 show fm_hank2 at size, right with dissolve1
                 fm_hank "Мара сказала не трогать, пока не вернешься."
@@ -32196,9 +32196,9 @@ label start:
                 hide fm_mara1 with dissolve1
 
                 "Хэнк смотрит на Мару. Его тяжелая челюсть напрягается, но он не отвечает ей."
-                show gr_w1 at size, right with dissolve1
+                show gr_d1 at size, right with dissolve1
                 gr "Завтра разберемся. И постарайся хотя бы до завтра не решать все кулаками."
-                hide gr_w1 with dissolve1
+                hide gr_d1 with dissolve1
 
                 show fm_hank1 at size, right with dissolve1
                 fm_hank "Постараюсь."
@@ -32206,25 +32206,25 @@ label start:
 
                 "По его лицу не понять, насколько искренне он это обещает."
 
-                show gr_w1 at size, right with dissolve1
+                show gr_d1 at size, right with dissolve1
                 gr "Джун. Что у нас по спискам?"
-                hide gr_w1 with dissolve1
+                hide gr_d1 with dissolve1
 
                 show fm_june1 at size, right with dissolve1
                 fm_june "Все, что просила Мара, разложено отдельно. По двум людям нет подтверждения. По одному есть новая информация, но я не стала вносить ее в общий список, пока не проверила."
                 hide fm_june1 with dissolve1
 
-                show gr_w5 at size, right with dissolve1
+                show gr_d5 at size, right with dissolve1
                 gr "Ты уже проверила?"
-                hide gr_w5 with dissolve1
+                hide gr_d5 with dissolve1
 
                 show fm_june2 at size, right with dissolve1
                 fm_june "Да."
                 hide fm_june2 with dissolve1
 
-                show gr_w1 at size, right with dissolve1
+                show gr_d1 at size, right with dissolve1
                 gr "И?"
-                hide gr_w1 with dissolve1
+                hide gr_d1 with dissolve1
 
                 show fm_june1 at size, right with dissolve1
                 fm_june "Завтра покажу. Не хочу говорить об этом при всех."
@@ -32232,31 +32232,31 @@ label start:
 
                 "Грейв несколько секунд смотрит на нее, затем кивает. Джун всегда знала, когда говорить, а когда лучше сохранить информацию до нужного момента."
 
-                show gr_w1 at size, right with dissolve1
+                show gr_d1 at size, right with dissolve1
                 gr "Эли. Ты что делал?"
-                hide gr_w1 with dissolve1
+                hide gr_d1 with dissolve1
 
                 show fm_eli1 at size, right with dissolve1
                 fm_eli "Что просили. Бумаги отвез, конверт забрал, потом Уолту помог. Еще я... я проверил машины, которые Мара указала. Все на месте."
                 hide fm_eli1 with dissolve1
 
-                show gr_w5 at size, right with dissolve1
+                show gr_d5 at size, right with dissolve1
                 gr "Ты можешь отвечать без отчета на пять страниц. Я спросил, как ты."
-                hide gr_w5 with dissolve1
+                hide gr_d5 with dissolve1
 
                 show fm_eli1 at size, right with dissolve1
                 fm_eli "Нормально. Все нормально."
                 hide fm_eli1 with dissolve1
 
-                show gr_w1 at size, right with dissolve1
+                show gr_d1 at size, right with dissolve1
                 gr "Хорошо. Ешь."
-                hide gr_w1 with dissolve1
+                hide gr_d1 with dissolve1
 
                 "Эли кивает и опускает глаза. Ему двадцать, но рядом с Грейвом он выглядит еще младше. Он очень старается казаться опасным, взрослым и нужным. Стоит Грейву обратиться к нему напрямую — и от этой бравады почти ничего не остается."
 
-                show gr_w5 at size, right with dissolve1
+                show gr_d5 at size, right with dissolve1
                 gr "Томми. Ты ничего не взорвал, не потерял и не продал из того, что тебе не принадлежит?"
-                hide gr_w5 with dissolve1
+                hide gr_d5 with dissolve1
 
                 show fm_tommy1 at size, right with dissolve1
                 fm_tommy "Смотря как ты определяешь слово «потерял»."
@@ -32270,18 +32270,18 @@ label start:
                 fm_tommy "Ничего не взорвал. Ничего не продал. Потерял только один ключ, но потом нашел."
                 hide fm_tommy2 with dissolve1
 
-                show gr_w1 at size, right with dissolve1
+                show gr_d1 at size, right with dissolve1
                 gr "Где нашел?"
-                hide gr_w1 with dissolve1
+                hide gr_d1 with dissolve1
 
                 show fm_tommy1 at size, right with dissolve1
                 fm_tommy "В кармане."
                 hide fm_tommy1 with dissolve1
 
                 "Рут тихо фыркает. Томми делает вид, что не слышит."
-                show gr_w5 at size, right with dissolve1
+                show gr_d5 at size, right with dissolve1
                 gr "Удивительно."
-                hide gr_w5 with dissolve1
+                hide gr_d5 with dissolve1
 
                 show fm_tommy2 at size, right with dissolve1
                 fm_tommy "Я тоже впечатлен."
@@ -32292,17 +32292,17 @@ label start:
                 "Он накладывает мне немного на тарелку, будто это совершенно естественно. Я не благодарю вслух, только слегка поворачиваю к нему голову."
                 "Мара замечает это. Ее взгляд задерживается на моей тарелке, затем на руке Грейва."
 
-                show gr_w1 at size, right with dissolve1
+                show gr_d1 at size, right with dissolve1
                 gr "Лора, ешь. Ты почти ничего не ела в дороге."
-                hide gr_w1 with dissolve1
+                hide gr_d1 with dissolve1
 
                 show loran_d1 at size, left with dissolve1
                 l "Я не голодная."
                 hide loran_d1 with dissolve1
 
-                show gr_w5 at size, right with dissolve1
+                show gr_d5 at size, right with dissolve1
                 gr "Это не вопрос."
-                hide gr_w5 with dissolve1
+                hide gr_d5 with dissolve1
 
                 "Я закатываю глаза, но все-таки беру вилку."
                 "Мара тут же придвигает к Грейву блюдо с гарниром."
@@ -32310,24 +32310,24 @@ label start:
                 fm_mara "Тебе еще положить?"
                 hide fm_mara1 with dissolve1
 
-                show gr_w1 at size, right with dissolve1
+                show gr_d1 at size, right with dissolve1
                 gr "Пока нет."
-                hide gr_w1 with dissolve1
+                hide gr_d1 with dissolve1
 
                 "Она кивает. Вопрос был адресован ему, хотя блюдо стояло ближе ко мне."
                 "Я смотрю на нее поверх бокала. Мара не замечает моего взгляда или делает вид, что не замечает."
 
-                show gr_w5 at size, right with dissolve1
-                gr "Рут. Ты опять куришь за столом?"
-                hide gr_w5 with dissolve1
+                show gr_d1 at size, right with dissolve1
+                gr "Рут. Сколько раз говорить, что за столом мы не курим."
+                hide gr_d1 with dissolve1
 
                 show fm_ruth2 at size, right with dissolve1
                 fm_ruth "А ты опять женился и решил, что можешь переписывать правила?"
                 hide fm_ruth2 with dissolve1
 
-                show gr_w1 at size, right with dissolve1
+                show gr_d1 at size, right with dissolve1
                 gr "Я могу переписывать любые правила в этом доме."
-                hide gr_w1 with dissolve1
+                hide gr_d1 with dissolve1
 
                 show fm_ruth1 at size, right with dissolve1
                 fm_ruth "Тогда начни с правила, по которому мне нельзя курить. Не выйдет."
@@ -32335,120 +32335,134 @@ label start:
 
                 "Рут держит его взгляд без суеты. Она не боится его так, как Эли или Хэнк, и давно привыкла огрызаться. Но даже она не продолжает спор, когда Грейв просто перестает отвечать."
 
-                show gr_w5 at size, right with dissolve1
+                show gr_d5 at size, right with dissolve1
                 gr "Старуха как была вредной, так и осталась."
-                hide gr_w5 with dissolve1
+                hide gr_d5 with dissolve1
 
                 show fm_ruth2 at size, right with dissolve1
                 fm_ruth "А ты как был самодовольным, так и остался. Пей уже."
                 hide fm_ruth2 with dissolve1
 
-                "Томми опускает голову, пряча улыбку. На этот раз Грейв позволяет ей остаться."
-
-                show loran_w1 at size, left with dissolve1
-                l "Уолт, ты все еще занимаешься двором и машинами?"
-                hide loran_w1 with dissolve1
+                "Томми опускает голову, пряча улыбку."
 
                 show fm_walt1 at size, right with dissolve1
-                fm_walt "Да."
+                fm_walt "Лоран. Расскажи хоть, как тебе Сиэтл?"
                 hide fm_walt1 with dissolve1
 
-                show loran_w5 at size, left with dissolve1
-                l "И все еще ругаешься, если кто-то оставляет машину у ворот?"
-                hide loran_w5 with dissolve1
+                show loran_d1 at size, left with dissolve1
+                l "”Откуда они...”"
+                l "”Ладно. Это было ожидаемо.”"
+                hide loran_d1 
+                show loran_d5 at size, left 
+                l "Не добралась."
+                hide loran_d5 with dissolve1
 
                 show fm_walt2 at size, right with dissolve1
-                fm_walt "Особенно если кто-то оставляет машину у ворот."
+                fm_walt "Как же так."
                 hide fm_walt2 with dissolve1
 
                 "Он произносит это без улыбки, но я вижу, как на секунду дергается уголок его рта."
-                "Уолт никогда не был самым неприятным человеком в доме. Но и другом мне не был. Иногда он просто не участвовал в том, как остальные делали мое пребывание здесь невыносимым."
+                "Уолт никогда не был самым неприятным человеком в доме. Но и другом мне не был."
 
-                show loran_w1 at size, left with dissolve1
-                l "А гитара? Ты еще играешь?"
-                hide loran_w1 with dissolve1
-
-                show fm_walt1 at size, right with dissolve1
-                fm_walt "Когда получается."
-                hide fm_walt1 with dissolve1
+                show loran_d2 at size, left with dissolve1
+                l "Стечение... обстоятельств."
+                hide loran_d2 with dissolve1
 
                 show fm_tommy1 at size, right with dissolve1
-                fm_tommy "Вчера вечером играл. До двух."
+                fm_tommy "В любом случае, мы рады, что ты вернулась."
+                hide fm_tommy1 with dissolve1
+                "Томми всегда умел скрывать свои истинные эмоциии. Хотя, мне всегда казалось, что меньше всех здесь меня ненавидит он."
+
+                show loran_d1 at size, left with dissolve1
+                l "”Ну конечно.”"
+                l "”Уверена, эти стервятники молились Богу, что слухи о свадьбе оказались лишь слухами.”"
+                hide loran_d1 
+                show loran_d5 at size, left 
+                l "А я то как рада."
+                hide loran_d5 with dissolve1
+                
+                "В прочем, перед Грейвом мы всегда старались не показывать своей ненависти друг к другу."
+                "Хоть и не всегда получалось хорошо."
+
+                show fm_tommy1 at size, right with dissolve1
+                fm_tommy "А этот городок... как его там. Как тебе?"
                 hide fm_tommy1 with dissolve1
 
-                show fm_walt2 at size, right with dissolve1
-                fm_walt "Тебя никто не спрашивал."
-                hide fm_walt2 with dissolve1
-
-                show fm_tommy2 at size, right with dissolve1
-                fm_tommy "Я просто подтверждаю факт."
-                hide fm_tommy2 with dissolve1
-
-                "Разговор получается почти обычным. Почти. Но стоит Грейву поставить бокал на стол, как Томми перестает улыбаться и остальные тоже возвращаются к еде."
-
-                show loran_w1 at size, left with dissolve1
-                l "Джун, ты все еще ведешь записи за всех?"
-                hide loran_w1 with dissolve1
+                show loran_d1 at size, left with dissolve1
+                l "Мемори Стоун. Не скажу, что хотела бы приезжать туда на Рождество."
+                hide loran_d1 with dissolve1
 
                 show fm_june1 at size, right with dissolve1
-                fm_june "Кто-то должен помнить, что остальные обещали."
+                fm_june "Кстати, о Рождестве."
+                fm_june "Грейв, я хотела у Вас спросить, нужна ли я буду здесь в конце декабря."
                 hide fm_june1 with dissolve1
 
-                show loran_w5 at size, left with dissolve1
-                l "Ничего не поменялось."
-                hide loran_w5 with dissolve1
+                "Что насчет Джун. Мы с ней говорили только о работе."
+                "Иногда она меня даже пугала. Вроде ходит, такая тихая, маленькая, но все про всех знает."
 
-                show fm_june2 at size, right with dissolve1
-                fm_june "Поменялось. Бумаг стало больше."
-                hide fm_june2 with dissolve1
-
-                "Джун не улыбается и не пытается поддержать разговор. Она просто отвечает на вопрос."
-                "Я помню ее такой: тихой, почти незаметной, но способной вспомнить каждое сказанное слово. Раньше я иногда думала, что она не обращает на меня внимания. Теперь понимаю, что она замечала гораздо больше, чем показывала."
-
-                show loran_w1 at size, left with dissolve1
-                l "Ты помнишь, кто в какой комнате жил?"
-                hide loran_w1 with dissolve1
-
+                show gr_d1 at size, right with dissolve1
+                gr "Вы всегда мне тут нужны."
+                hide gr_d1 with dissolve1
+                "Я замечаю, как Джун немного поджимает губы."
+                show gr_d1 at size, right with dissolve1
+                gr "А что?"
+                hide gr_d1 with dissolve1
                 show fm_june1 at size, right with dissolve1
-                fm_june "Да."
+                fm_june "Хотела навестить семью."
+                fm_june "Ну... маму. Слетать в Мичиган."
+                hide fm_june1 with dissolve1
+                "Некоторое время все молчат."
+                show gr_d1 at size, right with dissolve1
+                gr "То есть наша семья в Рождество тебя уже не устраивает?"
+                hide gr_d1 with dissolve1
+                "За столом тут же все напрягаются."
+                "Джун распахивает глаза, и уже открывает рот, чтоб оправдаться."
+                show gr_d5 at size, right with dissolve1
+                gr "Шучу."
+                hide gr_d5
+                show gr_d1 at size, right 
+                gr "Конечно. Старушка Минджу и так круглый год одна."
+                gr "Передавай от меня привет."
+                hide gr_d1 with dissolve1
+                show fm_june1 at size, right with dissolve1
+                fm_june "С-спасибо, Грейв."
                 hide fm_june1 with dissolve1
 
-                show loran_w5 at size, left with dissolve1
-                l "Конечно, помнишь."
-                hide loran_w5 with dissolve1
+                "Джун заметно расслабилась, но выпитый залпом бокал алкоголя явно выдает в ней нервозность."
+                "На некоторое время все снова замолкают."
 
-                show fm_june2 at size, right with dissolve1
-                fm_june "Твоя комната тоже осталась на месте."
-                hide fm_june2 with dissolve1
+                show loran_d5 at size, left with dissolve1
+                l "Итак... Признавайтесь, пока меня не было, кто забрал мою комнату?"
+                hide loran_d5 with dissolve1
 
                 "Мара слегка поворачивает голову."
                 show fm_mara2 at size, right with dissolve1
                 fm_mara "Я проследила, чтобы ее не занимали."
                 hide fm_mara2 with dissolve1
 
-                "Она говорит это так, словно сообщает о сохранности шкафа или запасного комплекта белья. Никакой особой теплоты в ее голосе нет."
-                show loran_w1 at size, left with dissolve1
+                show loran_d1 at size, left with dissolve1
                 l "Зачем?"
-                hide loran_w1 with dissolve1
+                hide loran_d1 with dissolve1
 
                 show fm_mara1 at size, right with dissolve1
                 fm_mara "Так распорядился Грейв."
                 hide fm_mara1 with dissolve1
 
-                "И вот все становится на свои места. Не из-за меня. Не потому, что кто-то скучал. Потому что он сказал оставить комнату."
+                "Не из-за меня. Не потому, что кто-то скучал или жаждал моего возвращения."
+                "Потому что Он сказал оставить комнату."
                 "Мара никогда не делала ничего просто так. Даже сейчас она умеет представить чужое распоряжение как собственную заботу."
 
-                show gr_w5 at size, right with dissolve1
+                show gr_d5 at size, right with dissolve1
                 gr "А что, ты хотела, чтобы я поселил кого-нибудь в твоей комнате?"
-                hide gr_w5 with dissolve1
+                hide gr_d5 with dissolve1
 
-                show loran_w5 at size, left with dissolve1
+                show loran_d2 at size, left with dissolve1
                 l "Мне все равно."
-                hide loran_w5 with dissolve1
+                hide loran_d2 with dissolve1
 
-                show gr_w1 at size, right with dissolve1
+                show gr_d1 at size, right with dissolve1
                 gr "Врешь."
-                hide gr_w1 with dissolve1
+                hide gr_d1 with dissolve1
 
                 "Я поднимаю бокал, чтобы не отвечать. Он знает меня слишком хорошо, чтобы принять это за настоящий ответ."
 
@@ -32457,9 +32471,9 @@ label start:
                 hide fm_hank1 with dissolve1
 
                 "Хэнк говорит это, не глядя на меня. В его голосе нет ни приветствия, ни извинения."
-                show loran_w1 at size, left with dissolve1
+                show loran_d1 at size, left with dissolve1
                 l "А ты бы объяснил?"
-                hide loran_w1 with dissolve1
+                hide loran_d1 with dissolve1
 
                 show fm_hank2 at size, right with dissolve1
                 fm_hank "Мне бы не пришлось."
@@ -32469,87 +32483,68 @@ label start:
                 "Вот он. Старый Хэнк. Все тот же тяжелый взгляд, та же привычка говорить так, будто любая фраза — проверка на слабость."
                 "Только теперь он выбирает слова осторожнее."
 
-                show gr_w1 at size, right with dissolve1
+                show gr_d1 at size, right with dissolve1
                 gr "Хэнк."
-                hide gr_w1 with dissolve1
+                hide gr_d1 with dissolve1
 
                 show fm_hank1 at size, right with dissolve1
                 fm_hank "Что?"
                 hide fm_hank1 with dissolve1
 
-                show gr_w5 at size, right with dissolve1
+                show gr_d5 at size, right with dissolve1
                 gr "Не порти ужин."
-                hide gr_w5 with dissolve1
+                hide gr_d5 with dissolve1
 
                 show fm_hank2 at size, right with dissolve1
                 fm_hank "Я не порчу."
                 hide fm_hank2 with dissolve1
 
                 "Хэнк отводит глаза первым."
-                "Я едва заметно усмехаюсь. Не ему. Себе. Еще несколько недель назад он бы не подумал, что ему придется следить за тоном, когда я рядом."
+                "Я едва заметно усмехаюсь."
+                "Еще несколько недель назад он бы не подумал, что ему придется следить за тоном, когда я рядом."
 
                 show fm_ruth1 at size, right with dissolve1
                 fm_ruth "Ты слишком внимательно смотришь на всех, Лора. Еда остынет."
                 hide fm_ruth1 with dissolve1
 
-                show loran_w1 at size, left with dissolve1
+                show loran_d1 at size, left with dissolve1
                 l "Я просто пытаюсь понять, что здесь изменилось."
-                hide loran_w1 with dissolve1
+                hide loran_d1 with dissolve1
 
                 show fm_ruth2 at size, right with dissolve1
-                fm_ruth "Ничего такого, что тебе нужно было бы понимать за один вечер."
+                fm_ruth "Ничего. Только бумаг стало больше."
                 hide fm_ruth2 with dissolve1
 
                 "Рут затягивается сигаретой и смотрит на Грейва."
                 "Она не стала мягче. Не стала приветливее. И, кажется, не собирается делать вид, что свадьба изменила ее отношение ко мне."
                 "В этом есть почти освежающая честность."
 
-                show loran_w1 at size, left with dissolve1
+                show loran_d1 at size, left with dissolve1
                 l "Мара, а ты теперь решаешь вообще все?"
-                hide loran_w1 with dissolve1
+                hide loran_d1 with dissolve1
 
                 show fm_mara1 at size, right with dissolve1
-                fm_mara "Не все. Только то, что должно быть решено до того, как об этом узнает Клиффорд."
+                fm_mara "Не все. Только то, что должно быть решено до того, как об этом узнает Грейв."
                 hide fm_mara1 with dissolve1
 
-                show gr_w5 at size, right with dissolve1
+                show gr_d5 at size, right with dissolve1
                 gr "Она преувеличивает."
-                hide gr_w5 with dissolve1
+                hide gr_d5 with dissolve1
 
                 show fm_mara2 at size, right with dissolve1
                 fm_mara "Немного."
                 hide fm_mara2 with dissolve1
 
                 "Мара улыбается ему. Улыбка появляется мгновенно и держится на лице чуть дольше, чем нужно."
-                "Она влюблена в него. Это заметно даже тогда, когда она старается не показывать."
+                "Все знают, что она влюблена в него. Это заметно даже тогда, когда она старается не показывать."
                 "Я не знаю, сколько лет она надеялась получить от него хоть что-то, что можно было бы назвать взаимностью. Но теперь рядом с ним сижу я."
                 "Ей приходится смотреть на это и продолжать улыбаться."
 
-                show gr_w1 at size, right with dissolve1
-                gr "Лора, тебе что-нибудь нужно?"
-                hide gr_w1 with dissolve1
-
-                show loran_w1 at size, left with dissolve1
-                l "Нет."
-                hide loran_w1 with dissolve1
-
-                show gr_w5 at size, right with dissolve1
-                gr "Не верю."
-                hide gr_w5 with dissolve1
-
-                show loran_w5 at size, left with dissolve1
-                l "Тогда можешь сам угадать."
-                hide loran_w5 with dissolve1
-
-                "Он улыбается, а потом переводит взгляд на остальных."
+                "Грейв переводит взгляд на остальных."
                 "И снова все внимание возвращается к нему."
 
-                show gr_w1 at size, right with dissolve1
+                show gr_d1 at size, right with dissolve1
                 gr "Вы все так смотрите, будто я привел сюда незнакомого человека."
-                hide gr_w1 with dissolve1
-
-                "Мара первой опускает глаза."
-                show gr_w1 at size, right with dissolve1
                 gr "Я не спрашиваю, кто с кем дружит. Мне плевать. Но если я сажаю человека рядом с собой, значит, ему здесь есть место. Это понятно?"
                 hide gr_w1 with dissolve1
 
@@ -32567,75 +32562,67 @@ label start:
 
                 "Грейв смотрит на них еще мгновение. Он не требует, чтобы они полюбили меня. Ему достаточно, чтобы никто не перепутал его решение с предложением для обсуждения."
                 "В этом весь он."
-                "Он может быть жестоким, беспощадным и абсолютно уверенным, что имеет право распоряжаться чужими жизнями. И при этом искренне считать, что создал для этих людей семью."
-                "Может быть, потому, что сам никогда не знал, что делать с пустотой, в которой вырос. Он собрал вокруг себя тех, кому тоже было некуда идти, дал им место, работу, защиту и правила."
-                "А потом потребовал, чтобы все это называли семьей."
-                "Они смотрят на него так, будто он действительно может дать им все, чего им не хватало. И будто без него у них ничего не останется."
+                "А они смотрят на него так, будто он действительно может дать им все, чего им не хватало. И будто без него у них ничего не останется."
                 "Грейв не просто хозяин этого дома. Для некоторых он человек, которому они обязаны жизнью. Для других — тот, кто держит их на поводке. Но в обоих случаях от него зависит слишком многое."
                 "И сейчас он хочет, чтобы я стала частью этой конструкции."
 
-                show gr_w1 at size, right with dissolve1
+                show gr_d1 at size, right with dissolve1
                 gr "Знаете, что я понял за эти недели?"
-                hide gr_w1 with dissolve1
+                hide gr_d1 with dissolve1
 
                 "Он говорит уже не как человек, который проверяет отчеты. Его голос становится чуть тише."
-                show gr_w5 at size, right with dissolve1
+                show gr_d5 at size, right with dissolve1
                 gr "Вы все умеете работать. Умеете зарабатывать. Умеете держать рот на замке, когда нужно. Но стоит мне уехать, и каждый начинает думать, что должен справиться в одиночку."
-                hide gr_w5 with dissolve1
+                hide gr_d5 with dissolve1
 
                 show fm_walt1 at size, right with dissolve1
                 fm_walt "Мы справились."
                 hide fm_walt1 with dissolve1
 
-                show gr_w1 at size, right with dissolve1
+                show gr_d1 at size, right with dissolve1
                 gr "Я знаю."
-                hide gr_w1 with dissolve1
-
-                show gr_w5 at size, right with dissolve1
                 gr "Но мне не нужна куча людей, которые просто выполняют мои поручения и исчезают, когда работа закончена. Я не собирал этот дом ради этого."
-                hide gr_w5 with dissolve1
+                hide gr_d5 with dissolve1
 
                 "Мара внимательно слушает. Джун не отрывает глаз от бокала. Уолт смотрит на Грейва прямо."
-                show gr_w1 at size, right with dissolve1
-                gr "Я хотел, чтобы у каждого здесь было место. Чтобы было куда вернуться. Чтобы никто не просыпался в пустой комнате и не делал вид, что ему так удобнее."
-                hide gr_w1 with dissolve1
+                show gr_d1 at size, right with dissolve1
+                gr "Я хотел, чтобы у каждого здесь было место. Чтобы никто не просыпался в пустой комнате и не делал вид, что ему так удобнее."
+                hide gr_d1 with dissolve1
 
                 show fm_ruth2 at size, right with dissolve1
                 fm_ruth "И поэтому ты заставляешь нас сидеть за одним столом."
                 hide fm_ruth2 with dissolve1
 
-                show gr_w5 at size, right with dissolve1
+                show gr_d5 at size, right with dissolve1
                 gr "Да. Именно поэтому."
-                hide gr_w5 with dissolve1
+                hide gr_d5 with dissolve1
 
-                "Он произносит это без улыбки. Для него это не шутка."
+                "Он произносит это с улыбкой, но для него это не шутка."
                 "Он действительно считает, что дал им семью. И, возможно, по-своему не лжет. Только семья у него устроена так, что выйти из нее гораздо труднее, чем войти."
                 "Я смотрю на его руку рядом со своей."
-                "В пятнадцать лет он вытащил меня из ситуации, в которой со мной могло случиться то, чего я не смогла бы забыть. Я помню, что он сделал. Помню, что тогда он оказался рядом, когда никто другой не успел."
-                "Но это не отменяет того, что было потом. Не отменяет людей в этом доме. Не отменяет того, почему в семнадцать я сбежала отсюда и почему не оглянулась."
-                "Он спас меня тогда. Он не сделал этот дом безопасным навсегда."
-                "Я не собираюсь делать вид, будто благодарность за один поступок обязывает меня забыть все остальное."
 
-                show loran_w1 at size, left with dissolve1
+                show loran_d1 at size, left with dissolve1
                 l "А если кто-то не хочет возвращаться?"
-                hide loran_w1 with dissolve1
+                hide loran_d1 with dissolve1
 
                 "Вопрос получается тише, чем я ожидала."
-                show gr_w1 at size, right with dissolve1
-                gr "Тогда он хотя бы должен знать, что дверь открыта."
-                hide gr_w1 with dissolve1
+                show gr_d1 at size, right with dissolve1
+                gr "Тогда он хотя бы должен знать, что дверь в любом случае останется открытой."
+                hide gr_d1 with dissolve1
 
-                show loran_w5 at size, left with dissolve1
-                l "А если он сам ее закрыл?"
-                hide loran_w5 with dissolve1
+                show loran_d5 at size, left with dissolve1
+                l "”Лжет.”"
+                hide loran_d5 with dissolve1
 
                 "Грейв поворачивается ко мне. На секунду в его взгляде появляется что-то тяжелое."
-                show gr_w5 at size, right with dissolve1
-                gr "Тогда это уже другой разговор."
-                hide gr_w5 with dissolve1
+                "Я прекрасно понимаю, что выйти из этой семьи намного труднее, чем кажется."
+                "Но, в прочем, я усвоила урок. И поняла, что уезжать было глупым решением."
+                if evil > 0:
+                    "Жить здесь — удобно."
+                else:
+                    "Ведь я люблю его."
 
                 "Я опускаю глаза к тарелке."
-                "Никто за столом не спрашивает, о ком мы говорим. Все достаточно хорошо знают, что я имею в виду."
 
                 show fm_tommy1 at size, right with dissolve1
                 fm_tommy "Я, например, считаю, что дверь лучше не закрывать. Особенно если снаружи холодно."
@@ -32650,32 +32637,25 @@ label start:
                 hide fm_tommy2 with dissolve1
 
                 "Рут закатывает глаза. Уолт коротко фыркает. Даже Джун позволяет себе едва заметную улыбку."
-                "Выпитое постепенно делает их чуть менее скованными. Не расслабленными — до этого далеко. Просто теперь они иногда позволяют себе отвечать не одним словом."
+                "Выпитое постепенно делает их чуть менее скованными."
+                "Не расслабленными — до этого далеко. Просто теперь они иногда позволяют себе отвечать не одним словом."
                 "Я тоже делаю еще один глоток."
 
-                show gr_w1 at size, right with dissolve1
-                gr "Рут, ты еще помнишь, как Лора вечно таскала еду наверх?"
-                hide gr_w1 with dissolve1
+                show gr_d1 at size, right with dissolve1
+                gr "Лора, лучше поешь сейчас, чтоб не таскать потом еду в комнату."
+                hide gr_d1 with dissolve1
 
-                show fm_ruth1 at size, right with dissolve1
-                fm_ruth "Помню. И как потом делала вид, что ничего не брала."
-                hide fm_ruth1 with dissolve1
-
-                show loran_w5 at size, left with dissolve1
-                l "Я не делала вид. Я не хотела, чтобы ты увидела."
-                hide loran_w5 with dissolve1
-
-                show fm_ruth2 at size, right with dissolve1
-                fm_ruth "Это одно и то же."
-                hide fm_ruth2 with dissolve1
+                show loran_d5 at size, left with dissolve1
+                l "Никогда так не делала."
+                hide loran_d5 with dissolve1
 
                 show fm_tommy1 at size, right with dissolve1
                 fm_tommy "Она однажды спрятала коробку печенья за книгами."
                 hide fm_tommy1 with dissolve1
 
-                show loran_w1 at size, left with dissolve1
-                l "Ты откуда знаешь?"
-                hide loran_w1 with dissolve1
+                show loran_d1 at size, left with dissolve1
+                l "Вранье. Ты откуда знаешь?"
+                hide loran_d1 with dissolve1
 
                 show fm_tommy2 at size, right with dissolve1
                 fm_tommy "Потому что нашел."
@@ -32689,64 +32669,60 @@ label start:
                 fm_tommy "Я проверил, не испортились ли."
                 hide fm_tommy1 with dissolve1
 
-                "Я невольно улыбаюсь. Не потому, что мне стало приятно вспоминать. Просто это одна из немногих историй, где никто не пытался сделать из меня виноватую."
-                "Томми всегда умел превратить чужую мелочь в повод для собственной выходки."
-
                 show fm_june2 at size, right with dissolve1
                 fm_june "Ты тогда оставила одну упаковку в верхнем ящике. Я ее не трогала."
                 hide fm_june2 with dissolve1
 
-                show loran_w1 at size, left with dissolve1
+                show loran_d1 at size, left with dissolve1
                 l "Ты знала?"
-                hide loran_w1 with dissolve1
+                hide loran_d1 with dissolve1
 
                 show fm_june1 at size, right with dissolve1
                 fm_june "Да."
                 hide fm_june1 with dissolve1
 
-                show loran_w5 at size, left with dissolve1
+                show loran_d1 at size, left with dissolve1
                 l "И ничего не сказала?"
-                hide loran_w5 with dissolve1
+                hide loran_d1 with dissolve1
 
                 show fm_june2 at size, right with dissolve1
                 fm_june "Ты не спрашивала."
                 hide fm_june2 with dissolve1
 
-                "Это очень похоже на Джун. Она замечала все, но не вмешивалась, если не считала это необходимым."
-                "Я не могу сказать, что она была ко мне жестока. Но и человеком, к которому можно было прийти за поддержкой, она тогда не была."
-
-                show gr_w5 at size, right with dissolve1
+                show gr_d5 at size, right with dissolve1
                 gr "Видишь? Даже Джун умела хранить твои тайны."
-                hide gr_w5 with dissolve1
+                hide gr_d5 with dissolve1
 
-                show loran_w1 at size, left with dissolve1
-                l "Это была коробка печенья, Клиффорд. Не государственная тайна."
-                hide loran_w1 with dissolve1
+                show loran_d1 at size, left with dissolve1
+                l "Это была коробка печенья. Не государственная тайна."
+                hide loran_d1 with dissolve1
 
-                show gr_w1 at size, right with dissolve1
+                show gr_d1 at size, right with dissolve1
                 gr "Все равно."
-                hide gr_w1 with dissolve1
+                hide gr_d1 with dissolve1
 
-                "Он касается моих пальцев под столом. Я не убираю руку."
+                "Он касается моих пальцев на столе. Я не убираю руку."
                 "Мара замечает и на этот раз не успевает спрятать выражение лица. Оно меняется всего на миг, но я вижу."
 
                 show fm_mara1 at size, right with dissolve1
                 fm_mara "Грейв, ты, наверное, устал с дороги. Я могу попросить приготовить кофе."
                 hide fm_mara1 with dissolve1
 
-                show gr_w5 at size, right with dissolve1
+                show gr_d5 at size, right with dissolve1
                 gr "Я не устал настолько, чтобы отказаться от ужина."
-                hide gr_w5 with dissolve1
+                hide gr_d5 with dissolve1
 
                 show fm_mara2 at size, right with dissolve1
                 fm_mara "Я имела в виду позже."
                 hide fm_mara2 with dissolve1
 
-                show gr_w1 at size, right with dissolve1
+                show gr_d1 at size, right with dissolve1
                 gr "Потом посмотрим."
-                hide gr_w1 with dissolve1
+                hide gr_d1 with dissolve1
 
-                "Мара кивает. Она не спорит."
+                show loran_d5 at size, left with dissolve1
+                l "”Даже не пытайся, сучка.”"
+                hide loran_d5 with dissolve1
                 "За столом снова становится тише. В бокалах остается меньше вина."
 
                 show fm_mara2 at size, right with dissolve1
@@ -32754,31 +32730,27 @@ label start:
                 fm_mara "Она звонила днем. Спрашивала, когда ты вернешься."
                 hide fm_mara2 with dissolve1
 
-                show gr_w5 at size, right with dissolve1
+                show gr_d1 at size, right with dissolve1
                 gr "И что ты сказала?"
-                hide gr_w5 with dissolve1
+                hide gr_d1 with dissolve1
 
                 show fm_june2 at size, right with dissolve1
                 fm_june "Что не знаю."
                 hide fm_june2 with dissolve1
 
-                show gr_w1 at size, right with dissolve1
+                show gr_d5 at size, right with dissolve1
                 gr "Правильно."
-                hide gr_w1 with dissolve1
+                hide gr_d5 with dissolve1
 
                 "Джун снова опускает глаза к тарелке."
-
-                show gr_w5 at size, right with dissolve1
-                gr "Мара, ты что-нибудь еще приготовила или мы будем до ночи вспоминать, кто где сидел десять лет назад?"
-                hide gr_w5 with dissolve1
 
                 show fm_mara1 at size, right with dissolve1
                 fm_mara "Есть еще горячее. И десерт."
                 hide fm_mara1 with dissolve1
 
-                show gr_w1 at size, right with dissolve1
-                gr "Тогда подавай."
-                hide gr_w1 with dissolve1
+                show gr_d5 at size, right with dissolve1
+                gr "Подавай."
+                hide gr_d5 with dissolve1
 
                 "Мара встает. Эли поднимается следом, но она останавливает его одним взглядом."
                 show fm_mara2 at size, right with dissolve1
@@ -32786,51 +32758,11 @@ label start:
                 hide fm_mara2 with dissolve1
 
                 "Эли послушно садится обратно. Уолт протягивает Маре блюдо, чтобы она не несла его через весь стол."
-                show fm_walt1 at size, right with dissolve1
-                fm_walt "Осторожно. Горячее."
-                hide fm_walt1 with dissolve1
-
-                show fm_mara1 at size, right with dissolve1
-                fm_mara "Я вижу."
-                hide fm_mara1 with dissolve1
-
-                "На несколько минут разговор затихает. Люди едят, пьют, обмениваются короткими фразами. Никто не смеется громко. Никто не забывает, кто сидит во главе стола."
+                "На несколько минут разговор затихает. Люди едят, пьют, обмениваются короткими фразами. Никто не смеется громко."
                 "Грейв иногда касается моей руки или спрашивает, достаточно ли мне еды. Эти небольшие жесты замечают все."
                 "Я начинаю понимать, что для них это и есть главное поздравление: не слова, а новый порядок, который им придется принять."
                 "Я не стала им ближе. Я стала опаснее для их привычного равновесия."
-
-                show gr_w1 at size, right with dissolve1
-                gr "Уолт, ты помнишь, как в первый год Томми чуть не сжег кухню?"
-                hide gr_w1 with dissolve1
-
-                show fm_walt2 at size, right with dissolve1
-                fm_walt "Помню."
-                hide fm_walt2 with dissolve1
-
-                show fm_tommy1 at size, right with dissolve1
-                fm_tommy "Это была неисправная плита."
-                hide fm_tommy1 with dissolve1
-
-                show fm_walt1 at size, right with dissolve1
-                fm_walt "Плита была выключена."
-                hide fm_walt1 with dissolve1
-
-                show fm_tommy2 at size, right with dissolve1
-                fm_tommy "Тогда неисправной была моя память."
-                hide fm_tommy2 with dissolve1
-
-                show fm_ruth1 at size, right with dissolve1
-                fm_ruth "Не удивительно. Она у тебя с рождения неисправная."
-                hide fm_ruth1 with dissolve1
-
-                "На этот раз смеются чуть свободнее. Даже Хэнк выдыхает что-то похожее на смешок, хотя тут же делает вид, что просто кашлянул."
-                "Я невольно присоединяюсь."
-
-                show gr_w5 at size, right with dissolve1
-                gr "Вот. Можете же разговаривать как люди."
-                hide gr_w5 with dissolve1
-
-                "Он поднимает бокал. Остальные повторяют движение."
+                "Грейв поднимает бокал. Остальные повторяют движение."
                 "И в этот момент входная дверь открывается так резко, что разговор обрывается сам собой."
 
                 "На пороге появляется женщина. Она не снимает куртку и не пытается улыбнуться."
@@ -32841,23 +32773,23 @@ label start:
                 hide fm_val1 with dissolve1
 
                 "Грейв даже не сразу поворачивает голову. Он спокойно ставит бокал на стол."
-                show gr_w1 at size, right with dissolve1
+                show gr_d1 at size, right with dissolve1
                 gr "Валери. Не сейчас. Я занят."
-                hide gr_w1 with dissolve1
+                hide gr_d1 with dissolve1
 
                 show fm_val2 at size, right with dissolve1
                 fm_val "Я задала вопрос."
                 hide fm_val2 with dissolve1
 
                 "Грейв наконец смотрит на нее. На лице нет ни удивления, ни беспокойства."
-                show gr_w5 at size, right with dissolve1
+                show gr_d3 at size, right with dissolve1
                 gr "А я сказал — не сейчас."
-                hide gr_w5 with dissolve1
+                hide gr_d3 with dissolve1
 
                 "Он берет со стола бокал и протягивает его в ее сторону."
-                show gr_w1 at size, right with dissolve1
+                show gr_d5 at size, right with dissolve1
                 gr "Сядь. Выпей с нами за мою свадебку."
-                hide gr_w1 with dissolve1
+                hide gr_d5 with dissolve1
 
                 "Валери смотрит на протянутый бокал. Потом на Грейва."
                 show fm_val1 at size, right with dissolve1
@@ -32874,9 +32806,9 @@ label start:
                 hide fm_val1 with dissolve1
                 "Грейв медленно встает."
                 "Он не торопится. Не кричит. Просто отодвигает стул и обходит стол."
-                show gr_w3 at size, right with dissolve1
+                show gr_d3 at size, right with dissolve1
                 gr "Повтори."
-                hide gr_w3 with dissolve1
+                hide gr_d3 with dissolve1
 
                 "Валери не успевает ответить. Грейв с размаху бьет ее по лицу."
                 "Она теряет равновесие и падает на пол рядом с осколками."
@@ -32885,49 +32817,47 @@ label start:
             
                 "Валери отворачивает голову. Ее косы разлетаются по полу."
                 "Грейв опускается на корточки, хватает ее за волосы и тянет голову вверх, заставляя посмотреть на него."
-                show gr_w3 at size, right with dissolve1
+                show gr_d3 at size, right with dissolve1
                 gr "Ты что, вообще забылась, контрабандистская шлюха?"
-                hide gr_w3
-                show gr_w5 at size, right 
+                hide gr_d3
+                show gr_d5 at size, right 
                 gr "Вы совсем забыли, что такое уважение? Решили, что если меня нет пару недель, то здесь можно делать все, что в голову взбредет?"
-                hide gr_w5 with dissolve1
+                hide gr_d5 with dissolve1
 
                 "Он держит ее за волосы еще секунду, не сводя с нее глаз."
-                show gr_w3 at size, right with dissolve1
+                show gr_d3 at size, right with dissolve1
                 gr "Я захожу в собственный дом, а тут бардак. Люди спорят о том, что я уже должен был решить. Деньги висят. Сроки сорваны. Каждый второй решил, что у него теперь отдельное мнение и отдельные правила."
-                hide gr_w3 with dissolve1
+                hide gr_d3 with dissolve1
 
                 "Он грубо отпускает Валери. Ее голова дергается в сторону, после чего она отползает, держась за кровоточащий нос."
                 "Грейв выпрямляется и медленно обводит взглядом всех за столом."
-                show gr_w3 at size, right with dissolve1
+                show gr_d3 at size, right with dissolve1
                 gr "Меня не было две недели. Две. И за это время вы умудрились забыть, кто здесь за все отвечает. Я должен вернуться и сам разбираться с каждым мелким дерьмом?"
-                hide gr_w3
-                show gr_w5 at size, right 
                 gr "Вы здесь не для того, чтобы ждать, пока я буду за вами подтирать. Я дал вам работу, место, деньги и крышу над головой. А вы даже элементарно удержать все в порядке не можете."
-                hide gr_w5 with dissolve1
+                hide gr_d3 with dissolve1
 
                 "Мара поднимается первой, но не делает ни шага вперед."
                 show fm_mara1 at size, right with dissolve1
                 fm_mara "Грейв, мы держали все под контролем. По счетам я..."
                 hide fm_mara1 with dissolve1
 
-                show gr_w3 at size, right with dissolve1
+                show gr_d3 at size, right with dissolve1
                 gr "Заткнулись."
-                hide gr_w3 with dissolve1
+                hide gr_d3 with dissolve1
 
                 "Рут поджимает губы. Даже она не находит, что добавить."
                 "Мара смотрит на Грейва, явно пытаясь поймать его взгляд. Дэррел выпрямляется, но молчит. Эли становится еще меньше на своем стуле."
-                show gr_w3 at size, right with dissolve1
+                show gr_d3 at size, right with dissolve1
                 gr "Разошлись работать. Прямо сейчас."
-                hide gr_w3 with dissolve1
+                hide gr_d3 with dissolve1
 
                 "Никто не задает вопросов. Стулья отодвигаются почти одновременно."
                 "Мара опускает глаза и начинает собирать бумаги. Дэррел уже проверяет телефон. Хэнк встает так резко, что стул скребет по полу. Уолт задерживается на секунду, глядя на Валери, но не подходит к ней."
                 "Джун закрывает папку. Томми отводит взгляд. Эли почти роняет салфетку, когда поднимается."
                 "Грейв поворачивается к Валери."
-                show gr_w3 at size, right with dissolve1
+                show gr_d3 at size, right with dissolve1
                 gr "А ты. Пошла вон из моего дома."
-                hide gr_w3 with dissolve1
+                hide gr_d3 with dissolve1
 
                 "Валери медленно поднимается. Одной рукой она держится за край стола, другой убирает волосы с лица. Она не смотрит ни на кого из остальных."
                 "Ее взгляд на секунду встречается с моим. В нем нет просьбы о помощи. Только злость."
@@ -32935,18 +32865,18 @@ label start:
                 "Валери отворачивается и идет к выходу. Дверь захлопывается за ней."
 
                 "Грейв провожает ее взглядом, потом поворачивается ко мне так, будто ничего особенного не произошло."
-                show gr_w1 at size, right with dissolve1
-                gr "Лоран, я пошел. Убери все со стола."
-                hide gr_w1 with dissolve1
+                show gr_d1 at size, right with dissolve1
+                gr "Лоран, убери все со стола."
+                hide gr_d1 with dissolve1
 
-                "Я смотрю на него. На стену, по которой стекает вино. На осколки у ножки стола. На пустое место, где только что стояла Валери."
+                "Я смотрю на него."
                 show loran_d1 at size, left with dissolve1
                 l "Хорошо."
                 hide loran_d1 with dissolve1
 
                 "Грейв коротко кивает и уходит, даже не проверяя, начну ли я сразу."
                 "Остальные тоже не задерживаются. Они расходятся по своим делам так быстро, что через несколько секунд в гостиной остаются только накрытый стол и я."
-                "Я смотрю на входную дверь. Валери уже ушла."
+                "Я смотрю на входную дверь."
                 "Ее вопрос все еще звучит в голове."
                 "Кто такой Микки?"
                 "И почему Грейв не захотел отвечать?"
@@ -32957,118 +32887,112 @@ label start:
                         "Валери явно знает что-то, чего не знают остальные. И, судя по ее лицу, это не та информация, которую она собиралась спокойно обсуждать за столом."
                         "Грейв сказал убрать со стола. Не сказал, что мне запрещено выйти за дверь."
                         "Я убеждаю себя, что успею вернуться до того, как он заметит."
-                        scene grave_detroit_hall with fade
-                        "Я быстро прохожу через коридор."
-                        "У входной двери на секунду останавливаюсь, прислушиваясь. Снаружи слышны шаги по крыльцу."
                         "Я открываю дверь и выхожу следом."
-                        scene grave_detroit_exterior with fade
+                        scene grave_house with fade
                         "Валери уже спускается по дорожке. Я ускоряю шаг."
                         show loran_d1 at size, left with dissolve1
                         l "Эй! Валери! Подожди!"
                         hide loran_d1 with dissolve1
-                        "Она не останавливается сразу. Только возле калитки резко оборачивается."
-                        show fm_val1 at size, right with dissolve1
+                        "Она не останавливается сразу."
+                        show fm_val_1 at size, right with dissolve1
                         fm_val "Чего тебе?"
-                        hide fm_val1 with dissolve1
-                        show loran_d5 at size, left with dissolve1
+                        hide fm_val_1 with dissolve1
+                        show loran_d2 at size, left with dissolve1
                         l "Я хочу понять, что сейчас произошло."
-                        hide loran_d5 with dissolve1
-                        show fm_val2 at size, right with dissolve1
+                        hide loran_d2 with dissolve1
+                        show fm_val_2 at size, right with dissolve1
                         fm_val "А я хочу знать, где Микки. Но, как видишь, сегодня никто не отвечает на мои вопросы."
-                        hide fm_val2 with dissolve1
+                        hide fm_val_2 with dissolve1
                         show loran_d1 at size, left with dissolve1
-                        l "Кто он?"
+                        l "Кто такой Микки?"
                         hide loran_d1 with dissolve1
                         "Валери смотрит на меня так, будто не верит, что я действительно задаю этот вопрос."
-                        show fm_val1 at size, right with dissolve1
+                        show fm_val_1 at size, right with dissolve1
                         fm_val "Ты серьезно?"
-                        hide fm_val1 with dissolve1
-                        show loran_d5 at size, left with dissolve1
-                        l "Я не знаю тебя. И не знаю, о ком ты говоришь."
-                        hide loran_d5 with dissolve1
-                        show fm_val2 at size, right with dissolve1
-                        fm_val "Зато знаешь своего мужа. Спроси у него."
-                        hide fm_val2 with dissolve1
+                        hide fm_val_1 with dissolve1
+                        show loran_d2 at size, left with dissolve1
+                        l "Я действительно понятия не имею, о ком ты."
+                        hide loran_d2 with dissolve1
+                        show fm_val_2 at size, right with dissolve1
+                        fm_val "Спроси у своего мужа."
+                        hide fm_val_2 with dissolve1
                         show loran_d1 at size, left with dissolve1
                         l "Я спрашиваю тебя. Почему ты пришла и начала орать на него?"
                         hide loran_d1 with dissolve1
-                        show fm_val1 at size, right with dissolve1
+                        show fm_val_1 at size, right with dissolve1
                         fm_val "Потому что Микки уехал за тобой и не вернулся."
-                        hide fm_val1 with dissolve1
+                        hide fm_val_1 with dissolve1
                         "Я перестаю двигаться."
                         show loran_d1 at size, left with dissolve1
                         l "За мной?"
                         hide loran_d1 with dissolve1
-                        show fm_val2 at size, right with dissolve1
-                        fm_val "Да. Грейв отправил его за тобой. Сказал, чтобы он нашел тебя и забрал деньги."
-                        hide fm_val2 with dissolve1
+                        show fm_val_1 at size, right with dissolve1
+                        fm_val "Да. Грейв отправил его за тобой. Приказал, чтобы он нашел тебя и забрал деньги."
+                        hide fm_val_ with dissolve1
                         "Я смотрю на нее, пытаясь понять, правильно ли услышала."
-                        show loran_d5 at size, left with dissolve1
-                        l "Какие еще деньги?"
-                        hide loran_d5 with dissolve1
-                        show fm_val1 at size, right with dissolve1
-                        fm_val "Те, которые, по мнению твоего мужа, ты должна была отдать. Не делай такое лицо. Он отправил Микки не цветы тебе вручать."
-                        hide fm_val1 with dissolve1
+                        show loran_d2 at size, left with dissolve1
+                        l "При чем тут твой Микки?"
+                        hide loran_d2 with dissolve1
+                        show fm_val_1 at size, right with dissolve1
+                        fm_val "Не делай такое лицо."
+                        hide fm_val_1 with dissolve1
                         show loran_d1 at size, left with dissolve1
                         l "Грейв ничего мне об этом не говорил."
                         hide loran_d1 with dissolve1
-                        show fm_val2 at size, right with dissolve1
+                        show fm_val_1 at size, right with dissolve1
                         fm_val "Вот именно."
-                        hide fm_val2 with dissolve1
+                        hide fm_val_1 with dissolve1
                         "Валери делает шаг ближе. Ее голос становится ниже, но от этого не мягче."
-                        show fm_val1 at size, right with dissolve1
+                        show fm_val_1 at size, right with dissolve1
                         fm_val "Ты думаешь, раз он надел тебе кольцо, то теперь все будет честно? Думаешь, он вдруг начал тебе доверять?"
-                        fm_val "Он послал человека за тобой, чтобы забрать деньги. А теперь этот человек пропал. И ты стоишь здесь и спрашиваешь меня, кто он такой."
-                        hide fm_val2 with dissolve1
-                        show loran_d5 at size, left with dissolve1
-                        l "Я не знала, что он приезжал."
-                        hide loran_d5 with dissolve1
-                        show fm_val1 at size, right with dissolve1
-                        fm_val "Может, потому что он не успел до тебя добраться. Может, потому что твой муж решил не рассказывать тебе, что именно ему поручил."
-                        hide fm_val1 with dissolve1
+                        fm_val "Он послал человека за тобой, чтобы забрать деньги. А теперь этот человек пропал. Подумай на досуге."
+                        hide fm_val_1 with dissolve1
+                        show loran_d1 at size, left with dissolve1
+                        l "Я не видела за собой хвост."
+                        hide loran_d1 with dissolve1
+                        show fm_val_1 at size, right with dissolve1
+                        fm_val "Может, потому что он не успел до тебя добраться."
+                        hide fm_val_1 with dissolve1
                         "Я сглатываю. В голове вертится слишком много вопросов, но ни один не складывается в нормальную фразу."
                         show loran_d1 at size, left with dissolve1
                         l "Я все понимаю. Ты злишься. Но Грейв не такой плохой, как тебе кажется. Ты просто пришла сюда с негативом, бросила ему вызов при всех, и..."
                         hide loran_d1 with dissolve1
-                        show fm_val2 at size, right with dissolve1
-                        fm_val "Ты че, ебанутая совсем?"
-                        hide fm_val2 with dissolve1
-                        show fm_val1 at size, right with dissolve1
+                        show fm_val_1 at size, right with dissolve1
+                        fm_val "Ты что, ебанутая совсем?"
                         fm_val "Ты только что видела, как он меня избил за один разбитый бокал, и теперь объясняешь мне, какой он хороший?"
-                        hide fm_val1 with dissolve1
-                        show fm_val2 at size, right with dissolve1
                         fm_val "Микки уехал за тобой по его приказу. Не вернулся. А ты стоишь тут и защищаешь его."
-                        hide fm_val2 with dissolve1
+                        fm_val "Он мог сдохнуть из-за этой твари!"
+                        hide fm_val_1 with dissolve1
                         "Я открываю рот, но слова застревают."
                         if evil > 0:
-                            "Ее тон задевает меня сильнее, чем сами обвинения. Я не хочу слушать, как она говорит о Грейве. Не хочу, чтобы какая-то женщина, которую я впервые вижу, объясняла мне, что происходит в моем браке."
+                            "Ее тон задевает меня сильнее, чем сами обвинения."
+                            "Я не хочу слушать, как она говорит о Грейве. Не хочу, чтобы какая-то женщина, которую я впервые вижу, объясняла мне, что происходит в моем браке."
                             "Я делаю шаг вперед и резко бью ее по щеке."
-                            with hpunch
                             "Голова Валери поворачивается в сторону. Она медленно возвращает взгляд ко мне."
-                            show loran_d5 at size, left with dissolve1
+                            show loran_d1 at size, left with dissolve1
                             l "Пошла нахуй отсюда, пока я снова не позвала мужа."
-                            hide loran_d5 with dissolve1
+                            hide loran_d1 with dissolve1
                             
                         else:
-                            "Я не верю Валери. Вернее, не хочу верить. В ее словах слишком много злости, слишком много желания задеть меня."
-                            show loran_d5 at size, left with dissolve1
+                            "Я не верю Валери. В ее словах слишком много злости, слишком много желания задеть меня."
+                            show loran_d1 at size, left with dissolve1
                             l "Это неправда. Ты ничего не знаешь о нас с Грейвом. И ты просто дура, если решила, что можешь прийти сюда и рассказать мне, что мой муж думает обо мне."
-                            hide loran_d5 with dissolve1
-                            show fm_val1 at size, right with dissolve1
-                            fm_val "Пошла ты нахуй."
-                            hide fm_val1 with dissolve1
+                            hide loran_d1 with dissolve1
+                            show fm_val_1 at size, right with dissolve1
+                            fm_val "Да пошла ты нахуй."
+                            hide fm_val_1 with dissolve1
                             "Она смотрит на меня еще секунду, затем отворачивается и уходит по улице."
                         "Я разворачиваюсь и иду обратно к дому."
                         "Но, сделав несколько шагов, замечаю движение за стеклом."
                         "В окне гостиной стоит Мара. Она смотрит прямо на меня. Не прячется, не отворачивается, когда наши взгляды встречаются."
-                    
                         "Ее лицо невозможно прочитать. Но я прекрасно понимаю, что она видела, как я вышла за Валери, хотя Грейв приказал мне остаться и убрать стол."
-               
-                        "Черт."
-                        "Мне пизда."
+    
+                        show loran_d1 at size, left with dissolve1
+                        l "”Блять.”"
+                        hide loran_d1 with dissolve1
                         "Я не должна была выходить. И теперь Мара знает, что я ослушалась Грейва."
                       
-                        scene grave_detroit_hall with fade
+                        scene gr_coridor with fade
                         "В коридоре тихо. Из дальней комнаты доносится приглушенный разговор, но слов не разобрать."
                         "Я закрываю за собой дверь и на мгновение прислоняюсь к ней спиной."
                         "В гостиную сейчас лучше не возвращаться."
@@ -33079,7 +33003,9 @@ label start:
                         "Я смотрю на дверь, за которой исчезла Валери."
                         "Вопрос о Микки крутится в голове, но Грейв ясно сказал, что мне делать."
                         "Я не собираюсь проверять, насколько далеко он готов зайти сегодня."
-                        "Лучше не буду действовать ему на нервы."
+                        show loran_d2 at size, left with dissolve1
+                        l "”Лучше не буду действовать ему на нервы.”"
+                        hide loran_d2 with dissolve1
                         "Я глубоко вдыхаю и принимаюсь за уборку."
                         "Сначала собираю тарелки. Потом убираю приборы и бокалы, которые остались целыми."
                         "Осколки стекла лежат возле стены. Я беру плотную салфетку и аккуратно собираю крупные куски, стараясь не порезать пальцы."
@@ -33091,309 +33017,529 @@ label start:
                         show fm_june1 at size, right with dissolve1
                         fm_june "Осторожнее с мелкими. Они остаются в щелях."
                         hide fm_june1 with dissolve1
-                        show loran_w1 at size, left with dissolve1
+                        show loran_d1 at size, left with dissolve1
                         l "Я вижу."
-                        hide loran_w1 with dissolve1
+                        hide loran_d1 with dissolve1
                         "Джун кивает и уходит. Она не предлагает помочь. Я и не прошу."
                         "Мара появляется в дверном проеме, когда я уже заканчиваю протирать пол."
-                        show fm_mara1 at size, right with dissolve1
-                        fm_mara "Грейв попросил убрать все?"
-                        hide fm_mara1 with dissolve1
-                        show loran_w5 at size, left with dissolve1
-                        l "Да."
-                        hide loran_w5 with dissolve1
-                        show fm_mara2 at size, right with dissolve1
-                        fm_mara "Ясно."
-                        hide fm_mara2 with dissolve1
                         "Она смотрит на пятно на стене, затем на тряпку в моих руках."
                         show fm_mara1 at size, right with dissolve1
                         fm_mara "Для стены понадобится другое средство. Я оставлю его на кухне."
                         hide fm_mara1 with dissolve1
-                        show loran_w1 at size, left with dissolve1
+                        show loran_d1 at size, left with dissolve1
                         l "Хорошо."
-                        hide loran_w1 with dissolve1
-                        "Мара не спрашивает, почему я не пошла за Валери. Не предлагает объяснений. Просто уходит, оставив после себя слабый запах духов."
+                        hide loran_d1 with dissolve1
                         "Я заканчиваю уборку одна."
                         "Когда стол наконец становится чистым, я поправляю стулья и убираю последнюю салфетку. Праздничный ужин будто и не происходил."
-                        "Только разбитого бокала больше нет, а на стене осталось небольшое темное пятно."
+                        "Только на стене осталось небольшое темное пятно."
                         "Я мою руки, выключаю свет в гостиной и поднимаюсь наверх."
-                        scene grave_detroit_hall with fade
+                        scene gr_coridor with fade
                         "Коридор встречает меня тишиной. Из кабинета Грейва доносится приглушенный голос."
                         "Я не останавливаюсь."
                         scene loran_room2 with fade
                         "Я захожу в комнату и прикрываю за собой дверь."
-
-                "Но в дальнем конце, возле двери в спальню, стоит темная фигура."
+                "Обвожу комнату взглядом. Все осталось так, как было при мне."
+                "Только чище."
+                "В комнате значительно теплее. Я прохожу к шкафу, снимаю верхнюю одежду."
+                "Разминаю шею руками и оборачиваюсь к двери."
+                "Вижу чью-то фигуру и вздрагиваю."
                 play sound "screamer.mp3"
                 scene taelor_detroit1 with flashbulb
-                "Сначала я принимаю ее за тень от открытой двери."
-                "Потом фигура чуть поворачивает голову."
-                "Черная джинсовая куртка. Темные волосы. Знакомый силуэт."
-                "На мгновение я испытываю нелепое облегчение: знакомое лицо посреди пустого дома."
+                "В дверном проеме стоит человек. Черная джинсовая куртка, темные волосы, знакомый силуэт."
+                "Несколько секунд я просто смотрю на него, пытаясь понять, как он вообще оказался здесь."
                 l "Таэнада?.."
-                t "Привет, Лоран."
-                "Он произносит мое имя так спокойно, будто мы случайно встретились в магазине."
-                "Я делаю полшага вперед, сама не понимая зачем."
-                t "Ты чего так смотришь?"
+                t "Привет, Ло."
                 l "Что ты здесь делаешь?"
-                t "Гуляю."
-                l "По моему дому?"
-                t "А что такого?"
-                l "Ты не можешь просто..."
-                t "Ну так я странный."
-
-                "Я смотрю на него, пытаясь понять, каким образом он оказался внутри."
-                "Входная дверь закрыта. Я сама проводила Грейва. Сигнализация не сработала."
-                "Мой взгляд опускается к его ботинкам."
-                "На них нет ни следа уличной грязи или влаги, хотя дорожка перед домом была мокрой после дождя."
-                "Я снова поднимаю глаза."
-                "Таэнада улыбается."
-                t "В чем дело, Ло? Выглядишь так, будто увидела призрака."
-                "И тут я замечаю его рукав."
-                "Манжет черной джинсовки чуть сдвинут. Под ним виднеется белый бинт."
-                "В голове вспыхивает знакомая фраза из заключения эксперта: клетки чужеродного эпителия и кровь."
-                "«Просто не говори обо мне никому»."
-                "«Я стараюсь быть незаметным»."
-                "Воспоминания, которые я так старательно складывала в дальний угол, вдруг оказываются совсем рядом."
-
-                scene taelor_detroit2 with fade
-                "Таэнада замечает, куда я смотрю."
-                "Его правая рука чуть отходит от бедра."
-                "Между пальцами блеснет металл."
-                "Нож."
-                l "Что у тебя в руке?"
-                t "А? Ах, это..."
-                "Он поднимает руку и небрежно вертит ножом между пальцев, словно показывает фокус."
-                "Лезвие ловит свет из коридора."
-                "Я перестаю слышать собственное дыхание."
-                l "Таэнада..."
-                "Он делает шаг ко мне."
-                t "Не ожидала?"
-                "Я отступаю, пока не упираюсь спиной в стену."
-                if evil > 0:
-                    l "Не подходи. Я больше не собираюсь делать вид, что ничего не понимаю."
+                t "Не самое теплое приветствие."
+                l "Ты появился у меня в спальне посреди ночи. Думаю, я вправе сначала услышать объяснение."
+                t "Я бы с удовольствием рассказал, но сначала мне нужна помощь."
+                l "Что?"
+                "Он чуть поворачивается, и я замечаю, что одну руку он прижимает к боку. Под манжетом виднеется белый бинт. На ткани проступило темное пятно."
+                t "Мне бы перевязаться."
+                l "Ты ранен?"
+                t "Как видишь."
+                l "Это не ответ."
+                t "Я не очень хорошо себя чувствую, Ло. Давай не будем начинать с допроса."
+                "Я невольно оглядываюсь на окно. На секунду мне кажется, что оттуда можно понять, как он сюда попал."
+                l "Ты появился у меня в спальне посреди ночи и теперь просишь о помощи?"
+                t "Я не вломился."
+                l "Тогда объясни, как ты прошел мимо охраны."
+                t "Я не знал, к кому еще обратиться."
+                l "Ты мог обратиться в больницу."
+                t "Не мог."
+                l "Почему?"
+                t "Потому что мне нельзя, чтобы меня там увидели."
+                l "Кто тебя ищет?"
+                t "Это долгая история."
+                l "Тогда у тебя будет много времени рассказать ее полиции."
+                "Он опускает глаза на бинт."
+                t "Я не прошу тебя верить мне. Просто помоги."
+                if tae_friend == 1:
+                    "Я осторожно снимаю старый бинт. Под ним виднеются несколько длинных царапин, пересекающих кожу на предплечье."
+                    "Они уже не выглядят свежими. Края покраснели и припухли, местами образовались желтоватые корочки. Одна из царапин явно загноилась."
+                    l "Господи, что ты с рукой сделал?"
+                    t "Ничего особенного."
+                    l "Ничего особенного? У тебя всё воспалилось."
+                    t "Само пройдет."
+                    l "Судя по всему, не очень-то проходит."
+                    "Я достаю антисептик и стерильные салфетки."
+                    l "Давно это у тебя?"
+                    t "Несколько дней."
+                    l "И ты всё это время ходил так?"
+                    t "Не было времени сходить в больницу."
+                    l "Потрясающе."
+                    "Я наношу антисептик на поврежденную кожу и аккуратно закрываю царапины чистой повязкой."
+                    "Таэнада смотрит не на руку, а на меня."
+                    l "Что?"
+                    t "Ничего."
+                    l "Ты пялишься."
+                    t "Пытаюсь понять, почему ты всё-таки помогаешь."
+                    l "Потому что ты сидишь передо мной с загноившейся рукой. Не делай из этого больше, чем есть."
+                    t "Я и не делаю."
+                    "Я закрепляю повязку и убираю использованные салфетки."
+                    l "Теперь объясни, почему ты пришел именно ко мне. Ты ведь понимаешь, как это выглядит?"
+                    t "Понимаю."
+                    l "И все равно решил, что можешь просто появиться в моем доме."
+                    t "Я хотел увидеть тебя."
+                    l "Для этого не обязательно проникать в спальню."
+                    t "Я не был уверен, что ты согласишься со мной встретиться."
+                    l "Поэтому решил не оставлять мне выбора?"
+                    t "Я не так это задумал."
+                    l "А как?"
+                    t "Убедиться, что ты жива. Увидеть тебя."
+                    "Я заканчиваю обработку и убираю аптечку."
+                    l "Готово. Но с рукой тебе всё равно стоит показаться врачу. Если воспаление не пройдет, само оно не рассосется."
+                    t "Спасибо."
+                    l "Не благодари. Я пока не решила, что делать с тем, что ты здесь."
+                    t "Справедливо."
                 else:
-                    l "Пожалуйста... скажи, что это какая-то очень больная шутка."
-                "Таэнада наклоняет голову. Его улыбка становится шире."
-                t "Ты все еще пытаешься подобрать объяснение?"
-                l "Я никому ничего не скажу. Просто уходи."
-                t "Ты правда думаешь, что дело в том, скажешь ты кому-нибудь или нет?"
-                "Он делает еще шаг."
-                "Теперь между нами совсем мало места."
+                    "Я не двигаюсь с места."
+                    l "Нет."
+                    t "Нет?"
+                    l "Я не собираюсь к тебе подходить."
+                    t "Я попросил только аптечку."
+                    l "А я сказала нет."
+                    "Он смотрит на меня, потом на свою руку."
+                    t "Ты даже не спросишь, что случилось?"
+                    l "Я уже спросила. Ты не ответил."
+                    t "Я не хотел втягивать тебя."
+                    l "Тогда не втягивай. Уходи."
+                    t "Я не могу."
+                    l "Это не моя проблема."
+                    t "Ло, мне нужна помощь."
+                    l "Тогда вызывай скорую."
+                    t "Не могу."
+                    l "Ты повторяешь одно и то же. Почему?"
+                    t "Потому что не могу."
+                    l "Ты думаешь, это должно меня убедить?"
+                    "Он делает осторожный шаг, и я сразу отступаю."
+                    l "Стой там."
+                    t "Я не собираюсь нападать на тебя."
+                    l "Я не знаю, что ты собираешься делать. Я вообще не знаю, как ты сюда попал."
+                    t "Я пришел поговорить."
+                    l "В моей спальне? Ночью? И ты решил, что я просто стану слушать?"
+                    t "У меня не было другого способа."
+                    l "У тебя всегда есть другой способ."
+                    "Я смотрю на его бинт."
+                    "На секунду мне хочется спросить, что это за рана."
+                    l "Не подходи. Я сейчас позову охрану."
+                    t "И что ты им скажешь?"
+                    l "Что в моем доме посторонний мужчина."
+                    t "Ты уверена, что они сочтут меня посторонним?"
+                    l "Что это значит?"
+                    t "Ничего. Забудь."
+                    l "Нет уж. Договаривай."
+                    t "Ты всегда хотела получить ответ, а когда он оказывается рядом, сразу зовешь кого-нибудь другого."
+                    l "Я не обязана разговаривать с тобой."
+                    t "Нет. Не обязана."
+                    "Он произносит это неожиданно тихо. На секунду мне кажется, что он действительно отступит."
+                    t "Но я все равно надеялся, что ты хотя бы выслушаешь."
+                    l "Я слушаю. Говори."
+                    t "Не здесь."
+                    l "Еще один шаг — и я закричу."
+                    t "Хорошо."
+                    "Он медленно поднимает свободную руку, показывая пустую ладонь."
+                    t "Я не буду подходить."
+                    l "Тогда объясни, зачем пришел."
+                    t "Из-за тебя."
+                    l "Это не объяснение."
+                    t "Я хотел тебя увидеть."
+                    l "Ты мог найти другой способ."
+                    t "Мог."
+                    l "Но выбрал этот."
+                    t "Да."
+                "Я наконец замечаю то, что все это время старалась не замечать."
+                "Его левая рука находится слишком близко к телу. Пальцы сжаты. Под краем куртки что-то поблескивает."
+                scene taelor_detroit2 with fade
+               
+                "Нож."
+                "Я перестаю дышать."
+                l "Что это?"
+                "Таэнада опускает глаза, словно только теперь вспоминает о предмете в своей руке."
+                t "Ло..."
+                l "Положи."
+                t "Дай мне объяснить."
+                l "Положи нож."
+                t "Я не собирался его использовать."
+                l "Тогда тебе не составит труда положить его на тумбочку."
+                "Он смотрит на меня. На мгновение в его лице мелькает что-то похожее на обиду."
+                t "Ты правда думаешь, что я пришел сюда, чтобы причинить тебе вред?"
+                l "Я не знаю, зачем ты пришел. Именно поэтому положи нож."
+                t "Ты можешь хотя бы дослушать?"
+                l "С ножом в руке — нет."
+                "Он медленно опускает руку и кладет нож на тумбочку."
+                "Не бросает. Не отодвигает к себе. Просто оставляет его на деревянной поверхности и убирает руку."
+                t "Вот."
+                l "Отойди от него."
+                "Он делает шаг назад."
+                t "Довольна?"
+                l "Нет."
+                t "Я так и думал."
+                "Я не свожу глаз с ножа. Он лежит всего в нескольких шагах. Теперь я замечаю темные пятна на рукояти и неровный след у основания клинка."
+                "Это ведь..."
+                l "Откуда он у тебя?"
+                t "О чем ты?"
+                "Этого не может быть."
+                "Я наклоняюсь, пытаясь лучше рассмотреть рукоять."
+                l "Отвечай. Откуда у тебя мой нож?"
+                "Таэнада молчит."
+                "Я делаю шаг к тумбочке, не сводя с него глаз, и забираю нож. Металл холодит ладонь."
+                "Только теперь я направляю на него острие."
+                t "Ты слишком рано пугаешься."
+                l "Я не пугаюсь."
+                t "Тогда почему у тебя дрожат руки?"
+                "Я смотрю на собственные пальцы."
+                "Он чуть склоняет голову, словно прислушивается к чему-то за дверью."
+                t "Ты слышишь?"
+                "Я невольно замираю."
+                l "Замолчи! Ты специально это делаешь."
+                t "Что именно?"
+                l "Пытаешься заставить меня отвлечься."
+                t "Ты и без меня прекрасно отвлекаешься."
+                t "Ло, я просто хотел поговорить."
+                l "Тогда говори."
+                t "Я хотел узнать, как ты."
+                l "Ты появился здесь только ради того, чтобы спросить, как у меня дела?"
+                t "Звучит глупо, когда ты так говоришь."
+                l "Потому что это глупо."
+                t "Наверное."
+                "Он опускает взгляд, будто подбирает слова."
+                t "Я просто подумал, что после всего, что случилось... после Микки..."
+                "Я не сразу понимаю, что именно меня зацепило. Слова будто доходят с опозданием, и только потом складываются в одно имя."
+                "Я делаю шаг к нему."
+                l "Подожди. Откуда ты знаешь Микки?"
+                t "Кого?"
+                l "Микки. Ты только что назвал его по имени."
+                t "Разве?"
+                l "Да. Я прекрасно слышала."
+                "На этот раз он не отвечает сразу. Пауза короткая, почти незаметная, но я успеваю ее поймать."
+                t "Наверное, оговорился."
+                l "Чем? Ты не мог случайно оговориться именем человека, о котором я тебе не рассказывала."
+                t "Ты уверена, что не упоминала его?"
+                l "Абсолютно. Я помню наши разговоры. Я помню, о чем говорила с тобой, а о чем — нет. Микки среди этого не было."
+                t "Значит, я услышал его имя где-то еще."
+                l "Где?"
+                t "Лоран, это всего лишь имя."
+                "Он произносит это мягко, почти терпеливо. Так говорят с человеком, который начинает нервничать из-за пустяка."
+                "И именно поэтому я чувствую, как внутри поднимается холодная злость. Он уже пытается убедить меня, что я преувеличиваю."
+                l "Нет. Не делай так. Не говори со мной так, будто я не понимаю, что услышала."
+                "Микки."
+                "Валери сказала, что он отправился следом и так и не вернулся."
+                "Грейв говорил, что его не нашли."
+                "Не нашли."
+                "Я смотрю на Таэнада."
+                
+                if chose_kam == 0:
+                    "В памяти всплывает папка Рида."
+                    "Микки Питтерсон. Дата смерти: 19.10.1996 год."
+                    "Это не может быть совпадением."
+                    
+                "Я снова обращаю внимание на его бинт."
+                "«...под ногтями жертвы обнаружены клетки чужеродного эпителия и кровь...»"
+                "«Просто не говори обо мне никому...»"
 
+                if "unlabelled_bottle" in ms_evidence_found:
+                    scene ulika3 with flashbulb
+                    "Я вспоминаю бутылку и маркировку на ее донышке. Южная Корея."
+                    scene taelor_detroit2 with fade
+
+                if "black_denim_fragment" in ms_evidence_found:
+                    scene ulika2 with flashbulb
+                    "В памяти всплывает знакомая ткань. Клочок черной джинсы."
+                    scene taelor_detroit2 with fade
+
+                "Я снова смотрю на него. Теперь мне уже недостаточно совпадений, но и доказательств у меня нет. Есть только бинт, нож и имя, которое он произнес так, будто не должен был его знать."
+                "Я могла бы позвать Грейва. Он в нескольких комнатах отсюда. Стоит мне повысить голос — и сюда сбегутся люди."
+                "Но если я подниму тревогу, Таэнада схватят прежде, чем он успеет что-либо объяснить. Грейв не станет ждать, пока я разберусь. Он увидит чужака с ножом в нашем доме и решит все сам."
+                l "Ты убил его?"
+                t "Кого?"
+                l "Микки."
+                t "Нет."
+                "Ответ звучит так быстро, что я не успеваю заметить даже малейшего колебания."
+                l "Ты уверен?"
+                t "Абсолютно."
+                "Он произносит это слишком легко."
+                "Таэнада не отводит взгляда. Я чувствую, что он наблюдает за каждой моей реакцией, будто ждет, когда я сама выдам ему что-то важное."
+                t "Ты задаешь не те вопросы."
+                l "Тогда подскажи правильный."
+                t "Спроси себя, кому ты доверяешь."
+                l "Я не собираюсь играть с тобой в эти игры."
+                t "А я и не играю."
+                "Я пытаюсь найти в его словах хоть одну зацепку, но он снова меняет направление разговора."
+                l "Мне надоело. Отвечай. Что ты сделал с ними?"
+                l "И зачем тебе я?"
+                "Я подхожу ближе и острие ножа касается его кадыка."
+                t "Интересно."
+                "Таэнада наклоняет голову."
+                l "Кто ты такой?"
+                t "Опять нож. Ты не задумывалась о том, насколько это банально?"
+                t "Столько следов остается, да и веселья никакого в этом нет."
+                l "Зачем ты это сделал?"
                 t "Ты ищешь мотив?"
                 t "Думаешь, у меня в кармане лежит оправдание, свернутое в аккуратный листок?"
-                "Он тихо смеется."
+                "Он тихо смеется, что заставляет меня вжать голову в плечи."
                 t "Разве Альфреду Фишу нужен был мотив, когда он писал родителям, что съел их дочь?"
                 t "Или Эдмунду Кемперу для того, чтобы зарезать собственных бабушку и дедушку?"
                 "Таэнада делает паузу."
-                t "Эта старуха слишком много знала. У нее был слишком длинный язык, который стоило отрезать еще в нашу первую встречу."
+                t "Эта старуха раздражала меня. У нее был слишком длинный язык, который стоило отрезать еще в нашу первую встречу."
                 t "Я проявил милосердие, что сразу не накинулся на нее."
 
                 if chose_kam == 0:
-                    t "А Микки... Ему просто не надо было лезть не в свое дело."
-                    t "Ничего, теперь его разодранное лицо будут дожирать черви."
+                    t "А Микки... Я его предупреждал."
+                    t "Не стоило лезть не в свое дело."
+                    t "Ничего, теперь его разодранное лицо дожирают черви."
 
                 "У меня перехватывает дыхание."
                 l "Ты больной ублюдок..."
-                t "О, не-ет, милая Ло. Мы с тобой очень похожи."
+                t "О, Боже, Ло. Ты ведь абсолютно такая же."
                 t "Признай, ты всю жизнь хотела прикончить своего отца, чтобы он больше не поднимал руку на твою мать."
-                t "А когда его посадили за то, что он грохнул ее, ты еле сдержалась, чтобы не прийти в тюрьму и не выстрелить в него через стекло во время свидания."
+                t "А когда его посадили, ты еле сдержалась, чтобы не прийти в тюрьму и не выстрелить в него через стекло во время свидания."
                 "Мир замирает."
-                l "Откуда ты это знаешь?"
-                t "Я многое знаю, но не многое рассказываю."
-                "Он медленно обходит меня, не сводя глаз с моего лица."
+                l "Ты не можешь этого знать."
+                t "Я знаю о тебе больше, чем ты можешь себе представить."
+                "Он медленно обходит меня по кругу."
                 t "Ты слышала, как твоя мать плакала по ночам? Это ведь было не из-за отца."
                 t "Это было из-за тебя."
                 t "Ты — живое напоминание о цепи, которую она не могла разорвать."
                 t "Никто не хотел, чтобы ты рождалась."
                 t "Ты сломала их жизни еще до того, как научилась ходить."
                 l "Заткнись."
-                "Он оказывается у меня за спиной. Его голос звучит почти возле самого уха."
+                "Таэнада подходит вплотную к моей спине. Его дыхание обжигает кожу на моей шее."
                 t "Ты — корень проблем. Гниль, от которой все пошло."
                 t "Ты во всем виновата."
                 if evil > 0:
-                    "Я резко поворачиваюсь."
+                    "Я резко поворачиваюсь к нему."
                     l "Закрой свой рот, конченный ублюдок!"
                 else:
-                    "Я теряю опору под ногами и хватаюсь за стену."
+                    "Я на секунду теряю опору под ногами."
                     l "Ты ничего о них не знаешь."
-                t "Даже решила потрахаться с детективом, лишь бы отмыться."
-                t "Но поверь, моя милая Ло, он при первой возможности отвернется от тебя, как от грязной шавки."
-                "Я резко оборачиваюсь."
-                "Нож все еще в его руке."
-                l "Ты следил за мной."
-                t "Наконец-то."
-                l "Ты убил их."
-                t "Ты ведь уже знаешь ответ."
-                "Я чувствую, как дрожат пальцы."
+
+                t "Даже Грейв отвернется от тебя."
+                "У меня кольнуло сердце."
+                t "Ты ведь думала, что стоит только уехать — и все останется здесь."
+                t "Но куда ты поедешь? К кому?"
+                t "Ты сама не знаешь."
+                t "Потому что ты — грязь."
+
+                "Я резко оборачиваюсь. Острие останавливается в дюйме от его кадыка."
+                l "Ты ничего не знаешь!"
+
+                if evil > 0:
+                    "И вдруг из моей груди вырывается смех."
+                    l "Это они сломали мою жизнь! Не я их! ОНИ!"
+                    "Я делаю шаг к нему, не позволяя ножу дрогнуть."
+                else:
+                    "Я опускаю взгляд, стараясь унять подступающие слезы."
+                    l "Нет..."
+                    "Мне хочется исчезнуть, но я остаюсь на месте."
+
+                "Таэнада не отступает. Он медленно наклоняет голову, и кончик ножа упирается в его горло."
+                "На его лице нет ни капли страха."
+                l "И в чем смысл этого? У тебя было столько возможностей прирезать меня."
                 if tae_friend == 1:
                     t "Дал слабину."
                 else:
                     t "Ты так и не поняла."
-                l "Я прикончу тебя, если ты сейчас не ответишь!"
-                "Таэнада улыбается, и на этот раз в его взгляде нет ни капли веселья."
+                l "Я тебя прикончу, если ты сейчас не ответишь!"
+                "Таэнада делает шаг вперед. Капля темной крови стекает по лезвию."
+                "Он улыбается, видя мое замешательство."
                 t "Наконец-то ты перестала притворяться жертвой."
-                t "Ты такая смешная."
-                t "Тебе не нужно было подбрасывать много — только напомнить о прошлом, о таблетках, и ты уже почти готова признаться в том, чего не делала."
-                "Он поднимает нож."
+                l "Пошел на..."
+                t "Ты грязь, которую пытаются смыть."
+                l "Замолкни."
+                t "Помнишь, я просил никому не говорить обо мне?"
+                "Его губы искривляются в улыбке, полной презрения."
+                t "Если отбросить то, как я мечтал видеть, как по твоей упругой груди стекает кровь, как ты шепчешь мое имя с последним вздохом..."
+                t "Главная причина была в том, какая ты жалкая."
+                t "Я не хотел, чтобы кто-то узнал, что я опустился до общения с таким ничтожеством."
+                t "Рид, твои родители... никто бы не хотел."
+                l "ЗАМОЛКНИ!"
+                "Сжимаю рукоять ножа сильнее."
+                "Ярость бушует во мне, требуя мести."
+                "Этот урод терроризировал меня все это время, втирался в доверие."
+                "Я ненавижу его."
 
-                "Я бросаюсь вперед прежде, чем успеваю передумать."
-                "Моя рука впивается в его джинсовую куртку. Я не могу ударить сильно, но могу удержать его достаточно долго."
-                "Когда он пытается вырваться, я с силой впиваюсь зубами в его руку."
-                "Во рту появляется металлический вкус."
-                "Лицо Таэнада искажается от боли. Его пальцы разжимаются, и нож падает на пол."
-                "Я бросаюсь к нему и хватаю рукоять."
-                "Холод металла возвращает мне ощущение собственного тела."
-                "Я поднимаюсь, шатаясь, и выставляю нож перед собой."
-                "Таэнада стоит напротив, прижимая ладонь к ране."
-                "Его взгляд медленно скользит от моей руки к лицу."
-                t "Ну вот. Теперь мы можем поговорить."
-                "Я сжимаю рукоять так сильно, что пальцы начинают болеть."
-
-                menu:
-                    "Убить его.":
-                        $ grave_taenada_choice = "kill"
-                    "Опустить нож.":
-                        $ grave_taenada_choice = "lower"
-
-                if grave_taenada_choice == "kill":
-                    "Ярость поднимается во мне быстрее, чем страх."
-                    "Это он. Источник всего кошмара. Тот, кто следил за мной, кто убивал людей и теперь явился в мой дом."
+                if evil > 0:
+                    "Не знаю, что из его слов правда, а что очередная попытка сбить меня с толку."
+                    "Но я больше не хочу ждать, пока он решит, что делать со мной."
                     "Я делаю шаг вперед и вонзаю нож ему в горло."
                     "Таэнада издает короткий, удивленный выдох."
                     "Его глаза расширяются. Он медленно опускает взгляд на рукоять, потом снова смотрит на меня."
-                    "И его черты начинают меняться."
+                    "На его лице появляется что-то похожее на растерянность."
+                    "А затем его черты начинают меняться."
                     "Темные волосы становятся светлее. Узкие плечи расправляются. Лицо грубеет, проступают морщины, знакомые до боли."
                     "Я моргаю, пытаясь стряхнуть наваждение."
                     "Передо мной стоит Грейв."
-                    scene grave_detroit_bedroom with hpunch
-                    show gr_w3 at size, right with dissolve1
+                    scene gr_kill with fade
                     gr "Лора?.."
-                    hide gr_w3 with dissolve1
                     "Его голос едва слышен."
-                    play sound "door_open.mp3"
-                    "Из прихожей доносится звук открывающейся входной двери."
-                    "Я смотрю на человека перед собой и понимаю: Грейв вернулся. Он вошел в дом, чтобы проверить, все ли со мной в порядке."
-                    "А я..."
-                    l "Нет. Нет, нет, нет..."
-                    "Я опускаюсь рядом с ним и прижимаю ладони к ране."
-                    "Кровь просачивается между пальцами."
-                    "Грейв пытается вдохнуть. Его взгляд находит мое лицо, но я не понимаю, видит ли он меня."
-                    if evil <= 0:
-                        "Я обхватываю его плечи и прижимаю к себе, словно могу удержать его одним объятием."
-                        "В его глазах нет ненависти. Только боль и непонимание."
-                        l "Клиффорд, пожалуйста. Пожалуйста, посмотри на меня."
-                        "Он пытается что-то сказать, но из его горла выходит только слабый звук."
-                        l "Я же сказала тебе «да»..."
-                        "Я прижимаюсь щекой к его груди. Еще недавно я слышала, как он смеялся, как говорил, что мы наконец дома."
-                        "Теперь его тело становится тяжелее с каждой секундой."
-                        "Грейв умирает у меня на руках."
-                        "Я не кричу. Во мне что-то ломается окончательно."
-                        "За окнами раздаются голоса, затем — сирены. Кто-то уже вызвал помощь."
-                        play sound "police.mp3"
-                        "Я не отпускаю его, даже когда в доме начинают звучать быстрые шаги."
-                        "Мой взгляд остается прикован к кольцу на его пальце."
-                        "Моему кольцу."
-                        "Нашему обещанию."
-                    else:
-                        "Мысль пронзает меня с холодной ясностью: я убила мужа."
-                        "Не Таэнаду. Не убийцу, которого хотела остановить."
-                        "Грейва."
-                        "Страх приходит раньше горя."
-                        "Я резко отстраняюсь, оглядываю комнату и замечаю приоткрытую дверь в коридор."
-                        "Нужно уйти. Сейчас. Пока кто-нибудь не вошел."
-                        "Я вытираю ладонь о платье, но кровь только размазывается по ткани."
-                        "Потом бросаюсь к выходу."
-                        scene grave_detroit_exterior with fade
-                        "Ночной воздух ударяет в лицо."
-                        "Я бегу к машине, не оглядываясь на окна дома."
-                        play sound "car_door.mp3"
-                        "Дверца захлопывается."
-                        play sound "engine.mp3"
-                        "Я завожу двигатель и выезжаю со двора."
-                        scene citynight with fade
-                        "Детройт проплывает за стеклом темными кварталами и редкими фонарями."
-                        "Я не знаю, куда еду."
-                        "Знаю только, что не могу остаться там, где лежит Грейв."
-                        "Я думала, что убегаю от Таэнады."
-                        "Но теперь понимаю: я убегаю от себя."
-
+                    "Нож выскальзывает из моей руки. Я смотрю на Грейва и не могу заставить себя вдохнуть."
+                    l "Нет... Нет, нет, нет."
+                    "Я падаю рядом с ним, прижимаю ладони к ране. Кровь тут же просачивается между пальцами."
+                    l "Грейв, пожалуйста. Посмотри на меня. Пожалуйста."
+                    "Он пытается вдохнуть. Его взгляд находит мое лицо."
+                    gr "Лора..."
+                    l "Я здесь. Я здесь, слышишь? Я люблю тебя. Господи, я люблю тебя."
+                    "Я говорю это снова и снова, будто слова могут вернуть его обратно. Будто он еще может подняться, разозлиться, приказать мне отойти и самому решить, что делать."
+                    "Но Грейв не поднимается."
+                    "Я прижимаю руки сильнее. Плачу так, что перед глазами все расплывается."
+                    l "Прости меня. Я не хотела... Я думала, что это он. Я думала..."
+                    "Я не могу закончить. Даже сама не понимаю, что именно собиралась сказать."
+                    "Грейв был человеком, которого боялись люди за пределами этого дома и которому подчинялись здесь. Они называли его своим богом, хотя никто не произносил этого вслух."
+                    "Он мог заставить замолчать целую комнату одним взглядом. Мог решить, кто останется рядом, а кто исчезнет из его жизни."
+                    "И теперь он лежит передо мной. Из-за меня."
+                    "Я хочу остаться рядом. Хочу звать его, пока он не ответит. Хочу лечь рядом и больше никогда не вставать."
+                    "Но где-то глубже, под болью и любовью, уже просыпается другое чувство. Холодное, привычное. Оно говорит, что нужно уходить."
+                    "Сначала я пытаюсь его заглушить. Потом перестаю."
+                    l "Прости..."
+                    "Я медленно убираю руки. Кровь остается на ладонях, на рукавах, на обручальном кольце."
+                    "Со стороны коридора доносятся торопливые шаги. Я резко поднимаю голову."
+                    "Я смотрю на Грейва, потом на собственные руки. Еще секунду назад я думала только о том, как его спасти. Теперь понимаю, что кто-нибудь вот-вот увидит меня рядом с ним."
+                    "Я поднимаюсь и встаю около двери."
+                    fm_mara "Грейв?"
+                    "Ее голос звучит резко, почти сердито, пока она не замечает кровь."
+                    fm_mara "Я услышала шум. Ты..."
+                    "Она замолкает."
+                    "Сначала смотрит на пол. Потом на Грейва."
+                    fm_mara "Нет."
+                    "Мара делает шаг вперед, словно надеется, что ошиблась. Ее лицо теряет привычную собранность."
+                    fm_mara "Грейв..."
+                    "Она бросается к нему, опускается на колени и касается его плеча."
+                    "Я вижу, как ее пальцы дрожат. Впервые за все время, что я ее знаю, Мара не пытается скрыть свои чувства."
+                    fm_mara "Грейв. Посмотри на меня."
+                    "Она наклоняется ниже. Ее взгляд скользит по ране и по крови, растекающейся по полу."
+                    "Я понимаю, что она сейчас поднимет голову. Что увидит меня."
+                    "Мара оборачивается."
+                    fm_mara "Лоран?.."
+                    "Я не успеваю ни ответить, ни отступить. Я делаю рывок и наношу удар."
+                    "Мара отступает, прижимая руку к боку. Ее глаза расширяются — не от боли даже, а от того, что она наконец поняла, кто стоит перед ней."
+                    fm_mara "Ты..."
+                    "Я не позволяю ей закончить."
+                    "Второй удар рассекает ее горло и заставляет ее потерять равновесие."
+                    
+                    "Я стою над ними."
+                    "Все в этом доме боялись его. Для них он был центром всего, человеком, вокруг которого держался их мир."
+                    "Я только что уничтожила этот мир."
+                    "И если кто-нибудь узнает, что я здесь была, меня не отпустят."
+                    scene grave_house_night with fade
+                    "Теперь каждый звук со стороны окон кажется чужим шагом, а каждый освещенный проем — взглядом, который вот-вот заметит меня."
+                    "Я держусь ближе к стене, стараясь не попадать в свет окон. Кажется, я слышу голоса из дома, но не останавливаюсь."
+                    "На пальце блестит обручальное кольцо. Я пытаюсь снять его, но пальцы скользят. В конце концов оставляю как есть."
+                    "Ночной воздух обжигает легкие. Я выбегаю со двора и не оглядываюсь."
+                    play sound "car_door.mp3"
+                    "Дверца машины захлопывается."
+                    play sound "engine.mp3"
+                    "Я завожу двигатель и выезжаю со двора."
+                    scene detroit with fade
+                    "Детройт проплывает за стеклом темными кварталами и редкими фонарями."
+                    "Я не знаю, куда еду. Не знаю, кто первым обнаружит тела и сколько времени пройдет, прежде чем остальные поймут, что произошло."
+                    "Я знаю только одно: они будут искать меня. Люди, которые боялись Грейва, захотят узнать, кто его убил."
+                    "Я думала, что если однажды перестану бояться его, то стану свободной."
+                    "Но Грейв был не просто человеком. Он был стеной между мной и всеми, кто жил по его правилам."
+                    "Я убила его. И теперь мне придется бояться всех остальных."
                     stop music fadeout 2.0
                     scene black with fade
                     pause
 
                 else:
-                    "Я стою, сжимая нож, и смотрю на него."
-                    "На этого больного человека, который только что признался в убийствах."
-                    "Я хочу, чтобы он исчез. Хочу, чтобы все закончилось."
-                    "Но рука не поднимается."
-                    if evil <= 0:
-                        "Может быть, потому, что я все еще ищу в нем того человека, с которым когда-то разговаривала."
-                        "Может быть, потому, что я до сих пор не умею причинять боль первой."
-                        l "Убирайся, Таэнада."
-                        l "И не возвращайся. Если я увижу тебя снова, я не буду себя сдерживать."
-                    else:
-                        "Я заставляю себя говорить ровно, не показывая, как сильно дрожат колени."
-                        l "Убирайся."
-                        l "Я не собираюсь пачкать руки из-за такого ничтожества."
-                    "Таэнада замирает."
-                    "Его улыбка на секунду исчезает, а потом возвращается — холодная, пустая."
-                    t "Ошибка."
-                    "Он делает резкий выпад. Не за ножом. Ко мне."
-                    scene taelor_detroit3 with flashbulb
-                    "Его пальцы впиваются мне в горло."
-                    "Я пытаюсь вдохнуть, но воздух не проходит."
-                    "Нож выскальзывает из моей руки и падает на пол."
-                    "Мы ударяемся о край кровати и вместе падаем на ковер."
-                    "Я царапаю его руки, пытаюсь вырваться, но хватка только усиливается."
-                    "В глазах темнеет."
-                    "Из прихожей доносится щелчок ключа."
-                    l "Грейв..."
-                    "Я пытаюсь позвать его, но из горла выходит только хрип."
-                    if evil <= 0:
-                        "Таэнада ослабляет хватку ровно настолько, чтобы поднять нож."
-                        "Я пытаюсь отползти, но тело почти не слушается."
-                        t "Печально. Могла бы стать интересным противником."
-                        "Я вижу движение его руки, а затем — вспышку боли."
-                        "Дверь распахивается."
-                        scene grave_detroit_bedroom with fade
-                        show gr_w5 at size, right with dissolve1
-                        "На пороге стоит Грейв."
-                        "Его взгляд находит меня на полу, и лицо мгновенно меняется."
-                        gr "ЛОРА!"
-                        hide gr_w5 with dissolve1
-                        "Таэнада отскакивает от меня и исчезает в темном проеме коридора."
-                        "Грейв падает рядом на колени, подхватывает мою голову."
-                        show gr_w3 at size, right with dissolve1
-                        gr "Держись. Слышишь? Смотри на меня."
-                        hide gr_w3 with dissolve1
-                        "Его ладони скользят по моей шее. Он пытается остановить кровь, зовет на помощь, но голос срывается."
-                        l "Ты... вернулся..."
-                        "Я хочу сказать, что люблю его. Что рада видеть. Что мне страшно."
-                        "Но губы больше не слушаются."
-                        "Грейв прижимает меня к себе. Последнее, что я чувствую, — тепло его рук и обручальное кольцо, зажатое между нашими ладонями."
-                        stop music fadeout 2.0
-                        scene black with fade
-                        pause
-                    else:
-                        "Таэнада смотрит на меня почти с сожалением."
-                        t "Если соблазняет тебя рука твоя, отсеки ее."
-                        "Он перехватывает мою руку и поднимает с пола нож."
-                        "Я пытаюсь сопротивляться, но силы уходят слишком быстро."
-                        "Лезвие оказывается у моего горла."
-                        t "Ты сама выбрала этот путь. Ты сама несешь в себе грех."
-                        t "Я лишь помогу ему выйти наружу."
-                        "Я дергаюсь, пытаясь отстраниться."
-                        "Таэнада наклоняется ближе."
-                        t "Если же правый глаз твой соблазняет тебя, вырви его..."
-                        "Последнее, что я вижу четко, — его лицо. Спокойное, почти безразличное."
-                        t "Теперь ты чиста."
-                        "В прихожей поворачивается ключ."
-                        "Я слышу, как открывается дверь, но уже не могу позвать Грейва."
-                        stop music fadeout 2.0
-                        scene black with fade
-                        pause
+                    "Я стою, сжимая нож, но не делаю шага."
+                    "Я хочу знать, кто он. Хочу услышать правду. Хочу понять, почему он оказался здесь и что связывает его с людьми, которые исчезли."
+                    "Но я не знаю достаточно, чтобы убить его. И не хочу превращаться в человека, который решает все одним ударом."
+                    l "Положи руки так, чтобы я их видела."
+                    "Таэнада чуть приподнимает брови."
+                    t "Ты собираешься меня арестовать?"
+                    l "Я собираюсь не дать тебе подойти."
+                    t "Это уже что-то."
+                    l "Я не буду тебя убивать. Но ты сейчас уйдешь. И больше не приблизишься ко мне."
+                    t "Ты называешь это милосердием?"
+                    l "Называй как хочешь."
+                    t "А если я не уйду?"
+                    l "Тогда я позову Грейва."
+                    "Таэнада смотрит на меня и на нож в моей руке. Его лицо становится почти спокойным."
+                    t "Ты все еще думаешь, что он сможет решить это за тебя."
+                    l "Я сказала — уходи."
+                    t "Ты могла бы спросить меня еще кое о чем."
+                    l "О чем?"
+                    t "О том, почему ты так боишься остаться одна."
+                    l "Мне не нужен твой анализ."
+                    t "Нет. Тебе нужен ответ. Но ты не уверена, что выдержишь его."
+                    "Я чувствую, как усталость наваливается на плечи. Рука с ножом начинает дрожать. Я опускаю острие, но не выпускаю рукоять."
+                    l "Я хочу, чтобы ты ушел."
+                    t "Хорошо."
+                    "Он делает шаг назад. Потом еще один. На мгновение мне кажется, что он действительно собирается подчиниться."
+                    "Я чуть ослабляю хватку. Совсем немного."
+                    t "Вот так. Уже легче."
+                    "Он двигается внезапно. Не к двери — ко мне."
+                    "Я пытаюсь поднять руку, но он перехватывает запястье и выворачивает его в сторону. Нож падает."
+                    l "Нет!"
+                    "Мы сталкиваемся, и я ударяюсь спиной о стену. Таэнада оказывается рядом прежде, чем я успеваю подняться."
+                    "Я пытаюсь оттолкнуть его, но он хватает нож."
+                    t "Ты правда думала, что я просто уйду?"
+                    "Я дергаюсь в сторону. Он наклоняется, и я чувствую короткий, тупой удар в живот."
+                    "Сначала боли почти нет. Только давление, от которого перехватывает дыхание."
+                    "Я смотрю вниз. Его рука уже отстраняется, а на моей одежде быстро расползается темное пятно."
+                    l "Нет..."
+                    "Ноги подкашиваются. Я опускаюсь на пол, прижимая ладонь к животу."
+                    "Таэнада смотрит на меня сверху вниз. В его лице нет ни торжества, ни злости. Только холодное любопытство."
+                    t "Я же просил тебя не заставлять меня."
+                    "Я пытаюсь отползти, но ладонь скользит по полу."
+                    "Со стороны дома доносится чей-то крик."
+                    "Таэнада поворачивает голову. Впервые за весь вечер его спокойствие дает трещину."
+                    "Он резко отталкивает меня и исчезает в окне."
+                    show gr_w5 at size, right with dissolve1
+                    "Из коридора появляется Грейв. Его взгляд сразу находит меня на полу."
+                    gr "ЛОРА!"
+                    hide gr_w5 with dissolve1
+                    "Грейв бросается ко мне и падает на колени."
+                    show gr_w3 at size, right with dissolve1
+                    gr "Смотри на меня. Лора, смотри на меня."
+                    hide gr_w3 with dissolve1
+                    "Он прижимает ладони к моей ране. Его пальцы дрожат, но он старается действовать быстро."
+                    gr "Кто это был? Кто, блядь, это сделал?"
+                    l "Это..."
+                    "Грейв резко поднимает голову, будто хочет броситься за ним, но тут же снова смотрит на меня."
+                    gr "Кто это был, Лора?"
+                    "Я пытаюсь ухватиться за его рукав."
+                    l "Не уходи."
+                    gr "Я здесь. Я никуда не уйду. Слышишь?"
+                    "Он сильнее прижимает ткань к ране и кричит, чтобы вызвали помощь. Я слышу его голос, но слова распадаются на отдельные звуки."
+                    l "Я думала... я думала, он..."
+                    gr "Тише. Не говори. Береги силы."
+                    l "Я не знала, что делать."
+                    gr "Просто смотри на меня."
+                    "Он касается моей щеки. На его лице нет привычной уверенности. Только страх, который он даже не пытается скрыть."
+                    l "Ты пришел..."
+                    gr "Конечно, пришел. Я всегда возвращаюсь к тебе."
+                    "Я хочу сказать, что люблю его. Что мне страшно. Что я не хотела, чтобы всё закончилось вот так."
+                    "Но воздух становится все тяжелее. Слова не складываются."
+                    "Грейв прижимает меня к себе, продолжая звать по имени."
+                    gr "Лора. Останься со мной. Слышишь? Не закрывай глаза."
+                    "Я пытаюсь кивнуть. Не знаю, получается ли."
+                    "Последнее, что я чувствую, — его ладонь на моей щеке и холод обручального кольца."
+                    stop music fadeout 2.0
+                    scene black with fade
+                    pause
+
     elif all_known == 1 and taenada >= 6 and evil > 0 and end_tae == 1:
         $ ms_set_inventory_blocked(True)
         scene memory26 with fade
